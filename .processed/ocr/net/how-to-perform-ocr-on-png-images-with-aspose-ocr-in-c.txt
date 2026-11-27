@@ -1,0 +1,7 @@
+Title: How to perform OCR on PNG images with Aspose.OCR in C#
+Slug: how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c
+Category: text-recognition
+ProcessedDate: 2026-11-27T04:20:27.723781
+SourceRepo: AI Search API
+Keywords: how to perform ocr, convert png to text, recognize text from png, extract cyrillic text, load image for ocr
+PRNumber: 271
