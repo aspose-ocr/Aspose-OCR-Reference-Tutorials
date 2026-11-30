@@ -41,7 +41,7 @@ Libere el potencial del OCR en .NET con Aspose.OCR. Extraiga texto de archivos P
 Aprenda a convertir, exportar y buscar texto en PDFs usando Aspose OCR en .NET.
 
 ### [Realizar OCR en PDF con Aspose OCR – Guía completa](./perform-ocr-on-pdf-with-aspose-ocr-complete-guide/)
-Aprenda a ejecutar OCR en archivos PDF usando Aspose OCR con esta guía paso a paso.
+Aprenda a ejecutar OCR en archivos PDF usando Aspose OCR con una guía paso a paso.
 
 ## Cómo OCR PDF en C# – Guía completa para extraer texto de PDFs
 Aprenda paso a paso cómo aplicar OCR a PDFs en C# y extraer su texto de forma completa y eficiente con Aspose.OCR.
@@ -86,6 +86,7 @@ Aprenda a convertir imágenes JPG en PDFs buscables con Aspose.OCR para .NET, si
 
 ### [Cómo OCR PDF en C# – Guía completa para extraer texto de PDFs](./how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/)
 Aprenda paso a paso cómo aplicar OCR a PDFs en C# y extraer su texto de forma completa y eficiente con Aspose.OCR.
+
 ### [Cómo convertir JPG a texto en C# con Aspose OCR](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
 Aprenda a convertir imágenes JPG a texto usando Aspose OCR en C# con esta guía paso a paso.
 
@@ -101,10 +102,10 @@ Aprenda el texto en ruso de imágenes PNG usando Aspose.OCR en C# con esta guía
 Aprenda a extraer texto de recibos en imágenes usando Aspose.OCR en C# con esta guía paso a paso.
 
 ### [Cómo generar EPUB a partir de una imagen en C# – Guía completa](./how-to-generate-epub-from-an-image-in-c-complete-guide/)
-Aprenda a crear archivos EPUB a partir de imágenes usando Aspose.OCR en C# con esta guía paso a paso.
+Aprenda a crear archivos EPUB a partir de imágenes usando Aspose.OCR en C# con una guía paso a paso.
 
 ### [Cómo realizar OCR en archivos DjVu en C# – Guía paso a paso](./how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/)
-Aprenda a extraer texto de archivos DjVu usando Aspose.OCR en C# con esta guía paso a paso.
+Aprenda a extraer texto de archivos DjVu usando Aspose.OCR en C# con una guía paso a paso.
 
 ### [Cómo realizar OCR por lotes en C# – Guía completa para extraer texto de imágenes](./how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/)
 
@@ -118,10 +119,10 @@ Aprenda a reconocer texto en hindi desde imágenes usando Aspose.OCR para .NET c
 Aprenda a crear PDFs buscables en C# convirtiendo archivos TIFF a PDF con Aspose.OCR.
 
 ### [Realizar OCR en una imagen en C# – Guía completa de Aspose OCR](./perform-ocr-on-image-in-c-complete-aspose-ocr-guide/)
-Aprenda a ejecutar OCR en imágenes con C# usando Aspose OCR en una guía paso a paso.
+Aprenda a ejecutar OCR en imágenes con C# usando Aspose OCR en una guía completa paso a paso.
 
 ### [Ejecutar OCR en una imagen con Aspose OCR – Guía completa en C#](./run-ocr-on-image-with-aspose-ocr-complete-c-guide/)
-Aprenda a ejecutar OCR en imágenes con C# usando Aspose OCR mediante una guía paso a paso.
+Aprenda a ejecutar OCR en imágenes con C# usando Aspose OCR mediante un ejemplo paso a paso.
 
 ### [Procesar OCR por lotes de archivos en C# – Ejemplo de código completo](./how-to-batch-ocr-files-in-c-full-code-example/)
 Aprenda a procesar múltiples archivos con OCR en C# usando Aspose.OCR mediante un ejemplo de código completo.
@@ -136,7 +137,7 @@ Aprenda a ejecutar OCR en imágenes PNG usando C# y Aspose.OCR, paso a paso para
 Aprenda a ejecutar OCR en C# con una guía paso a paso.
 
 ### [Cómo realizar OCR en C# – Extraer texto de una imagen usando Aspose OCR](./how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-Aprenda a extraer texto de imágenes con Aspose OCR en C#, siguiendo esta guía paso a paso.
+Aprenda a extraer texto de una imagen usando Aspose OCR en C#, siguiendo esta guía paso a paso.
 
 ### [Reconocer texto hindi en C# – Guía completa de Aspose OCR](./recognize-hindi-text-in-c-complete-aspose-ocr-guide/)
 Aprenda a reconocer texto en hindi usando C# con Aspose.OCR. Siga nuestra guía paso a paso para integrar OCR hindi en sus aplicaciones .NET.
@@ -206,7 +207,7 @@ Aprenda a ejecutar OCR y generar PDFs buscables con Aspose.OCR en C#. Siga nuest
 Aprenda a crear PDFs buscables usando Aspose OCR con una guía paso a paso. Integre fácilmente esta funcionalidad en sus aplicaciones .NET.
 
 ### [Cómo usar OCR en C# – Procesamiento por lotes de imágenes PNG con Aspose OCR](./how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/)
-Aprenda a procesar múltiples imágenes PNG en lote usando OCR con Aspose en C#. Guía paso a paso para automatizar la extracción de texto.
+Aprenda a procesar múltiples imágenes PNG en lote usando OCR con Aspose en C#. Guía paso a paso para automatizar la extracción del texto.
 
 ### [Cómo realizar OCR en C# – Guía paso a paso](./how-to-perform-ocr-in-c-step-by-step-guide/)
 Aprenda a ejecutar OCR en C# con una guía paso a paso para integrar esta funcionalidad en sus aplicaciones.
@@ -217,7 +218,7 @@ Aprenda a crear PDFs buscables a partir de imágenes usando Aspose.OCR en C#. Gu
 ### [Tutorial OCR en C# – extraer texto de una imagen](./c-ocr-tutorial-extract-text-from-image/)
 Aprenda a extraer texto de imágenes usando Aspose.OCR en C#. Guía paso a paso para integrar OCR en sus aplicaciones .NET.
 
-### [Convertir imagen a texto con Aspose OCR – Guía paso a paso en C#](./convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/)
+### [Convertir imagen a texto en C# – Guía paso a paso de Aspose OCR](./convert-image-to-text-in-c-step-by-step-guid/)
 Convierta imágenes a texto con Aspose OCR mediante una guía paso a paso en C#.
 
 ### [Reconocer texto de una imagen en C# con Aspose OCR](./recognize-text-from-image-in-c-with-aspose-ocr/)
@@ -226,26 +227,20 @@ Aprende a reconocer texto de una imagen en C# usando Aspose OCR, mejorando la fu
 ### [Cómo hacer OCR por lotes de imágenes JPEG en C# – Guía completa](./how-to-batch-ocr-jpeg-images-in-c-complete-guide/)
 Aprenda a procesar múltiples imágenes JPEG con OCR en C# usando Aspose.OCR. Guía paso a paso para automatizar la extracción del texto.
 
-
-
-
 ### [Cómo extraer texto de una imagen usando Aspose.OCR en C#](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
 Aprenda a extraer texto de imágenes con Aspose.OCR en C# paso a paso.
 
 ### [Extraer texto de una imagen en C# – Guía completa de Aspose OCR](./extract-text-from-image-in-c-complete-aspose-ocr-guide/)
 Aprenda paso a paso a extraer texto de imágenes en C# usando Aspose OCR, desde la configuración hasta obtener resultados precisos.
 
-
 ### [Convertir imagen a texto en C# – Guía completa de OCR](./convert-image-to-text-in-c-complete-ocr-guide/)
 Aprenda a convertir imágenes a texto en C# usando Aspose.OCR con una guía paso a paso completa.
-### [Extraer texto de una imagen con Aspose OCR – Guía completa en C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Aprenda a extraer texto de imágenes usando Aspose OCR con una guía completa paso a paso en C#.
 
 ### [Reconocimiento de texto multilingüe en C# con Aspose OCR – Guía completa](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
 Aprenda a reconocer texto en varios idiomas usando C# y Aspose OCR con esta guía paso a paso.
 
 ### [Extraer texto de una imagen en C# – OCR sin conexión con Aspose (Guía paso a paso)](./extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-Aprenda a extraer texto de imágenes en C# usando OCR offline de Aspose con esta guía paso a paso.
+Aprenda a extraer texto de imágenes en C# usando OCR offline de Aspose con una guía paso a paso.
 
 ### [Reconocer texto de imagen – Guía de OCR sin conexión para desarrolladores C#](./recognize-text-from-image-offline-ocr-guide-for-c-developers/)
 Aprenda a reconocer texto de imágenes en C# usando OCR sin conexión con Aspose, siguiendo esta guía paso a paso.
@@ -257,7 +252,7 @@ Aprenda a extraer texto de imágenes JPEG usando Aspose.OCR en C#. Siga nuestra 
 Aprenda a extraer texto de imágenes en coreano usando Aspose.OCR. Guía completa paso a paso para reconocer caracteres coreanos en fotos.
 
 ### [Tutorial OCR en C# – Procesamiento por lotes de OCR para TIFF escaneados](./c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/)
-Aprenda a procesar por lotes archivos TIFF escaneados con Aspose.OCR en C#. Guía paso a paso para automatizar la extracción de texto.
+Aprenda a procesar por lotes archivos TIFF escaneados con Aspose.OCR en C#. Guía paso a paso para automatizar la extracción del texto.
 
 ### [Convertir imagen a texto en C# con Aspose OCR – Guía paso a paso](./convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 Aprenda a convertir imágenes a texto usando Aspose OCR en C#. Siga nuestra guía paso a paso para integrar OCR en sus aplicaciones .NET.
@@ -282,10 +277,10 @@ Aprenda a reconocer texto en imágenes JPG usando Aspose OCR con una guía compl
 Aprenda a extraer texto en hindi de recibos PNG usando Aspose.OCR en C#.
 
 ### [Tutorial OCR en C#: Extraer texto de imágenes y archivos DJVU](./c-ocr-tutorial-extract-text-from-image-and-djvu-files/)
-Aprenda a extraer texto de imágenes y archivos DJVU usando Aspose.OCR en C# con esta guía paso a paso.
+Aprenda a extraer texto de imágenes y archivos DJVU usando Aspose.OCR en C# con una guía paso a paso.
 
 ### [Tutorial OCR en C# – Extraer texto de imágenes con Aspose OCR](./c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/)
-Aprenda a extraer texto de imágenes usando Aspose OCR en C# con esta guía paso a paso.
+Aprenda a extraer texto de imágenes usando Aspose OCR en C# con una guía paso a paso.
 
 ### [Cómo usar OCR en C# – Extraer texto de una imagen con Aspose OCR](./how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
 Aprenda a usar OCR en C# para extraer texto de imágenes con Aspose OCR, mejorando la funcionalidad de sus aplicaciones .NET.
@@ -311,7 +306,7 @@ Aprenda a guardar los resultados OCR en formato JSON usando C#. Guía paso a pas
 Aprenda a crear un PDF buscable a partir de una imagen usando Aspose.OCR en C#. Guía paso a paso para integrar OCR y generar PDFs.
 
 ### [Cómo hacer OCR por lotes en C# – Extraer texto de imágenes rápidamente](./how-to-batch-ocr-in-c-extract-text-from-images-quickly/)
-Aprenda a procesar múltiples imágenes con OCR en C#, extrayendo texto rápidamente mediante procesamiento por lotes.
+Aprenda a procesar múltiples imágenes con OCR en C# extrayendo texto rápidamente mediante procesamiento por lotes.
 
 ### [Extraer texto de PNG – Tutorial completo de Aspose OCR](./extract-text-from-png-complete-aspose-ocr-tutorial/)
 Aprenda a extraer texto de archivos PNG usando Aspose OCR con esta guía completa.
@@ -324,8 +319,10 @@ Aprenda a extraer texto árabe de imágenes PNG usando OCR en C# con Aspose OCR.
 
 ### [Crear PDF buscable a partir de PNG en C# – Guía completa](./create-searchable-pdf-from-png-in-c-complete-guide/)
 Aprenda a generar PDFs buscables desde imágenes PNG usando Aspose OCR en C#, paso a paso.
+
 ### [Reconocer texto de imagen en C# – Guía completa de OCR y JSON](./recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 Aprenda paso a paso a reconocer texto de imágenes en C# y obtener resultados en formato JSON con Aspose OCR.
+
 ### [Tutorial OCR en C# – Convertir imágenes en PDFs buscables](./c-ocr-tutorial-turn-images-into-searchable-pdfs/)
 Aprenda a convertir imágenes en PDFs con capacidad de búsqueda usando Aspose.OCR para .NET en C#.
 
@@ -375,7 +372,7 @@ Aprenda a reconocer texto en archivos PNG usando Aspose OCR para .NET con esta g
 ### [Cómo OCR PDF en C# – Guía paso a paso](./how-to-ocr-pdf-in-c-step-by-step-guide/)
 Aprenda a extraer texto de archivos PDF usando Aspose.OCR en C# con una guía paso a paso.
 ### [Cómo realizar OCR en C# – Extraer texto de una imagen con Aspose OCR](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-Aprenda a extraer texto de imágenes en C# usando Aspose OCR con esta guía paso a paso para mejorar sus aplicaciones.
+Aprenda a extraer texto de una imagen con Aspose OCR en C# siguiendo una guía paso a paso para mejorar sus aplicaciones.
 ### [Cómo usar Aspose OCR en C# – Reconocer texto coreano de imágenes](./how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/)
 Aprenda a reconocer texto en coreano desde imágenes usando Aspose OCR con C# en pocos pasos.
 
@@ -434,7 +431,7 @@ Cree PDFs buscables en C# combinando imágenes verticalmente con Aspose.OCR, sig
 Aprenda a extraer texto de imágenes en C# usando OCR sin conexión con esta guía paso a paso.
 
 ### [Convertir Djvu a texto en C# con Aspose OCR – Tutorial completo](./convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/)
-Aprenda a convertir archivos Djvu a texto en C# usando Aspose OCR con esta guía paso a paso.
+Aprenda a convertir archivos Djvu a texto en C# usando Aspose OCR con una guía paso a paso.
 
 ### [Cómo ejecutar OCR con Aspose OCR en C# – Guía completa](./how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/)
 Aprenda paso a paso a ejecutar OCR con Aspose OCR en C#, desde la configuración hasta la obtención de resultados precisos.
@@ -535,7 +532,7 @@ Aprenda a convertir imágenes a HTML usando Aspose.OCR en C# con esta guía paso
 Aprenda a analizar resultados JSON de OCR en C# con esta guía paso a paso.
 
 ### [Tutorial OCR en C#: Extraer texto de imágenes (WebP, foto) – Guía rápida](./c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/)
-Aprenda a extraer texto de imágenes WebP y fotos usando Aspose.OCR en C# con esta guía rápida.
+Aprenda a extraer texto de imágenes WebP y fotos usando Aspose.OCR en C# con una guía rápida.
 
 ### [Extraer tabla de una imagen con Aspose OCR en C# – Guía completa](./extract-table-from-image-with-aspose-ocr-complete-c-guide/)
 Aprenda a extraer tablas de imágenes usando Aspose OCR en C#. Guía paso a paso para integrar reconocimiento de tablas en sus aplicaciones.
@@ -555,122 +552,8 @@ Aprenda a generar documentos DOCX a partir de imágenes usando Aspose OCR en C#.
 Aprenda a extraer texto en árabe de archivos JPG usando Aspose OCR en C# con esta guía paso a paso.
 ### [Crear PDF buscable a partir de una imagen en C# – Guía completa](./create-searchable-pdf-from-image-in-c-full-guide/)
 Aprenda a generar PDFs buscables a partir de imágenes usando Aspose.OCR en C#. Guía paso a paso para integrar esta funcionalidad.
-### [Tutorial OCR en C# – Extraer texto en urdu de imágenes PNG](./c-ocr-tutorial-extract-urdu-text-from-png-images/)
-Aprende a extraer texto en urdu de archivos PNG usando Aspose OCR en C#. Guía paso a paso para integrar OCR en sus aplicaciones .NET.
-### [Cómo hacer OCR por lotes en C# – Extraer texto de imágenes rápidamente](./how-to-batch-ocr-in-c-extract-text-from-images-fast/)
-Aprenda a procesar múltiples imágenes rápidamente con Aspose.OCR en C#, extrayendo texto en lote de forma eficiente.
-### [Cómo crear PDF/A a partir de imágenes escaneadas en C# – Guía paso a paso](./how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/)
-Aprenda a generar PDFs PDF/A desde imágenes escaneadas usando Aspose.OCR en C#. Guía paso a paso para crear documentos compatibles.
-### [Reconocer texto manuscrito en C# usando Aspose OCR](./recognize-handwritten-text-in-c-using-aspose-ocr/)
-Aprenda a reconocer texto manuscrito en C# con Aspose OCR mediante una guía paso a paso.
-### [Cómo usar Aspose – Extraer texto de PDF en C# – Guía completa](./how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/)
-Aprenda a extraer texto de archivos PDF con Aspose OCR en C# mediante una guía paso a paso completa.
-### [Ejemplo de C# OCR – Extraer texto de imágenes con Aspose OCR](./c-ocr-example-extract-text-from-images-with-aspose-ocr/)
-Aprenda a extraer texto de imágenes usando Aspose OCR en C#, con un ejemplo práctico paso a paso.
-### [Extraer texto de formulario con Aspose OCR – Guía paso a paso](./extract-text-from-form-with-aspose-ocr-step-by-step-guide/)
-Aprenda a extraer texto de formularios usando Aspose OCR con una guía práctica paso a paso.
-### [Extraer texto de imagen en C# – Guía completa](./extract-text-from-image-in-c-full-guide/)
-Aprenda a extraer texto de imágenes en C# con Aspose OCR mediante una guía completa paso a paso.
-### [Extraer texto de imagen en C# – Tutorial OCR asíncrono](./extract-text-from-image-in-c-async-ocr-tutorial/)
-Aprenda a extraer texto de imágenes en C# de forma asíncrona usando Aspose OCR con una guía paso a paso.
-
-### [Reconocer imagen de texto con Aspose OCR en C#](./recognize-text-image-with-aspose-ocr-in-c/)
-Aprenda a reconocer texto en imágenes usando Aspose OCR con C#, siguiendo una guía paso a paso.
-### [Reconocer texto desde una imagen en C# – Tutorial completo de Aspose OCR](./recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/)
-Domine el reconocimiento de texto en imágenes con C# usando Aspose OCR mediante este tutorial paso a paso.
-
-### [Detectar idioma desde una imagen con Aspose OCR – Tutorial C#](./detect-language-from-image-with-aspose-ocr-c-tutorial/)
-Aprenda a identificar el idioma de texto en imágenes usando Aspose OCR con C#, paso a paso.
-
-### [Extraer texto de una imagen en C# – Ejemplo completo de Aspose OCR](./extract-text-from-image-in-c-complete-aspose-ocr-example/)
-Aprenda a extraer texto de imágenes en C# con Aspose OCR siguiendo este ejemplo completo paso a paso.
-
-### [Cómo realizar OCR por lotes en C# – Convertir TIFF multipágina a texto](./how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/)
-Aprenda a procesar archivos TIFF de varias páginas en lote con Aspose.OCR para .NET y extraer texto de forma eficiente.
-
-### [Extraer texto de una imagen en C# – Guía de OCR sin conexión](./extract-text-from-image-in-c-offline-ocr-guide/)
-Aprenda a extraer texto de imágenes en C# sin conexión usando Aspose OCR con esta guía paso a paso.
-### [Cómo hacer OCR de árabe en C# – Guía paso a paso](./how-to-ocr-arabic-in-c-step-by-step-guide/)
-Aprenda a reconocer texto árabe en C# usando Aspose.OCR con esta guía paso a paso.
-### [Cómo usar Aspose – Convertir imagen a ePub en C#](./how-to-use-aspose-convert-image-to-epub-in-c/)
-Aprenda a convertir imágenes a formato ePub usando Aspose en C#, con una guía paso a paso para integrar esta funcionalidad en sus aplicaciones.
-### [Cómo hacer OCR por lotes en C# – Extraer texto de PNG](./how-to-batch-ocr-in-c-extract-text-from-png/)
-Aprenda a procesar múltiples imágenes PNG con OCR en C# usando Aspose, extrayendo texto de forma eficiente por lotes.
-### [Cómo realizar OCR en imágenes PNG en C# – Guía paso a paso](./how-to-perform-ocr-on-png-images-in-c-step-by-step-guide/)
-Aprenda a usar Aspose.OCR para .NET y extraer texto de archivos PNG con una guía detallada paso a paso.
-### [Cómo usar OCR en C# – Extraer texto de imágenes PNG rápidamente](./how-to-use-ocr-in-c-extract-text-from-png-images-quickly/)
-Aprenda a usar Aspose.OCR en C# para extraer texto de imágenes PNG de forma rápida y sencilla.
-### [Cómo usar Aspose OCR en C# – Guía completa](./how-to-use-aspose-ocr-in-c-complete-guide/)
-Aprenda a integrar Aspose OCR en C# con esta guía completa paso a paso.
-### [Cómo extraer texto de una imagen en C# – Guía completa paso a paso](./extract-text-from-image-c-complete-step-by-step-guide/)
-Aprenda a extraer texto de imágenes usando Aspose.OCR en C# con esta guía detallada paso a paso.
-### [Imagen de recibo a texto – OCR cirílico con Aspose](./receipt-image-to-text-cyrillic-ocr-with-aspose/)
-Convierta imágenes de recibos en texto usando OCR cirílico con Aspose, siguiendo una guía paso a paso para .NET.
-### [Cómo convertir OCR a JSON y XML en C# – Escribir archivo JSON](./how-to-convert-ocr-to-json-xml-in-c-write-json-file/)
-Aprenda a convertir resultados OCR a formatos JSON y XML en C#, y a guardar el JSON en un archivo mediante código sencillo.
-### [Tutorial OCR en C# – Extraer texto árabe con Aspose OCR](./c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/)
-Aprenda a extraer texto árabe con Aspose OCR en C#, mejorando sus aplicaciones .NET.
-### [Cómo usar Aspose para OCR en C# – Guía paso a paso](./how-to-use-aspose-for-ocr-in-c-step-by-step-guide/)
-Aprenda a implementar Aspose OCR en C# con una guía detallada paso a paso para integrar reconocimiento de texto en sus aplicaciones.
-### [Crear PDF buscable a partir de TIF – Convertir imagen a PDF, agregar metadatos PDF](./create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/)
-Aprenda a convertir archivos TIF en PDFs buscables, añadir metadatos y generar documentos PDF listos para búsqueda con Aspose.OCR.
-### [Cómo usar Aspose – Extraer datos de recibos de imágenes en C#](./how-to-use-aspose-extract-receipt-data-from-images-in-c/)
-Aprenda a extraer datos de recibos de imágenes usando Aspose en C# con una guía paso a paso.
-### [Cómo usar OCR en C# – Extraer texto de imágenes y archivos DJVU](./how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/)
-Aprenda a extraer texto de imágenes y archivos DJVU usando OCR en C# con una guía paso a paso.
-### [Reconocer texto chino con Aspose OCR en C#](./recognize-chinese-text-using-aspose-ocr-in-c/)
-Aprenda a reconocer texto en chino con Aspose OCR en C#, integrando reconocimiento multilingüe en sus aplicaciones .NET.
-### [Cómo hacer OCR por lotes en C# – Guía completa para extracción masiva de texto de imágenes](./how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/)
-Aprenda a procesar grandes volúmenes de imágenes con OCR en C#, extrayendo texto de forma eficiente y automatizada.
-### [Extraer texto de TIFF con el motor OCR de Aspose – Ejemplo completo](./extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/)
-Aprenda a extraer texto de archivos TIFF usando Aspose OCR con un ejemplo completo paso a paso.
-### [Extraer texto de una imagen en C# – Guía completa de OCR](./extract-text-from-image-in-c-complete-ocr-guide/)
-Aprenda a extraer texto de imágenes usando C# con Aspose.OCR en esta guía completa paso a paso.
-### [Extraer texto de TIFF con OCR por lotes en C# – Guía completa](./extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/)
-Aprenda a extraer texto de archivos TIFF usando OCR por lotes en C#, con una guía paso a paso para procesar múltiples imágenes eficientemente.
-### [Reconocer texto de PNG en C# – Guía completa de OCR y corrección ortográfica](./recognize-text-from-png-in-c-full-ocr-spell-check-guide/)
-Aprenda a extraer texto de archivos PNG en C# con OCR y corrección ortográfica usando Aspose.OCR.
-### [Convertir imagen a JSON – Tutorial OCR en C# para recibos](./convert-image-to-json-c-ocr-tutorial-for-receipts/)
-Aprenda a convertir imágenes de recibos a JSON usando Aspose.OCR en C# con este tutorial paso a paso.
-### [Cómo realizar OCR en C# – Reconocer texto de una imagen](./how-to-perform-ocr-in-c-recognize-text-from-image/)
-Aprenda a usar Aspose.OCR en C# para reconocer texto en imágenes de forma sencilla y eficaz.
-### [Crear PDF buscable a partir de documento escaneado – Guía completa en C#](./create-searchable-pdf-from-scanned-document-complete-c-guide/)
-Aprenda a generar PDFs buscables a partir de documentos escaneados usando Aspose.OCR en C# con esta guía paso a paso.
-### [Extraer texto de una imagen en C# – imagen a texto usando Aspose OCR](./extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/)
-Aprenda a extraer texto de imágenes en C# utilizando Aspose OCR de manera sencilla y eficaz.
-### [Ejemplo de Aspose OCR – Convertir texto de imagen a JSON en C#](./aspose-ocr-example-convert-image-text-to-json-in-c/)
-Aprenda a convertir el texto extraído de una imagen a formato JSON usando Aspose OCR en C#.
-### [Cómo usar Aspose OCR para convertir una imagen a texto en C#](./how-to-use-aspose-ocr-to-convert-image-to-text-in-c/)
-Aprenda a convertir imágenes a texto usando Aspose OCR en C#. Siga nuestra guía paso a paso para integrar OCR rápidamente.
-### [Extraer texto de PNG – Tutorial completo de OCR por lotes en C#](./extract-text-from-png-complete-c-batch-ocr-tutorial/)
-Aprenda a extraer texto de archivos PNG usando OCR por lotes en C#, con un tutorial paso a paso.
-### [Cómo usar OCR en C# – Extraer texto en hindi de imágenes](./how-to-use-ocr-in-c-extract-hindi-text-from-images/)
-Aprenda a extraer texto en hindi de imágenes usando OCR en C#. Siga nuestra guía paso a paso.
-### [Cómo hacer OCR en árabe – Guía C# para extraer texto árabe](./how-to-ocr-arabic-c-guide-to-extract-arabic-text/)
-Aprenda a extraer texto árabe de imágenes usando OCR en C#. Siga nuestra guía paso a paso para integrar OCR en sus aplicaciones.
-### [Extraer texto de una imagen en C# – Convertir a JSON y XML](./extract-text-from-image-in-c-convert-to-json-xml/)
-Aprenda a extraer texto de una imagen y convertirlo a JSON y XML usando Aspose OCR en C#. Siga nuestra guía paso a paso.
-### [Crear PDF buscable a partir de una imagen con OCR en C# – Guía completa](./create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/)
-Aprenda a generar PDFs buscables desde imágenes usando OCR en C# con esta guía paso a paso.
-### [Realizar OCR en una imagen con C# – Guía completa paso a paso](./perform-ocr-on-image-with-c-complete-step-by-step-guide/)
-Aprenda a ejecutar OCR en una imagen con C# mediante una guía completa paso a paso.
-### [Cómo realizar OCR en C# – Convertir imagen a texto con Aspose OCR](./how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/)
-Aprenda a convertir imágenes a texto usando OCR en C# con Aspose OCR mediante una guía paso a paso.
-### [Cómo usar Aspose OCR en C# – Guía completa](./how-to-use-aspose-ocr-in-c-full-guide/)
-Aprenda a utilizar Aspose OCR en C# con esta guía completa paso a paso.
-
-### [Cómo usar OCR en C# – Reconocer texto chino desde JPG](./how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/)
-Aprenda a reconocer texto en chino desde archivos JPG usando Aspose.OCR en C#, con ejemplos claros y paso a paso.
-### [OCR de texto ruso en C# – Guía completa usando Aspose OCR](./ocr-russian-text-in-c-complete-guide-using-aspose-ocr/)
-Aprenda a reconocer texto ruso en imágenes usando Aspose OCR con C#, con ejemplos paso a paso y mejores prácticas.
-### [Extraer texto de imagen en ASP.NET Core Minimal API – Guía completa](./extract-text-from-image-in-asp-net-core-minimal-api-complete/)
-Aprenda paso a paso a extraer texto de imágenes usando Aspose OCR en una API mínima de ASP.NET Core, con ejemplos claros y mejores prácticas.
-### [Tutorial OCR en C#: Extraer texto de recibos PNG con Aspose](./c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/)
-Aprenda a extraer texto de recibos en formato PNG usando Aspose OCR en C#, con ejemplos claros y paso a paso.
-### [Convertir TIFF a Texto en C# – Guía completa de OCR por lotes](./convert-tiff-to-text-in-c-complete-batch-ocr-guide/)
-Aprenda a convertir archivos TIFF a texto en C# usando Aspose.OCR, procesando múltiples archivos de forma eficiente en una sola operación.
-### [Tutorial c# OCR – Extraer texto de imágenes JPG](./c-ocr-tutorial-extract-text-from-jpg-images/)
-Aprenda a extraer texto de imágenes JPG usando Aspose OCR en C#, con una guía paso a paso para integrar OCR en sus aplicaciones .NET.
+### [Tutorial OCR en C# – Extraer texto de imágenes JPEG](./c-ocr-tutorial-extract-text-from-jpeg-images/)
+Aprenda a extraer texto de imágenes JPEG usando Aspose.OCR en C#. Siga nuestra guía paso a paso para integrar OCR en sus aplicaciones .NET.
 
 ### [Crear PDF buscable a partir de una imagen en C# – Guía paso a paso](./create-searchable-pdf-from-image-in-c-step-by-step-guide/)
 Aprenda a generar PDFs buscables a partir de imágenes usando Aspose.OCR en C#, con instrucciones detalladas paso a paso.
@@ -683,14 +566,12 @@ Aprenda a ejecutar OCR en imágenes usando Aspose con C#. Siga nuestra guía pas
 Aprenda a reconocer texto en imágenes usando Aspose OCR con C#. Siga la guía paso a paso para integrar OCR fácilmente.
 ### [Cómo hacer OCR de PDF en C# – Tutorial completo de Aspose OCR](./how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/)
 Aprenda a realizar OCR en archivos PDF usando C# con Aspose OCR. Guía paso a paso para integrar reconocimiento de PDF fácilmente.
-### [Cómo usar OCR en C# – Extraer texto plano de imágenes](./how-to-use-ocr-in-c-extract-plain-text-from-images/)
+### [Cómo usar OCR en C# – Extraer texto sin formato de imágenes](./how-to-use-ocr-in-c-extract-plain-text-from-images/)
 Aprenda a extraer texto sin formato de imágenes usando OCR en C# con Aspose.OCR.
-### [Reconocer texto de imagen en C# – Guía completa con exportación JSON](./recognize-image-text-in-c-full-guide-with-json-export/)
+### [Reconocer texto de imagen en C# – Guía completa de OCR y JSON](./recognize-image-text-in-c-full-guide-with-json-export/)
 Aprenda a reconocer texto en imágenes usando C# y exportar los resultados en JSON con Aspose.OCR.
 ### [Realizar OCR en una imagen y convertir a EPUB – Guía completa en C#](./perform-ocr-on-image-and-convert-to-epub-full-c-guide/)
 Aprenda a extraer texto de una imagen con OCR y generar un archivo EPUB usando C# y Aspose.OCR.
-### [Crear PDF buscable – Guía completa en C# para convertir imágenes a PDF](./create-searchable-pdf-complete-c-guide-for-image-to-pdf/)
-Aprenda a generar PDFs buscables a partir de imágenes usando Aspose.OCR y C# en unos simples pasos.
 ### [Realizar OCR en Imagen a JSON en C# con Aspose](./perform-ocr-on-image-to-json-in-c-with-aspose/)
 Aprenda a extraer texto de una imagen y obtener los resultados en formato JSON usando Aspose.OCR y C#.
 ### [Cómo usar OCR en C# – Extraer texto de una imagen rápidamente](./how-to-use-ocr-in-c-extract-text-from-image-quickly/)
@@ -771,7 +652,7 @@ Aprenda a extraer texto manuscrito de imágenes con Aspose.OCR en C# mediante es
 Aprenda a reconocer texto chino en imágenes usando Aspose.OCR para .NET con esta guía paso a paso.
 ### [PDF protegido con OCR en C# – Guía completa para extraer texto](./ocr-protected-pdf-in-c-complete-guide-to-extract-text/)
 Aprenda a extraer texto de PDFs protegidos usando OCR en C# con esta guía paso a paso.
-### [Reconocer texto de imagen en C# – Guía completa de OCR](./recognize-text-image-in-c-full-ocr-guide/)
+### [Reconocer texto de imagen en C# – Guía completa de OCR](./recognize-image-text-in-c-full-ocr-guide/)
 Aprenda a extraer texto de imágenes con Aspose.OCR en C# mediante esta guía completa de OCR.
 ### [Extraer texto en hindi de imágenes usando Aspose OCR – Guía completa](./extract-hindi-text-from-images-using-aspose-ocr-complete-gui/)
 Aprenda a extraer texto en hindi de imágenes con Aspose OCR en esta guía paso a paso.
@@ -820,7 +701,7 @@ Aprenda a procesar lotes de imágenes con OCR en C# para convertir texto rápida
 ### [Reconocer texto de imagen en C# con Aspose OCR – Guía completa](./recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/)
 Aprenda a reconocer texto en imágenes usando C# y Aspose OCR con esta guía paso a paso.
 ### [Extraer texto de DjVu con C# – Guía completa](./extract-text-from-djvu-with-c-complete-guide/)
-Aprenda a extraer texto de archivos DjVu usando C# y Aspose OCR con esta guía paso a paso.
+Aprenda a extraer texto de archivos DjVu usando C# y Aspose OCR con una guía paso a paso.
 ### [Reconocer texto de una imagen en C# usando Aspose OCR – Guía completa](./recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/)
 Aprenda a reconocer texto en imágenes con C# y Aspose OCR mediante una guía paso a paso.
 ### [Crear PDF buscable a partir de una imagen con OCR – Guía completa en C#](./create-searchable-pdf-from-image-with-ocr-complete-c-guide/)
@@ -850,6 +731,9 @@ Aprenda a reconocer texto de imágenes en C# con Aspose OCR siguiendo esta guía
 Aprende cómo realizar OCR en C# usando Aspose.OCR para extraer texto de archivos de imagen. Esta guía te muestra cómo convertir una imagen a texto y reconocer texto de JPEG.
 ### [Cómo realizar OCR en una imagen en C# usando Aspose.OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
 Aprende cómo realizar OCR en imágenes en C# con Aspose.OCR, incluyendo la instalación de System.Drawing.Common y la extracción de texto de archivos JPG.
+
+
+### [Descargar modelo OCR en C# y extraer texto de imágenes](./download-ocr-model-in-c-and-extract-text-from-images/)
 
 
 {{< /blocks/products/pf/tutorial-page-section >}}
