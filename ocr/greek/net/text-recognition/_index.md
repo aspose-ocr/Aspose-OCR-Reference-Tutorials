@@ -29,6 +29,9 @@ url: /el/net/text-recognition/
 
 Απελευθερώστε όλες τις δυνατότητες του Aspose.OCR για .NET μαθαίνοντας πώς να αποκτάτε αποτελέσματα OCR σε μορφή JSON χωρίς κόπο. Αυτός ο οδηγός βήμα προς βήμα εξασφαλίζει ένα ομαλό ταξίδι προς τη βελτίωση των δυνατοτήτων αναγνώρισης εικόνας. Αυξήστε την αποτελεσματικότητα της εφαρμογής σας με τις ισχυρές δυνατότητες και την κορυφαία τεχνολογία του Aspose.OCR.
 
+### [Download OCR model in C# and extract text from images](./download-ocr-model-in-c-and-extract-text-from-images/)
+
+
 ### [Εκτέλεση OCR σε εικόνα σε JSON με C# και Aspose](./perform-ocr-on-image-to-json-in-c-with-aspose/)
 Μάθετε πώς να μετατρέψετε εικόνες σε JSON χρησιμοποιώντας το Aspose OCR με C# σε βήμα-βήμα οδηγό.
 

@@ -89,6 +89,7 @@ Pelajari cara mengonversi file TIFF menjadi PDF yang dapat dicari menggunakan As
 
 ### [Lakukan OCR pada Gambar di C# – Panduan Lengkap Aspose OCR](./perform-ocr-on-image-in-c-complete-aspose-ocr-guide/)
 Pelajari cara melakukan OCR pada gambar menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
+
 ### [Jalankan OCR pada Gambar dengan Aspose OCR – Panduan Lengkap C#](./run-ocr-on-image-with-aspose-ocr-complete-c-guide/)
 Pelajari cara menjalankan OCR pada gambar menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
 
@@ -117,7 +118,7 @@ Pelajari cara mengonversi gambar menjadi file ePub menggunakan C# dengan panduan
 Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks dari gambar dan menyimpan hasilnya dalam format JSON.
 ### [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Lengkap C#](./recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
 Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR dalam C# dengan panduan lengkap langkah demi langkah.
-### [Cara Menggunakan OCR di C# – Proses Batch Gambar PNG dengan Aspose OCR](./how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/)
+### [Cara Menggunakan OCR di C# – Proses Batch Gambar PNG dengan Aspose OCR](./how-to-use-ocr-in-c-batch-process-png-images-withaspose-ocr/)
 Pelajari cara memproses banyak gambar PNG secara batch menggunakan Aspose OCR dalam aplikasi C# Anda.
 ### [Cara Menggunakan OCR di C# – Mengenali Teks dari Gambar](./how-to-use-ocr-in-c-recognize-text-from-images/)
 Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks dari gambar dengan mudah melalui panduan langkah demi langkah.
@@ -176,303 +177,16 @@ Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR dalam C# dengan 
 ### [Mengenali Teks dari Gambar dengan Aspose OCR](./recognize-text-from-image-in-c-using-aspose-ocr/)
 Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR dalam aplikasi C# dengan panduan langkah demi langkah.
 
-
-
-
 ### [Cara mengunduh model OCR dan mengekstrak teks dari PNG menggunakan Aspose.OCR di C#](./how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 Pelajari cara mengunduh model OCR dan mengekstrak teks dari gambar PNG dengan Aspose.OCR di C#.
 
-
+### [Unduh model OCR di C# dan ekstrak teks dari gambar](./download-ocr-model-in-c-and-extract-text-from-images/)
+Pelajari cara mengunduh model OCR dan mengekstrak teks dari gambar menggunakan C# dengan Aspose.OCR.
 
 ### [Cara OCR PDF di C# – Panduan Langkah‑per‑Langkah](./how-to-ocr-pdf-in-c-step-by-step-guide/)
 Pelajari cara mengonversi PDF menjadi teks menggunakan Aspose.OCR dalam proyek C# Anda dengan panduan langkah demi langkah.
-### [Mengonversi Gambar ke Teks dalam C# – Panduan OCR Lengkap](./convert-image-to-text-in-c-complete-ocr-guide/)
-Pelajari cara mengonversi gambar menjadi teks menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar dengan Aspose OCR](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-Pelajari cara melakukan OCR di C# untuk mengekstrak teks dari gambar menggunakan Aspose OCR dengan panduan langkah demi langkah.
-### [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Lengkap C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Pengenalan Teks Multibahasa di C# dengan Aspose OCR – Panduan Lengkap](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Pelajari cara mengenali teks dalam berbagai bahasa menggunakan C# dan Aspose OCR dengan panduan lengkap langkah demi langkah.
-### [Ekstrak Teks dari Gambar di C# – OCR Offline dengan Aspose (Panduan Langkah‑per‑Langkah)](./extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
-Pelajari cara mengekstrak teks dari gambar secara offline menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-### [Cara OCR PDF dengan Aspose: Konversi, Ekspor & Pencarian](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-### [Mengenali Teks dari Gambar – Panduan OCR Offline untuk Pengembang C#](./recognize-text-from-image-offline-ocr-guide-for-c-developers/)
-Pelajari cara mengenali teks dari gambar secara offline menggunakan Aspose OCR di C#, langkah demi langkah.
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar JPEG](./c-ocr-tutorial-extract-text-from-jpeg-images/)
-Pelajari cara menggunakan Aspose.OCR dengan C# untuk mengekstrak teks secara akurat dari gambar JPEG dalam beberapa langkah mudah.
-### [OCR Gambar Korea: Panduan Lengkap untuk Mengekstrak Teks dari Gambar](./ocr-korean-image-complete-guide-to-extract-text-from-picture/)
-Pelajari cara menggunakan Aspose.OCR untuk mengekstrak teks dari gambar berbahasa Korea dengan panduan langkah demi langkah.
-### [Tutorial OCR C# – Pemrosesan Batch OCR untuk TIFF yang Dipindai](./c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/)
-Pelajari cara memproses banyak file TIFF yang dipindai secara batch menggunakan Aspose.OCR dengan C# dalam beberapa langkah mudah.
-### [Mengonversi Gambar ke Teks dalam C# dengan Aspose OCR – Panduan Langkah‑per‑Langkah](./convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
-Pelajari cara mengonversi gambar menjadi teks menggunakan Aspose OCR dalam C# dengan panduan langkah demi langkah kami.
-### [Tutorial OCR C# – Mengenali Teks dari JPG dalam Hitungan Menit](./c-ocr-tutorial-recognize-text-from-jpg-in-minutes/)
-Pelajari cara cepat mengenali teks dari file JPG menggunakan Aspose.OCR dalam proyek C# Anda.
-### [Cara mengekstrak teks dari JPG menggunakan tutorial OCR C#](./how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/)
-Pelajari cara mengekstrak teks dari file JPG menggunakan Aspose.OCR dalam proyek C# dengan panduan langkah demi langkah.
-### [Cara Menggunakan Aspose OCR di C# – Mengenali Teks Korea dari Gambar](./how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/)
-Pelajari cara cepat mengenali teks berbahasa Korea dari gambar menggunakan Aspose OCR dalam proyek C# Anda.
-### [Buat PDF yang Dapat Dicari dari TIFF – Panduan Lengkap C#](./create-searchable-pdf-from-tiff-full-c-guide/)
-Pelajari cara mengubah file TIFF menjadi PDF yang dapat dicari menggunakan Aspose.OCR dalam proyek C# Anda.
-### [Konversi Gambar ke Teks – Panduan Batch OCR Lengkap untuk Pengembang C#](./convert-images-to-text-complete-batch-ocr-guide-for-c-develo/)
-Panduan lengkap batch OCR untuk mengonversi gambar menjadi teks dalam proyek C# Anda.
-### [Mengenali Teks dari JPG dalam C# – Tutorial OCR Lengkap](./recognize-text-from-jpg-in-c-complete-ocr-tutorial/)
-Pelajari cara lengkap mengenali teks dari file JPG menggunakan Aspose.OCR dalam proyek C# Anda.
-### [Tutorial OCR C# – Ekstrak Teks Hindi dari Resi PNG](./c-ocr-tutorial-extract-hindi-text-from-png-receipts/)
-Pelajari cara mengekstrak teks Hindi dari gambar PNG berformat resi menggunakan Aspose.OCR di C#.
-### [Ekstrak Teks dari PNG – Tutorial Lengkap Aspose OCR](./extract-text-from-png-complete-aspose-ocr-tutorial/)
-Pelajari cara mengekstrak teks dari file PNG secara lengkap menggunakan Aspose OCR dalam tutorial langkah demi langkah.
-### [Mengenali Teks dalam JPG dengan Aspose OCR – Panduan Lengkap C#](./recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/)
-Panduan lengkap C# untuk mengenali teks dalam file JPG menggunakan Aspose OCR, langkah demi langkah untuk integrasi mudah.
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar dan File DJVU](./c-ocr-tutorial-extract-text-from-image-and-djvu-files/)
-Pelajari cara mengekstrak teks dari gambar serta file DJVU menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah.
-### [Ekstrak Teks dari TIFF dengan Aspose OCR C# – Tutorial Lengkap](./extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/)
-Pelajari cara mengekstrak teks dari file TIFF menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar dengan Aspose OCR](./c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/)
-### [Cara Membuat PDF yang Dapat Dicari dari JPG – Panduan Langkah‑per‑Langkah](./how-to-create-searchable-pdf-from-jpg-step-by-step-guide/)
-Pelajari cara mengonversi gambar JPG menjadi PDF yang dapat dicari menggunakan Aspose.OCR dengan panduan langkah demi langkah.
-### [Cara Membuat Logger Konsol dan Memeriksa Ejaan Teks OCR di C#](./how-to-create-console-logger-and-spell-check-ocr-text-in-c/)
-Pelajari cara menambahkan logger konsol dan melakukan pemeriksaan ejaan pada teks OCR menggunakan Aspose.OCR di C#.
-
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar dengan Aspose OCR](./how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-Pelajari cara menggunakan OCR di C# untuk mengekstrak teks dari gambar dengan Aspose OCR melalui panduan langkah demi langkah.
-
-### [Batch OCR Gambar di C# – Panduan Lengkap untuk Mengekstrak Teks](./batch-ocr-images-in-c-full-guide-to-extract-text/)
-Pelajari cara memproses banyak gambar sekaligus dengan Aspose.OCR di C#, mengekstrak teks secara efisien dalam satu panduan lengkap.
-### [Tutorial OCR C#: Ekstrak Teks dari Gambar Menggunakan Aspose OCR](./c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/)
-Panduan lengkap mengekstrak teks dari gambar dengan Aspose OCR di C#, langkah demi langkah untuk integrasi mudah.
-### [Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar dalam C#](./how-to-download-ocr-resources-and-recognize-text-from-image/)
-Pelajari cara mengunduh sumber daya OCR dan mengekstrak teks dari gambar menggunakan C# dengan Aspose OCR.
-### [Cara OCR Bahasa Arab di C# – Panduan Pemrograman Lengkap](./how-to-ocr-arabic-in-c-complete-programming-guide/)
-Pelajari cara mengenali teks Arab dari gambar menggunakan Aspose.OCR dalam aplikasi C# dengan panduan lengkap langkah demi langkah.
-### [Cara Menyimpan JSON dari OCR di C# – Panduan Langkah-demi-Langkah](./how-to-save-json-from-ocr-in-c-step-by-step-guide/)
-Pelajari cara menyimpan hasil OCR dalam format JSON menggunakan C# dengan panduan langkah demi langkah kami.
-### [Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Lengkap](./create-searchable-pdf-from-image-in-c-complete-guide/)
-Pelajari cara mengubah gambar menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Batch OCR di C# – Ekstrak Teks dari Gambar dengan Cepat](./how-to-batch-ocr-in-c-extract-text-from-images-quickly/)
-Pelajari cara melakukan OCR secara batch di C# untuk mengekstrak teks dari banyak gambar secara cepat dan efisien.
-### [Cara Menjalankan OCR di C# – Panduan Lengkap dengan Aspose OCR](./how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/)
-Pelajari cara mengimplementasikan OCR di C# menggunakan Aspose OCR dengan panduan langkah demi langkah yang lengkap.
-### [Cara Menjalankan OCR di C# – Ekstrak Teks Arab dari PNG](./how-to-run-ocr-in-c-extract-arabic-text-from-png/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks Arab dari gambar PNG dengan langkah mudah.
-### [Buat PDF yang Dapat Dicari dari PNG di C# – Panduan Lengkap](./create-searchable-pdf-from-png-in-c-complete-guide/)
-Pelajari cara mengubah gambar PNG menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Ekstrak Teks dari Gambar dalam C# – Panduan Lengkap Aspose OCR](./extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR dalam panduan lengkap C#.
-### [Mengenali Teks dari Gambar di C# – Panduan Lengkap OCR dan JSON](./recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
-Pelajari cara mengenali teks dari gambar menggunakan Aspose.OCR di C# dan mengonversinya ke format JSON dengan panduan langkah demi langkah.
-### [c# ocr tutorial – Mengubah Gambar menjadi PDF yang Dapat Dicari](./c-ocr-tutorial-turn-images-into-searchable-pdfs/)
-Pelajari cara menggunakan Aspose.OCR dengan C# untuk mengonversi gambar menjadi PDF yang dapat dicari secara mudah.
-### [Tutorial OCR C# – Mengenali Teks dari Gambar PNG](./c-ocr-tutorial-recognize-text-from-png-images/)
-Pelajari cara menggunakan Aspose.OCR dengan C# untuk mengenali teks pada gambar PNG secara akurat dan efisien.
-### [Cara Menggunakan Aspose OCR di C# – Mengenali Teks Cina – Panduan Lengkap](./how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/)
-Pelajari cara Aspose OCR mengenali teks berbahasa Cina dengan akurasi tinggi, lengkap dengan contoh kode dan langkah-langkah praktis.
-### [Buat PDF yang Dapat Dicari dalam C# – Panduan Lengkap](./create-searchable-pdf-in-c-full-guide/)
-Pelajari cara membuat PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan contoh kode dan langkah-langkah praktis.
-### [Cara OCR Bahasa Arab di C# – Panduan Lengkap](./how-to-ocr-arabic-in-c-complete-guide/)
-Pelajari cara menggunakan Aspose.OCR dengan C# untuk mengenali teks Arab secara akurat dan efisien.
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar dan Dapatkan JSON Terformat](./c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose.OCR di C# dan mengonversinya menjadi JSON terformat dengan contoh kode lengkap.
-### [Cara Mengenali Teks di C# dengan Aspose OCR – Tampilkan Jumlah Karakter & Muat Gambar](./how-to-recognize-text-in-c-with-aspose-ocr-display-character/)
-Pelajari cara mengenali teks di C# menggunakan Aspose OCR, menampilkan jumlah karakter, dan memuat gambar dengan contoh kode lengkap.
-### [Cara Menggunakan OCR di C# untuk Mengekstrak Teks Sirilik](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
-Ekstrak teks Sirilik dari gambar menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-
-
-
-
-### [Cara mengenali teks dari gambar dengan Aspose.OCR di C#](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
-Pelajari cara mengenali teks dari gambar menggunakan Aspose.OCR dalam proyek C# Anda dengan panduan langkah demi langkah.
-
-### [Cara Melakukan OCR di C# – Mengenali Teks Sirilik dengan Aspose](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-Pelajari cara menggunakan Aspose OCR di C# untuk mengenali teks Sirilik dengan akurasi tinggi.
-### [Buat PDF yang Dapat Dicari dari TIFF – Panduan Lengkap C#](./create-searchable-pdf-from-tiff-complete-c-guide/)
-Pelajari cara mengonversi file TIFF menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C#.
-### [Cara Mengekstrak Teks OCR di C# – Panduan Lengkap Langkah‑per‑Langkah](./how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
-Pelajari cara mengekstrak teks OCR menggunakan C# dengan panduan langkah demi langkah yang lengkap.
-### [Mengenali teks PNG dengan Aspose OCR .NET – Panduan OCR Lokal Lengkap](./recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/)
-Panduan lengkap untuk melakukan OCR pada file PNG secara lokal menggunakan Aspose OCR di .NET.
-### [Tutorial OCR C#: Ekstrak Teks dari Gambar dengan Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
-Pelajari cara mengekstrak teks dari gambar dengan Aspose OCR dalam aplikasi C# dengan langkah-langkah mudah.
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar dan Ekspor ke JSON](./c-ocr-tutorial-extract-text-from-images-and-export-to-json/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR di C# dan mengekspor hasilnya ke format JSON dengan mudah.
-### [Cara OCR Gambar di C# – Mengonversi JPG ke ePub](./how-to-ocr-image-in-c-convert-jpg-to-epub/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengubah gambar JPG menjadi file ePub dengan mudah.
-### [Mengenali Teks Rusia dengan Aspose OCR C# – Panduan PDF Multi‑Halaman Lengkap](./recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/)
-Pelajari cara mengenali teks berbahasa Rusia dalam PDF multi‑halaman menggunakan Aspose OCR dengan C# secara lengkap.
-### [Mengenali teks Cina secara offline – Tutorial OCR C# Lengkap](./recognize-chinese-text-offline-complete-c-ocr-tutorial/)
-Pelajari cara mengenali teks bahasa Cina secara offline menggunakan Aspose.OCR dengan contoh lengkap dalam C#.
-### [Ekstrak Teks dari Gambar dan Konversi ke JSONL – Panduan C#](./extract-text-from-image-and-convert-to-jsonl-c-guide/)
-Ekstrak teks dari gambar dan ubah menjadi JSONL dengan mudah menggunakan Aspose.OCR di C#. Ikuti panduan langkah demi langkah kami.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari File Gambar](./how-to-use-ocr-in-c-extract-text-from-image-files/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks dari file gambar dengan mudah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar secara Asinkron](./how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks dari gambar secara asinkron dengan contoh kode praktis.
-### [OCR multi halaman PDF – Konversi ke HTML dengan C# Aspose OCR](./ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/)
-Ubah PDF multi halaman menjadi HTML menggunakan Aspose OCR di C#. Ikuti panduan langkah demi langkah untuk konversi yang mudah.
-### [Cara OCR Arab – Panduan Lengkap C# untuk Mengekstrak Teks Arab](./how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks Arab dari gambar dengan panduan langkah demi langkah.
-### [Buat PDF yang Dapat Dicari dari Gambar yang Dipindai dengan Aspose OCR](./create-searchable-pdf-from-scanned-images-with-aspose-ocr/)
-Pelajari cara mengonversi gambar hasil pemindaian menjadi PDF yang dapat dicari menggunakan Aspose OCR dalam .NET.
-### [Ekstrak Teks dari Gambar di C# – Panduan Lengkap Langkah demi Langkah](./extract-text-from-image-in-c-complete-step-by-step-guide/)
-Pelajari cara mengekstrak teks dari gambar menggunakan C# dengan panduan lengkap langkah demi langkah.
-### [Mengonversi Gambar ke JSON dengan Aspose OCR – Panduan Langkah demi Langkah](./convert-image-to-json-with-aspose-ocr-step-by-step-guide/)
-Pelajari cara mengonversi gambar menjadi JSON menggunakan Aspose OCR dalam .NET dengan panduan langkah demi langkah.
-### [Buat PDF yang Dapat Dicari dengan C# – OCR Gambar ke PDF](./create-searchable-pdf-in-c-image-to-pdf-ocr/)
-Buat PDF yang dapat dicari dari gambar menggunakan Aspose.OCR di C#. Ikuti panduan langkah demi langkah kami untuk mengonversi gambar menjadi PDF dengan OCR.
-### [Buat PDF yang Dapat Dicari dengan C# – Menggabungkan Gambar Secara Vertikal](./create-searchable-pdf-in-c-combine-images-vertically/)
-Gabungkan beberapa gambar secara vertikal dan ubah menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C#.
-### [Ekstrak Teks dari Gambar di C# – Panduan OCR Offline Langkah‑demi‑Langkah](./extract-text-from-image-in-c-offline-ocr-step-by-step-guide/)
-Ekstrak teks dari gambar menggunakan OCR offline di C#. Ikuti panduan langkah demi langkah kami untuk hasil akurat.
-### [Konversi Djvu ke Teks di C# dengan Aspose OCR – Tutorial Lengkap](./convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/)
-Pelajari cara mengonversi file Djvu menjadi teks menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Menjalankan OCR dengan Aspose OCR di C# – Panduan Lengkap](./how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/)
-Pelajari cara menjalankan OCR menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah untuk hasil akurat.
-### [Mengenali Teks dari Gambar di C# – Menyematkan Lisensi Aspose OCR](./recognize-text-from-image-in-c-embed-aspose-ocr-license/)
-Pelajari cara menyematkan lisensi Aspose OCR dalam aplikasi C# untuk mengenali teks dari gambar secara akurat.
-### [Mengenali Teks Arab dengan Aspose OCR – Panduan Multi‑Bahasa](./recognize-arabic-text-with-aspose-ocr-multi-language-guide/)
-Pelajari cara mengenali teks Arab menggunakan Aspose OCR dalam panduan multi‑bahasa yang mudah diikuti.
-### [Buat PDF yang Dapat Dicari di C# – Panduan Langkah‑per‑Langkah](./create-searchable-pdf-in-c-step-by-step-guide/)
-Buat PDF yang dapat dicari menggunakan Aspose.OCR di C#. Ikuti panduan langkah demi langkah kami untuk menghasilkan PDF searchable dengan mudah.
-### [Konversi Gambar ke ePub di C# – Panduan Langkah‑per‑Langkah](./convert-image-to-epub-in-c-step-by-step-guide/)
-Pelajari cara mengonversi gambar menjadi file ePub menggunakan C# dengan panduan langkah demi langkah kami.
-### [Jalankan OCR pada Gambar dengan Aspose OCR – Kenali Teks Cina](./run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/)
-Pelajari cara menggunakan Aspose OCR untuk mengenali teks berbahasa Cina dalam gambar dengan langkah-langkah mudah.
-### [Tutorial OCR C# – Ekstrak Teks Arab dari Gambar](./c-ocr-tutorial-extract-arabic-text-from-images/)
-Pelajari cara mengekstrak teks berbahasa Arab dari gambar menggunakan Aspose OCR dalam proyek C# Anda dengan panduan langkah demi langkah.
-### [Buat Excel dari Gambar dengan Aspose OCR – Panduan Langkah demi Langkah](./create-excel-from-image-with-aspose-ocr-step-by-step-guide/)
-Pelajari cara mengonversi gambar menjadi file Excel menggunakan Aspose OCR dengan panduan lengkap langkah demi langkah.
-### [Konversi TIFF ke Teks di C# – Ekstrak Teks Gambar Pindai](./convert-tiff-to-text-in-c-extract-scanned-image-text/)
-Ubah file TIFF menjadi teks dengan Aspose.OCR di C#. Ikuti panduan langkah demi langkah untuk mengekstrak teks dari gambar yang dipindai.
-### [Konversi TIFF ke Teks di C# – Menggunakan Aspose OCR](./convert-tiff-to-text-in-c-using-aspose-ocr/)
-Ubah file TIFF menjadi teks dengan Aspose OCR di C#. Ikuti panduan langkah demi langkah untuk konversi yang mudah.
-### [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Lengkap C#](./recognize-text-from-picture-with-aspose-ocr-complete-c-guide/)
-Panduan lengkap C# untuk mengenali teks dari gambar menggunakan Aspose OCR, langkah demi langkah dengan contoh kode.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar](./how-to-use-ocr-in-c-extract-text-from-image/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks dari gambar dengan panduan langkah demi langkah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Resi dengan Cepat](./how-to-use-ocr-in-c-extract-text-from-receipts-quickly/)
-Pelajari cara cepat mengekstrak teks dari resi menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah.
-### [Ekstrak Teks dari Gambar di C# – Aspose OCR langkah demi langkah](./extract-text-from-image-in-c-aspose-ocr-step-by-step/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-### [Cara Mendapatkan OCR di C# – Mengenali Teks dari Stream](./how-to-get-ocr-in-c-recognize-text-from-stream/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengenali teks langsung dari aliran data dengan panduan langkah demi langkah.
-### [Mengenali Teks Hindi dalam C# – Panduan Lengkap Aspose OCR](./recognize-hindi-text-in-c-complete-aspose-ocr-guide/)
-Pelajari cara mengenali teks Hindi dalam aplikasi C# menggunakan Aspose OCR dengan panduan lengkap langkah demi langkah.
-### [Cara Membuat ePub dari Gambar di C# – Panduan Langkah demi Langkah](./how-to-create-epub-from-images-in-c-step-by-step-guide/)
-Pelajari cara mengonversi gambar menjadi file ePub menggunakan C# dengan panduan langkah demi langkah yang mudah diikuti.
-### [Mengenali Teks dari Gambar di C# – Panduan Lengkap Aspose OCR](./recognize-text-from-image-in-c-complete-aspose-ocr-guide/)
-Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Ekstrak Teks dari PNG di C# – Panduan OCR Lengkap](./extract-text-from-png-in-c-full-ocr-guide/)
-Pelajari cara mengekstrak teks dari file PNG menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Mengenali Teks Arab dari PNG menggunakan Aspose OCR – Panduan C#](./recognize-arabic-text-from-png-using-aspose-ocr-c-guide/)
-Pelajari cara mengenali teks Arab dalam file PNG dengan Aspose OCR menggunakan C#. Ikuti panduan langkah demi langkah kami.
-### [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Pemrograman C#](./extract-text-from-image-with-aspose-ocr-c-programming-guide/)
-Ekstrak teks dari gambar menggunakan Aspose OCR dengan C#. Ikuti panduan langkah demi langkah kami untuk integrasi mudah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Scan dengan Cepat](./how-to-use-ocr-in-c-extract-text-from-scans-fast/)
-Pelajari cara cepat mengekstrak teks dari file scan menggunakan Aspose.OCR di C#. Ikuti panduan langkah demi langkah kami.
-### [Buat PDF yang Dapat Dicari – Konversi Gambar ke EPUB & Tambahkan Teks](./create-searchable-pdf-convert-image-to-epub-add-text/)
-Pelajari cara mengubah gambar menjadi PDF yang dapat dicari, mengonversinya ke EPUB, dan menambahkan teks menggunakan Aspose.OCR.
-### [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar](./how-to-perform-ocr-in-c-extract-text-from-image/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah kami.
-### [Tutorial OCR Langsung: Deteksi Teks dalam Video dengan C#](./live-ocr-tutorial-detect-text-in-video-with-c/)
-Pelajari cara mendeteksi teks secara real-time dalam video menggunakan Aspose.OCR dan C#. Ikuti panduan langkah demi langkah kami.
-### [Cara Menggunakan Aspose untuk OCR Teks Arab – Contoh C# OCR](./how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/)
-Pelajari cara mengintegrasikan Aspose OCR untuk mengenali teks Arab dalam aplikasi C# dengan contoh langkah demi langkah.
-### [Cara Menggunakan Aspose OCR untuk Mengonversi Gambar ke JSON](./how-to-use-aspose-ocr-to-convert-image-to-json/)
-Pelajari cara mengonversi gambar menjadi format JSON menggunakan Aspose OCR dalam langkah-langkah mudah.
-### [Buat File EPUB dari Gambar – Panduan Lengkap OCR C#](./create-epub-file-from-image-complete-c-ocr-guide/)
-Pelajari cara mengonversi gambar menjadi file EPUB menggunakan Aspose.OCR dengan contoh lengkap dalam C#.
-### [Mengenali Teks dari Gambar dengan Aspose OCR – Panduan Lengkap C# Async](./recognize-text-from-image-with-aspose-ocr-complete-c-async-g/)
-Pelajari cara mengenali teks dari gambar secara asinkron menggunakan Aspose OCR dalam C# dengan panduan langkah demi langkah lengkap.
-### [Ekstrak Teks dari PNG – Baca Teks dari Gambar dengan OCR](./extract-text-from-png-read-text-from-image-with-ocr/)
-Ekstrak teks dari file PNG menggunakan Aspose.OCR untuk .NET. Ikuti panduan langkah demi langkah untuk membaca teks gambar dengan akurasi tinggi.
-### [Cara Melakukan OCR di C# – Ekstrak Teks Arab dari Gambar](./how-to-perform-ocr-in-c-extract-arabic-text-from-images/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks Arab dari gambar dengan akurasi tinggi.
-### [Buat PDF yang dapat dicari dari file hasil pemindaian – Panduan langkah demi langkah C#](./create-searchable-pdf-from-scanned-files-step-by-step-c-guid/)
-Pelajari cara mengubah file hasil pemindaian menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan lengkap.
-### [Cara Memproses Batch OCR Gambar PNG di C# – Panduan Lengkap](./how-to-batch-ocr-png-images-in-c-complete-guide/)
-Pelajari cara melakukan OCR secara batch pada gambar PNG menggunakan C# dengan Aspose.OCR dalam panduan lengkap ini.
-### [Cara Menggunakan OCR: Mengonversi Gambar ke HTML di C#](./how-to-use-ocr-convert-image-to-html-in-c/)
-Pelajari cara mengonversi gambar menjadi HTML menggunakan Aspose.OCR di C# dengan langkah-langkah praktis.
-### [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah demi Langkah](./extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-Ekstrak teks dari gambar menggunakan Aspose OCR dengan panduan langkah demi langkah untuk hasil akurat dan cepat.
-### [Cara Mengurai JSON dengan Mesin OCR C# – Panduan Lengkap Langkah demi Langkah](./how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/)
-Pelajari cara mengurai JSON menggunakan mesin OCR di C# dengan panduan langkah demi langkah yang lengkap.
-### [Tutorial OCR C#: Ekstrak Teks dari Gambar (WebP, Foto) – Panduan Cepat](./c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/)
-Pelajari cara mengekstrak teks dari gambar WebP dan foto menggunakan Aspose.OCR di C# dengan panduan singkat ini.
-### [Cara OCR Bahasa Jepang dengan Aspose OCR di C# – Panduan Lengkap](./how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/)
-Pelajari langkah demi langkah cara mengenali teks bahasa Jepang menggunakan Aspose OCR dalam aplikasi C# Anda.
-### [Buat PDF yang dapat dicari dari Gambar dengan OCR – Panduan C#](./create-searchable-pdf-from-image-with-ocr-c-guide/)
-Pelajari cara mengubah gambar menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah.
-### [Ekstrak Tabel dari Gambar dengan Aspose OCR – Panduan Lengkap C#](./extract-table-from-image-with-aspose-ocr-complete-c-guide/)
-Pelajari cara mengekstrak tabel dari gambar menggunakan Aspose OCR dalam C# dengan panduan lengkap langkah demi langkah.
-### [Ekstrak Teks dari Gambar di C# – Panduan OCR Offline Lengkap](./extract-text-from-image-in-c-complete-offline-ocr-guide/)
-Pelajari cara mengekstrak teks dari gambar secara offline menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Buat docx dari gambar dengan Aspose OCR – Panduan Langkah‑demi‑Langkah C#](./create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/)
-Pelajari cara mengonversi gambar menjadi file docx menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks Arab dari JPG](./how-to-use-ocr-in-c-extract-arabic-text-from-jpg/)
-Pelajari cara mengekstrak teks berbahasa Arab dari file JPG menggunakan Aspose.OCR dalam proyek C# dengan langkah mudah.
-### [Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Lengkap](./create-searchable-pdf-from-image-in-c-full-guide/)
-Pelajari cara mengubah gambar menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Tutorial OCR C# – Ekstrak Teks Urdu dari Gambar PNG](./c-ocr-tutorial-extract-urdu-text-from-png-images/)
-Pelajari cara mengekstrak teks Urdu dari file PNG menggunakan Aspose.OCR dalam proyek C# Anda. Ikuti panduan langkah demi langkah kami.
-### [Cara Batch OCR di C# – Ekstrak Teks dari Gambar Secara Cepat](./how-to-batch-ocr-in-c-extract-text-from-images-fast/)
-Pelajari cara melakukan OCR secara batch di C# untuk mengekstrak teks dari banyak gambar secara cepat dan efisien.
-### [Cara Membuat PDF/A dari Gambar Pindai di C# – Panduan Langkah‑per‑Langkah](./how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/)
-Pelajari cara membuat PDF/A dari gambar yang dipindai menggunakan Aspose.OCR di C#. Ikuti panduan langkah demi langkah kami.
-### [Mengenali Teks Tulisan Tangan di C# dengan Aspose OCR](./recognize-handwritten-text-in-c-using-aspose-ocr/)
-Pelajari cara mengenali teks tulisan tangan di C# dengan Aspose OCR. Ikuti panduan langkah demi langkah kami.
-### [Cara OCR Bahasa Arab di C# – Panduan Langkah demi Langkah](./how-to-ocr-arabic-in-c-step-by-step-guide/)
-Pelajari cara melakukan OCR teks Arab menggunakan C# dengan Aspose.OCR melalui panduan langkah demi langkah yang mudah diikuti.
-### [Cara Menggunakan Aspose – Mengonversi Gambar ke ePub di C#](./how-to-use-aspose-convert-image-to-epub-in-c/)
-Pelajari cara mengonversi gambar menjadi file ePub menggunakan Aspose di C# dengan panduan langkah demi langkah.
-### [Mengenali teks dari PNG – tutorial Aspose OCR C# JSON‑L](./recognize-text-from-png-aspose-ocr-c-json-l-tutorial/)
-Pelajari cara mengenali teks dari file PNG menggunakan Aspose OCR di C# dan mengeluarkan hasil dalam format JSON‑L.
-### [Cara batch OCR di C# – Ekstrak teks dari PNG](./how-to-batch-ocr-in-c-extract-text-from-png/)
-Pelajari cara melakukan OCR secara batch pada file PNG menggunakan C# dan Aspose.OCR dalam panduan langkah demi langkah.
-
-### [Contoh c# OCR – Ekstrak Teks dari Gambar dengan Aspose OCR](./c-ocr-example-extract-text-from-images-with-aspose-ocr/)
-Pelajari contoh kode C# untuk mengekstrak teks dari gambar menggunakan Aspose OCR dalam aplikasi .NET Anda.
-### [Ekstrak Teks dari Formulir dengan Aspose OCR – Panduan Langkah‑per‑Langkah](./extract-text-from-form-with-aspose-ocr-step-by-step-guide/)
-Pelajari cara mengekstrak teks dari formulir menggunakan Aspose OCR dengan panduan langkah demi langkah untuk aplikasi .NET Anda.
-### [Ekstrak Teks dari Gambar dalam C# – Panduan Lengkap](./extract-text-from-image-in-c-full-guide/)
-Pelajari cara mengekstrak teks dari gambar menggunakan C# dengan panduan lengkap langkah demi langkah.
-### [Ekstrak Teks dari Gambar dalam C# – Tutorial OCR Asinkron](./extract-text-from-image-in-c-async-ocr-tutorial/)
-Pelajari cara mengekstrak teks dari gambar secara asinkron menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah.
-### [Mengenali gambar teks dengan Aspose OCR di C#](./recognize-text-image-with-aspose-ocr-in-c/)
-Pelajari cara mengenali teks dalam gambar menggunakan Aspose OCR dengan bahasa C# secara mudah.
-### [Mengenali Teks dari Gambar dalam C# – Tutorial Lengkap Aspose OCR](./recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/)
-Pelajari cara mengenali teks dari gambar menggunakan C# dengan Aspose OCR secara lengkap, langkah demi langkah untuk hasil akurat.
-### [Mendeteksi Bahasa dari Gambar dengan Aspose OCR – Tutorial C#](./detect-language-from-image-with-aspose-ocr-c-tutorial/)
-Pelajari cara mendeteksi bahasa pada gambar menggunakan Aspose OCR dengan C#, langkah demi langkah untuk hasil akurat.
-### [Ekstrak Teks dari Gambar dalam C# – Contoh Lengkap Aspose OCR](./extract-text-from-image-in-c-complete-aspose-ocr-example/)
-Pelajari cara mengekstrak teks dari gambar menggunakan C# dengan Aspose OCR secara lengkap, langkah demi langkah untuk hasil yang akurat.
-### [Cara Batch OCR di C# – Mengonversi TIFF Multi‑Halaman ke Teks](./how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/)
-Pelajari cara melakukan OCR secara batch pada file TIFF multi‑halaman menggunakan C# dengan Aspose.OCR untuk mengekstrak teks secara efisien.
-### [Ekstrak Teks dari Gambar dalam C# – Panduan OCR Offline](./extract-text-from-image-in-c-offline-ocr-guide/)
-Pelajari cara mengekstrak teks dari gambar secara offline menggunakan C# dengan Aspose.OCR dalam panduan langkah demi langkah.
-### [Cara Melakukan OCR pada Gambar PNG di C# – Panduan Langkah‑per‑Langkah](./how-to-perform-ocr-on-png-images-in-c-step-by-step-guide/)
-Pelajari cara menggunakan Aspose.OCR untuk melakukan OCR pada file PNG dengan C#, lengkap dengan contoh kode langkah demi langkah.
-### [Cara Menggunakan Aspose OCR di C# – Panduan Lengkap](./how-to-use-aspose-ocr-in-c-complete-guide/)
-Pelajari cara menggunakan Aspose OCR di C# dengan panduan lengkap, termasuk contoh kode dan langkah‑langkah praktis.
-### [Ekstrak Teks dari Gambar C# – Panduan Lengkap Langkah‑per‑Langkah](./extract-text-from-image-c-complete-step-by-step-guide/)
-Pelajari cara mengekstrak teks dari gambar menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar PNG dengan Cepat](./how-to-use-ocr-in-c-extract-text-from-png-images-quickly/)
-Pelajari cara cepat mengekstrak teks dari gambar PNG menggunakan OCR di C# dengan contoh kode praktis.
-### [Cara Mengonversi OCR ke JSON & XML di C# – Menulis File JSON](./how-to-convert-ocr-to-json-xml-in-c-write-json-file/)
-Pelajari cara mengonversi hasil OCR menjadi format JSON dan XML menggunakan C#, serta menulis file JSON dengan mudah.
-
-### [Gambar Kwitansi ke Teks – OCR Cyrillic dengan Aspose](./receipt-image-to-text-cyrillic-ocr-with-aspose/)
-Ubah gambar kwitansi berbahasa Cyrillic menjadi teks menggunakan Aspose OCR dengan panduan langkah demi langkah.
-
-### [Tutorial OCR C# – Ekstrak Teks Arab dengan Aspose OCR](./c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/)
-Pelajari cara mengekstrak teks berbahasa Arab dari gambar menggunakan Aspose OCR dalam proyek C# Anda.
-
-### [Cara Menggunakan Aspose untuk OCR di C# – Panduan Langkah‑per‑Langkah](./how-to-use-aspose-for-ocr-in-c-step-by-step-guide/)
-Pelajari cara mengintegrasikan Aspose OCR dalam aplikasi C# Anda dengan panduan langkah demi langkah yang mudah diikuti.
-### [Buat PDF yang Dapat Dicari dari TIF – Konversi Gambar ke PDF, Tambahkan Metadata PDF](./create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/)
-Pelajari cara mengubah file TIF menjadi PDF yang dapat dicari, menambahkan metadata, dan mengoptimalkan pencarian dokumen.
+### [Mengonversi Gambar ke ePub di C# – Panduan Lengkap untuk Membuat File ePub](./convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/)
+Pelajari cara mengonversi gambar menjadi file ePub menggunakan C# dengan panduan lengkap langkah demi langkah.
 ### [Cara Menggunakan Aspose – Ekstrak Data Resi dari Gambar di C#](./how-to-use-aspose-extract-receipt-data-from-images-in-c/)
 Pelajari cara mengekstrak data resi dari gambar menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
 ### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar dan File DJVU](./how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/)
@@ -509,47 +223,8 @@ Pelajari cara mengekstrak teks dari file PNG secara batch menggunakan Aspose.OCR
 Pelajari cara mengekstrak teks Hindi dari gambar menggunakan OCR di C# dengan langkah-langkah mudah.
 ### [Cara OCR Bahasa Arab – Panduan C# untuk Mengekstrak Teks Arab](./how-to-ocr-arabic-c-guide-to-extract-arabic-text/)
 Pelajari cara mengekstrak teks Arab dari gambar menggunakan OCR di C# dengan langkah-langkah mudah.
-### [Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan C#](./create-searchable-pdf-from-scanned-image-c-guide/)
-Pelajari cara mengonversi gambar hasil pemindaian menjadi PDF yang dapat dicari menggunakan Aspose.OCR dengan C#.
-### [Ekstrak teks dari gambar dalam C# – Konversi ke JSON & XML](./extract-text-from-image-in-c-convert-to-json-xml/)
-Pelajari cara mengekstrak teks dari gambar dan mengonversinya ke format JSON dan XML menggunakan Aspose.OCR dalam C#.
-### [Buat PDF yang Dapat Dicari dari Gambar dengan OCR di C# – Panduan Lengkap](./create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/)
-Pelajari cara membuat PDF yang dapat dicari dari gambar menggunakan OCR di C#, panduan lengkap langkah demi langkah.
-### [Lakukan OCR pada Gambar dengan C# – Panduan Lengkap Langkah demi Langkah](./perform-ocr-on-image-with-c-complete-step-by-step-guide/)
-Pelajari cara melakukan OCR pada gambar menggunakan C# dengan Aspose.OCR melalui panduan lengkap langkah demi langkah.
-### [Cara Menggunakan Aspose OCR di C# – Panduan Lengkap](./how-to-use-aspose-ocr-in-c-full-guide/)
-Pelajari cara menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Melakukan OCR di C# – Mengonversi Gambar ke Teks dengan Aspose OCR](./how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/)
-Pelajari cara melakukan OCR pada gambar menggunakan C# dengan Aspose OCR untuk mengonversi gambar menjadi teks.
-### [Cara Menggunakan OCR di C# – Mengenali Teks Cina dari JPG](./how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/)
-Pelajari cara menggunakan Aspose.OCR dengan C# untuk mengenali teks berbahasa Cina pada file JPG secara akurat.
-### [OCR Teks Rusia dalam C# – Panduan Lengkap Menggunakan Aspose OCR](./ocr-russian-text-in-c-complete-guide-using-aspose-ocr/)
-Panduan lengkap C# untuk mengenali teks berbahasa Rusia menggunakan Aspose OCR, langkah demi langkah untuk integrasi mudah.
-### [Ekstrak Teks dari Gambar dalam ASP.NET Core Minimal API – Panduan Lengkap](./extract-text-from-image-in-asp-net-core-minimal-api-complete/)
-Panduan lengkap untuk mengekstrak teks dari gambar menggunakan ASP.NET Core Minimal API dengan Aspose OCR, langkah demi langkah untuk integrasi mudah.
-### [Tutorial OCR C# – Ekstrak Teks dari Resi PNG dengan Aspose](./c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/)
-Pelajari cara mengekstrak teks dari file PNG berisi resi menggunakan Aspose OCR dalam aplikasi C# Anda.
-### [Mengonversi TIFF ke Teks dalam C# – Panduan OCR Batch Lengkap](./convert-tiff-to-text-in-c-complete-batch-ocr-guide/)
-Panduan lengkap untuk mengonversi file TIFF menjadi teks menggunakan Aspose.OCR dalam batch dengan C#.
-
-### [Tutorial OCR C# – Ekstrak Teks dari Gambar JPG](./c-ocr-tutorial-extract-text-from-jpg-images/)
-Pelajari cara mengekstrak teks dari gambar JPG menggunakan Aspose OCR dalam aplikasi C#. Ikuti panduan langkah demi langkah kami.
-### [Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Langkah-demi-Langkah](./create-searchable-pdf-from-image-in-c-step-by-step-guide/)
-Pelajari cara mengubah gambar menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan langkah demi langkah.
-### [Cara Membuat ePub dari Gambar yang Dipindai – Panduan Langkah-demi-Langkah](./how-to-create-epub-from-scanned-images-step-by-step-guide/)
-Pelajari cara mengonversi gambar hasil pemindaian menjadi file ePub dengan mudah menggunakan panduan langkah demi langkah kami.
-### [Jalankan OCR pada Gambar dengan Aspose di C# – Panduan Lengkap Langkah demi Langkah](./run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/)
-Pelajari cara menjalankan OCR pada gambar menggunakan Aspose di C# dengan panduan lengkap langkah demi langkah untuk integrasi mudah.
-### [Mengenali teks dari gambar dalam C# – Panduan Lengkap Aspose OCR](./recognize-text-from-image-in-c-full-aspose-ocr-guide/)
-Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara OCR PDF di C# – Tutorial Lengkap Aspose OCR](./how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/)
-Pelajari cara melakukan OCR pada file PDF menggunakan Aspose OCR di C# dengan panduan lengkap langkah demi langkah.
-### [Cara Menggunakan OCR di C# – Ekstrak Teks Biasa dari Gambar](./how-to-use-ocr-in-c-extract-plain-text-from-images/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk mengekstrak teks sederhana dari gambar dengan mudah.
-### [Mengenali Teks Gambar di C# – Panduan Lengkap dengan Ekspor JSON](./recognize-image-text-in-c-full-guide-with-json-export/)
-Panduan lengkap mengenali teks gambar menggunakan C# dengan Aspose.OCR dan mengekspor hasilnya ke format JSON.
-### [Lakukan OCR pada Gambar dan Konversi ke EPUB – Panduan Lengkap C#](./perform-ocr-on-image-and-convert-to-epub-full-c-guide/)
-Pelajari cara menggunakan Aspose.OCR di C# untuk melakukan OCR pada gambar dan mengonversinya menjadi file EPUB secara otomatis.
+### [Buat PDF yang Dapat Dicari dari Gambar – Panduan Lengkap C#](./create-searchable-pdf-from-image-in-c-complete-guide/)
+Pelajari cara mengubah gambar menjadi PDF yang dapat dicari menggunakan Aspose.OCR di C# dengan panduan lengkap langkah demi langkah.
 ### [Cara Membaca Cyrillic: Mengonversi Gambar ke Teks dengan Aspose OCR](./how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/)
 Pelajari cara mengonversi gambar berisi teks Cyrillic menjadi teks dapat diedit menggunakan Aspose OCR dalam .NET.
 ### [Mengenali teks Cina dari JPG dengan Aspose OCR](./recognize-chinese-text-from-jpg-with-aspose-ocr/)
@@ -652,7 +327,7 @@ Panduan lengkap C# untuk melakukan OCR pada gambar menggunakan Aspose.OCR, langk
 Panduan lengkap C# untuk mengenali gambar teks menggunakan Aspose OCR, langkah demi langkah untuk hasil akurat.
 ### [Mengenali Teks Cina dalam C# – Panduan Pemrograman Lengkap](./recognize-chinese-text-in-c-complete-programming-guide/)
 Panduan lengkap C# untuk mengenali teks Cina menggunakan Aspose.OCR, langkah demi langkah untuk hasil akurat dalam aplikasi .NET Anda.
-### [Buat PDF yang Dapat Dicari dengan Aspose OCR di C# – Panduan Langkah-demi-Langkah](./create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/)
+### [Buat PDF yang Dapat Dicari dengan Aspose OCR di C# – Panduan Langkah-demi-Langkah](./create-searchable-pdf-with-aspose-ocr-step-by-step-guid/)
 Panduan lengkap C# untuk membuat PDF yang dapat dicari menggunakan Aspose OCR, langkah demi langkah untuk hasil optimal.
 ### [OCR Gambar ke HTML dalam C# – Panduan Pemrograman Lengkap](./ocr-image-to-html-in-c-complete-programming-guide/)
 Panduan lengkap C# untuk mengonversi gambar OCR menjadi HTML, langkah demi langkah untuk hasil akurat.
@@ -701,7 +376,7 @@ Pelajari cara mengenali teks dari gambar menggunakan C# dengan Aspose OCR melalu
 Pelajari cara melakukan OCR pada gambar di C# dan mengekstrak teks dengan panduan langkah demi langkah.
 
 ### [Cara melakukan OCR pada gambar di C# menggunakan Aspose.OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
-### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar Secara Offline](./how-to-use-ocr-in-c-extract-text-from-images-offline/)
+### [Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar secara Offline](./how-to-use-ocr-in-c-extract-text-from-images-offline/)
 ### [Cara Mengonversi JPG ke Teks di C# dengan Aspose OCR](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
 Pelajari cara mengonversi file JPG menjadi teks menggunakan Aspose OCR di C# dengan panduan langkah demi langkah.
 
