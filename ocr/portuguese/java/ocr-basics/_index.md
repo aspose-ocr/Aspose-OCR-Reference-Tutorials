@@ -164,7 +164,10 @@ Aprenda a reconhecer texto em imagens usando Aspose.OCR para Java, com exemplo c
 Aprenda a localizar o caminho de recursos no Java e configurar a pasta de download para seus arquivos.
 
 ### [Como executar OCR em uma imagem PNG em Java](./how-to-perform-ocr-on-a-png-image-in-java/)
+Aprenda a usar Aspose.OCR para Java e extrair texto de arquivos PNG de forma simples e eficiente.
 
+### [Como executar OCR em uma imagem no Java – guia passo a passo](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Aprenda a executar OCR em imagens usando Aspose.OCR para Java com um tutorial detalhado passo a passo.
 
 ### [Compilar projeto Java com Maven e executar a partir da linha de comando](./compile-java-project-maven-and-run-from-command-line/)
 Aprenda a compilar um projeto Java usando Maven e executá‑lo via linha de comando passo a passo.

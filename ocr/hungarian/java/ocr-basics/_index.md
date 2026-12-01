@@ -151,6 +151,9 @@ Ismerje meg, hogyan határozhatja meg a resources könyvtár útvonalát Java-ba
 Ismerje meg, hogyan olvassa ki a szöveget PNG képekből Java-ban az Aspose.OCR segítségével.
 ### [Java projekt Maven-nel fordítása és futtatása parancssorból](./compile-java-project-maven-and-run-from-command-line/)
 Tanulja meg, hogyan fordítsa le Maven‑al a Java projektet, és futtassa a parancssorból.
+### [Hogyan hajtsunk végre OCR-t képen Java‑ban – Lépésről‑lépésre útmutató](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+
+Fedezze fel, hogyan hajthatja végre az OCR‑t képeken Java‑ban részletes, lépésről‑lépésre útmutatóval.
 
 ---
 
