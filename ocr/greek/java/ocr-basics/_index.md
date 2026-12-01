@@ -175,6 +175,8 @@ weight: 20
 
 ### [Πώς να λάβετε τη διαδρομή πόρων σε Java και να ορίσετε φάκελο λήψης](./how-to-get-resources-path-java-and-set-download-folder/)
 
+### [Μεταγλώττιση έργου Java με Maven και εκτέλεση από τη γραμμή εντολών](./compile-java-project-maven-and-run-from-command-line/)
+Μάθετε πώς να μεταγλωττίσετε ένα έργο Java με Maven και να το εκτελέσετε από τη γραμμή εντολών σε λίγα βήματα.
 ### [Πώς να εκτελέσετε OCR σε εικόνα με Java – οδηγός βήμα‑βήμα](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
 Μάθετε πώς να εκτελέσετε OCR σε εικόνα με Java ακολουθώντας έναν πλήρη οδηγό βήμα‑βήμα.
 

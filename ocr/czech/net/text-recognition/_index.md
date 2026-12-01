@@ -78,8 +78,8 @@ Naučte se pomocí Aspose.OCR v C# provádět hromadný OCR a extrahovat text z 
 ### [Jak rozpoznat hindštinu z obrázků v C# – krok za krokem průvodce](./how-to-recognize-hindi-from-images-in-c-step-by-step-guide/)
 Naučte se pomocí Aspose.OCR v .NET rozpoznávat hindské znaky z obrázků s podrobným krokovým návodem.
 
-### [Vytvořte prohledávatelný PDF v C# – převod TIFF na PDF](./create-searchable-pdf-in-c-convert-tiff-to-pdf/)
-Naučte se pomocí Aspose.OCR převést TIFF soubory na prohledávatelný PDF v C# a integrovat OCR do svých aplikací.
+### [Vytvořte prohledávatelný PDF z TIFF na PDF](./create-searchable-pdf-in-c-convert-tiff-to-pdf/)
+Naučte se pomocí Aspose OCR převést TIFF soubory na prohledávatelný PDF v C# a integrovat OCR do svých aplikací.
 
 ### [Provést OCR na obrázku v C# – kompletní průvodce Aspose OCR](./perform-ocr-on-image-in-c-complete-aspose-ocr-guide/)
 Naučte se krok za krokem, jak pomocí Aspose.OCR v .NET provést OCR na obrázku a získat výsledek.
@@ -105,11 +105,14 @@ Naučte se, jak pomocí Aspose.OCR v C# provést OCR na PNG souborech a získat 
 ### [Jak provést OCR v C# – Kompletní průvodce Aspose](./how-to-perform-ocr-in-c-complete-aspose-guide/)
 Kompletní průvodce používáním Aspose.OCR v C# pro provedení OCR a získání přesných výsledků.
 
-### [Vytvořte prohledávatelný PDF z TIFF – krok za krokem s Aspose OCR](./create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/)
-Naučte se pomocí Aspose.OCR převést soubory TIFF na prohledávatelná PDF s podrobným návodem krok za krokem.
+### [Jak provést OCR v C# – Kompletní průvodce Aspose](./how-to-perform-ocr-in-c-complete-aspose/)
+Kompletní průvodce používáním Aspose.OCR v C# pro provedení OCR a získání přesných výsledků.
 
 ### [Jak provést OCR v C# – Extrahovat text z obrázku pomocí Aspose OCR](./how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 Kompletní průvodce prováděním OCR v C# a získáním textu z obrázku pomocí Aspose OCR.
+
+### [Vytvořte prohledávatelný PDF z obrázku – krok za krokem s Aspose OCR](./create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/)
+Naučte se pomocí Aspose.OCR převést soubory TIFF na prohledávatelná PDF s podrobným krok‑za‑krokem průvodcem.
 
 ### [Rozpoznat hindský text v C# – Kompletní průvodce Aspose OCR](./recognize-hindi-text-in-c-complete-aspose-ocr-guide/)
 Naučte se rozpoznávat hindský text v C# pomocí Aspose OCR a integrujte jej do svých .NET aplikací.
@@ -125,14 +128,24 @@ Naučte se pomocí Aspose.OCR v C# extrahovat text z obrázku a uložit výslede
 Naučte se, jak pomocí Aspose OCR v C# rozpoznat text z obrázku a integrovat výsledek do vašich aplikací.
 ### [Jak použít OCR v C# – Rozpoznat text z obrázků](./how-to-use-ocr-in-c-recognize-text-from-images/)
 Naučte se pomocí Aspose.OCR v C# rozpoznávat text z obrázků a integrovat výsledek do svých aplikací.
+### [Vytvořte prohledávatelný PDF z obrázku – krok za krokem s Aspose OCR](./create-searchable-pdf-from-image-aspose-ocr-step-by-step-guid/)
+Naučte se pomocí Aspose.OCR převést soubory TIFF na prohledávatelná PDF s podrobným krok‑za‑krokem průvodcem.
+
 ### [c# OCR tutoriál – extrahování textu z obrázku](./c-ocr-tutorial-extract-text-from-image/)
-Naučte se v C# pomocí Aspose.OCR extrahovat text z obrázku a integrovat OCR do vašich aplikací.
+Naučte se v C# pomocí Aspose.OCR extrahovat text z obrázku a integrovat OCR do svých aplikací.
+### [Vytvořte prohledávatelný PDF z obrázku – krok za krokem s Aspose OCR](./create-searchable-pdf-from-image-with-aspose-ocr-step-by-step-guid/)
+Naučte se pomocí Aspose.OCR převést obrázek na prohledávatelný PDF soubor s podrobným krok‑za‑krokem návodem.
+
+
 ### [Převod obrázku na text s Aspose OCR – krok‑po‑kroku průvodce v C#](./convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/)
 Naučte se převést obrázek na text pomocí Aspose OCR v C# pomocí podrobného krok‑za‑krokem průvodce.
+
 ### [Vytvoření prohledávatelného PDF z obrázků v C# – krok‑za‑krokem průvodce](./generate-searchable-pdf-from-images-in-c-step-by-step-guide/)
 Naučte se pomocí Aspose.OCR v C# generovat prohledávatelná PDF z obrázků pomocí podrobného průvodce.
+
 ### [Jak dávkově provádět OCR JPEG obrázků v C# – kompletní průvodce](./how-to-batch-ocr-jpeg-images-in-c-complete-guide/)
 Naučte se, jak v C# dávkově zpracovávat OCR pro JPEG obrázky pomocí Aspose.OCR v podrobném průvodci.
+
 ### [Rozpoznat text z obrázku v C# s Aspose OCR](./recognize-text-from-image-in-c-with-aspose-ocr/)
 Naučte se v C# pomocí Aspose OCR rozpoznávat text z obrázků a snadno jej začlenit do svých aplikací.
 
@@ -146,18 +159,23 @@ Naučte se stáhnout OCR model a extrahovat text z PNG souborů pomocí Aspose.O
 
 ### [Jak provést OCR PDF v C# – krok za krokem průvodce](./how-to-ocr-pdf-in-c-step-by-step-guide/)
 Naučte se pomocí Aspose.OCR v C# provést OCR PDF krok za krokem a integrovat výstup do aplikací.
+
 ### [c# OCR tutoriál – Rozpoznání textu z JPG během několika minut](./c-ocr-tutorial-recognize-text-from-jpg-in-minutes/)
 Rychle se naučte, jak pomocí Aspose.OCR v C# rozpoznat text z JPG souborů během několika minut.
+
 ### [Rozpoznání textu z JPG v C# – Kompletní OCR tutoriál](./recognize-text-from-jpg-in-c-complete-ocr-tutorial/)
 Naučte se pomocí Aspose.OCR v C# kompletně rozpoznávat text z JPG souborů.
 ### [Jak rozpoznat text z obrázku pomocí Aspose.OCR v C#](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 Naučte se pomocí Aspose.OCR v C# rozpoznávat text z obrázků a získat výstup pro další zpracování.
 ### [Jak použít Aspose OCR v C# – Rozpoznat korejský text z obrázků](./how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/)
 Naučte se pomocí Aspose OCR v C# rozpoznávat korejské znaky z obrázků a získávejte přesné výsledky.
+
 ### [Převod obrázku do DOCX v C# – Kompletní průvodce Aspose OCR](./convert-image-to-docx-in-c-complete-aspose-ocr-guide/)
 Naučte se pomocí Aspose OCR převést obrázek do formátu DOCX v C# krok za krokem.
+
 ### [Převod obrázků na text – Kompletní průvodce dávkovým OCR pro vývojáře C#](./convert-images-to-text-complete-batch-ocr-guide-for-c-develo/)
 Naučte se, jak pomocí Aspose.OCR v C# provádět dávkové převody obrázků na text v kompletním průvodci.
+
 ### [Vytvořte prohledávatelný PDF z TIFF – kompletní průvodce C#](./create-searchable-pdf-from-tiff-full-c-guide/)
 
 ### [Jak převést OCR obrázek na JSON v C# s Aspose.OCR](./how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/)
@@ -174,28 +192,38 @@ Vylepšete své aplikace .NET pomocí Aspose.OCR pro efektivní rozpoznávání 
 Odemkněte potenciál OCR v .NET s Aspose.OCR. Extrahujte text z PDF bez námahy. Stáhněte si nyní pro bezproblémovou integraci.
 ### [Převod obrázku na text v C# – Kompletní průvodce OCR](./convert-image-to-text-in-c-complete-ocr-guide/)
 Naučte se, jak pomocí Aspose.OCR v C# převést obrázky na text s podrobným krok za krokem průvodcem.
+
 ### [Jak provést OCR v C# – Extrahovat text z obrázku pomocí Aspose OCR](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 Naučte se pomocí Aspose OCR v C# extrahovat text z obrázků krok za krokem.
+
 ### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
 Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
+
 ### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
 Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
+
 ### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
 Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
+
 ### [Extrahovat text z obrázku v C# – Offline OCR s Aspose (Krok za krokem průvodce)](./extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 Naučte se, jak offline pomocí Aspose OCR v C# extrahovat text z obrázků krok za krokem.
+
 ### [Rozpoznat text z obrázku – Offline OCR průvodce pro vývojáře C#](./recognize-text-from-image-offline-ocr-guide-for-c-developers/)
 Naučte se, jak offline pomocí Aspose OCR v C# rozpoznat text z obrázku krok za krokem.
+
 ### [c# OCR tutoriál – Extrahování textu z JPEG obrázků](./c-ocr-tutorial-extract-text-from-jpeg-images/)
 Naučte se pomocí Aspose.OCR v .NET získat text z JPEG obrázků v několika jednoduchých krocích.
 ### [Jak extrahovat text z JPG pomocí OCR tutoriálu v C#](./how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/)
 Naučte se pomocí Aspose.OCR v C# extrahovat text z JPG souborů.
 ### [OCR korejské obrázky: Kompletní průvodce extrakcí textu z obrázků](./ocr-korean-image-complete-guide-to-extract-text-from-picture/)
 Naučte se pomocí Aspose.OCR v .NET extrahovat korejský text z obrázků pomocí podrobného průvodce.
+
 ### [c# OCR tutoriál – Hromadné zpracování OCR pro naskenované TIFFy](./c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/)
 Naučte se pomocí Aspose.OCR v .NET provádět hromadné OCR zpracování naskenovaných TIFF souborů v několika krocích.
+
 ### [Převod obrázku na text v C# s Aspose OCR – krok‑za‑krokem průvodce](./convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 Naučte se převést obrázky na text v C# pomocí Aspose OCR pomocí podrobného krok‑za‑krokem návodu.
+
 ### [Jak provést OCR v C# – Rozpoznat cyrilský text pomocí Aspose](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 Naučte se pomocí Aspose.OCR v .NET rozpoznávat cyrilské znaky v obrázcích a získávejte přesné výsledky.
 ### [Jak použít OCR v C# k extrahování cyrilského textu](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
@@ -204,14 +232,15 @@ Naučte se pomocí Aspose OCR v C# extrahovat cyrilský text z obrázků a získ
 Naučte se převést soubory TIFF na prohledávatelný PDF pomocí Aspose.OCR v C#.
 ### [Rozpoznat text PNG pomocí Aspose OCR .NET – Kompletní lokální průvodce OCR](./recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/)
 Kompletní lokální průvodce pro rozpoznávání textu v PNG souborech pomocí Aspose OCR v .NET.
+
 ### [c# OCR tutoriál – Extrahování hindského textu z PNG účtenek](./c-ocr-tutorial-extract-hindi-text-from-png-receipts/)
-Naučte se pomocí Aspose.OCR v .NET extrahovat hindský text z PNG účtenek a integrovat výsledek do svých aplikací.
 ### [c# OCR tutoriál – Extrahování textu z obrázku a souborů DJVU](./c-ocr-tutorial-extract-text-from-image-and-djvu-files/)
-Naučte se pomocí Aspose.OCR v .NET extrahovat text z obrázků i souborů DJVU a integrovat výsledek do svých aplikací.
+Naučte se pomocí Aspose.OCR v .NET extrahovat text z obrázků i souborů DJVU a integrovat jej do svých aplikací.
+
 ### [c# OCR tutoriál – Extrahování textu z obrázků s Aspose OCR](./c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/)
-Naučte se pomocí Aspose OCR v .NET extrahovat text z obrázků a integrovat výsledek do vašich aplikací.
+Naučte se pomocí Aspose OCR v .NET extrahovat text z obrázků a integrovat výsledek do svých aplikací.
 ### [Jak používat OCR v C# – Extrahujte text z obrázku pomocí Aspose OCR](./how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a integrovat výstup do vašich .NET aplikací.
+Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a integrovat výstup do svých .NET aplikací.
 
 ### [Rozpoznat text z obrázku v C# pomocí Aspose OCR](./recognize-text-from-image-in-c-using-aspose-ocr/)
 Naučte se rozpoznávat text z obrázků v C# pomocí Aspose OCR a integrujte výstup do svých .NET aplikací.
@@ -232,7 +261,7 @@ Naučte se, jak pomocí Aspose.OCR v C# rozpoznávat arabský text a integrovat 
 Naučte se, jak uložit výstup OCR ve formátu JSON v C# pomocí podrobného krok za krokem průvodce.
 
 ### [Vytvořte prohledávatelný PDF z obrázku v C# – Kompletní průvodce](./create-searchable-pdf-from-image-in-c-complete-guide/)
-Naučte se, jak pomocí Aspose.OCR v C# převést obrázek na prohledávatelný PDF soubor s textovým obsahem.
+Naučte se, jak pomocí Aspose.OCR v C# převést obrázek na prohledávatelný PDF soubor.
 
 ### [Jak provést dávkové OCR v C# – Rychle extrahovat text z obrázků](./how-to-batch-ocr-in-c-extract-text-from-images-quickly/)
 Naučte se, jak v C# pomocí Aspose.OCR provádět dávkové OCR a rychle extrahovat text z mnoha obrázků.
@@ -252,8 +281,8 @@ Naučte se pomocí Aspose.OCR v C# převést PNG soubory do prohledávatelných 
 Naučte se, jak v C# pomocí Aspose OCR kompletně extrahovat text z obrázku a dosáhnout přesných výsledků.
 ### [Rozpoznat text z obrázku v C# – Kompletní průvodce OCR a JSON](./recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 Naučte se v C# rozpoznávat text z obrázků a získávat výsledky ve formátu JSON pomocí Aspose.OCR.
-### [c# OCR tutoriál – Převod obrázků na prohledávatá PDF](./c-ocr-tutorial-turn-images-into-searchable-pdfs/)
-Naučte se pomocí Aspose.OCR pro .NET převést obrázky na prohledávatá PDF soubory a snadno integrovat OCR do svých aplikací.
+### [c# OCR tutoriál – Převod obrázků na prohledávatelná PDF](./c-ocr-tutorial-turn-images-into-searchable-pdfs/)
+Naučte se pomocí Aspose.OCR pro .NET převést obrázky na prohledávatelná PDF soubory a snadno integrovat OCR do svých aplikací.
 ### [c# OCR tutoriál: Rozpoznání textu z PNG obrázků](./c-ocr-tutorial-recognize-text-from-png-images/)
 Naučte se pomocí Aspose.OCR v .NET rozpoznávat text z PNG souborů a získávat výsledky ve svých aplikacích.
 ### [c# OCR tutoriál – Extrahovat text z obrázku a získat formátovaný JSON](./c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/)
@@ -261,7 +290,7 @@ Naučte se pomocí Aspose.OCR v .NET extrahovat text z obrázků a získat výst
 ### [Jak použít Aspose OCR k rozpoznání čínského textu – Kompletní průvodce](./how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/)
 Naučte se, jak pomocí Aspose OCR rozpoznávat čínské znaky v .NET aplikacích a získávat přesné výsledky.
 ### [Vytvoření prohledávatelného PDF v C# – Kompletní průvodce](./create-searchable-pdf-in-c-full-guide/)
-Naučte se pomocí Aspose.OCR v .NET vytvořit prohledávatelné PDF a snadno jej začlenit do svých aplikací.
+Naučte se pomocí Aspose.OCR v .NET vytvořit prohledávatelný PDF a snadno jej začlenit do svých aplikací.
 ### [Jak provést OCR arabštiny v C# – Kompletní průvodce](./how-to-ocr-arabic-in-c-complete-guide/)
 Naučte se rozpoznávat arabský text v .NET pomocí Aspose.OCR a získávejte přesné výsledky.
 ### [Jak rozpoznat text v C# pomocí Aspose OCR – Zobrazit počet znaků a načíst obrázek](./how-to-recognize-text-in-c-with-aspose-ocr-display-character/)
@@ -322,12 +351,6 @@ Naučte se provádět OCR v C# pomocí podrobného krok za krokem průvodce s As
 Naučte se, jak pomocí Aspose.OCR v C# extrahovat text z obrázku a získat výsledek ve formátu dle potřeby.
 ### [Rozpoznat text z obrázku v C# s Aspose OCR](./recognize-text-from-image-with-aspose-ocr/)
 Naučte se v C# pomocí Aspose OCR rozpoznávat text z obrázku a snadno jej začlenit do svých aplikací.
-
-
-
-
-
-
 
 
 
@@ -441,16 +464,21 @@ Naučte se, jak offline pomocí Aspose.OCR v C# extrahovat text z obrázků a in
 ### [Rozpoznání arabského textu z PNG pomocí Aspose OCR – C# průvodce](./recognize-arabic-text-from-png-using-aspose-ocr-c-guide/)
 Naučte se rozpoznávat arabský text v souborech PNG pomocí Aspose OCR v C#.
 ### [Extrahovat text z obrázku pomocí Aspose OCR – C# programovací průvodce](./extract-text-from-image-with-aspose-ocr-c-programming-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a integrovat OCR do vašich .NET aplikací.
+Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a integrovat OCR do svých .NET aplikací.
 ### [Jak provést OCR v C# – Extrahovat text z obrázku](./how-to-perform-ocr-in-c-extract-text-from-image/)
-Naučte se pomocí Aspose.OCR v C# rychle extrahovat text z obrázků a integrovat OCR do vašich .NET aplikací.
+Naučte se pomocí Aspose.OCR v C# rychle extrahovat text z obrázků a integrovat OCR do svých .NET aplikací.
 ### [Jak použít OCR v C# – Rychle extrahovat text ze skenů](./how-to-use-ocr-in-c-extract-text-from-scans-fast/)
 Naučte se rychle extrahovat text ze skenovaných dokumentů pomocí Aspose.OCR v C#.
+
 ### [Vytvořit prohledávatelný PDF – převést obrázek na EPUB a přidat text](./create-searchable-pdf-convert-image-to-epub-add-text/)
 Naučte se pomocí Aspose.OCR vytvořit prohledávatelný PDF převodem obrázku na EPUB a přidáním textu.
+
 ### [Live OCR tutoriál: Detekce textu ve videu pomocí C#](./live-ocr-tutorial-detect-text-in-video-with-c/)
 Naučte se v reálném čase rozpoznávat text ve videu pomocí Aspose.OCR a C#.
 ### [Jak použít Aspose pro OCR arabského textu – příklad v C#](./how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/)
+Naučte se, jak pomocí Aspose.OCR rozpoznávat arabský text v C# a získat přesné výsledky.
+
+### [Jak použít Aspose pro OCR arabského textu – příklad v C#](./how-to-use-aspose-ocr-for-ocr-arabic-text-c-ocr-example/)
 Naučte se, jak pomocí Aspose.OCR rozpoznávat arabský text v C# a získat přesné výsledky.
 ### [Jak použít Aspose OCR k převodu obrázku na JSON](./how-to-use-aspose-ocr-to-convert-image-to-json/)
 Naučte se, jak pomocí Aspose.OCR převést obrázek do formátu JSON a získat strukturované výsledky OCR.
@@ -487,19 +515,19 @@ Kompletní návod, jak pomocí Aspose OCR v C# převést obrázek na soubor DOCX
 ### [c# OCR tutoriál – Extrahování urdského textu z PNG obrázků](./c-ocr-tutorial-extract-urdu-text-from-png-images/)
 Naučte se, jak pomocí Aspose OCR v C# extrahovat urdský text z PNG obrázků a integrovat OCR do svých aplikací.
 ### [Jak používat OCR v C# – Extrahovat arabský text z JPG](./how-to-use-ocr-in-c-extract-arabic-text-from-jpg/)
-Naučte se, jak pomocí Aspose.OCR v C# extrahovat arabský text z JPG obrázků a integrovat OCR do svých aplikací.
+Naučte se, jak pomocí Aspose.OCR v C# extrahovat arabský text z JPG obrázků a integrovat OCR do svých .NET aplikací.
 ### [Vytvořte prohledávatelný PDF z obrázku v C# – Kompletní průvodce](./create-searchable-pdf-from-image-in-c-full-guide/)
 Naučte se, jak pomocí Aspose.OCR v C# převést obrázek na prohledávatelný PDF soubor a integrovat OCR do svých aplikací.
 ### [Jak provádět hromadné OCR v C# – Rychlé extrahování textu z obrázků](./how-to-batch-ocr-in-c-extract-text-from-images-fast/)
 Naučte se, jak pomocí Aspose.OCR v C# provádět hromadné OCR a rychle extrahovat text z obrázků.
 ### [Jak vytvořit PDF/A ze skenovaných obrázků v C# – krok za krokem průvodce](./how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/)
-Naučte se, jak pomocí Aspose.OCR v C# vytvořit PDF/A z naskenovaných obrázků a integrovat OCR do vašich aplikací.
+Naučte se, jak pomocí Aspose.OCR v C# vytvořit PDF/A z naskenovaných obrázků a integrovat OCR do svých aplikací.
 ### [Rozpoznat rukopisný text v C# pomocí Aspose OCR](./recognize-handwritten-text-in-c-using-aspose-ocr/)
 Naučte se, jak pomocí Aspose OCR v C# rozpoznat rukopisný text z obrázků a integrovat OCR do svých aplikací.
 ### [c# OCR příklad – Extrahujte text z obrázků pomocí Aspose OCR](./c-ocr-example-extract-text-from-images-with-aspose-ocr/)
 Ukázkový kód v C# ukazuje, jak pomocí Aspose OCR extrahovat text z obrázků ve vašich .NET aplikacích.
 ### [Extrahujte text z formuláře pomocí Aspose OCR – krok za krokem](./extract-text-from-form-with-aspose-ocr-step-by-step-guide/)
-Ukážkový průvodce, jak pomocí Aspose OCR extrahovat text z formulářů ve vašich .NET aplikacích.
+Ukázkový průvodce, jak pomocí Aspose OCR extrahovat text z formulářů ve vašich .NET aplikacích.
 ### [Extrahujte text z obrázku v C# – Kompletní průvodce](./extract-text-from-image-in-c-full-guide/)
 Kompletní návod, jak pomocí Aspose OCR v C# extrahovat text z obrázků ve vašich .NET aplikacích.
 ### [Jak používat Aspose – Extrahovat text z PDF v C# – Kompletní průvodce](./how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/)
@@ -548,7 +576,7 @@ Naučte se, jak pomocí Aspose OCR v C# extrahovat informace z účtenek z obrá
 ### [Vytvořit prohledávatelný PDF z TIF – převést obrázek na PDF, přidat metadata PDF](./create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/)
 Naučte se převést TIF na prohledávatelný PDF, přidat metadata a optimalizovat soubory pomocí Aspose.OCR pro .NET.
 ### [Jak používat OCR v C# – Extrahovat text z obrázků a souborů DJVU](./how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a souborů DJVU a integrovat je do vašich aplikací.
+Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků a souborů DJVU a integrovat je do svých aplikací.
 ### [Rozpoznat čínský text pomocí Aspose OCR v C#](./recognize-chinese-text-using-aspose-ocr-in-c/)
 Naučte se, jak pomocí Aspose OCR v C# rozpoznat čínský text a integrovat jej do svých aplikací.
 ### [Jak provádět dávkové OCR v C# – Kompletní průvodce hromadným získáváním textu z obrázků](./how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/)
@@ -604,7 +632,7 @@ Naučte se pomocí Aspose.OCR v C# extrahovat text z PNG účtenek a integrovat 
 ### [Převod TIFF na text v C# – Kompletní průvodce dávkovým OCR](./convert-tiff-to-text-in-c-complete-batch-ocr-guide/)
 Naučte se, jak pomocí Aspose.OCR v C# hromadně převádět TIFF soubory na text s podrobným návodem.
 ### [c# OCR tutoriál – Extrahujte text z JPG obrázků](./c-ocr-tutorial-extract-text-from-jpg-images/)
-Naučte se v C# pomocí Aspose OCR extrahovat text z JPG obrázků a integrovat OCR do vašich .NET aplikací.
+Naučte se v C# pomocí Aspose OCR extrahovat text z JPG obrázků a integrovat OCR do svých .NET aplikací.
 ### [Vytvořte prohledávatelný PDF z obrázku v C# – krok za krokem](./create-searchable-pdf-from-image-in-c-step-by-step-guide/)
 Naučte se pomocí Aspose.OCR v C# převést obrázek na prohledávatelný PDF soubor s textovým obsahem.
 ### [Jak vytvořit ePub ze skenovaných obrázků – krok za krokem](./how-to-create-epub-from-scanned-images-step-by-step-guide/)
@@ -769,7 +797,11 @@ Naučte se vytvořit konzolový logger a provádět kontrolu pravopisu OCR textu
 ### [Jak provést OCR v C# – extrahovat text z obrázků](./how-to-perform-ocr-in-c-extract-text-from-images/)
 Naučte se provádět OCR v C# pomocí Aspose.OCR k extrakci textu z obrazových souborů. Tento průvodce vám ukáže, jak převést obrázek na text a rozpoznat text z JPEG.
 
+### [Jak převést JPG na text v C# pomocí Aspose OCR](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
+Naučte se převést JPG obrázek na text pomocí Aspose OCR v C# pomocí podrobného krok‑za‑krokem průvodce.
 
+### [Jak provést OCR na obrázku v C# s Aspose.OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
+Naučte se, jak pomocí Aspose.OCR v C# provést OCR na obrázku a získat podrobný výsledek.
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}

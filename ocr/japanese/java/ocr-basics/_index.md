@@ -173,6 +173,7 @@ Java を使用した画像テキスト抽出の全手順を解説し、OCR の�
 
 ### [Javaでリソースパスを取得し、ダウンロードフォルダーを設定する方法](./how-to-get-resources-path-java-and-set-download-folder/)
 Java アプリでリソースのパスを取得し、ダウンロード先フォルダーを設定する手順を解説します。
+### [Maven で Java プロジェクトをコンパイルし、コマンドラインから実行する](./compile-java-project-maven-and-run-from-command-line/)
 
 ### [Java で画像の OCR を実行する方法 – ステップバイステップガイド](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
 

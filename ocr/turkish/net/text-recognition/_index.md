@@ -55,8 +55,6 @@ Aspose.OCR for .NET ile OCR görüntü tanımada tabloları tanımanın karmaş�
 .NET uygulamalarınızda devrim yaratmaya hazır mısınız? Metin Tanıma Eğitimlerimize dalın ve görüntülerde doğru ve etkili metin tanıma için Aspose.OCR'ın gücünden yararlanın. Hemen indirin ve gelişmiş OCR yetenekleri yolculuğuna çıkın.
 ## Metin Tanıma Eğitimleri
 ### [How to perform OCR on image in C# using Aspose.OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
-
-
 ### [OCR Görüntü Tanıma'da Tanınan Karakterler İçin Seçenekler Alın](./get-choices-for-recognized-characters/)
 Doğru karakter tanıma için .NET uygulamalarınızı Aspose.OCR ile geliştirin. Görüntü tanımada tanınan karakterlere ilişkin seçeneklere ulaşmak için adım adım kılavuzumuzu izleyin.
 ### [OCR Görüntü Tanıma'da Tanıma Sonucunu Alın](./get-recognition-result/)
@@ -65,7 +63,7 @@ Görüntülerdeki kusursuz metin tanımaya yönelik güçlü bir OCR çözümü 
 Aspose.OCR for .NET'in gücünü açığa çıkarın. OCR sonuçlarını JSON formatında zahmetsizce almayı öğrenin. Bu adım adım kılavuzla görüntü tanıma yeteneğinizi geliştirin.
 ### [Aspose OCR ile Görüntüyü JSON'a Dönüştürme](./how-to-use-aspose-ocr-to-convert-image-to-json/)
 Aspose OCR for .NET kullanarak görüntüleri JSON formatına nasıl dönüştüreceğinizi adım adım öğrenin.
-### [C#'ta PDF OCR Nasıl Yapılır – PDF'lerden Metin Çıkarma Tam Kılavuzu](./how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/)
+### [C#'ta PDF'den Metin Çıkarma – Tam Kılavuz](./how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/)
 C# ile PDF dosyalarından metin çıkarmak için Aspose.OCR kullanarak adım adım tam rehber.
 ### [Görüntüden Arama Yapılabilir PDF Oluşturma – Tam C# Kılavuzu](./create-searchable-pdf-from-image-complete-c-guide/)
 Görüntülerden arama yapılabilir PDF oluşturmayı adım adım öğrenin ve Aspose.OCR for .NET ile C# uygulamalarınıza entegre edin.
@@ -92,7 +90,7 @@ C# ile çevrimdışı OCR kullanarak bir görüntüden metin çıkarma adımlar�
 ### [C#'ta Hint Metnini Tanıma – Tam Aspose OCR Kılavuzu](./recognize-hindi-text-in-c-complete-aspose-ocr-guide/)
 C# kullanarak Hint dilindeki metni tanıma ve OCR sonuçlarını elde etme adımlarını öğrenin.
 ### [C#'ta Görüntüyü ePub'a Dönüştür – ePub Dosyası Oluşturma Tam Kılavuzu](./convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/)
-C# kullanarak bir görüntüyü ePub formatına dönüştürmeyi ve ePub dosyası oluşturmayı adım adım öğrenin.
+C# kullanarak bir görüntüyü ePub formatına dönüştürmeyi adım adım öğrenin ve ePub dosyası oluşturmayı adım adım öğrenin.
 ### [C#'ta Görüntülerden Hint Metnini Tanıma – Aspose OCR ile ePub'a Dönüştürme](./recognize-hindi-text-from-images-convert-to-epub-with-aspose/)
 C# ile Aspose OCR kullanarak Hint metnini tanıyın ve sonuçları ePub formatına dönüştürerek uygulamanıza ekleyin.
 ### [C#'ta OCR Nasıl Yapılır – Metin Çıkar ve JSON Yaz](./how-to-perform-ocr-in-c-extract-text-and-write-json/)
@@ -104,7 +102,7 @@ Aspose OCR kullanarak C# ile bir görüntüden metin çıkarma ve tam bir rehber
 ### [Aspose OCR ile Arapça ve Hintçe Metinleri OCR Nasıl Yapılır](./how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/)
 Aspose OCR kullanarak Arapça ve Hintçe metinleri tanıma adımlarını öğrenin ve çok dilli OCR yeteneklerinizi geliştirin.
 ### [Aspose OCR C# ile Görüntüyü JSON'a Dönüştürme Kılavuzu](./convert-image-to-json-with-aspose-ocr-c-guide/)
-Aspose OCR C# kullanarak görüntüyü JSON formatına dönüştmeyi adım adım öğrenin.
+Aspose OCR C# kullanarak görüntüyü JSON formatına dönüştürmeyi adım adım öğrenin.
 ### [C#'ta OCR Nasıl Yapılır – Çevrimdışı Metin Çıkarma Kılavuzu](./how-to-perform-ocr-in-c-offline-text-extraction-guide/)
 C# ile çevrimdışı metin çıkarma için OCR nasıl yapılır, adım adım kılavuz.
 ### [C#'ta Görüntüyü JSON'a OCR Dönüştürme – Tam Adım‑Adım Kılavuz](./ocr-image-to-json-in-c-complete-step-by-step-guide/)
@@ -176,13 +174,14 @@ C#'ta Aspose.OCR ile bir görüntüden metin çıkarma adımlarını öğrenin.
 Aspose.OCR kullanarak OCR modelini indirip PNG dosyalarından metin çıkarmayı adım adım öğrenin.
 
 ### [Aspose ile PDF OCR: Dönüştürme, Dışa Aktarma ve Arama](./how-to-ocr-pdf-with-aspose-convert-export-search/)
+Aspose kullanarak PDF dosyalarını OCR ile işleyin, metni dönüştün, dışa aktarın ve içinde arama yapın.
 ### [C#'ta Görüntüyü Metne Dönüştürme – Tam OCR Rehberi](./convert-image-to-text-in-c-complete-ocr-guide/)
 C# kullanarak görüntüyü metne dönüştürmek için adım adım tam OCR rehberi.
 ### [C#'ta OCR Nasıl Yapılır – Aspose OCR ile Görüntüden Metin Çıkarma](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 C# kullanarak Aspose OCR ile görüntülerden metin çıkarma adımlarını öğrenin.
 ### [Aspose OCR ile Görüntüden Metin Çıkarma – Tam C# Rehberi](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
 C# kullanarak Aspose OCR ile görüntülerden metin çıkarma adımlarını öğrenin. Tam rehberle OCR sürecinizi hızlandırın.
-### [C# ile Çok Dilli Metin Tanıma – Aspose OCR Tam Kılavuzu](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
+### [C# ile Çok Dilli Metin Tanıma – Aspose OCR Tam Kılavuz](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
 Aspose OCR ile C# içinde çok dilli metin tanımayı adım adım öğrenin ve projelerinizde uygulayın.
 ### [C# ile Görüntüden Metin Çıkarma – Aspose ile Çevrimdışı OCR (Adım Adım Kılavuz)](./extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 Aspose OCR kullanarak çevrimdışı ortamda C# ile görüntülerden metin çıkarmayı adım adım öğrenin.
@@ -235,6 +234,8 @@ C# uygulamalarınızda birden fazla görüntüyü toplu olarak OCR ile işleyere
 ### [c# OCR eğitimi – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](./c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/)
 Aspose OCR ile C# kullanarak bir görüntüden metin çıkarın. Adım adım kılavuzla hızlı ve doğru sonuçlar elde edin.
 
+### [c# OCR eğitimi – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
+Aspose OCR ile C# kullanarak bir görüntüden metin nasıl çıkarılır, adım adım öğrenin.
 ### [C# ile OCR Kaynaklarını İndirip Görüntüden Metin Tanıma](./how-to-download-ocr-resources-and-recognize-text-from-image/)
 C# kullanarak OCR kaynaklarını indirip bir görüntüden metin çıkarma adımlarını öğrenin.
 
@@ -308,7 +309,7 @@ Tarama görüntülerinden metin çıkararak aranabilir PDF oluşturmayı adım a
 ### [Aspose OCR ile Görüntüyü JSON'a Dönüştürme – Adım Adım Kılavuz](./convert-image-to-json-with-aspose-ocr-step-by-step-guide/)
 Aspose OCR kullanarak görüntüyü JSON formatına dönüştürmeyi adım adım öğrenin ve OCR sonuçlarınızı kolayca işleyin.
 ### [C# ile Aranabilir PDF Oluşturma – Görüntüden PDF OCR](./create-searchable-pdf-in-c-image-to-pdf-ocr/)
-Görüntü dosyalarını OCR ile işleyerek aranabilir PDF'ler oluşturmayı adım adım öğrenin.
+Görüntü dosyalarını OCR ile işleyerek aranabilir PDF oluşturmayı adım adım öğrenin.
 ### [C# ile Görüntüden Metin Çıkarma – Çevrimdışı OCR Adım‑Adım Kılavuzu](./extract-text-from-image-in-c-offline-ocr-step-by-step-guide/)
 C# kullanarak çevrimdışı OCR ile görüntülerden metin çıkarmayı adım adım öğrenin ve uygulamalarınıza entegre edin.
 ### [C# ile Djvu'yu Metne Dönüştürme – Aspose OCR Tam Kılavuz](./convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/)
@@ -323,7 +324,7 @@ Görselleri dikey birleştirerek aranabilir PDF oluşturmayı adım adım öğre
 ### [Aspose OCR ile Arapça Metin Tanıma – Çok Dilli Kılavuz](./recognize-arabic-text-with-aspose-ocr-multi-language-guide/)
 Arapça metinleri tanıma ve çok dilli OCR özelliklerini kullanma konusunda adım adım rehber.
 ### [C#'ta Arama Yapılabilir PDF Oluşturma – Adım Adım Kılavuz](./create-searchable-pdf-in-c-step-by-step-guide/)
-C# kullanarak PDF'leri arama yapılabilir hale getirmenin adımlarını öğrenin ve Aspose.OCR ile kolayca uygulayın.
+C# kullanarak PDF'leri arama yapılabilir hâle getirmenin adımlarını öğrenin ve Aspose.OCR ile kolayca uygulayın.
 ### [C# ile Görüntüyü ePub'a Dönüştürme – Adım Adım Kılavuz](./convert-image-to-epub-in-c-step-by-step-guide/)
 Görüntüleri ePub formatına dönüştürmeyi öğrenin ve C# ile dijital yayınlar oluşturun.
 ### [Aspose OCR ile Görüntüde OCR Çalıştırma – Çince Metni Tanıma](./run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/)
@@ -363,7 +364,7 @@ Aspose.OCR ile C# kullanarak görüntülerden metin çıkarın ve projelerinizde
 ### [C#'ta OCR Nasıl Kullanılır – Taramalardan Hızlı Metin Çıkarma](./how-to-use-ocr-in-c-extract-text-from-scans-fast/)
 C# ile OCR kullanarak tarama dosyalarından metni hızlıca çıkarın ve .NET projelerinizde entegre edin.
 ### [Arama Yapılabilir PDF Oluştur – Görüntüyü EPUB'a Dönüştür ve Metin Ekle](./create-searchable-pdf-convert-image-to-epub-add-text/)
-Görsel dosyaları EPUB'a dönüştürüp metin ekleyerek arama yapılabilir PDF oluşturmayı adım adım öğrenin.
+Görsel dosyaları EPUB'a dönüştürüp metin ekerek arama yapılabilir PDF oluşturmayı adım adım öğrenin.
 ### [Canlı OCR Eğitimi: C# ile Videoda Metin Algılama](./live-ocr-tutorial-detect-text-in-video-with-c/)
 C# kullanarak video akışında gerçek zamanlı metin algılamayı öğrenin ve uygulamalarınıza canlı OCR yeteneği ekleyin.
 ### [Aspose ile OCR Arapça Metin Kullanımı – C# OCR Örneği](./how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/)
@@ -398,15 +399,15 @@ Aspose OCR kullanarak görüntülerden tablo çıkarmayı adım adım öğrenin 
 C# ile Aspose OCR kullanarak çevrimdışı şekilde görüntülerden metin çıkarmayı adım adım öğrenin ve .NET uygulamalarınızda tablo tanımayı etkinleştirin.
 ### [Aspose OCR ile Görüntüden docx Oluşturma – Adım Adım C# Kılavuzu](./create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/)
 Aspose OCR kullanarak görüntülerden docx dosyası oluşturmayı adım adım öğrenin ve .NET uygulamalarınızda belge üretimini kolaylaştırın.
-### [C# ile OCR Kullanımı – JPG'den Arapça Metin Çıkarma](./how-to-use-ocr-in-c-extract-arabic-text-from-jpg/)
+### [C#'ta OCR Kullanımı – JPG'den Arapça Metin Çıkarma](./how-to-use-ocr-in-c-extract-arabic-text-from-jpg/)
 Aspose.OCR ile C# kullanarak JPG dosyalarından Arapça metni nasıl çıkaracağınızı adım adım öğrenin.
-### [C# ile Görüntüden Aranabilir PDF Oluşturma – Tam Kılavuz](./create-searchable-pdf-from-image-in-c-full-guide/)
+### [C#'ta Görüntüden Aranabilir PDF Oluşturma – Tam Kılavuz](./create-searchable-pdf-from-image-in-c-full-guide/)
 Aspose.OCR kullanarak C# ile görüntülerden arama yapılabilir PDF oluşturmayı adım adım öğrenin.
 ### [c# OCR eğitimi – PNG Görüntülerinden Urdu Metni Çıkarma](./c-ocr-tutorial-extract-urdu-text-from-png-images/)
 Aspose OCR kullanarak C# ile PNG görüntülerinden Urdu metnini çıkarın. Adım adım kılavuzla uygulamanıza kolayca entegre edin.
 ### [C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Hızlı Metin Çıkarma](./how-to-batch-ocr-in-c-extract-text-from-images-fast/)
 C# ile toplu OCR işlemleri yaparak birden çok görüntüden hızlıca metin çıkarın. Adım adım kılavuzla verimliliğinizi artırın.
-### [C# ile Tarama Görüntülerinden PDF/A Oluşturma – Adım Adım Kılavuz](./how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/)
+### [C#'ta Tarama Görüntülerinden PDF/A Oluşturma – Adım Adım Kılavuz](./how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/)
 C# ve Aspose.OCR kullanarak taranmış görüntülerden PDF/A dosyaları oluşturmayı adım adım öğrenin.
 ### [Aspose OCR kullanarak C# ile el yazısı metni tanıma](./recognize-handwritten-text-in-c-using-aspose-ocr/)
 Aspose OCR ile C# içinde el yazısı metinlerini tanıma adımlarını öğrenin ve projelerinize entegre edin.
@@ -429,9 +430,9 @@ C# kullanarak görüntülerden metin çıkarma sürecini adım adım öğrenin v
 C# kullanarak bir görüntüden metin çıkarma sürecini adım adım öğrenin ve Aspose OCR'ın tam örneğiyle yeteneklerinizi geliştirin.
 ### [Aspose OCR ile Görüntüden Dil Algılama – C# Eğitimi](./detect-language-from-image-with-aspose-ocr-c-tutorial/)
 Aspose OCR kullanarak bir görüntüden dili nasıl tespit edeceğinizi adım adım öğrenin.
-### [C# ile Toplu OCR Nasıl Yapılır – Çok Sayfalı TIFF'i Metne Dönüştürme](./how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/)
+### [C#'ta Toplu OCR Nasıl Yapılır – Çok Sayfalı TIFF'i Metne Dönüştürme](./how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/)
 C# kullanarak çok sayfalı TIFF dosyalarını toplu olarak OCR ile metne dönüştürmeyi adım adım öğrenin.
-### [C# ile Görüntüden Metin Çıkarma – Çevrimdışı OCR Kılavuzu](./extract-text-from-image-in-c-offline-ocr-guide/)
+### [C#'ta Görüntüden Metin Çıkarma – Çevrimdışı OCR Kılavuzu](./extract-text-from-image-in-c-offline-ocr-guide/)
 C# kullanarak çevrimdışı OCR ile görüntülerden metin çıkarma adımlarını öğrenin ve internet bağlantısı olmadan yüksek doğruluk elde edin.
 ### [C#'ta Arapça OCR Nasıl Yapılır – Adım Adım Kılavuz](./how-to-ocr-arabic-in-c-step-by-step-guide/)
 C# ile Arapça metinleri OCR ile tanıma ve işleme adımlarını öğrenin.
@@ -686,8 +687,6 @@ TIFF dosyalarından aranabilir PDF oluşturmayı adım adım öğrenin ve Aspose
 C# kullanarak OCR metnini çıkarmak için adım adım rehberimizi izleyin ve Aspose.OCR'ın gücünden faydalanın.
 ### [PNG Metin Tanıma Aspose OCR .NET – Tam Yerel OCR Rehberi](./recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/)
 Aspose OCR .NET kullanarak PNG dosyalarından metin tanımayı adım adım öğrenin ve tam yerel OCR çözümünü uygulayın.
-### [c# OCR eğitimi: Aspose OCR ile Görüntüden Metin Çıkarma](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
-Aspose OCR kullanarak C# ile bir görüntüden metin nasıl çıkarılır, adım adım öğrenin.
 ### [c# OCR eğitimi – Görüntülerden Metin Çıkarma ve JSON Olarak Dışa Aktarma](./c-ocr-tutorial-extract-text-from-images-and-export-to-json/)
 Aspose OCR ile C# kullanarak görüntülerden metin çıkarın ve sonuçları JSON formatında dışa aktarın. Adım adım kılavuz.
 ### [C#'ta Görüntüyü OCR Yapma – JPG'yi ePub'a Dönüştürme](./how-to-ocr-image-in-c-convert-jpg-to-epub/)
@@ -701,6 +700,12 @@ Aspose.OCR for .NET kullanarak görüntüden metin çıkarın ve sonuçları JSO
 
 ### [C#'ta OCR Nasıl Gerçekleştirilir – Görüntülerden Metin Çıkarma](./how-to-perform-ocr-in-c-extract-text-from-images/)
 C# ile Aspose.OCR kullanarak görüntülerden metin çıkarın, adım adım kılavuz.
+
+### [JPG'yi C# ile Aspose OCR kullanarak metne dönüştürme](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
+JPG görüntülerinden metin çıkararak C# uygulamalarınıza entegre edin.
+
+### [C#'ta Aspose OCR ile Görüntüde OCR Nasıl Yapılır](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
+C# ile Aspose.OCR kullanarak bir görüntüde OCR işlemini adım adım öğrenin.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

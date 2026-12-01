@@ -155,6 +155,9 @@ Lär dig steg‑för‑steg hur du utför OCR på en PNG‑bild i Java med Aspos
 ### [Hur man utför OCR på en bild i Java – steg‑för‑steg‑guide](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
 Lär dig steg‑för‑steg hur du utför OCR på en bild i Java med Aspose OCR.
 
+### [Kompilera Java‑projekt med Maven och kör från kommandoraden](./compile-java-project-maven-and-run-from-command-line/)
+Lär dig hur du bygger ett Java‑projekt med Maven och kör det från kommandoraden i några enkla steg.
+
 ---
 
 **Last Updated:** 2025-12-08  

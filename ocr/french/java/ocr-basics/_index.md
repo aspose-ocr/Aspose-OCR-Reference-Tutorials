@@ -178,6 +178,8 @@ Apprenez à reconnaître du texte dans les images avec Aspose OCR en Java grâce
 ### [Comment obtenir le chemin des ressources en Java et définir le dossier de téléchargement](./how-to-get-resources-path-java-and-set-download-folder/)
 Apprenez à récupérer le chemin des ressources dans une application Java et à configurer le répertoire de téléchargement.
 
+### [Compiler un projet Java avec Maven et l'exécuter depuis la ligne de commande](./compile-java-project-maven-and-run-from-command-line/)
+Apprenez à compiler un projet Java avec Maven et à l'exécuter via la ligne de commande.
 ### [Comment réaliser l'OCR sur une image en Java – guide étape par étape](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
 Apprenez à exécuter l'OCR sur une image en Java, du chargement à l'extraction du texte, grâce à ce guide complet étape par étape.
 

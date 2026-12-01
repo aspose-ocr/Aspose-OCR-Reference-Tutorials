@@ -147,6 +147,10 @@ Kompletní návod, jak pomocí Aspose.OCR pro Java načíst text z obrázku, vč
 Kompletní průvodce OCR v Javě, který ukazuje, jak extrahovat text z obrázků, nastavit licenci a optimalizovat přesnost.
 ### [Rozpoznání textového obrázku v Javě – Kompletní průvodce Aspose OCR](./recognize-text-image-in-java-complete-aspose-ocr-guide/)
 Kompletní průvodce rozpoznáváním textových obrázků v Javě pomocí Aspose OCR, včetně nastavení, předzpracování a optimalizace přesnosti.
+### [Jak provést OCR na PNG obrázku v Javě](./how-to-perform-ocr-on-a-png-image-in-java/)
+Naučte se provést OCR na PNG obrázku v Javě pomocí Aspose.OCR.
+### [Kompilace projektu Java pomocí Maven a spuštění z příkazové řádky](./compile-java-project-maven-and-run-from-command-line/)
+Naučte se, jak kompilovat projekt Java pomocí Maven a spustit jej z příkazové řádky.
 ### [Jak provést OCR na obrázku v Javě – krok za krokem průvodce](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
 Kompletní krok‑za‑krokem průvodce, jak provést OCR na obrázku v Javě a získat přesný text.
 
