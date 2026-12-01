@@ -52,7 +52,7 @@ tags:
 - OCR
 - C#
 - Aspose
-title: Extract text from a JPG image using Aspose OCR in C#
+title: How to perform OCR on a JPG image using Aspose OCR in C#
 url: /net/text-recognition/how-to-perform-ocr-on-a-jpg-image-using-aspose-ocr-in-c/
 ---
 
@@ -60,7 +60,7 @@ url: /net/text-recognition/how-to-perform-ocr-on-a-jpg-image-using-aspose-ocr-in
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Extract text from a JPG image using Aspose OCR in C#
+# How to perform OCR on a JPG image using Aspose OCR in C#
 
 If you need to know **how to perform OCR** on a picture file, this guide gives you a ready‑to‑run solution. You’ll see how to **load image for OCR**, run the engine, and **extract text from image** without leaving your IDE.
 
