@@ -168,6 +168,8 @@ Aprende a localizar la ruta de recursos en Java y a configurar la carpeta de des
 ### [Compilar proyecto Java con Maven y ejecutar desde la línea de comandos](./compile-java-project-maven-and-run-from-command-line/)
 
 Aprende a compilar un proyecto Java con Maven y ejecutarlo directamente desde la línea de comandos.
+### [Cómo realizar OCR en una imagen en Java – guía paso a paso](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Aprende a ejecutar OCR en una imagen con Aspose.OCR para Java paso a paso.
 
 ---
 

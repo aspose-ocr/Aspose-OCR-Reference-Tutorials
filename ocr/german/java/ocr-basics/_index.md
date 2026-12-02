@@ -169,6 +169,8 @@ Erfahren Sie, wie Sie mit Aspose.OCR PNG‑Bilder in Java erkennen und Text extr
 
 ### [Java-Projekt mit Maven kompilieren und über die Befehlszeile ausführen](./compile-java-project-maven-and-run-from-command-line/)
 Erfahren Sie, wie Sie ein Java‑Projekt mit Maven bauen und anschließend über die Kommandozeile starten.
+### [Wie man OCR auf einem Bild in Java durchführt – Schritt‑für‑Schritt‑Anleitung](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Erfahren Sie, wie Sie OCR auf einem Bild in Java Schritt für Schritt durchführen.
 
 ---
 

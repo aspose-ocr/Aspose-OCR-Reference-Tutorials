@@ -154,6 +154,8 @@ Java’da Aspose OCR kullanarak metin görüntülerini tanıma sürecini adım a
 ### [Java’da kaynak yolu nasıl alınır ve indirme klasörü nasıl ayarlanır](./how-to-get-resources-path-java-and-set-download-folder/)
 ### [Maven ile Java projesi derleme ve komut satırından çalıştırma](./compile-java-project-maven-and-run-from-command-line/)
 
+### [Java’da Görüntüde OCR Nasıl Yapılır – Adım‑Adım Rehber](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+
 ---
 
 **Son Güncelleme:** 2025-12-08  

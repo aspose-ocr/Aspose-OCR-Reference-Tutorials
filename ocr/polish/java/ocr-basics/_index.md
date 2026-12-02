@@ -176,6 +176,8 @@ Szybki przewodnik, jak używać Aspose.OCR do rozpoznawania tekstu na obrazach P
 
 ### [Kompilacja projektu Java Maven i uruchomienie z wiersza poleceń](./compile-java-project-maven-and-run-from-command-line/)
 Dowiedz się, jak skompilować projekt Java przy użyciu Maven i uruchomić go z wiersza poleceń.
+### [Jak wykonać OCR na obrazie w Javie – przewodnik krok po kroku](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Kompletny przewodnik, jak w Javie wykonać OCR na obrazie, krok po kroku, z przykładami kodu.
 
 ---
 
