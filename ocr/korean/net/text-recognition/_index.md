@@ -53,8 +53,9 @@ Aspose OCR을 활용해 이미지를 검색 가능한 PDF로 변환하는 단계
 
 .NET 애플리케이션을 혁신할 준비가 되셨나요? 텍스트 인식 튜토리얼을 살펴보고 이미지의 정확하고 효율적인 텍스트 인식을 위해 Aspose.OCR의 기능을 활용하세요. 지금 다운로드하여 향상된 OCR 기능을 경험해 보세요.
 ## 텍스트 인식 튜토리얼
-### [C#에서 Aspose.OCR로 이미지에 OCR 수행하는 방법](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
-C#와 Aspose.OCR을 사용해 이미지에서 텍스트를 추출하는 단계별 가이드입니다.
+### [How to perform OCR on an image in C# with Aspose.OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
+
+### [C#에서 이미지 인식을 활용한 OCR 사용 방법](./how-to-use-ocr-in-c-with-image-recognition/)
 
 ### [OCR 이미지 인식에서 인식된 문자에 대한 선택 가져오기](./get-choices-for-recognized-characters/)
 정확한 문자 인식을 위해 Aspose.OCR로 .NET 애플리케이션을 강화하세요. 이미지 인식에서 인식된 문자에 대한 선택 항목을 검색하려면 단계별 가이드를 따르세요.
@@ -146,7 +147,7 @@ Aspose OCR을 사용하여 C#에서 PNG 이미지를 일괄 처리하고 텍스�
 C#와 Aspose.OCR을 사용해 이미지에서 텍스트를 추출하고 OCR을 수행하는 방법을 단계별로 안내합니다.
 ### [Aspose OCR을 사용하여 검색 가능한 PDF 만들기 – 단계별 가이드](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Aspose OCR과 C#를 활용해 이미지에서 텍스트를 추출하고 검색 가능한 PDF를 만드는 과정을 상세히 설명합니다.
-### [C#에서 OCR 수행하기 – Aspose OCR로 이미지에서 텍스트 추출](./how-to-perform-ocr-in-c-extract-text-with-aspose/)
+### [C#에서 OCR 수행하기 – Aspose OCR로 이미지에서 텍스트 추출](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 Aspose OCR을 사용해 C#에서 이미지의 텍스트를 추출하는 방법을 단계별로 안내합니다.
 ### [c# OCR 튜토리얼 – 스캔된 TIFF 파일 배치 OCR 처리](./c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/)
 Aspose.OCR를 사용해 스캔된 TIFF 파일을 한 번에 처리하고 텍스트를 추출하는 단계별 가이드를 제공합니다.
@@ -189,8 +190,6 @@ C#용 Aspose.OCR을 사용해 이미지를 JSON 형식으로 변환하는 전체
 
 
 
-### [C#에서 OCR 수행 방법 – Aspose OCR로 이미지에서 텍스트 추출](./how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
-Aspose OCR을 사용해 C#에서 이미지의 텍스트를 추출하는 방법을 단계별로 안내합니다.
 ### [C# OCR 튜토리얼 – PNG 영수증에서 힌디어 텍스트 추출](./c-ocr-tutorial-extract-hindi-text-from-png-receipts/)
 Aspose.OCR를 사용해 .NET C#에서 PNG 형식 영수증의 힌디어 텍스트를 정확히 추출하는 단계별 가이드를 제공합니다.
 ### [Aspose OCR C#를 사용하여 TIFF에서 텍스트 추출 – 전체 튜토리얼](./extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/)

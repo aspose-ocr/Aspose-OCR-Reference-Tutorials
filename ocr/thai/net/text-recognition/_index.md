@@ -50,8 +50,10 @@ url: /th/net/text-recognition/
 เรียนรู้ขั้นตอนเต็มรูปแบบในการใช้ Aspose.OCR กับ C# เพื่อแปลง PDF เป็นข้อความอย่างแม่นยำและรวดเร็ว
 ### [สร้าง PDF ที่ค้นหาได้จากภาพสแกน – คู่มือ C#](./create-searchable-pdf-from-scanned-image-c-guide/)
 เรียนรู้วิธีสร้าง PDF ที่ค้นหาได้จากภาพสแกนโดยใช้ Aspose.OCR ใน C# เพื่อเพิ่มประสิทธิภาพการจัดการเอกสารของคุณ
+
 ### [ทำ OCR บน PDF ด้วย Aspose OCR – คู่มือครบถ้วน](./perform-ocr-on-pdf-with-aspose-ocr-complete-guide/)
 เรียนรู้วิธีทำ OCR บนไฟล์ PDF อย่างละเอียดด้วย Aspose OCR พร้อมขั้นตอนครบถ้วนเพื่อการแยกข้อความที่แม่นยำ
+
 ### [สร้าง PDF ที่ค้นหาได้จากไฟล์สแกน – คู่มือ C# ฉบับสมบูรณ์](./create-searchable-pdf-from-scanned-files-complete-c-guide/)
 เรียนรู้วิธีสร้าง PDF ที่สามารถค้นหาได้จากไฟล์สแกนด้วย Aspose.OCR และ C# อย่างครบถ้วน
 
@@ -240,8 +242,6 @@ url: /th/net/text-recognition/
 ### [ทำ OCR บนภาพด้วย C# – คู่มือเต็มขั้นตอน](./perform-ocr-on-image-with-c-complete-step-by-step-guide/)
 เรียนรู้วิธีทำ OCR บนภาพด้วย C# อย่างละเอียดด้วยขั้นตอนครบถ้วนเพื่อเพิ่มความแม่นยำให้แอปของคุณ
 
-### [ทำ OCR บนภาพด้วย C# – คู่มือเต็มขั้นตอน](./perform-ocr-on-image-in-c-complete-step-by-step-guide/)
-เรียนรู้วิธีทำ OCR บนภาพด้วย C# อย่างละเอียดด้วยขั้นตอนครบถ้วนเพื่อเพิ่มความแม่นยำให้แอปของคุณ
 ### [วิธีทำ OCR บนภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์](./perform-ocr-on-image-in-c-complete-aspose-ocr-guide/)
 เรียนรู้วิธีใช้ Aspose.OCR กับ C# เพื่อทำ OCR บนรูปภาพอย่างละเอียดและครบถ้วน
 
@@ -349,9 +349,6 @@ url: /th/net/text-recognition/
 เรียนรู้วิธีใช้ Aspose OCR กับ C# เพื่อสกัดข้อความจากภาพอย่างละเอียดและครบถ้วน
 ### [วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพด้วย Aspose OCR](./how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
 เรียนรู้วิธีใช้ OCR ใน C# เพื่อดึงข้อความจากรูปภาพด้วย Aspose OCR อย่างแม่นยำ
-
-### [จดจำข้อความจากรูปภาพใน C# ด้วย Aspose OCR](./recognize-text-from-image-in-c-using-aspose-ocr/)
-เรียนรู้วิธีใช้ Aspose OCR ใน C# เพื่อจดจำข้อความจากรูปภาพอย่างแม่นยำและง่ายดาย
 
 ### [วิธีสร้าง PDF ที่ค้นหาได้จาก JPG – คู่มือขั้นตอนโดยละเอียด](./how-to-create-searchable-pdf-from-jpg-step-by-step-guide/)
 เรียนรู้วิธีแปลงไฟล์ JPG ให้เป็น PDF ที่สามารถค้นหาและคัดลอกข้อความได้ด้วย Aspose.OCR ในขั้นตอนง่ายๆ
@@ -584,29 +581,34 @@ url: /th/net/text-recognition/
 เรียนรู้วิธีแปลงรูปภาพเป็นไฟล์ ePub ด้วย C# อย่างละเอียดและง่ายต่อการทำตาม
 ### [วิธีใช้ Aspose OCR เพื่อดึงข้อความจาก JPG แบบออฟไลน์](./how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/)
 เรียนรู้วิธีการใช้ Aspose OCR ดึงข้อความจากไฟล์ JPG โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
-### [ทำ OCR บน PDF ด้วย Aspose.OCR – คู่มือ C# ฉบับสมบูรณ์](./perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/)
-เรียนรู้วิธีทำ OCR บนไฟล์ PDF ด้วย Aspose.OCR ด้วยคำแนะนำขั้นตอนเต็มสำหรับ C#
-### [ทำ OCR บนรูปภาพด้วย Aspose OCR – คู่มือภาษา Hindi](./perform-ocr-on-image-with-aspose-ocr-hindi-guide/)
+### [วิธีทำ OCR บน PDF ด้วย Aspose.OCR – คู่มือ C# ฉบับสมบูรณ์](./perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/)
+### [วิธีทำ OCR บนรูปภาพด้วย Aspose OCR – คู่มือภาษา Hindi](./perform-ocr-on-image-with-aspose-ocr-hindi-guide/)
 เรียนรู้วิธีทำ OCR บนรูปภาพด้วย Aspose OCR สำหรับภาษา Hindi ด้วยคำแนะนำทีละขั้นตอน
+
 ### [วิธีใช้ Aspose: แปลงรูปภาพเป็น HTML ด้วย OCR](./how-to-use-aspose-convert-image-to-html-with-ocr/)
 เรียนรู้วิธีแปลงรูปภาพเป็น HTML ด้วย OCR โดยใช้ Aspose อย่างละเอียดเพื่อเพิ่มความสามารถในการแสดงผลบนเว็บ
+
 ### [ทำ OCR บนรูปภาพและตรวจจับคำที่สะกดผิดใน C#](./perform-ocr-on-image-and-detect-misspelled-words-in-c/)
 เรียนรู้วิธีทำ OCR บนรูปภาพและตรวจจับคำที่สะกดผิดด้วย C# โดยใช้ Aspose.OCR
+
 ### [OCR คำบรรยายวิดีโอใน C# – คู่มือฉบับสมบูรณ์](./video-subtitle-ocr-in-c-complete-guide/)
 เรียนรู้วิธีทำ OCR คำบรรยายวิดีโอด้วย C# อย่างละเอียด พร้อมขั้นตอนครบถ้วนเพื่อแปลงคำบรรยายเป็นข้อความ
+
 ### [PDF ที่ป้องกันด้วย OCR ใน C# – คู่มือครบถ้วนเพื่อดึงข้อความ](./ocr-protected-pdf-in-c-complete-guide-to-extract-text/)
 เรียนรู้วิธีดึงข้อความจาก PDF ที่มีการป้องกันด้วย OCR ใน C# ด้วย Aspose.OCR อย่างละเอียดและง่ายต่อการทำตาม
 
 ### [จดจำข้อความจาก PNG ใน C# – บทเรียน OCR ครบถ้วน](./recognize-text-from-png-in-c-complete-ocr-tutorial/)
 เรียนรู้วิธีจดจำข้อความจากไฟล์ PNG ด้วย C# โดยใช้ Aspose.OCR อย่างครบถ้วนและง่ายดาย
+
 ### [จดจำข้อความลายมือใน C# – คู่มือเต็มขั้นตอน](./recognize-handwritten-text-in-c-full-step-by-step-guide/)
 เรียนรู้วิธีจดจำข้อความลายมือด้วย C# และ Aspose.OCR ผ่านขั้นตอนที่ละเอียดและง่ายต่อการทำตาม
-### [จดจำข้อความจากภาพใน C# – บทเรียนเต็มของ OCR Engine](./recognize-text-from-image-in-c-full-ocr-engine-tutorial/)
-เรียนรู้วิธีใช้ Aspose.OCR ใน C# เพื่อจดจำข้อความจากภาพอย่างเต็มขั้นตอนและละเอียด
+
 ### [จดจำข้อความจากภาพใน C# – คู่มือ OCR เต็มรูปแบบ](./recognize-text-image-in-c-full-ocr-guide/)
 เรียนรู้วิธีจดจำข้อความจากภาพใน C# ด้วย Aspose.OCR อย่างละเอียดและครบถ้วน
+
 ### [สกัดข้อความฮินดีจากภาพด้วย Aspose OCR – คู่มือฉบับสมบูรณ์](./extract-hindi-text-from-images-using-aspose-ocr-complete-gui/)
 เรียนรู้วิธีสกัดข้อความภาษาฮินดีจากภาพอย่างละเอียดด้วย Aspose OCR พร้อมขั้นตอนครบถ้วน
+
 ### [จดจำข้อความอาหรับจากภาพ – คู่มือ C# ฉบับสมบูรณ์โดยใช้ Aspose OCR](./recognize-arabic-text-from-image-complete-c-guide-using-aspo/)
 ### [ทำ OCR บนภาพด้วย C# กับ Aspose – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์](./perform-ocr-on-image-in-c-with-aspose-complete-programming-g/)
 ### [การประมวลผล OCR แบบกลุ่มใน C# – คู่มือฉบับสมบูรณ์เพื่อสกัดข้อความจากภาพ](./batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/)
@@ -675,6 +677,8 @@ url: /th/net/text-recognition/
 
 ### [วิธีทำ OCR บนภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 เรียนรู้วิธีทำ OCR บนภาพใน C# ด้วย Aspose.OCR อย่างละเอียดและครบถ้วน
+
+### [วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR](./how-to-use-ocr-in-c-with-image-recognition/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

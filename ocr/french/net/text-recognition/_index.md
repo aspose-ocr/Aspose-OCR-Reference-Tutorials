@@ -48,7 +48,10 @@ Naviguez dans les complexités de la reconnaissance de tables dans la reconnaiss
 Prêt à révolutionner vos applications .NET ? Plongez dans nos didacticiels de reconnaissance de texte et exploitez la puissance d'Aspose.OCR pour une reconnaissance de texte précise et efficace dans les images. Téléchargez-le maintenant et embarquez pour un voyage de capacités OCR améliorées.
 ## Tutoriels de reconnaissance de texte
 ### [Comment effectuer l'OCR en C# – Guide de conversion d'image en JSON](./how-to-perform-ocr-in-c-convert-image-to-json-guide/)
-Apprenez à convertir les images en résultats JSON avec Aspose.OCR en C# grâce à ce guide complet étape par étape.
+Apprenez à convertir les images en résultats JSON avec Aspose.OCR en C# grâce à un guide complet étape par étape.
+
+### [Comment utiliser l'OCR en C# avec la reconnaissance d'image](./how-to-use-ocr-in-c-with-image-recognition/)
+Apprenez à utiliser l'OCR en C# pour reconnaître du texte à partir d'images, étape par étape.
 
 ### [Créer un PDF consultable à partir d'une image en C# – Guide complet](./create-searchable-pdf-from-image-in-c-complete-guide/)
 Apprenez à générer un PDF consultable à partir d'images en C# avec Aspose OCR, étape par étape.
@@ -102,7 +105,7 @@ Apprenez à créer un fichier EPUB à partir d'une image en C# avec Aspose.OCR, 
 Apprenez à extraire du texte de fichiers DjVu en C# avec Aspose.OCR grâce à ce guide complet étape par étape.
 
 ### [Comment effectuer une OCR par lots en C# – Guide complet pour extraire du texte d'images](./how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/)
-Apprenez à extraire du texte de plusieurs images en C# avec Aspose.OCR grâce à ce guide complet.
+Apprenez à extraire du texte de plusieurs images en C# avec Aspose.OCR grâce à un guide complet.
 
 ### [Comment reconnaître le hindi à partir d'images en C# – Guide étape par étape](./how-to-recognize-hindi-from-images-in-c-step-by-step-guide/)
 Améliorez vos applications .NET avec Aspose.OCR pour reconnaître le hindi dans les images. Suivez notre guide pas à pas pour une reconnaissance précise.
