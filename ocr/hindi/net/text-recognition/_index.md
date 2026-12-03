@@ -29,6 +29,7 @@ url: /hi/net/text-recognition/
 
 .NET के लिए Aspose.OCR की शक्ति को उजागर करें। JSON प्रारूप में OCR परिणाम सहजता से प्राप्त करना सीखें। इस चरण-दर-स्तर मार्गदर्शिका के साथ अपनी छवि पहचान बढ़ाएँ।
 
+### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
@@ -167,9 +168,6 @@ C# में Aspose.OCR का उपयोग करके OCR करने क
 Aspose OCR के साथ C# में छवि से तेज़ी से टेक्स्ट निकालने की चरण‑दर‑स्टेप मार्गदर्शिका।
 ### [TIFF से खोज योग्य PDF बनाएं – Aspose OCR चरण‑दर‑चरण गाइड](./create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/)
 Aspose OCR का उपयोग करके TIFF फ़ाइल को खोज योग्य PDF में बदलने की चरण‑दर‑ चरण मार्गदर्शिका।
-### [C# में OCR कैसे करें – Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें](./how-to-perform-ocr-in-c-extract-text-using-aspose/)
-Aspose OCR के साथ C# में छवि से तेज़ी से टेक्स्ट निकालने की चरण‑दर‑स्टेप मार्गदर्शिका।
-
 ### [C# में छवियों से हिन्दी पहचान कैसे करें – चरण‑दर‑चरण मार्गदर्शिका](./how-to-recognize-hindi-from-images-in-c-step-by-step-guide/)
 C# में Aspose.OCR का उपयोग करके छवियों से हिन्दी टेक्स्ट पहचानने के लिए चरण‑दर‑चरण मार्गदर्शिका।
 

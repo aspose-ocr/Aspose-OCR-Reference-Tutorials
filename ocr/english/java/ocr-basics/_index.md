@@ -158,6 +158,9 @@ A comprehensive guide to recognizing text in images using Aspose OCR for Java.
 ### [Compile java project maven and run from command line](./compile-java-project-maven-and-run-from-command-line/)
 Learn how to compile a Maven Java project and run it from the command line, including setup and execution steps.
 
+### [How to perform OCR on an image in Java – step‑by‑step guide](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Step-by-step guide to perform OCR on an image using Aspose.OCR for Java, covering setup, processing, and result handling.
+
 ---
 
 **Last Updated:** 2025-12-08  

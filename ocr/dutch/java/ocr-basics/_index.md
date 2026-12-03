@@ -151,6 +151,8 @@ Leer hoe je het resources‑pad in Java bepaalt en een downloadmap configureert 
 Leer stap voor stap hoe je OCR toepast op een PNG-afbeelding in Java met Aspose.OCR.
 ### [Compileer Java‑project met Maven en voer uit vanaf de opdrachtregel](./compile-java-project-maven-and-run-from-command-line/)
 Leer hoe je een Java‑project bouwt met Maven en het vanaf de commandoregel uitvoert in een paar eenvoudige stappen.
+### [Hoe OCR op een afbeelding in Java uitvoeren – stap‑voor‑stap gids](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+Leer stap voor stap hoe je OCR toepast op een afbeelding in Java met Aspose.OCR voor nauwkeurige tekstherkenning.
 
 ---
 

@@ -30,6 +30,7 @@ Fedezze fel az Aspose.OCR for .NET képességeit, és alakítsa át a képek sz�
 Engedje szabadjára az Aspose.OCR for .NET-ben rejlő teljes potenciálját azáltal, hogy megtanulja, hogyan szerezhet könnyedén JSON formátumú OCR-eredményeket. Ez a lépésenkénti útmutató zökkenőmentes utazást tesz lehetővé a képfelismerő képességek fejlesztése felé. Növelje alkalmazása hatékonyságát az Aspose.OCR robusztus funkcióival és iparágvezető technológiájával.
 
 
+### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
@@ -387,7 +388,7 @@ Ismerje meg, hogyan nyerhet ki szöveget képről C#‑ban az Aspose OCR részle
 Ismerje meg, hogyan használhatja az Aspose.OCR-t C#‑ban szöveg felismerésére adatfolyamból, lépésről‑lépésről‑lépésről útmutató.
 ### [Képről szöveg felismerése C#‑ban – Teljes Aspose OCR útmutató](./recognize-text-from-image-in-c-complete-aspose-ocr-guide/)
 Fedezze fel, hogyan ismerheti fel a képeken lévő szöveget C#‑ban az Aspose.OCR segítségével, részletes útmutatóval.
-### [ePub létrehozása képekből C#‑ban – Lépésről‑lépésről‑lépésről útmutató](./how-to-create-epb-from-images-in-c-step-by-step-guide/)
+### [ePub létrehozása képekből C#‑ban – Lépésről‑lépésről‑lépésről útmutató](./how-to-create-epub-from-images-in-c-step-by-step-guide/)
 Ismerje meg, hogyan alakíthatja a képeket ePub formátummá C#‑ban, részletes lépésekkel.
 ### [Szöveg kinyerése PNG-ből C#‑ban – Teljes OCR útmutató](./extract-text-from-png-in-c-full-ocr-guide/)
 Fedezze fel, hogyan nyerhet ki szöveget PNG képekből C#‑ban az Aspose.OCR segítségével, részletes, lépésről‑lépésről‑lépésről útmutatóval.

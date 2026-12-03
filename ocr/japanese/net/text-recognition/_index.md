@@ -29,6 +29,7 @@ Aspose.OCR for .NET の機能を探索し、画像内のテキスト認識の処
 
 OCR 結果を JSON 形式で簡単に取得する方法を学び、Aspose.OCR for .NET の可能性を最大限に引き出します。このステップバイステップのガイドにより、画像認識機能の強化に向けてスムーズに進むことができます。 Aspose.OCR の堅牢な機能と業界をリードするテクノロジーにより、アプリケーションの効率を向上させます。
 
+### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
@@ -588,7 +589,7 @@ Aspose.OCR を使用して C# アプリケーションで画像内のテキス�
 Aspose.OCR を利用し、C# で画像からテキストを抽出する手順をステップバイステップで解説します。
 ### [PNG からテキストを抽出する – 完全な C# バッチ OCR チュートリアル](./extract-text-from-png-complete-c-batch-ocr-tutorial/)
 Aspose.OCR を使用して C# で PNG 画像からテキストを一括抽出する方法をステップバイステップで解説します。
-### [C# で OCR を使用する方法 – 画像からヒンディー語テキストを抽出する](./how-to-ocr-in-c-extract-hindi-text-from-images/)
+### [C# で OCR を使用する方法 – 画像からヒンディー語テキストを抽出する](./how-to-use-ocr-in-c-extract-hindi-text-from-images/)
 Aspose.OCR を活用し、C# で画像からヒンディー語テキストを抽出する手順をステップバイステップで解説します。
 ### [C# でアラビア語 OCR を行う方法 – アラビア語テキスト抽出ガイド](./how-to-ocr-arabic-c-guide-to-extract-arabic-text/)
 Aspose.OCR を使用し、C# でアラビア語テキストを抽出する手順をステップバイステップで解説します。
@@ -775,9 +776,6 @@ Aspose.OCR を使用して C# アプリケーションで画像からテキス�
 Aspose.OCR を使用して C# で画像の OCR を実行する方法をステップバイステップで解説します。
 ### [Aspose OCR を使用して C# で JPG をテキストに変換する方法](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
 Aspose OCR を使用して C# で JPG 画像をテキストに変換する手順をステップバイステップで解説します。
-### [C# で Aspose OCR を使用して画像からテキストを抽出する – 完全 Aspose OCR ガイド](./how-to-perform-ocr-in-c-extract-text-from-image-withaspose/)
-Aspose.OCR を使用して C# アプリケーションで画像からテキストを抽出する手順をステップバイステップで解説します。
-
 ### [画像上で OCR を実行する – C# で Aspose.OCR を使用](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 Aspose.OCR を使用して C# で画像の OCR を実行する手順をステップバイステップで解説します。
 

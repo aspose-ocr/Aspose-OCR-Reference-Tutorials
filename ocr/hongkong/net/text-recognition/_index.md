@@ -43,6 +43,7 @@ url: /zh-hant/net/text-recognition/
 
 準備好徹底改變您的 .NET 應用程式了嗎？深入研究我們的文字辨識教學並利用 Aspose.OCR 的強大功能來準確、有效率地識別圖像中的文字。立即下載並踏上增強 OCR 功能的旅程。
 ## 文字辨識教程
+### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
@@ -153,7 +154,7 @@ url: /zh-hant/net/text-recognition/
 快速了解
 ### [在 C# 中對 PNG 進行 OCR – 完整指南（使用 Aspose）](./run-ocr-on-png-in-c-complete-guide-with-aspose/)
 了解如何使用 Aspose.OCR 在 C# 中快速且精確地對 PNG 圖像執行文字辨識的完整步驟。
-### [如何在 C# 中執行 OCR – 完整 Aspose 指南](./how-to-perform-ocr-in-c/)
+### [如何在 C# 中執行 OCR – 完整 Aspose 指南](./how-to-perform-ocr-in-c-complete-aspose-guide/)
 本完整指南說明如何在 C# 中使用 Aspose.OCR 進行文字辨識，涵蓋設定、執行與最佳化步驟。
 ### [如何在 C# 中執行 OCR – 使用 Aspose OCR 從影像提取文字](./how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 本指南說明如何使用 Aspose OCR 在 C# 中從影像提取文字，提供步驟與最佳實踐。
@@ -295,8 +296,6 @@ url: /zh-hant/net/text-recognition/
 
 
 ### [如何在 C# 中執行 OCR – 使用 Aspose 識別西里爾文字](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
-### [如何在 C# 中執行 OCR – 使用 Aspose 識別西里爾文字](./how-to-perform-ocr-in-c-recognize-cyrillic-text/)
-學習使用 Aspose.OCR for .NET 在 C# 中辨識西里爾文字，提升多語言 OCR 能力的完整步驟指南。
 ### [從 TIFF 建立可搜尋 PDF – 完整 C# 指南](./create-searchable-pdf-from-tiff-complete-c-guide/)
 使用 Aspose.OCR for .NET，將 TIFF 影像轉換為可搜尋的 PDF，提供完整的 C# 實作步驟與範例。
 ### [如何在 C# 中提取 OCR 文字 – 完整步驟指南](./how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
@@ -318,7 +317,7 @@ url: /zh-hant/net/text-recognition/
 使用 Aspose.OCR 在 C# 中將影像文字提取並轉換為 JSONL 格式，提供完整步驟與範例。
 ### [如何在 C# 中使用 OCR – 從圖像檔案提取文字](./how-to-use-ocr-in-c-extract-text-from-image-files/)
 使用 Aspose.OCR 在 C# 中輕鬆提取圖像文字，遵循本步驟指南快速上手。
-### [如何在 C# 中使用 OCR – 非同步提取圖像文字](./how-to-use-ocr-in-c-extract-text-asynchronously/)
+### [如何在 C# 中使用 OCR – 非同步提取圖像文字](./how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 使用 Aspose.OCR 在 C# 中非同步提取圖像文字，遵循本步驟指南快速上手。
 ### [OCR 多頁 PDF – 使用 C# Aspose OCR 轉換為 HTML](./ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/)
 學習如何使用 Aspose OCR for .NET 將多頁 PDF 轉換為 HTML，提升文件呈現與可存取性。
@@ -353,7 +352,7 @@ url: /zh-hant/net/text-recognition/
 ### [使用 Aspose OCR 從圖片辨識文字 – 完整 C# 教學](./recognize-text-from-picture-with-aspose-ocr-complete-c-guide/)
 ### [如何在 C# 中使用 OCR – 從圖像提取文字](./how-to-use-ocr-in-c-extract-text-from-image/)
 ### [在 C# 中使用 Aspose OCR 步驟式提取圖像文字](./extract-text-from-image-in-c-aspose-ocr-step-by-step/)
-### [如何在 C# 中使用 OCR – 快速從收據提取文字](./how-to-use-ocr-in-c-extract-receipts-quickly/)
+### [如何在 C# 中使用 OCR – 快速從收據提取文字](./how-to-use-ocr-in-c-extract-text-from-receipts-quickly/)
 ### [如何在 C# 中使用 OCR – 從串流辨識文字](./how-to-get-ocr-in-c-recognize-text-from-stream/)
 使用 Aspose.OCR 在 C# 中從資料流直接辨識文字，提供完整步驟說明，提升開發效率。
 ### [在 C# 中辨識圖像文字 – 完整 Aspose OCR 指南](./recognize-text-from-image-in-c-complete-aspose-ocr-guide/)
@@ -397,7 +396,7 @@ url: /zh-hant/net/text-recognition/
 使用 Aspose OCR for .NET，學習在 C# 中批量處理 PNG 圖像的 OCR，完整步驟指南。
 ### [如何使用 OCR：在 C# 中將圖像轉換為 HTML](./how-to-use-ocr-convert-image-to-html-in-c/)
 使用 Aspose.OCR for .NET，學習在 C# 中將圖像轉換為 HTML，實現圖像文字的網頁顯示。
-### [從圖像提取文字 – 使用 Aspose OCR 步驟式指南](./extract-image-to-text-with-aspose-ocr-step-by-step-guide/)
+### [從圖像提取文字 – 使用 Aspose OCR 步驟式指南](./extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 使用 Aspose OCR for .NET 從圖像中提取文字，提供完整的步驟式教學，協助您快速實現文字辨識。
 ### [如何使用 OCR 引擎解析 JSON（C#）– 完整步驟指南](./how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/)
 使用 Aspose.OCR for .NET，學習在 C# 中解析 OCR 輸出為 JSON 的完整步驟，提升資料處理效率。
@@ -702,13 +701,8 @@ url: /zh-hant/net/text-recognition/
 ### [如何在 C# 中使用 Aspose OCR 進行影像 OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 使用 Aspose.OCR 在 C# 中對影像執行文字辨識的完整步驟指南。
 
-### [從圖像提取文字 – 使用 Aspose OCR 步驟式指南](./extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-使用 Aspose OCR for .NET 從圖像中提取文字，提供完整的步驟式教學，協助您快速實現文字辨識。
-
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
-

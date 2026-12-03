@@ -146,6 +146,9 @@ A: มากกว่า 30 ภาษา รวมถึง English, Spanish, Ch
 ### [คอมไพล์โปรเจกต์ Java ด้วย Maven และรันจากบรรทัดคำสั่ง](./compile-java-project-maven-and-run-from-command-line/)
 คอมไพล์โปรเจกต์ Java ด้วย Maven และรันจากบรรทัดคำสั่ง
 
+### [วิธีทำ OCR บนภาพใน Java – คู่มือขั้นตอนโดยละเอียด](./how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/)
+เรียนรู้ขั้นตอนการทำ OCR บนภาพใน Java อย่างละเอียด ตั้งแต่การโหลดภาพจนถึงการดึงข้อความ
+
 ---
 
 **Last Updated:** 2025-12-08  
