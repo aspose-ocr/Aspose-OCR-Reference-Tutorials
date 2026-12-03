@@ -49,31 +49,31 @@ var result = engine.Process();
 Console.WriteLine(result.Text);
 ```
 
-## OCR Operation with Archive in OCR Image Recognition
+## OCR operation with archive in OCR image recognition
 Dive into the world of OCR with Aspose.OCR and discover how to extract text from archive images step by step. This tutorial provides comprehensive insights into leveraging OCR capabilities within .NET applications. From installation to implementation, unravel the magic of text extraction.
 
-## OCR Operation with Folder in OCR Image Recognition
+## OCR operation with folder in OCR image recognition
 Unlock the power of OCR image recognition in .NET with Aspose.OCR. This tutorial equips you with the knowledge to extract text effortlessly from images stored in folders. Boost efficiency in data extraction and streamline your application's OCR capabilities.
 
-## OCR Operation with Language Selection in OCR Image Recognition
+## OCR operation with language selection in OCR image recognition
 Take your OCR capabilities to new heights by mastering **OCR language selection** in Aspose.OCR for .NET. This tutorial guides you through the process of seamlessly extracting text from images in different languages. Empower your application with multilingual OCR capabilities.
 
-## OCR Operation with List in OCR Image Recognition
+## OCR operation with list in OCR image recognition
 Explore the vast potential of Aspose.OCR for .NET as you effortlessly perform OCR image recognition with lists. This tutorial not only enhances text extraction but also boosts productivity in handling diverse data sets. Uncover the efficiency of OCR with list operations.
 
 ## OCR configuration tutorials
 
 
 
-### [OCR Operation with Archive in OCR Image Recognition](./ocr-operation-with-archive/)
+### [OCR operation with archive in OCR image recognition](./ocr-operation-with-archive/)
 Unlock the potential of OCR in .NET applications with Aspose.OCR. Learn to extract text from archive images step‑by‑step.
-### [OCR Operation with Folder in OCR Image Recognition](./ocr-operation-with-folder/)
+### [OCR operation with folder in OCR image recognition](./ocr-operation-with-folder/)
 Unlock the power of OCR image recognition in .NET with Aspose.OCR. Extract text effortlessly from images.
-### {{< relref "ocr-operation-with-language-selection/_index.md" >}}
+### [OCR operation with language selection in OCR image recognition]({{< relref "ocr-operation-with-language-selection/_index.md" >}})
 Unlock powerful OCR capabilities with Aspose.OCR for .NET. Extract text from images seamlessly.
 ### [How to Download OCR Language Pack for Russian – Complete Guide](./how-to-download-ocr-language-pack-for-russian-complete-guide/)
 Learn how to download and install the Russian OCR language pack for Aspose.OCR in .NET applications.
-### [OCR Operation with List in OCR Image Recognition](./ocr-operation-with-list/)
+### [OCR operation with list in OCR image recognition](./ocr-operation-with-list/)
 Unlock the potential of Aspose.OCR for .NET. Effortlessly perform OCR image recognition with lists. Boost productivity and data extraction in your applications.
 ### [How to Check OCR Language Support in C# – Complete Guide](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Learn how to verify OCR language support in C# using Aspose.OCR, ensuring accurate text extraction across languages.
@@ -167,16 +167,12 @@ Download OCR language models in C# using Aspose. A comprehensive guide to integr
 
 
 
-
-
 ### [recognize image text in C# – Arabic OCR with Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
 Unlock Arabic OCR capabilities in .NET with Aspose. Recognize image text in C# efficiently.
 ### [How to Enable GPU for Aspose OCR – Step‑by‑Step Guide](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Enable GPU acceleration for Aspose OCR in .NET with this step‑by‑step guide.
 ### [How to Set Aspose License in C# – Complete Guide](./how-to-set-aspose-license-in-c-complete-guide/)
 Learn how to set up Aspose license in C# applications with a step‑by‑step guide.
-
-
 
 
 

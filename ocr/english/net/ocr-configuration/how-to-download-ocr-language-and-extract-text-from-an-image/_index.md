@@ -126,10 +126,9 @@ Open `Program.cs` and add the required namespaces at the top:
 ```csharp
 using System;
 using Aspose.OCR;
-using Aspose.OCR.Helpers;   // Provides ImageStream helper methods
 ```
 
-The `Aspose.OCR` namespace provides the `ImageStream` helper methods for loading images from disk.
+The `Aspose.OCR` namespace provides the `OcrEngine` class and the `ImageStream` helper methods for loading images from disk.
 
 ## Step 3: Initialize the OCR engine and **download OCR language** resources
 
@@ -189,7 +188,6 @@ Putting everything together, here is the complete source file you can copy into 
 // Program.cs
 using System;
 using Aspose.OCR;
-using Aspose.OCR.Helpers;
 
 namespace OcrDemo
 {
