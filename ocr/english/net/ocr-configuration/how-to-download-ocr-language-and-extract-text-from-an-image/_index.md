@@ -16,7 +16,7 @@ language: en
 lastmod: 2026-11-23
 og_description: download OCR language and extract text from an image using Aspose.OCR.
   Follow this step‑by‑step tutorial to recognize Cyrillic text from PNG files.
-og_image_alt: Screenshot of Aspose.OCR engine recognizing Cyrillic text from a PNG
+og_image_alt: Screenshot of Aspose.OCR engine recognizing Cyrillic text from an PNG
   image
 og_title: Download OCR language and extract text from images – Aspose.OCR guide
 schemas:
@@ -129,7 +129,7 @@ using Aspose.OCR;
 using Aspose.OCR.Helpers;   // Provides ImageStream helper methods
 ```
 
-The `Aspose.OCR.Helpers` namespace gives you convenient methods for loading images from disk.
+The `Aspose.OCR` namespace provides the `ImageStream` helper methods for loading images from disk.
 
 ## Step 3: Initialize the OCR engine and **download OCR language** resources
 
@@ -267,7 +267,7 @@ Next steps you might explore:
 Happy coding, and enjoy the power of on‑the‑fly OCR language downloads!
 
 
-## What Should You Learn Next?
+## What should you learn next?
 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
