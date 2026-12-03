@@ -135,6 +135,8 @@ weight: 21
 ### [在 Java 中将图像转换为文本 – 批量 OCR 处理指南](./convert-images-to-text-in-java-batch-ocr-processing-guide/)
 使用 Aspose.OCR for Java 批量处理图像并提取文本，提高效率并保持高准确率。
 ### [使用 Aspose OCR 创建可搜索 PDF – 步骤指南](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
+### [如何使用 Java OCR 识别 PNG 文本图像](./how-to-recognize-text-png-images-with-java-ocr/)
+演示在 Java 环境中使用 Aspose.OCR 识别 PNG 图像中的文本并提取内容的完整步骤。
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
