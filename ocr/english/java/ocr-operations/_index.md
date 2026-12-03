@@ -160,6 +160,9 @@ Learn how to load an image and extract its text using Aspose.OCR for Java in a s
 Learn how to extract text from a defined region in images using Aspose OCR Java example.
 ### [Extract text from HEIC – complete java guide]({{< relref "extract-text-from-heic-complete-java-guide" >}})
 Comprehensive Java guide for extracting text from HEIC images with Aspose.OCR, covering setup, processing, and optimization.
+### [How to recognize text PNG images with Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+
+
 ### [How to recognize text from PNG in Java with Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 
 

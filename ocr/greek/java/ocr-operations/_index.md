@@ -145,38 +145,6 @@ weight: 21
 Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
 ### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
 Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
-### [Αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Οδηγός](./recognize-text-from-image-with-aspose-ocr-java-complete-guid/)
-Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες με το Aspose OCR σε Java.
 ### [Αναγνώριση κειμένου από PNG σε Java – Πλήρης Οδηγός Aspose OCR](./recognize-text-from-png-in-java-complete-aspose-ocr-guide/)
 Αποκτήστε πλήρη καθοδήγηση για την αναγνώριση κειμένου από εικόνες PNG με το Aspose OCR σε Java.
 ### [Πώς να αναγνωρίσετε κείμενο από PNG σε Java με το Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
@@ -241,6 +209,9 @@ weight: 21
 ### [Λήψη όλων των πόρων και πακέτων γλώσσας σε C# – πλήρης οδηγός](./download-all-resources-and-language-packs-in-c-complete-guid/)
 Κατεβάστε όλα τα απαραίτητα resources και language packs για Aspose OCR σε C# με αυτόν τον πλήρη οδηγό.
 ### [Πώς να αναγνωρίσετε κείμενο από εικόνες PNG χρησιμοποιώντας Aspose OCR σε Java](./how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
+
+### [Πώς να αναγνωρίσετε κείμενο PNG εικόνων με Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+Μάθετε πώς να εξάγετε κείμενο από εικόνες PNG χρησιμοποιώντας OCR σε Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

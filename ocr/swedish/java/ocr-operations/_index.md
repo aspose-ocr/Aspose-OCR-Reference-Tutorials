@@ -104,6 +104,8 @@ Snabb batch‑OCR för PNG‑bilder i Java, med kodexempel för att extrahera te
 Lär dig hur du extraherar text från PNG‑bilder med Aspose OCR i Java på ett enkelt sätt.
 ### [Hur man känner igen text från PNG i Java med Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 Lär dig steg‑för‑steg hur du använder Aspose OCR för att känna igen text i PNG‑bilder med Java.
+### [Hur man känner igen text i PNG‑bilder med Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+Lär dig hur du med Java OCR identifierar och extraherar text från PNG‑bilder på ett enkelt sätt.
 ### [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑demo](./extract-text-from-image-with-aspose-ocr-step-by-step-demo/)
 En detaljerad guide som visar hur du extraherar text från bilder med Aspose OCR i Java, steg för steg.
 ### [Skapa sökbar PDF med Aspose OCR – Steg‑för‑steg‑guide](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
