@@ -1,0 +1,7 @@
+Title: How to recognize text PNG images with Java OCR
+Slug: how-to-recognize-text-png-images-with-java-ocr
+Category: ocr-operations
+ProcessedDate: 2026-12-03T17:59:27.272952
+SourceRepo: AI Search API
+Keywords: recognize text png, extract text image, read text image, convert image to text, load image ocr
+PRNumber: 274
