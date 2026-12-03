@@ -62,6 +62,9 @@ Fedezze fel, hogyan előfeldolgozhatja a képeket OCR-hez C#‑ban, részletes �
 ## Eredménykorrekció helyesírás-ellenőrzéssel OCR kép felismerésben
 Érjen el páratlan OCR pontosságot az [Aspose.OCR for .NET](./result-correction-with-spell-checking/) segítségével. Oktatóanyagaink a helyesírás-ellenőrzéssel történő eredménykorrekcióról lehetővé teszi szótárak testreszabását, helyesírási hibák javítását, és a hibamentes szövegfelismerés biztosítását. Merüljön el a pontosság világában az Aspose.OCR-rel.
 
+### [Hogyan futtassuk a helyesírás‑ellenőrző postprocesszort az Aspose OCR és AI segítségével](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+Ismerje meg, hogyan használhatja az AI‑alapú helyesírás‑ellenőrző postprocesszort az Aspose OCR eredményeinek javításához.
+
 ## Többoldalas eredmény mentése dokumentumként OCR kép felismerésben
 Könnyedén mentse a többoldalas OCR eredményeket dokumentumokként az Aspose.OCR for .NET segítségével. A [lépésről‑lépésre útmutató](./save-multipage-result-as-document/) kiaknázza a dokumentumkészítés teljes potenciálját. Zökkenőmentesen integrálja az Aspose.OCR-t, és alakítsa OCR eredményeit könnyedén többoldalas dokumentumokká.
 
@@ -84,7 +87,7 @@ Ismerje meg, hogyan alkalmazhat szűrőket az Aspose OCR-ben a szövegkinyerés 
 ### [Képek kiegyenesítése – Aspose OCR előfeldolgozási útmutató](./how-to-deskew-image-aspose-ocr-preprocessing-guide/)
 Ismerje meg, hogyan használhatja a képek kiegyenesítését az Aspose.OCR előfeldolgozásában a pontosság növelése érdekében.
 ### [Kép előfeldolgozása OCR-hez C#‑ban – Teljes Aspose OCR útmutató](./preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/)
-Ismerje meg, hogyan készítheti elő a képeket az OCR-hez C#‑ban az Aspose.OCR segítségével a maximális pontosság érdekében.
+Ismerje meg, hogyan készítheti elő a képeket az OCR‑hez C#‑ban az Aspose.OCR segítségével a maximális pontosság érdekében.
 
 ### [Kép előfeldolgozása OCR-hez C#‑ban – Teljes programozási útmutató](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
 Fedezze fel, hogyan előfeldolgozhatja a képeket OCR-hez C#‑ban, részletes útmutatóval a legjobb pontosságért.
@@ -148,7 +151,7 @@ Ismerje meg, hogyan használhatja a GPU-t az Aspose OCR C#‑ban a képek gyors 
 Fedezze fel, hogyan lehet javítani az OCR pontosságát C#‑ban a képek kiegyenesítésével, zajszűrésével és forgatásával.
 
 ### [c# OCR oktatóanyag – Szöveg kinyerése képekből GPU gyorsítással](./c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/)
-Fedezze fel, hogyan használhatja a GPU gyorsítást a képek szövegének kinyeréséhez C#-ban az Aspose.OCR for .NET segítségével.
+Fedezze fel, hogyan használhatja a GPU gyorsítást a képek szövegének kinyeréséhez C#‑ban az Aspose.OCR for .NET segítségével.
 
 ### [Képelőfeldolgozás OCR C#‑ban – Teljes útmutató a pontosság növeléséhez](./preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/)
 Fedezze fel, hogyan növelheti az OCR pontosságát képek előfeldolgozásával C#‑ban az Aspose.OCR for .NET segítségével.
@@ -171,6 +174,12 @@ Fedezze fel, hogyan korrigálja a kép dőlését C#‑ban az OCR pontosság nö
 ### [Kép előfeldolgozása OCR-hez C#‑ban – Teljes útmutató a tiszta, kontrasztnövelt szöveg kinyeréséhez](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
 Fedezze fel, hogyan tisztítsa meg a képeket és növelje a kontrasztot a pontos OCR eredményekért C#‑ban.
 
+### [Hogyan kiegyenesítsen képet C#‑ban – Teljes OCR előfeldolgozási útmutató](./how-to-deskew-image-in-c-full-ocr-pre-processing-guide/)
+Ismerje meg, hogyan lehet a képet kiegyenesíteni C#‑ban az OCR pontosságának növelése érdekében.
+
+### [Kép előfeldolgozása OCR-hez C#‑ban – Teljes útmutató a tiszta, kontrasztnövelt szöveg kinyeréséhez](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
+Fedezze fel, hogyan tisztítsa meg a képeket és növelje a kontrasztot a pontos OCR eredményekért C#‑ban.
+
 ### [Hogyan kiegyenesítsen képet és futtassa az OCR‑t C#‑ban – Teljes útmutató](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
 Ismerje meg, hogyan lehet a képet kiegyenesíteni és OCR‑t végrehajtani C#‑ban az Aspose.OCR segítségével, lépésről‑lépésre.
 
@@ -184,7 +193,7 @@ Fedezze fel, hogyan ismerje fel a kínai nyelvű szöveget képeken C#‑ban az 
 Ismerje meg, hogyan használhatja az Aspose.OCR-t képek kiegyenesítésére és szöveg kinyerésére C#‑ban, a legjobb pontosság érdekében.
 
 ### [GPU-val történő OCR futtatása képen – C# Aspose OCR útmutató](./run-ocr-on-image-with-gpu-c-aspose-ocr-guide/)
-Ismerje meg, hogyan használhatja a GPU gyorsítást az OCR-hoz C#-ban az Aspose.OCR segítségével.
+Ismerje meg, hogyan használhatja a GPU gyorsítást az OCR-hoz C#‑ban az Aspose.OCR segítségével.
 
 ### [OCR végrehajtása képen – Pontosság növelése az Aspose OCR segítségével](./perform-ocr-on-image-boost-accuracy-with-aspose-ocr/)
 Fedezze fel, hogyan növelheti az OCR pontosságát képeken az Aspose OCR használatával.
@@ -198,10 +207,10 @@ Ismerje meg, hogyan használja a C# nyelvet az Aspose.OCR teljes körű szövegk
 ### [Hogyan javítsa az OCR-t az Aspose OCR-rel – Teljes C# útmutató](./how-to-improve-ocr-with-aspose-ocr-complete-c-guide/)
 Fedezze fel, hogyan javíthatja az OCR pontosságát az Aspose OCR segítségével egy teljes C# útmutatóban.
 ### [OCR futtatása képen GPU-val C#-ban – Teljes programozási útmutató](./run-ocr-on-image-with-gpu-in-c-complete-programming-guide/)
-Ismerje meg, hogyan használhatja a GPU gyorsítást az OCR-hez C#-ban az Aspose.OCR for .NET segítségével a maximális teljesítményért.
+Ismerje meg, hogyan használhatja a GPU gyorsítást az OCR-hez C#‑ban az Aspose.OCR for .NET segítségével a maximális teljesítményért.
 
 ### [Szöveg felismerése képről Aspose OCR GPU-val C#-ban](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
-Fedezze fel, hogyan használhatja az Aspose OCR GPU-t C#-ban a képek gyors szövegfelismeréshez.
+Fedezze fel, hogyan használhatja az Aspose OCR GPU-t C#‑ban a képek gyors szövegfelismeréshez.
 
 ### [Kereshető PDF létrehozása C#‑ban – Teljes programozási útmutató](./create-searchable-pdf-in-c-full-programming-guide/)
 Ismerje meg, hogyan hozhat létre kereshető PDF‑et C#‑ban az Aspose.OCR segítségével, lépésről‑lépésre útmutatóval.
@@ -279,6 +288,7 @@ Ismerje meg, hogyan használhatja az OCR biztonsági pontszámokat C#‑ban az A
 
 ### [Kötegelt OCR C#‑ban – Teljes programozási útmutató](./how-to-batch-ocr-in-c-complete-programming-guide/)
 Fedezze fel, hogyan hajthat végre kötegelt OCR‑t C#‑ban az Aspose.OCR segítségével, részletes lépésről‑lépésre útmutató.
+
 ### [Aspose OCR C# példa – GPU engedélyezése, memóriahatár beállítása és TIF képek feldolgozása](./aspose-ocr-c-example-enable-gpu-set-memory-limit-process-tif/)
 Ismerje meg, hogyan használhatja a GPU-t, állíthatja be a memória korlátot és dolgozhat fel TIF képeket az Aspose OCR C# példában.
 

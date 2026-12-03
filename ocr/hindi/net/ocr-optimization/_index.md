@@ -58,6 +58,8 @@ Aspose.OCR के साथ C# में इमेज को डेस्क्�
 ## OCR इमेज रिकग्निशन में स्पेल‑चेकिंग के साथ परिणाम सुधार
 [Aspose.OCR for .NET](./result-correction-with-spell-checking/) के साथ बेजोड़ OCR सटीकता प्राप्त करें। स्पेल‑चेकिंग के साथ परिणाम सुधार पर हमारा ट्यूटोरियल आपको शब्दकोश अनुकूलित करने, वर्तनी सुधारने, और त्रुटि‑रहित पाठ पहचान सुनिश्चित करने की शक्ति देता है। Aspose.OCR के साथ सटीकता की दुनिया में प्रवेश करें।
 
+### [Aspose OCR और AI का उपयोग करके स्पेलचेक पोस्टप्रोसेसर कैसे चलाएँ](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
 ## OCR इमेज रिकग्निशन में मल्टी‑पेज परिणाम को दस्तावेज़ के रूप में सहेजें
 Aspose.OCR for .NET के साथ मल्टी‑पेज OCR परिणामों को दस्तावेज़ों के रूप में आसानी से सहेजें। हमारा [चरण‑दर‑चरण गाइड](./save-multipage-result-as-document/) दस्तावेज़ निर्माण की पूरी क्षमता को खोलता है। Aspose.OCR को सहजता से एकीकृत करें और अपने OCR परिणामों को आसानी से मल्टी‑पेज दस्तावेज़ों में बदलें।
 
@@ -89,15 +91,15 @@ Aspose के साथ C# में OCR की सटीकता बढ़ा�
 ### [Aspose OCR के साथ बैकग्राउंड हटाएँ – पूर्ण GPU गाइड](./remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
 Aspose OCR का उपयोग करके GPU पर बैकग्राउंड हटाने की प्रक्रिया को चरण‑दर‑चरण सीखें।
 ### [Aspose OCR और GPU के साथ छवि से टेक्स्ट निकालें – C# गाइड](./extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
-Aspose OCR और GPU का उपयोग करके तेज़ी से छवि से टेक्स्ट निकालें। C# में चरण-दर-चरण मार्गदर्शिका।
+Aspose OCR और GPU का उपयोग करके तेज़ी से छवि से टेक्स्ट निकालें। C# में चरण‑दर‑चरण मार्गदर्शिका।
 ### [Aspose OCR का उपयोग करके स्कैन की गई फ़ाइलों से खोज योग्य PDF बनाएं](./create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
-.NET के लिए Aspose OCR के साथ स्कैन की गई फ़ाइलों से खोज योग्य PDF बनाएं। तेज़ और सटीक रूपांतरण के लिए चरण-दर-चरण मार्गदर्शिका।
+.NET के लिए Aspose OCR के साथ स्कैन की गई फ़ाइलों से खोज योग्य PDF बनाएं। तेज़ और सटीक रूपांतरण के लिए चरण‑दर‑चरण मार्गदर्शिका।
 ### [OCR में कंट्रास्ट बढ़ाने का तरीका – पूर्ण C# ट्यूटोरियल](./how-to-enhance-contrast-in-ocr-complete-c-tutorial/)
-.NET के लिए Aspose.OCR के साथ कंट्रास्ट बढ़ाकर OCR सटीकता सुधारें। चरण-दर-चरण C# मार्गदर्शिका।
+.NET के लिए Aspose.OCR के साथ कंट्रास्ट बढ़ाकर OCR सटीकता सुधारें। चरण‑दर‑चरण C# मार्गदर्शिका।
 ### [GPU के साथ PNG पर OCR चलाएँ – पूर्ण C# गाइड](./run-ocr-on-png-with-gpu-complete-c-guide/)
 GPU की शक्ति का उपयोग करके PNG छवियों पर तेज़ OCR निष्पादन के लिए पूर्ण C# मार्गदर्शिका।
 ### [OCR प्रीप्रोसेसिंग पाइपलाइन – C# में छवि से टेक्स्ट कैसे पहचानें](./ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
-.NET के लिए Aspose.OCR के साथ प्रीप्रोसेसिंग पाइपलाइन का उपयोग करके छवि से टेक्स्ट पहचानें। तेज़ और सटीक OCR के लिए चरण-दर-चरण मार्गदर्शिका।
+.NET के लिए Aspose.OCR के साथ प्रीप्रोसेसिंग पाइपलाइन का उपयोग करके छवि से टेक्स्ट पहचानें। तेज़ और सटीक OCR के लिए चरण‑दर‑चरण मार्गदर्शिका।
 
 ### [ओसीआर छवि पहचान में यूआरएल से छवि पर ओसीआर निष्पादित करें](./perform-ocr-on-image-from-url/)
 .NET के लिए Aspose.OCR के साथ सहज OCR एकीकरण का अन्वेषण करें। छवियों से पाठ को सटीकता से पहचानें।
@@ -172,7 +174,7 @@ GPU‑त्वरित C# कोड के साथ Aspose OCR का उप�
 ### [C# में स्कैन से टेक्स्ट निकालें – पूर्ण Aspose OCR गाइड](./extract-text-from-scan-in-c-complete-aspose-ocr-guide/)
 C# में स्कैन की छवियों से सटीक रूप से पाठ निकालने के लिए पूर्ण Aspose OCR गाइड।
 
-### [C# में Aspose OCR GPU का उपयोग करके छवि से पाठ पहचानें](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
+### [C# में Aspose OCR GPU का उपयोग करके छवि से पाठ पहचानें](./recognize-text-from-image-with-aspose-ocr-gpu-c/)
 Aspose OCR GPU का उपयोग करके C# में छवि से पाठ पहचानें। तेज़ और सटीक OCR के लिए GPU एक्सेलेरेशन।
 
 ### [छवि पर OCR कैसे करें: कंट्रास्ट बढ़ाएँ, शोर हटाएँ](./how-to-ocr-image-boost-contrast-remove-noise/)
@@ -247,7 +249,7 @@ Aspose.OCR का उपयोग करके C# में खोज योग�
 ### [C# में छवि से पाठ निकालें – ऑटो‑रोटेट OCR और डेस्क्यू गाइड](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
 ऑटो‑रोटेशन और डेस्क्यू फ़िल्टर के साथ तेज़, सटीक OCR के लिए चरण‑दर‑चरण मार्गदर्शन।
 ### [Aspose OCR के साथ PNG से टेक्स्ट पहचानें – GPU‑त्वरित बैच डेमो](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
-GPU‑त्वरित बैच प्रोसेसिंग के साथ PNG छवियों से तेज़ और सटीक टेक्स्ट निकालें।
+GPU‑त्वरित बैच प्रोसेसिंग के साथ PNG छवियों से तेज़ी से टेक्स्ट निकालें।
 
 ### [C# में Aspose OCR के साथ खोज योग्य PDF बनाएं](./create-searchable-pdf-with-aspose-ocr-in-c/)
 Aspose OCR का उपयोग करके C# में खोज योग्य PDF उत्पन्न करने की चरण‑दर‑चरण प्रक्रिया सीखें।
@@ -265,7 +267,7 @@ C# में OCR की सटीकता बढ़ाने के लिए �
 ### [Aspose OCR GPU: C# के साथ TIFF से टेक्स्ट इमेज पहचानें](./aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/)
 Aspose OCR GPU का उपयोग करके C# में TIFF फ़ाइल से तेज़ और सटीक टेक्स्ट निकालें।
 
-### [छवि को डेस्क्यू कैसे करें और OCR सटीकता बढ़ाएँ – पूर्ण Aspose OCR गाइड](./how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/)
+### [छवि को डेस्क्यू करें और OCR सटीकता बढ़ाएँ – पूर्ण Aspose OCR गाइड](./how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/)
 Aspose OCR के साथ छवि को डेस्क्यू करके पहचान की सटीकता बढ़ाने के चरण‑दर‑चरण निर्देश।
 
 ### [Aspose OCR के साथ खोज योग्य PDF बनाएं – पूर्ण प्रोग्रामिंग गाइड](./create-searchable-pdf-with-aspose-ocr-complete-programming-g/)
@@ -323,8 +325,8 @@ C# में OCR इंजन को GPU सपोर्ट के साथ स
 ### [C# में GPU OCR सक्षम करना – तेज़ टेक्स्ट एक्सट्रैक्शन के लिए पूर्ण गाइड](./enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/)
 GPU का उपयोग करके तेज़ OCR प्राप्त करें। C# में तेज़ टेक्स्ट एक्सट्रैक्शन के लिए पूर्ण गाइड।
 
-### [C# में OCR के लिए छवि को प्री‑प्रोसेस करना – पूर्ण गाइड](./preprocess-image-for-ocr-in-c-complete-guide/)
-C# में OCR के लिए छवि को प्री‑प्रोसेस करने के सभी चरणों का विस्तृत मार्गदर्शन।
+### [C# में OCR के लिए इमेज को प्री‑प्रोसेस करना – पूर्ण गाइड](./preprocess-image-for-ocr-in-c-complete-guide/)
+C# में OCR के लिए इमेज को प्री‑प्रोसेस करने के सभी चरणों का विस्तृत मार्गदर्शन।
 
 ### [GPU त्वरण सक्षम OCR – पूर्ण C# गाइड](./enable-gpu-acceleration-ocr-complete-c-guide/)
 GPU त्वरण के साथ OCR को तेज़ करें, C# में पूर्ण सेटअप और कोड उदाहरण देखें।

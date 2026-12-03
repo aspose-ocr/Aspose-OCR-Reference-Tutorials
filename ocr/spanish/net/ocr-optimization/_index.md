@@ -53,6 +53,9 @@ Sumérgete en el mundo del OCR con Aspose.OCR para .NET. Nuestro tutorial sobre 
 
 Explora Aspose.OCR para .NET. Aumenta la precisión del OCR con filtros de preprocesamiento. Descárgalo ahora para una integración sin problemas.
 
+### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
+
 ### [Preprocesar imagen para OCR – Mejora la precisión con Aspose.OCR](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 Optimiza tus imágenes antes del OCR aplicando filtros y ajustes para lograr mayor precisión con Aspose.OCR.
 

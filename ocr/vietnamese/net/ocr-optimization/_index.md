@@ -123,39 +123,20 @@ Tăng cường chất lượng ảnh bằng cách điều chỉnh độ tương 
 ### [Cách bật GPU cho Aspose OCR trong C# – Chuyển ảnh nhanh sang văn bản thuần](./how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/)
 ### [Cách cải thiện OCR trong C# – Cân chỉnh, Loại bỏ nhiễu & Xoay ảnh](./how-to-improve-ocr-in-c-deskew-denoise-rotate-images/)
 
-
-
-
-
 ### [Cách chỉnh nghiêng ảnh và tăng độ tương phản để cải thiện độ chính xác OCR](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 Khám phá cách xử lý ảnh để loại bỏ nghiêng và tăng độ tương phản, nâng cao độ chính xác OCR trong Aspose.OCR cho .NET.
 ### [Chuyển đổi hình ảnh sang PDF trong C# – Hướng dẫn OCR toàn diện](./convert-image-to-pdf-in-c-complete-ocr-guide/)
 Biến hình ảnh thành PDF với Aspose.OCR cho .NET, tích hợp OCR đầy đủ và lưu kết quả dưới dạng tài liệu PDF.
-
-
-
-
-
-
 
 ### [Tiền xử lý hình ảnh OCR trong C# – Tăng độ chính xác với Aspose OCR](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 Khám phá cách tiền xử lý hình ảnh trong C# để nâng cao độ chính xác OCR với Aspose OCR.
 ### [Cách thực hiện OCR hàng loạt bằng C# với Aspose OCR Engine](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 Hướng dẫn thực hiện OCR hàng loạt trên nhiều hình ảnh bằng C# và Aspose OCR Engine, tăng hiệu suất và tự động hoá quy trình.
 
-
-
-
-
-
 ### [Tiền xử lý hình ảnh cho OCR – Tăng độ chính xác với Aspose OCR](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 Khám phá cách tiền xử lý hình ảnh để nâng cao độ chính xác OCR với Aspose OCR. Tối ưu hoá kết quả nhận dạng nhanh chóng.
-### [Hướng dẫn OCR C# – Nhận dạng văn bản từ hình ảnh với tăng tốc GPU](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
+### [Hướng dẫn OCR C# – Nhận dạng văn bản từ hình ảnh với tăng tốc GPU](./c-ocr-tutorial-recognize-text-with-gpu-accelerati/)
 Tận dụng sức mạnh GPU để nhận dạng văn bản từ hình ảnh nhanh hơn với Aspose.OCR cho .NET.
-
-
-
-
 
 ### [Nhận dạng văn bản từ hình ảnh bằng OCR tăng tốc GPU trong C#](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
 Tận dụng sức mạnh GPU để tăng tốc độ và độ chính xác OCR khi nhận dạng văn bản từ hình ảnh trong C#.
@@ -176,7 +157,7 @@ Khám phá cách kích hoạt GPU để tăng tốc OCR trong C# với Aspose.OC
 ### [Correct Image Rotation in C# – Full Guide to OCR Accuracy](./correct-image-rotation-in-c-full-guide-to-ocr-accuracy/)
 ### [Cách điều chỉnh nghiêng hình ảnh cho OCR – Hướng dẫn chi tiết C#](./how-to-deskew-image-for-ocr-step-by-step-c-guide/)
 ### [Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn toàn diện để làm sạch và tăng độ tương phản cho việc trích xuất văn bản](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
-Khám phá cách tiền xử lý ảnh để cải thiện độ chính xác OCR trong C#, bao gồm làm sạch, tăng độ tương phản và tối ưu hoá trích xuất văn bản.
+Khám phá cách tiền xử lý ảnh để cải thiện độ chính xác OCR trong C# bao gồm làm sạch, tăng độ tương phản và tối ưu hoá trích xuất văn bản.
 ### [Cách chỉnh góc ảnh và chạy OCR trong C# – Hướng dẫn đầy đủ](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
 Hướng dẫn chi tiết cách loại bỏ nghiêng ảnh và thực hiện OCR bằng C# với Aspose.OCR, nâng cao độ chính xác.
 ### [Ví dụ Aspose OCR – Bật Kiểm tra Chính tả và Sửa Lỗi trong C#](./aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/)
@@ -198,7 +179,55 @@ Hướng dẫn chi tiết cách nâng cao độ chính xác OCR bằng Aspose OC
 Khám phá cách chạy OCR trên hình ảnh bằng GPU trong C# với hướng dẫn lập trình đầy đủ, tăng tốc độ và độ chính xác.
 ### [Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn lập trình đầy đủ](./create-searchable-pdf-in-c-full-programming-guide/)
 Hướng dẫn chi tiết cách tạo PDF có thể tìm kiếm từ hình ảnh bằng Aspose.OCR trong C#, bao gồm các bước xử lý và lưu kết quả.
-### [Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU trong C#](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
+### [Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU trong C#](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
+### [Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR tự xoay & chỉnh nghiêng](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
+Hướng dẫn chi tiết cách tự động xoay và chỉnh nghiêng ảnh trước khi OCR, nâng cao độ chính xác trong C#.
+### [Nhận dạng văn bản từ PNG bằng Aspose OCR – Demo xử lý hàng loạt tăng tốc GPU](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
+### [Tạo PDF có thể tìm kiếm với Aspose OCR trong C#](./create-searchable-pdf-with-aspose-ocr-in-c/)
+### [Cách cải thiện OCR – Trích xuất văn bản từ hình ảnh bằng Aspose](./how-to-improve-ocr-extract-text-from-images-with-aspose/)
+Khám phá các kỹ thuật nâng cao để cải thiện độ chính xác OCR và trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET.
+### [Cách Định Góc Hình Ảnh và Tăng Độ Chính Xác OCR trong C# – Hướng Dẫn Từng Bước](./how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/)
+Khám phá cách chỉnh sửa góc ảnh và cải thiện độ chính xác OCR trong C# với hướng dẫn chi tiết từng bước.
+### [Cách cải thiện độ chính xác OCR trong C# – Hướng dẫn đầy đủ](./how-to-improve-ocr-accuracy-in-c-complete-guide/)
+Khám phá các kỹ thuật và bộ lọc để nâng cao độ chính xác OCR trong C# với Aspose.OCR, bao gồm tối ưu hoá tiền xử lý và kiểm tra chính tả.
+### [Aspose OCR GPU: Nhận dạng văn bản nhanh bằng C#](./aspose-ocr-gpu-fast-text-recognition-with-c/)
+Khám phá cách sử dụng GPU để tăng tốc độ nhận dạng ký tự bằng Aspose OCR trong C#, đạt hiệu suất cao và độ chính xác tốt.
+### [Cách sử dụng bộ lọc trong Aspose OCR – Tăng cường trích xuất văn bản](./how-to-use-filters-in-aspose-ocr-boost-text-extraction/)
+### [Tiền xử lý hình ảnh OCR trong C# – Hướng dẫn toàn diện để tăng độ chính xác](./preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/)
+Khám phá cách tối ưu hoá OCR bằng tiền xử lý ảnh trong C#, nâng cao độ chính xác và hiệu suất.
+### [Hướng dẫn OCR C# – Trích xuất văn bản từ hình ảnh với tăng tốc GPU](./c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/)
+Khám phá cách sử dụng OCR C# với hỗ trợ GPU để tăng tốc độ và độ chính xác khi trích xuất văn bản từ hình ảnh.
+### [Hướng dẫn OCR hàng loạt trong C# – Hướng dẫn đầy đủ để trích xuất văn bản từ hình ảnh](./how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/)
+Tìm hiểu cách thực hiện OCR hàng loạt trên nhiều hình ảnh bằng C# và Aspose.OCR, tăng năng suất và độ chính xác.
+### [Cách bật GPU cho OCR trong C# – Nhận dạng văn bản](./how-to-enable-gpu-for-ocr-in-c-recognize-text/)
+Khám phá cách kích hoạt GPU để tăng tốc OCR trong C# với Aspose.OCR, cải thiện tốc độ và độ chính xác khi nhận dạng văn bản.
+### [Cách thực hiện OCR trong C# – Hướng dẫn đầy đủ với tiền xử lý](./how-to-perform-ocr-in-c-complete-guide-with-pre-processing/)
+### [Correct Image Rotation in C# – Full Guide to OCR Accuracy](./correct-image-rotation-in-c-full-guide-to-ocr-accuracy/)
+### [Cách điều chỉnh nghiêng hình ảnh cho OCR – Hướng dẫn chi tiết C#](./how-to-deskew-image-for-ocr-step-by-step-c-guide/)
+### [Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn toàn diện để làm sạch và tăng độ tương phản cho việc trích xuất văn bản](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
+Khám phá cách tiền xử lý ảnh để cải thiện độ chính xác OCR trong C# bao gồm làm sạch, tăng độ tương phản và tối ưu hoá trích xuất văn bản.
+### [Cách chỉnh góc ảnh và chạy OCR trong C# – Hướng dẫn đầy đủ](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
+Hướng dẫn chi tiết cách loại bỏ nghiêng ảnh và thực hiện OCR bằng C# với Aspose.OCR, nâng cao độ chính xác.
+### [Ví dụ Aspose OCR – Bật Kiểm tra Chính tả và Sửa Lỗi trong C#](./aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/)
+Hướng dẫn cách bật tính năng kiểm tra chính tả và sửa lỗi OCR trong C# bằng Aspose.OCR, nâng cao độ chính xác kết quả.
+### [Cách thực hiện OCR trên ảnh tiếng Trung – Hướng dẫn đầy đủ C#](./how-to-perform-ocr-on-chinese-images-complete-c-guide/)
+Hướng dẫn chi tiết cách nhận dạng ký tự tiếng Trung trong ảnh bằng Aspose.OCR và C#, nâng cao độ chính xác.
+### [Cách thực hiện OCR hàng loạt trong C# – Hướng dẫn lập trình đầy đủ](./how-to-batch-ocr-in-c-complete-programming-guide/)
+Hướng dẫn chi tiết cách thực hiện OCR hàng loạt trong C# sử dụng Aspose.OCR, bao gồm cấu hình, xử lý đa ảnh và lưu kết quả.
+### [Chạy OCR trên hình ảnh với GPU – Hướng dẫn C# Aspose OCR](./run-ocr-on-image-with-gpu-c-aspose-ocr-guide/)
+Tận dụng sức mạnh GPU để tăng tốc quá trình OCR trên hình ảnh bằng Aspose.OCR trong C#.
+### [Thực hiện OCR trên hình ảnh – Tăng độ chính xác với Aspose OCR](./perform-ocr-on-image-boost-accuracy-with-aspose-ocr/)
+### [Tạo Logger Console trong C# – Hướng Dẫn Đầy Đủ Để Kích Hoạt Tự Động Tải Xuống & Sửa Đoạn Văn Bản OCR](./create-console-logger-in-c-full-guide-to-enable-auto-downloa/)
+Hướng dẫn chi tiết cách tạo logger console trong C#, tự động tải xuống và sửa lỗi văn bản OCR một cách hiệu quả.
+### [Trích xuất văn bản từ hình ảnh bằng C# – Hướng dẫn OCR toàn diện](./extract-text-from-image-with-c-complete-ocr-guide/)
+Hướng dẫn chi tiết cách sử dụng Aspose.OCR với C# để trích xuất văn bản từ hình ảnh, bao gồm các bước cấu hình và tối ưu hoá.
+### [Cách cải thiện OCR với Aspose OCR – Hướng dẫn C# toàn diện](./how-to-improve-ocr-with-aspose-ocr-complete-c-guide/)
+Hướng dẫn chi tiết cách nâng cao độ chính xác OCR bằng Aspose OCR trong C#, bao gồm các kỹ thuật tối ưu và ví dụ thực tế.
+### [Chạy OCR trên hình ảnh với GPU trong C# – Hướng dẫn lập trình đầy đủ](./run-ocr-on-image-with-gpu-in-c-complete-programming-guide/)
+Khám phá cách chạy OCR trên hình ảnh bằng GPU trong C# với hướng dẫn lập trình đầy đủ, tăng tốc độ và độ chính xác.
+### [Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn lập trình đầy đủ](./create-searchable-pdf-in-c-full-programming-guide/)
+Hướng dẫn chi tiết cách tạo PDF có thể tìm kiếm từ hình ảnh bằng Aspose.OCR trong C#, bao gồm các bước xử lý và lưu kết quả.
+### [Nhận dạng văn bản từ hình ảnh bằng Aspose OCR GPU trong C#](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
 ### [Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR tự xoay & chỉnh nghiêng](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
 Hướng dẫn chi tiết cách tự động xoay và chỉnh nghiêng ảnh trước khi OCR, nâng cao độ chính xác trong C#.
 ### [Nhận dạng văn bản từ PNG bằng Aspose OCR – Demo xử lý hàng loạt tăng tốc GPU](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
@@ -217,6 +246,8 @@ Khám phá cách loại bỏ nghiêng ảnh và cải thiện độ chính xác 
 Hướng dẫn chi tiết cách tạo PDF có thể tìm kiếm bằng Aspose OCR trong .NET, bao gồm các bước cấu hình và lưu tài liệu.
 ### [Tiền xử lý hình ảnh cho OCR – Hướng dẫn đầy đủ Aspose C#](./preprocess-image-for-ocr-complete-aspose-c-guide/)
 Khám phá cách tiền xử lý hình ảnh để cải thiện độ chính xác OCR với Aspose trong C#.
+### [Cách chỉnh nghiêng ảnh – Hướng dẫn C# đầy đủ cho tiền xử lý OCR](./how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/)
+Hướng dẫn chi tiết cách loại bỏ độ nghiêng của ảnh trước khi OCR, tăng độ chính xác với Aspose.OCR và C#.
 ### [Cách chỉnh nghiêng ảnh – Hướng dẫn C# đầy đủ cho tiền xử lý OCR](./how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/)
 Hướng dẫn chi tiết cách loại bỏ độ nghiêng của ảnh trước khi OCR, tăng độ chính xác với Aspose.OCR và C#.
 ### [Cách chỉnh nghiêng ảnh với Aspose OCR – Hướng dẫn C# đầy đủ](./how-to-deskew-image-with-aspose-ocr-complete-c-guide/)
@@ -248,7 +279,7 @@ Hướng dẫn chi tiết cách tiền xử lý ảnh trước khi OCR bằng As
 Hướng dẫn bật GPU, giới hạn bộ nhớ và xử lý ảnh TIF bằng Aspose OCR trong C# để tăng tốc độ và hiệu suất OCR.
 ### [Cách bật GPU trong Engine OCR C# – Hướng dẫn lập trình đầy đủ](./how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/)
 ### [Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn đầy đủ](./preprocess-image-for-ocr-in-c-complete-guide/)
-Hướng dẫn chi tiết cách tiền xử lý hình ảnh trong C# để cải thiện độ chính xác OCR với Aspose.OCR.
+Hướng dẫn chi tiết cách tiền xử lý ảnh trong C# để cải thiện độ chính xác OCR với Aspose.OCR.
 ### [Kích hoạt GPU OCR trong C# – Hướng dẫn đầy đủ để trích xuất văn bản nhanh hơn](./enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/)
 Tận dụng GPU để tăng tốc độ OCR trong C#, giảm thời gian xử lý và cải thiện hiệu suất trích xuất văn bản.
 ### [Các bước tiền xử lý OCR trong C# – Tăng độ chính xác với Aspose.OCR](./ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/)
@@ -267,6 +298,9 @@ Hướng dẫn chi tiết cách loại bỏ độ nghiêng của ảnh trong C# 
 ### [Nhận dạng văn bản từ hình ảnh trong ASP.NET Core – tải lên cho OCR](./recognize-text-from-image-in-asp-net-core-upload-for-ocr/)
 ### [Thực hiện OCR trên hình ảnh với Aspose – Hướng dẫn C# đầy đủ](./perform-ocr-on-image-with-aspose-complete-c-guide/)
 Hướng dẫn chi tiết cách sử dụng Aspose.OCR trong C# để thực hiện OCR trên hình ảnh, bao gồm cài đặt và ví dụ đầy đủ.
+
+### [Cách chạy bộ xử lý kiểm tra chính tả bằng Aspose OCR và AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+Cách chạy bộ xử lý kiểm tra chính tả bằng Aspose OCR và AI.
 
 ## Câu hỏi thường gặp
 

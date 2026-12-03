@@ -191,6 +191,83 @@ weight: 25
 ### [Запуск OCR на изображении с GPU – руководство C# Aspose OCR](./run-ocr-on-image-with-gpu-c-aspose-ocr-guide/)
 Узнайте, как ускорить распознавание изображений с помощью GPU в Aspose.OCR для .NET, используя C#.
 
+### [Выполнение OCR изображения – повышение точности с Aspose OCR](./perform-ocr-on-image-boost-accuracy-with-aspose-ocr/)
+Узнайте, как улучшить точность распознавания изображений с помощью Aspose OCR, выполняя OCR на изображении.
+
+### [Создание консольного логгера в C# – Полное руководство по автоматическому скачиванию и корректировке OCR‑текста](./create-console-logger-in-c-full-guide-to-enable-auto-downloa/)
+Узнайте, как создать консольный логгер, автоматически загружать результаты OCR и исправлять текст.
+
+### [Извлечение текста из изображения с C# – Полное руководство по OCR](./extract-text-from-image-with-c-complete-ocr-guide/)
+Полное руководство по извлечению текста из изображений с помощью C# и Aspose.OCR, охватывающее настройку, предобработку и сохранение результатов.
+
+### [Как улучшить OCR с Aspose OCR – Полное руководство на C#](./how-to-improve-ocr-with-aspose-ocr-complete-c-guide/)
+Подробный гайд по улучшению точности OCR с помощью Aspose OCR на C#, включая предобработку, настройку и сохранение результатов.
+### [Запуск OCR на изображении с GPU в C# – Полное руководство по программированию](./run-ocr-on-image-with-gpu-in-c-complete-programming-guide/)
+Узнайте, как использовать GPU для ускорения OCR в C# с полным пошаговым руководством.
+
+### [Распознавание текста из изображения с Aspose OCR GPU на C#](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
+Узнайте, как использовать GPU‑ускоренный Aspose OCR в C# для быстрого распознавания текста из изображений.
+
+### [Создание поискового PDF в C# – Полное руководство по программированию](./create-searchable-pdf-in-c-full-programming-guide/)
+Узнайте, как с помощью Aspose.OCR создать поисковый PDF в C#, используя полный пошаговый пример.
+
+### [Извлечение текста из изображения в C# – Руководство по авто‑повороту OCR и исправлению наклона](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
+Узнайте, как автоматически вращать изображения и исправлять наклон при распознавании текста с помощью Aspose.OCR в C#.
+
+### [Распознавание текста из PNG с Aspose OCR – пакетный демонстрационный пример с ускорением GPU](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
+Продемонстрируйте пакетную обработку PNG‑изображений с использованием GPU‑ускорения в Aspose OCR.
+
+### [Создание поискового PDF с Aspose OCR на C#](./create-searchable-pdf-with-aspose-ocr-in-c/)
+Создайте PDF с возможностью поиска текста, используя Aspose OCR в C#.
+
+### [Как улучшить OCR – извлечение текста из изображений с Aspose](./how-to-improve-ocr-extract-text-from-images-with-aspose/)
+
+### [Как улучшить точность OCR в C# с Aspose OCR](./how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/)
+Узнайте, как повысить точность распознавания текста в C# с помощью Aspose OCR, используя предобработку и настройки.
+### [Как исправить наклон изображения и повысить точность OCR в C# – пошаговое руководство](./how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/)
+Узнайте, как выровнять изображение и улучшить точность OCR в C# с помощью Aspose.OCR, следуя пошаговым инструкциям.
+### [Как улучшить точность OCR в C# – Полное руководство](./how-to-improve-ocr-accuracy-in-c-complete-guide/)
+Подробный гид по повышению точности OCR в C# с использованием Aspose.OCR, включая настройки, предобработку и проверку результатов.
+
+### [Aspose OCR GPU: Быстрое распознавание текста с C#](./aspose-ocr-gpu-fast-text-recognition-with-c/)
+Узнайте, как ускорить OCR с помощью GPU и C# для быстрого распознавания текста в приложениях .NET.
+### [Как использовать фильтры в Aspose OCR – ускорить извлечение текста](./how-to-use-filters-in-aspose-ocr-boost-text-extraction/)
+
+### [c# OCR‑урок – Извлечение текста из изображений с ускорением GPU](./c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/)
+Узнайте, как использовать GPU для ускорения OCR в C# и быстро извлекать текст из изображений с помощью Aspose.OCR.
+
+### [Как выполнять пакетный OCR в C# – Полное руководство по извлечению текста из изображений](./how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/)
+Узнайте, как выполнять пакетную обработку OCR в C# с Aspose.OCR, ускоряя извлечение текста из множества изображений.
+
+### [Как включить GPU для OCR в C# – распознавание текста](./how-to-enable-gpu-for-ocr-in-c-recognize-text/)
+Узнайте, как активировать ускорение GPU в Aspose.OCR для C# и повысить скорость распознавания текста.
+
+### [Как выполнить OCR в C# – Полное руководство с предварительной обработкой](./how-to-perform-ocr-in-c-complete-guide-with-pre-processing/)
+Подробный пошаговый гид по выполнению OCR в C# с использованием предварительной обработки изображений для повышения точности.
+
+### [Корректировка вращения изображения в C# – Полное руководство по точности OCR](./correct-image-rotation-in-c-full-guide-to-ocr-accuracy/)
+Узнайте, как правильно вращать изображения в C# для повышения точности распознавания OCR с Aspose.OCR.
+
+### [Как исправить наклон изображения для OCR – пошаговое руководство на C#](./how-to-deskew-image-for-ocr-step-by-step-c-guide/)
+Узнайте, как выравнивать изображения перед OCR с помощью Aspose.OCR в C#, повышая точность распознавания.
+
+### [Предобработка изображений OCR в C# – Полное руководство по очистке и повышению контрастности для извлечения текста](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
+Узнайте, как подготовить изображения к OCR в C#, очистить шум, увеличить контраст и улучшить точность распознавания текста.
+
+### [Как выпрямить изображение и выполнить OCR в C# – Полное руководство](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
+Узнайте, как выпрямить наклонённые изображения и запустить распознавание текста с помощью Aspose.OCR в C#.
+
+### [Как выполнить OCR на китайских изображениях – Полное руководство C#](./how-to-perform-ocr-on-chinese-images-complete-c-guide/)
+Узнайте, как распознавать китайский текст на изображениях с помощью Aspose.OCR в C#, включая настройку языковых пакетов и предобработку.
+
+### [Пример Aspose OCR – Включить проверку орфографии и исправить ошибки в C#](./aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/)
+
+### [Как исправить наклон изображения и извлечь текст в C# – Полное руководство](./how-to-deskew-image-and-extract-text-in-c-complete-guide/)
+Узнайте, как выпрямить изображение и извлечь из него текст с помощью Aspose.OCR в C#.
+
+### [Запуск OCR на изображении с GPU – руководство C# Aspose OCR](./run-ocr-on-image-with-gpu-c-aspose-ocr-guide/)
+Узнайте, как ускорить распознавание изображений с помощью GPU в Aspose.OCR для .NET, используя C#.
+
 ### [Выполнение OCR на изображении – повышение точности с Aspose OCR](./perform-ocr-on-image-boost-accuracy-with-aspose-ocr/)
 Узнайте, как улучшить точность распознавания изображений с помощью Aspose OCR, выполняя OCR на изображении.
 
@@ -348,3 +425,5 @@ A: Aspose предлагает бессрочные и подписные лиц
 {{< /blocks/products/pf/main-wrap-class >}}
 
 {{< blocks/products/products-backtop-button >}}
+
+### [Как запустить постпроцессор проверки орфографии с использованием Aspose OCR и AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
