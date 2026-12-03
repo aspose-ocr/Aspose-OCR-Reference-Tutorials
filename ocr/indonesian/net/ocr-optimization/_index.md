@@ -100,20 +100,22 @@ Pelajari cara meningkatkan kontras dan menghilangkan noise pada gambar sebelum O
 Pelajari cara memanfaatkan GPU untuk mempercepat proses OCR Aspose di C#, menghasilkan teks dari gambar dengan kecepatan tinggi.
 ### [Cara Meningkatkan OCR di C# – Memperbaiki Kemiringan, Mengurangi Noise, dan Memutar Gambar](./how-to-improve-ocr-in-c-deskew-denoise-rotate-images/)
 Pelajari teknik deskew, denoise, dan rotasi gambar untuk meningkatkan akurasi OCR Aspose.OCR di C#.
+### [Cara menjalankan postprocessor pemeriksaan ejaan menggunakan Aspose OCR dan AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+Pelajari cara mengaktifkan postprocessor pemeriksaan ejaan AI setelah OCR untuk meningkatkan akurasi teks.
 
-## Siapkan Persegi Panjang dalam Pengenalan Gambar OCR
+## Siapkan Persegi Panjang dalam OCR Image Recognition
 
- Apakah Anda siap untuk mengeluarkan potensi penuh Aspose.OCR untuk .NET? Panduan kami tentang[menyiapkan persegi panjang](./prepare-rectangles/) karena pengenalan gambar adalah kunci kesuksesan Anda. Pelajari langkah demi langkah cara mengoptimalkan pengenalan gambar dengan menempatkan persegi panjang secara strategis. Tingkatkan aplikasi .NET Anda dengan pengetahuan yang sangat diperlukan ini.
+ Apakah Anda siap untuk mengeluarkan potensi penuh Aspose.OCR untuk .NET? Panduan kami tentang[menyiapkan persegi panjang](./prepare-rectangles/) karena pengenalan gambar adalah kunci kesuksesan Anda. Pelajari langkah demi langkah cara mengoptimalkan pengenalan gambar dengan menempatkan persegi panjang secara strategis. Tingkatkan aplikasi .NET Anda dengan pengetahuan sangat diperlukan ini.
 
-## Filter Pra-pemrosesan untuk Gambar dalam Pengenalan Gambar OCR
+## Filter Pra-pemrosesan untuk Gambar dalam OCR Image Recognition
 
  Tingkatkan akurasi OCR dengan Aspose.OCR untuk .NET dengan menjelajah[filter pra-pemrosesan](./preprocessing-filters-for-image/)Unduh sekarang dan temukan cara menyempurnakan gambar Anda sebelum dikenali. Tutorial ini memastikan integrasi yang lancar, meningkatkan akurasi dan efisiensi.
 
-## Koreksi Hasil dengan Pemeriksaan Ejaan dalam Pengenalan Gambar OCR
+## Koreksi Hasil dengan Pemeriksaan Ejaan dalam OCR Image Recognition
 
  Raih akurasi OCR yang tak tertandingi dengan[Aspose.OCR untuk .NET](./result-correction-with-spell-checking/). Tutorial kami tentang koreksi hasil dengan pemeriksaan ejaan memberdayakan Anda untuk menyesuaikan kamus, mengoreksi ejaan, dan memastikan pengenalan teks bebas kesalahan dengan mudah. Selami dunia presisi dengan Aspose.OCR.
 
-## Simpan Hasil Multihalaman sebagai Dokumen dalam Pengenalan Gambar OCR
+## Simpan Hasil Multihalaman sebagai Dokumen dalam OCR Image Recognition
 
  Simpan hasil OCR multihalaman dengan mudah sebagai dokumen dengan Aspose.OCR untuk .NET. Kita[panduan langkah demi langkah](./save-multipage-result-as-document/) membuka potensi penuh pembuatan dokumen. Integrasikan Aspose.OCR dengan lancar dan ubah hasil OCR Anda menjadi dokumen multihalaman dengan mudah.
 
@@ -152,45 +154,24 @@ Pelajari cara pra‑pemrosesan gambar untuk OCR di C# dengan filter lengkap untu
 ### [Ekstrak teks gambar PNG dengan C# – OCR batch menggunakan Aspose OCR](./extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/)
 Pelajari cara mengekstrak teks dari banyak file PNG secara batch menggunakan Aspose OCR dengan C#.
 ### [Tutorial OCR C#: Mengenali Teks dari Gambar dengan Pra-pemrosesan](./c-ocr-tutorial-recognize-text-from-image-with-preprocessing/)
-Pelajari cara mengenali teks dari gambar menggunakan OCR C# dengan langkah-langkah pra-pemrosesan untuk meningkatkan akurasi.
-### [Mengenali teks dari gambar dengan Aspose OCR – Tutorial C# Dipercepat GPU](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
+Pelajari cara mengenali teks dari gambar menggunakan OCR C# dengan langkah‑demi‑langkah untuk meningkatkan akurasi.
+### [Mengenali teks dari gambar menggunakan Aspose OCR – Tutorial C# Dipercepat GPU](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 Pelajari cara mengenali teks dari gambar menggunakan Aspose OCR dengan akselerasi GPU dalam C#.
-
-
-
-
-
 
 ### [Cara Memperbaiki Kemiringan Gambar dan Meningkatkan Kontras untuk Akurasi OCR yang Lebih Baik](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 Pelajari cara mengoreksi kemiringan gambar dan meningkatkan kontras untuk meningkatkan akurasi OCR dengan Aspose.OCR.
 ### [Mengonversi Gambar ke PDF dengan OCR Aspose di C#: Panduan Langkah demi Langkah](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 Panduan lengkap mengonversi gambar menjadi PDF yang dapat dicari menggunakan Aspose OCR di C#.
 ### [Mengonversi Gambar ke PDF dengan OCR Aspose di C#: Panduan Langkah demi Langkah](./convert-image-to-pdf-in-c-complete-ocr-guide/)
-Panduan lengkap mengonversi gambar ke PDF menggunakan C# dengan Aspose.OCR, termasuk langkah-langkah OCR penuh.
-
-
-
-
-
-
+Panduan lengkap mengonversi gambar ke PDF menggunakan C# dengan Aspose.OCR, termasuk langkah‑langkah OCR penuh.
 
 ### [Cara Batch OCR di C# dengan Mesin OCR Aspose](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 Pelajari cara melakukan OCR secara batch di C# menggunakan mesin OCR Aspose untuk meningkatkan efisiensi pemrosesan gambar.
 ### [Pra-pemrosesan gambar OCR di C# – Tingkatkan Akurasi dengan Aspose OCR](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 Pelajari cara pra‑pemrosesan gambar OCR di C# untuk meningkatkan akurasi dengan Aspose OCR.
 
-
-
-
-
-
-
 ### [c# OCR tutorial – Mengenali Teks dari Gambar dengan Akselerasi GPU](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 Jelajahi integrasi OCR dengan akselerasi GPU menggunakan Aspose.OCR untuk .NET. Tingkatkan kecepatan dan akurasi pengenalan teks pada gambar.
-
-
-
-
 
 ### [Mengenali teks dari gambar menggunakan OCR berbasis GPU di C#](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
 Gunakan akselerasi GPU dengan Aspose.OCR untuk C# guna meningkatkan kecepatan dan akurasi ekstraksi teks dari gambar.
@@ -236,10 +217,10 @@ Panduan lengkap mengekstrak teks dari gambar menggunakan C# dan Aspose.OCR, menc
 Panduan lengkap untuk meningkatkan akurasi OCR menggunakan Aspose OCR dengan contoh kode C# yang komprehensif.
 ### [Jalankan OCR pada Gambar dengan GPU di C# – Panduan Pemrograman Lengkap](./run-ocr-on-image-with-gpu-in-c-complete-programming-guide/)
 Manfaatkan GPU untuk mempercepat OCR pada gambar menggunakan Aspose.OCR di C#, lengkap dengan contoh kode.
-### [Mengenali teks dari gambar dengan Aspose OCR GPU di C#](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
+### [Mengenali teks dari gambar dengan Aspose OCR – Tutorial C# Dipercepat GPU](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 Gunakan Aspose OCR GPU untuk mempercepat pengenalan teks dari gambar dalam aplikasi C# Anda.
 ### [Buat PDF yang dapat dicari di C# – Panduan Pemrograman Lengkap](./create-searchable-pdf-in-c-full-programming-guide/)
-Pelajari cara membuat PDF yang dapat dicari menggunakan Aspose.OCR di C#, lengkap dengan contoh kode dan langkah-langkah implementasi.
+Pelajari cara membuat PDF yang dapat dicari menggunakan Aspose.OCR di C#, lengkap dengan contoh kode dan langkah‑langkah implementasi.
 ### [Ekstrak Teks dari Gambar di C# – Panduan OCR Auto‑Rotate & Deskew](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
 Pelajari cara otomatis memutar dan mengoreksi kemiringan gambar sebelum OCR dengan Aspose.OCR di C#.
 ### [Mengenali teks dari PNG dengan Aspose OCR – Demo Batch Dipercepat GPU](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
@@ -252,8 +233,8 @@ Panduan langkah demi langkah untuk meningkatkan akurasi OCR dan mengekstrak teks
 Pelajari cara menghilangkan kemiringan gambar dan meningkatkan akurasi OCR menggunakan Aspose.OCR di C# dengan contoh langkah demi langkah.
 ### [Cara Meningkatkan Akurasi OCR di C# – Panduan Lengkap](./how-to-improve-ocr-accuracy-in-c-complete-guide/)
 Pelajari teknik dan pengaturan untuk meningkatkan akurasi OCR di C# dengan Aspose.OCR, termasuk preprocessing, parameter, dan validasi hasil.
-### [Aspose OCR GPU: Mengenali Teks Gambar dari TIFF dengan C#](./aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/)
-Pelajari cara menggunakan Aspose OCR GPU dengan C# untuk mengekstrak teks dari file TIFF secara efisien.
+### [Aspose OCR GPU: Pengenalan Teks Cepat dengan C#](./aspose-ocr-gpu-fast-text-recognition-with-c/)
+Manfaatkan akselerasi GPU Aspose OCR untuk mengenali teks secara cepat menggunakan C# dalam aplikasi .NET Anda.
 ### [Cara Membetulkan Kemiringan Gambar dan Meningkatkan Akurasi OCR – Panduan Lengkap Aspose OCR](./how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/)
 Pelajari cara menghilangkan kemiringan gambar dengan filter deskew Aspose OCR untuk meningkatkan akurasi pengenalan teks secara signifikan.
 ### [Buat PDF yang Dapat Dicari dengan Aspose OCR – Panduan Pemrograman Lengkap](./create-searchable-pdf-with-aspose-ocr-complete-programming-g/)
@@ -284,7 +265,7 @@ Panduan lengkap untuk mengoptimalkan preprocessing gambar sebelum OCR menggunaka
 ### [Cara Deskew Gambar di C# – Panduan OCR Lengkap](./how-to-deskew-image-in-c-complete-ocr-guide/)
 Pelajari cara memperbaiki kemiringan gambar dengan Aspose.OCR di C# untuk meningkatkan akurasi OCR secara signifikan.
 ### [Jalankan OCR pada Gambar – Panduan Lengkap C#](./run-ocr-on-image-complete-c-guide/)
-Panduan lengkap C# untuk menjalankan OCR pada gambar menggunakan Aspose.OCR, mencakup contoh kode dan langkah-langkah implementasi.
+Panduan lengkap C# untuk menjalankan OCR pada gambar menggunakan Aspose.OCR, mencakup contoh kode dan langkah‑langkah implementasi.
 ### [Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pre‑Processing OCR](./how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/)
 Pelajari cara mengoreksi kemiringan gambar dengan Aspose.OCR di C#, meningkatkan akurasi OCR melalui preprocessing yang efektif.
 ### [Skor Kepercayaan OCR dalam C# – Panduan Lengkap](./ocr-confidence-scores-in-c-complete-guide/)
@@ -316,7 +297,7 @@ Panduan mengunggah gambar di ASP.NET Core dan melakukan OCR dengan Aspose.OCR un
 ### [Pra‑pemrosesan Gambar untuk OCR di C# – Panduan Pemrograman Lengkap](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
 Pelajari cara melakukan pra‑pemrosesan gambar sebelum OCR menggunakan Aspose.OCR di C# untuk meningkatkan akurasi secara signifikan.
 ### [Lakukan OCR pada Gambar dengan Aspose – Panduan Lengkap C#](./perform-ocr-on-image-with-aspose-complete-c-guide/)
-Panduan lengkap C# untuk melakukan OCR pada gambar menggunakan Aspose, mencakup contoh kode dan langkah-langkah integrasi.
+Panduan lengkap C# untuk melakukan OCR pada gambar menggunakan Aspose, mencakup contoh kode dan langkah‑langkah integrasi.
 
 ## Pertanyaan yang Sering Diajukan
 

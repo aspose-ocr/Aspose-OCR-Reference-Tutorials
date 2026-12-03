@@ -64,6 +64,9 @@ Jednoduše uložte vícestránkové OCR výsledky jako dokumenty s Aspose.OCR pr
 Pomocí seznamu tutoriálů Aspose.OCR pro .NET můžete získat další zdroje a zůstat informováni o nejnovějších pokrocích v optimalizaci OCR. Ponořte se do světa preciznosti a efektivity s tutoriály Aspose.OCR pro .NET.
 
 ## Tutoriály optimalizace OCR
+### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
+
 ### [Předzpracovatelské filtry pro obrázek v OCR rozpoznávání obrázků](./preprocessing-filters-for-image/)
 Prozkoumejte Aspose.OCR pro .NET. Zvyšte přesnost OCR pomocí předzpracovatelských filtrů. Stáhněte si nyní pro bezproblémovou integraci.
 ### [Provést OCR na obrázku s akcelerací GPU – Kompletní průvodce v C#](./perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/)

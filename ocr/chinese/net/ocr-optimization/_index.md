@@ -111,8 +111,6 @@ weight: 25
 ### [Result Correction with Spell Checking in OCR Image Recognition](./result-correction-with-spell-checking/)
 使用 Aspose.OCR for .NET 提升 OCR 精度。纠正拼写、定制词典，轻松实现零错误的文本识别。
 
-
-
 ### [如何校正图像倾斜并提升对比度以获得更佳 OCR 准确性](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 通过校正倾斜和增强对比度，提高 OCR 识别的准确性。
 ### [在 C# 中将图像转换为 PDF – 完整 OCR 指南](./convert-image-to-pdf-in-c-complete-ocr-guide/)
@@ -123,19 +121,8 @@ weight: 25
 ### [使用 Aspose OCR 引擎在 C# 中批量 OCR 的方法](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 了解如何在 C# 项目中使用 Aspose OCR 引擎实现批量 OCR 处理，提高识别效率。
 
-
-
-
-
-
-
 ### [c# OCR 教程 – 使用 GPU 加速从图像识别文本](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 利用 GPU 加速，实现高效的图像文本识别，显著提升 OCR 准确性和速度。
-
-
-
-
-
 
 ### [使用 Aspose OCR 在 C# 中将图像转换为 PDF（OCR）— 步骤指南](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 本教程分步演示如何使用 Aspose OCR 在 C# 中将图像转换为可搜索的 PDF，实现完整 OCR 流程。
@@ -158,7 +145,7 @@ weight: 25
 ### [在 C# 中从扫描中提取文本 – 完整 Aspose OCR 指南](./extract-text-from-scan-in-c-complete-aspose-ocr-guide/)
 全面指南，教您使用 Aspose OCR 在 C# 中从扫描图像提取高精度文本并进行后处理。
 
-### [使用 Aspose OCR GPU 在 C# 中识别图像文本](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
+### [使用 Aspose OCR GPU 在 C# 中识别图像文字](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
 利用 Aspose OCR GPU 加速，在 C# 环境下高效识别图像中的文本。
 
 ### [在 C# 中预处理图像 OCR – 完整分步指南](./preprocess-image-ocr-in-c-complete-step-by-step-guide/)
@@ -227,8 +214,8 @@ weight: 25
 ### [在 C# 中使用 GPU 运行 OCR – 完整编程指南](./run-ocr-on-image-with-gpu-in-c-complete-programming-guide/)
 了解如何利用 GPU 加速 Aspose.OCR for .NET，在 C# 中实现高效图像 OCR 的完整编程示例。
 
-### [使用 Aspose OCR GPU 在 C# 中识别图像文字](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
-使用 Aspose OCR GPU 加速在 C# 中的图像文字识别，实现高效高精度的 OCR 处理。
+### [使用 Aspose OCR 在 C# 中识别图像文字](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
+使用 Aspose OCR GPU 加速在 C# 环境下高效识别图像中的文本。
 
 ### [在 C# 中创建可搜索 PDF – 完整编程指南](./create-searchable-pdf-in-c-full-programming-guide/)
 
@@ -302,6 +289,7 @@ weight: 25
 
 ### [如何在 C# 中去倾斜图像 – 完整 OCR 预处理指南](./how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/)
 通过本完整指南，学习在 C# 中使用 Aspose.OCR 对图像进行去倾斜预处理，提高 OCR 准确率。
+
 ### [C# 中的 OCR 置信度分数 – 完整指南](./ocr-confidence-scores-in-c-complete-guide/)
 了解如何在 Aspose.OCR for .NET 中获取并使用 OCR 置信度分数，以提升识别准确性并进行结果过滤。
 
@@ -337,6 +325,9 @@ weight: 25
 ### [如何在 C# 中去倾斜图像 – 完整 Aspose.OCR 指南](./how-to-deskew-image-in-c-complete-aspose-ocr-guide/)
 
 ### [在 ASP.NET Core 中识别图像文本 – 上传进行 OCR](./recognize-text-from-image-in-asp-net-core-upload-for-ocr/)
+
+### [如何使用 Aspose OCR 和 AI 运行拼写检查后处理器](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+使用 Aspose OCR 与 AI 实现拼写检查后处理，提高 OCR 结果准确性。
 
 ## 常见问题
 

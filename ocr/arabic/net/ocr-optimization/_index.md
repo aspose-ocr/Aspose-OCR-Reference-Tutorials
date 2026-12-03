@@ -95,11 +95,13 @@ weight: 25
 تعلم تحسين OCR في C# عبر تصحيح الميل، إزالة الضوضاء وتدوير الصور للحصول على نص أكثر دقة.
 ### [تحويل الصورة إلى PDF باستخدام OCR مع Aspose OCR في C# – دليل خطوة بخطوة](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 
+### [كيفية تشغيل معالج ما بعد التدقيق الإملائي باستخدام Aspose OCR والذكاء الاصطناعي](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
  انغمس في عالم التعرف الضوئي على الحروف باستخدام Aspose.OCR لـ .NET. برنامجنا التعليمي على[أداء التعرف الضوئي على الحروف (OCR) على الصور من URL](./perform-ocr-on-image-from-url/) يرشدك من خلال التكامل السلس. يمكنك التعرف على النص من الصور بدقة، مما يجعل تطبيقاتك أكثر ذكاءً.
 
 ## تحضير المستطيلات في التعرف على الصور بتقنية التعرف الضوئي على الحروف (OCR).
 
- هل أنت مستعد لإطلاق العنان للإمكانات الكاملة لـ Aspose.OCR لـ .NET؟ دليلنا على[تحضير المستطيلات](./prepare-rectangles/) فالتعرف على الصور هو مفتاحك للنجاح. تعلم خطوة بخطوة كيفية تحسين التعرف على الصور عن طريق وضع المستطيلات بشكل استراتيجي. ارفع مستوى تطبيقات .NET الخاصة بك بهذه المعرفة التي لا غنى عنها.
+ هل أنت مستعد لإطلاق العنان للإمكانات الكاملة لـ Aspose.OCR لـ .NET؟ دليلنا على[تحضير المستطيلات](./prepare-rectangles/) فالتعرف على الصور هو مفتاحك للنجاح. تعلم خطوة بخطوة كيفية تحسين التعرف على الصور عبر وضع المستطيلات بشكل استراتيجي. ارفع مستوى تطبيقات .NET الخاصة بك بهذه المعرفة التي لا غنى عنها.
 
 ## مرشحات المعالجة المسبقة للصورة في التعرف على الصور OCR
 
@@ -172,7 +174,7 @@ weight: 25
 ### [استخراج النص من الصورة – دليل كامل لـ C# OCR مع تقليل الضوضاء](./extract-text-from-image-complete-c-ocr-guide-with-noise-redu/)
 دليل شامل لاستخدام Aspose.OCR في C# لاستخراج النص من الصور مع تقنيات تقليل الضوضاء لتحسين الدقة.
 ### [Aspose OCR GPU: التعرف السريع على النص باستخدام C#](./aspose-ocr-gpu-fast-text-recognition-with-c/)
-استفد من تسريع GPU في Aspose OCR لتسريع التعرف على النص باستخدام C# وتحسين الأداء.
+استفد من تسريع GPU في Aspose OCR لتسريع استخراج النص باستخدام C# وتحسين الأداء.
 ### [دليل C# OCR – استخراج النص من الصور باستخدام تسريع GPU](./c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/)
 تعلم كيفية تحسين أداء OCR باستخدام معالج الرسوميات لتسريع استخراج النص من الصور في تطبيقات C#.
 ### [معالجة مسبقة للصور باستخدام OCR في C# – دليل كامل لتعزيز الدقة](./preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/)
@@ -223,7 +225,7 @@ weight: 25
 ### [كيفية تحسين دقة OCR في C# – دليل شامل](./how-to-improve-ocr-accuracy-in-c-complete-guide/)
 دليل شامل لتحسين دقة OCR في C# باستخدام Aspose.OCR، يتضمن نصائح وإعدادات متقدمة.
 ### [Aspose OCR GPU: التعرف على النص في صورة TIFF باستخدام C#](./aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/)
-تعلم كيفية استخدام Aspose OCR مع وحدة معالجة الرسومات (GPU) للتعرف على النص في ملفات TIFF باستخدام C#.
+تعلم كيفية استخدام Aspose OCR مع وحدة معالجة الرسوميات (GPU) للتعرف على النص في ملفات TIFF باستخدام C#.
 ### [كيفية تصحيح ميل الصورة وتعزيز دقة OCR – دليل Aspose OCR الكامل](./how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/)
 تعلم خطوات تصحيح الميل للصور وتحسين دقة OCR باستخدام Aspose OCR في دليل شامل خطوة بخطوة.
 ### [إنشاء PDF قابل للبحث باستخدام Aspose OCR – دليل برمجة كامل](./create-searchable-pdf-with-aspose-ocr-complete-programming-g/)
@@ -264,7 +266,7 @@ weight: 25
 دليل شامل يوضح تطبيق فلاتر ما قبل المعالجة على الصور في C# لتحسين دقة OCR باستخدام Aspose.OCR.
 ### [تمكين OCR باستخدام GPU في C# – دليل كامل لاستخراج النص بسرعة أعلى](./enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/)
 ### [تمكين تسريع GPU في OCR – دليل C# كامل](./enable-gpu-acceleration-ocr-complete-c-guide/)
-تعلم كيفية تسريع عمليات OCR باستخدام وحدة معالجة الرسومات في Aspose.OCR عبر مثال كامل بلغة C#.
+تعلم كيفية تسريع عمليات OCR باستخدام وحدة معالجة الرسوميات في Aspose.OCR عبر مثال كامل بلغة C#.
 ### [خطوات ما قبل معالجة OCR في C# – تعزيز الدقة مع Aspose.OCR](./ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/)
 اكتشف خطوات ما قبل معالجة الصور في C# لتحسين دقة OCR باستخدام Aspose.OCR.
 ### [تحميل موارد OCR مسبقًا في Aspose.OCR – دليل الإعداد الكامل](./preload-ocr-resources-in-aspose-ocr-complete-setup-guide/)
