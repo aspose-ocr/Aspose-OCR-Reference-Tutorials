@@ -30,6 +30,7 @@ url: /el/net/text-recognition/
 Απελευθερώστε όλες τις δυνατότητες του Aspose.OCR για .NET μαθαίνοντας πώς να αποκτάτε αποτελέσματα OCR σε μορφή JSON χωρίς κόπο. Αυτός ο οδηγός βήμα προς βήμα εξασφαλίζει ένα ομαλό ταξίδι προς τη βελτίωση των δυνατοτήτων αναγνώρισης εικόνας. Αυξήστε την αποτελεσματικότητα της εφαρμογής σας με τις ισχυρές δυνατότητες και την κορυφαία τεχνολογία του Aspose.OCR.
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
+### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
 ### [Εκτέλεση OCR σε εικόνα σε JSON με C# και Aspose](./perform-ocr-on-image-to-json-in-c-with-aspose/)
@@ -113,8 +114,6 @@ url: /el/net/text-recognition/
 ### [Πώς να εκτελέσετε OCR σε C# – Οδηγός εξαγωγής κειμένου εκτός σύνδεσης](./how-to-perform-ocr-in-c-offline-text-extraction-guide/)
 ### [Εκτέλεση OCR σε εικόνα με C# – Πλήρης οδηγός Aspose OCR](./run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/)
 Μάθετε πώς να εκτελείτε OCR σε εικόνα χρησιμοποιώντας C# με το Aspose OCR σε έναν πλήρη βήμα‑βήμα οδηγό.
-### [Εκτέλεση OCR σε εικόνα με C# – Πλήρης οδηγός Aspose OCR](./run-ocr-on-image-in-c-complete-guide-with-aspose/)
-Μάθετε πώς να εκτελείτε OCR σε εικόνα με C# και Aspose.OCR, βήμα‑βήμα οδηγός για ακριβή εξαγωγή κειμένου.
 ### [Δημιουργία Αναζητήσιμου PDF από Αραβική Εικόνα – Πλήρης Οδηγός](./create-searchable-pdf-from-arabic-image-complete-guide/)
 Μάθετε πώς να μετατρέψετε αραβικές εικόνες σε αναζητήσιμα PDF χρησιμοποιώντας Aspose.OCR για .NET σε έναν πλήρη βήμα‑βήμα οδηγό.
 ### [Δημιουργία Αναζητήσιμου PDF από Εικόνα με Aspose OCR σε C#](./create-searchable-pdf-from-image-with-aspose-ocr-in-c/)
@@ -705,11 +704,8 @@ url: /el/net/text-recognition/
 Μάθετε πώς να εκτελείτε OCR σε C# χρησιμοποιώντας το Aspose.OCR για να εξάγετε κείμενο από αρχεία εικόνας. Αυτός ο οδηγός σας δείχνει πώς να μετατρέπετε εικόνα σε κείμενο και να αναγνωρίζετε κείμενο από JPEG.
 ### [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα με Aspose OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
 Μάθετε πώς να εκτελέσετε OCR σε εικόνα με C# χρησιμοποιώντας το Aspose.OCR σε βήμα‑βήμα οδηγό.
-### [Πώς να κάνετε OCR JPG σε C# – Πλήρης οδηγός εξαγωγής κειμένου από εικόνα](./how-to-ocr-jpg-in-c-complete-guide-to-extract-text-from-image/)
-Μάθετε πώς να εξάγετε κείμενο από εικόνες JPG χρησιμοποιώντας Aspose.OCR σε C# με αυτόν τον πλήρη οδηγό βήμα‑βήμα.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
-
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 

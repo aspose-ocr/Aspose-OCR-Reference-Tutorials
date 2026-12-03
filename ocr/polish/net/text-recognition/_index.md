@@ -30,6 +30,7 @@ Poznaj możliwości Aspose.OCR dla .NET i zmień sposób obsługi rozpoznawania 
 Uwolnij pełny potencjał Aspose.OCR dla .NET, ucząc się, jak bez wysiłku uzyskiwać wyniki OCR w formacie JSON. Ten przewodnik krok po kroku zapewnia płynną podróż w kierunku udoskonalenia możliwości rozpoznawania obrazów. Podnieś wydajność swojej aplikacji dzięki solidnym funkcjom Aspose.OCR i wiodącej w branży technologii.
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
+### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 
 ### [Jak wykonać OCR w C# – Przewodnik konwersji obrazu do JSON](./how-to-perform-ocr-in-c-convert-image-to-json-guide/)
@@ -333,7 +334,7 @@ Dowiedz się, jak przy użyciu Aspose OCR w C# konwertować wielostronicowe plik
 ### [Jak używać OCR w C# – wyodrębnić tekst z obrazu asynchronicznie](./how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 Dowiedz się, jak asynchronicznie wyodrębniać tekst z obrazów przy użyciu Aspose.OCR w C# w kilku prostych krokach.
 
-### [Jak używać OCR w C# – wyodrębnić arabski tekst (kompletny przewodnik)](./how-to-ocr-arabic-complete-c-guide-for-extract-tex/)
+### [Jak używać OCR w C# – wyodrębnić arabski tekst (kompletny przewodnik)](./how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/)
 Dowiedz się, jak przy pomocy Aspose.OCR w C# wyodrębnić arabski tekst z obrazów w kilku prostych krokach.
 
 ### [Wyodrębnij tekst z obrazu w C# – Kompletny przewodnik krok po kroku](./extract-text-from-image-in-c-complete-step-by-step-guide/)
@@ -378,7 +379,7 @@ Dowiedz się, jak w C# przy użyciu Aspose OCR przekształcić obraz w arkusz Ex
 
 ### [Jak używać OCR: wsadowe wyodrębnianie tekstu z PNG w C#](./how-to-use-ocr-batch-png-text-extraction-with-c/)
 Dowiedz się, jak w C# przetwarzać wiele plików PNG jednocześnie, aby wyodrębnić tekst przy użyciu Aspose OCR.
-### [Konwertuj TIFF na tekst w C# – wyodrębnić tekst ze zeskanowanego obrazu](./convert-tiff-to-text-in-c-extract-scanned-image/)
+### [Konwertuj TIFF na tekst w C# – wyodrębnić tekst ze zeskanowanego obrazu](./convert-tiff-to-text-in-c-extract-scanned-image-text/)
 Dowiedz się, jak przy użyciu Aspose.OCR w C# konwertować pliki TIFF na tekst, wyodrębniając zawartość zeskanowanych obrazów.
 
 ### [Konwertuj TIFF na tekst w C# przy użyciu Aspose OCR](./convert-tiff-to-text-in-c-using-aspose-ocr/)
@@ -582,7 +583,7 @@ Użyj Aspose.OCR w C#, aby przekształcić tekst z obrazu w format JSON w kilku 
 Dowiedz się, jak w prosty sposób przekształcić obrazy w tekst przy użyciu Aspose OCR w języku C#.
 ### [Wyodrębnij tekst z PNG – Kompletny samouczek OCR wsadowego w C#](./extract-text-from-png-complete-c-batch-ocr-tutorial/)
 Naucz się wyodrębniać tekst z plików PNG w trybie wsadowym przy użyciu Aspose.OCR i C#, krok po kroku.
-### [Jak używać OCR w C# – wyodrębnić tekst hindi z obrazów](./how-to-use-ocr-in-c-extract-hindi-text/)
+### [Jak używać OCR w C# – wyodrębnić tekst hindi z obrazów](./how-to-use-ocr-in-c-extract-hindi-text-from-images/)
 Dowiedz się, jak w C# przy użyciu Aspose.OCR wyodrębnić tekst w języku hindi z obrazów.
 ### [Jak wykonać OCR arabskiego – przewodnik C# do wyodrębniania tekstu arabskiego](./how-to-ocr-arabic-c-guide-to-extract-arabic-text/)
 Dowiedz się, jak przy użyciu Aspose.OCR w C# wyodrębnić tekst arabski z obrazów, krok po kroku.

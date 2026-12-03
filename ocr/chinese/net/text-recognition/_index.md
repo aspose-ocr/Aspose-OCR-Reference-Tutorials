@@ -184,8 +184,8 @@ url: /zh/net/text-recognition/
 ### [如何在 C# 中执行 OCR – 完整 Aspose 指南](./how-to-perform-ocr-in-c-complete-aspose-guide/)
 使用 Aspose.OCR 在 C# 中完整实现 OCR 功能的详细指南，涵盖从设置到高级技巧。
 
-### [如何在 C# 中执行 OCR – 使用 Aspose OCR 从图像提取文本](./how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-使用 Aspose.OCR 在 C# 中快速提取图像文本，提供完整的实现步骤，涵盖设置、实现及最佳实践。
+### [如何在 C# 中使用 OCR – 使用 Aspose OCR 从图像提取文本](./how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
+使用 Aspose.OCR 在 C# 中快速提取图像文本，提供完整的步骤指南。
 
 ### [从 TIFF 创建可搜索 PDF – Aspose OCR 步骤指南](./create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/)
 使用 Aspose.OCR 将 TIFF 图像转换为可搜索的 PDF 文档，提供完整的分步操作指南。
@@ -212,7 +212,7 @@ url: /zh/net/text-recognition/
 通过本完整指南，学习使用 Aspose.OCR 在 C# 中将图像转换为可搜索的 PDF，实现高效文本检索。
 
 ### [C# OCR 教程 – 使用 Aspose OCR 从图像提取文本](./c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/)
-通过本完整指南，学习使用 Aspose OCR 在 C# 中从图像提取文本，提升字符识别效率。
+通过本完整指南，学习使用 Aspose.OCR 在 C# 中从图像提取文本，提升字符识别效率。
 
 ### [如何下载 OCR 资源并在 C# 中识别图像文字](./how-to-download-ocr-resources-and-recognize-text-from-image/)
 通过本教程学习如何下载 OCR 资源并在 C# 中从图像提取文本，实现高效字符识别。
@@ -229,6 +229,7 @@ url: /zh/net/text-recognition/
 
 ### [使用 Aspose OCR 将图像转换为文本 – 步骤详解 C# 指南](./convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/)
 通过本分步 C# 指南，学习使用 Aspose OCR 将图像快速转换为可编辑文本。
+
 ### [使用 Aspose OCR 在 C# 中从图像识别文本](./recognize-text-from-image-in-c-with-aspose-ocr/)
 通过本指南，学习使用 Aspose OCR 在 C# 中从图像中快速识别文本，实现高效的 OCR 处理。
 
@@ -243,8 +244,8 @@ url: /zh/net/text-recognition/
 ### [使用 Aspose OCR 从图像提取文本 – 完整 C# 指南](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
 使用 Aspose.OCR 在 C# 中完整演示如何从图像中提取文本，提供分步指南，实现高效准确的文字识别。
 
-### [在 C# 中从图像提取文本 – 完整 Aspose OCR 指南](./extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-使用 Aspose.OCR 在 C# 中完整演示如何从图像中提取文本，提供详细步骤，提升文字识别效率。
+### [在 C# 中从图像提取文本 – 完整 Aspose OCR 指南](./extract-text-from-image-in-c-full-guide/)
+通过完整的 C# 示例，学习使用 Aspose.OCR 从图像中提取文本，快速集成文字识别功能。
 
 ### [如何在 C# 中 OCR PDF – 步骤指南](./how-to-ocr-pdf-in-c-step-by-step-guide/)
 使用 Aspose.OCR 在 C# 中轻松实现 PDF OCR，分步指南帮助您快速提取文本并集成到应用程序。
@@ -313,11 +314,11 @@ url: /zh/net/text-recognition/
 ### [如何将 JPG 转换为可搜索 PDF – 步骤指南](./how-to-create-searchable-pdf-from-jpg-step-by-step-guide/)
 通过本分步指南，使用 Aspose.OCR 将 JPG 图像转换为可搜索的 PDF，实现高效文本检索。
 
+### [如何在 C# 中使用 OCR – 从图像提取文本](./how-to-use-ocr-in-c-extract-text-from-image/)
+使用 Aspose.OCR 在 C# 中轻松提取图像文件的文本，实现快速 OCR 处理。
+
 ### [如何在 C# 中使用 OCR – 使用 Aspose OCR 从图像提取文本](./how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
 本教程指导您在 C# 项目中使用 Aspose OCR 从图像中提取文本，实现高效 OCR 处理。
-
-### [使用 Aspose OCR 在 C# 中从图像识别文本](./recognize-text-from-image-in-c-using-aspose-ocr/)
-使用 Aspose.OCR 在 .NET 环境下从图像中提取文本，实现高效的字符识别。
 
 ### [批量 OCR 图像（C#）完整提取文本指南](./batch-ocr-images-in-c-full-guide-to-extract-text/)
 本完整指南展示如何在 C# 中批量处理图像 OCR，快速提取文本并提升效率。
@@ -449,9 +450,6 @@ url: /zh/net/text-recognition/
 ### [使用 Aspose OCR 从图片识别文本 – 完整 C# 指南](./recognize-text-from-picture-with-aspose-ocr-complete-c-guide/)
 全面指南，教您在 C# 中使用 Aspose OCR 从图片中提取文本，实现高精度识别。
 
-### [在 C# 中使用 OCR – 从图像提取文本](./how-to-use-ocr-in-c-extract-text-from-image/)
-使用 Aspose.OCR 在 C# 中轻松提取图像文字，实现高精度文本识别。
-
 ### [在 C# 中从图像提取文本 – Aspose OCR 步骤指南](./extract-text-from-image-in-c-aspose-ocr-step-by-step/)
 使用 Aspose OCR 在 C# 中逐步提取图像中的文本，实现高精度识别。
 
@@ -550,9 +548,6 @@ url: /zh/net/text-recognition/
 ### [C# OCR 示例 – 使用 Aspose OCR 从图像提取文本](./c-ocr-example-extract-text-from-images-with-aspose-ocr/)
 通过 C# 示例演示如何使用 Aspose OCR 从图像中提取文本，帮助您快速实现文字识别功能。
 
-### [C# 中从图像提取文本 – 完整指南](./extract-text-from-image-in-c-full-guide/)
-通过完整的 C# 示例，学习使用 Aspose OCR 从图像中提取文本，快速集成文字识别功能。
-
 ### [如何使用 Aspose – 在 C# 中从 PDF 提取文本 – 完整指南](./how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/)
 通过本完整指南，学习使用 Aspose 在 C# 中从 PDF 中提取文本，实现高效的文档文字识别。
 
@@ -580,7 +575,7 @@ url: /zh/net/text-recognition/
 ### [如何在 C# 中对 PNG 图像进行 OCR – 分步指南](./how-to-perform-ocr-on-png-images-in-c-step-by-step-guide/)
 使用 Aspose.OCR 在 C# 中轻松对 PNG 图像进行光学字符识别，遵循我们的分步指南，实现高效准确的文本提取。
 
-### [如何在 C# 中使用 OCR – 快速提取 PNG 图像文本](./how-to-use-ocr-in-c-extract-text-from-png-images-quickly/)
+### [如何在 C# 中快速提取 PNG 图像文本](./how-to-use-ocr-in-c-extract-text-from-png-images-quickly/)
 使用 Aspose.OCR 在 C# 中快速提取 PNG 图像的文本，遵循本分步指南，实现高效准确的 OCR 处理。
 
 ### [如何在 C# 中使用 Aspose OCR – 完整指南](./how-to-use-aspose-ocr-in-c-complete-guide/)
@@ -875,6 +870,7 @@ url: /zh/net/text-recognition/
 在 C# 中快速执行图像 OCR。学习如何从 JPG 提取文本，将图像转换为文字，并使用 Aspose.OCR 读取图像中的文本。
 ### [如何在 C# 中使用 OCR – 从图像识别文字](./how-to-use-ocr-in-c-with-image-recognition/)
 使用 Aspose.OCR 在 C# 中实现图像识别，帮助您快速获取并处理图像中的文字信息。
+### [如何在 C# 中使用 OCR – 对 PNG 图像执行 OCR](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
