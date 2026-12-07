@@ -1,5 +1,5 @@
 ---
-title: "Optimize OCR with Aspose.OCR for .NET: Extract Text from Images Efficiently"
+title: "Extract Text from Images Efficiently Using Aspose.OCR for .NET"
 linktitle: OCR Optimization
 second_title: Aspose.OCR .NET API
 description: "Step-by-step guide to extract text from images using Aspose.OCR for .NET, boost OCR accuracy with filters, and save results."

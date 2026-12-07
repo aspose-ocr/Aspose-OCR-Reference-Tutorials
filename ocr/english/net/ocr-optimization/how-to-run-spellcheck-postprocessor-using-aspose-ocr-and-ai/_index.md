@@ -45,7 +45,7 @@ tags:
 - spellcheck
 - Aspose
 - C#
-title: Run Aspose OCR spellcheck postprocessor with AI in C#
+title: Run Aspose OCR AI spellcheck postprocessor in C#
 url: /net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
@@ -74,7 +74,7 @@ Before you start, make sure you have:
 
 * Setting up an optional logger for diagnostic output  
 * Configuring `AsposeAIModelConfig` to auto‑download the latest spell‑check model  
-* Initialising `AsposeAI` and attaching a `SpellCheckAIProcessor`  
+* Initialising `AsposeAI` and attaching a `SpellCheckProcessor`  
 * Running the **run spellcheck postprocessor** step on a pre‑existing `OcrResult`  
 * Extracting and displaying the corrected text  
 * Properly disposing of the AI engine to free native resources  
@@ -125,7 +125,7 @@ AsposeAIModelConfig modelConfig = new AsposeAIModelConfig
 };
 ```
 
-> **Why this matters:** Without a valid `DirectoryModelPath`, the AI engine cannot locate the model files, and `RunPostprocessor` will throw an exception. Auto‑download saves you from manually copying large model archives.
+> **Why this matters:** Without a valid `DirectoryModelPath`, the AI engine cannot locate the model files, and `RunPostProcessor` will throw an exception. Auto‑download saves you from manually copying large model archives.
 
 ## Step 4: Initialise AsposeAI and attach the spell‑check processor
 
@@ -136,13 +136,13 @@ using Aspose.OCR.AI;
 AsposeAI ai = new AsposeAI(logger);
 
 // Create the spell‑check processor that will modify OCR text
-SpellCheckAIProcessor spellChecker = new SpellCheckAIProcessor();
+SpellCheckProcessor spellChecker = new SpellCheckProcessor();
 
 // Register the processor with the AI engine and supply the model configuration
-ai.SetPostProcessor(spellChecker, modelConfig);
+ai.AddPostProcessor(spellChecker, modelConfig);
 ```
 
-`SetPostProcessor` links the processor to the engine and ensures the model configuration is applied only to this processor. You can attach multiple post‑processors (e.g., language detection) by calling `SetPostProcessor` again with a different instance.
+`AddPostProcessor` links the processor to the engine and ensures the model configuration is applied only to this processor. You can attach multiple post‑processors (e.g., language detection) by calling `AddPostProcessor` again with a different instance.
 
 ## Step 5: Obtain an `OcrResult` from the core OCR engine
 
@@ -240,8 +240,8 @@ class Program
         // Step 3: Initialise AI engine and spell‑check processor
         // -------------------------------------------------
         AsposeAI ai = new AsposeAI(logger);
-        SpellCheckAIProcessor spellChecker = new SpellCheckAIProcessor();
-        ai.SetPostProcessor(spellChecker, modelConfig);
+        SpellCheckProcessor spellChecker = new SpellCheckProcessor();
+        ai.AddPostProcessor(spellChecker, modelConfig);
 
         // -------------------------------------------------
         // Step 4: Perform OCR on an image
