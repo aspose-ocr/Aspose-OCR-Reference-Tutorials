@@ -51,6 +51,9 @@ Aspose.OCR for .NET の可能性を最大限に引き出す準備はできてい
 
 Aspose.OCR for .NET で OCR 精度を向上させるために、[画像の前処理フィルタ](./preprocessing-filters-for-image/) をご確認ください。今すぐダウンロードして、認識前に画像を微調整する方法を学び、統合をスムーズにし、精度と効率を高めましょう。
 
+### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
+
 ### [画像のデスキュー – OCR 前処理の完全 C# ガイド](./how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/)
 C# で画像の傾きを補正し、OCR 前処理として最適化する手順をステップバイステップで解説します。
 

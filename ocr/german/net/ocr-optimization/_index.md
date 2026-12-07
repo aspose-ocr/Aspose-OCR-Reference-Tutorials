@@ -84,22 +84,22 @@ Steigern Sie die OCR‑Genauigkeit, indem Sie den Bildkontrast erhöhen und Bild
 Optimieren Sie die OCR‑Genauigkeit in C# durch Entzerren, Rauschunterdrückung und Bildrotation für klare Texterkennung.
 ### [Wie man GPU für Aspose OCR in C# aktiviert – Schnelle Bild‑zu‑Klartext‑Umwandlung](./how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/)
 Erfahren Sie, wie Sie die GPU‑Beschleunigung für Aspose OCR in C# aktivieren und Bilder blitzschnell in Klartext umwandeln.
-### [Wie man OCR in C# verwendet – Text aus Bildern mit GPU-Beschleunigung](./how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
+### [Wie man OCR in C# verwendet – Text aus Bildern mit GPU‑Beschleunigung](./how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 Nutzen Sie GPU‑Beschleunigung, um OCR in C# effizient aus Bildern zu extrahieren und die Verarbeitungsgeschwindigkeit zu erhöhen.
-### [Durchsuchbare PDF mit Batch-OCR erstellen – C#-Leitfaden](./create-searchable-pdf-with-batch-ocr-c-guide/)
+### [Durchsuchbare PDF mit Batch-OCR erstellen – C#‑Leitfaden](./create-searchable-pdf-with-batch-ocr-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.OCR in C# mehrere PDFs stapelweise verarbeiten und durchsuchbare Dokumente erzeugen.
 
 ## Bereiten Sie Rechtecke in der OCR-Bilderkennung vor
 
- Sind Sie bereit, das volle Potenzial von Aspose.OCR für .NET auszuschöpfen? Unser Leitfaden zum Thema[Rechtecke vorbereiten](./prepare-rectangles/) Denn Bilderkennung ist Ihr Schlüssel zum Erfolg. Erfahren Sie Schritt für Schritt, wie Sie die Bilderkennung durch die strategische Platzierung von Rechtecken optimieren. Erweitern Sie Ihre .NET-Anwendungen mit diesem unverzichtbaren Wissen.
+ Sind Sie bereit, das volle Potenzial von Aspose.OCR für .NET auszuschöpfen? Unser Leitfaden zum Thema[Rechtecke vorbereiten](./prepare-rectangles/) Denn Bilderkennung ist Ihr Schlüssel zum Erfolg. Erfahren Sie Schritt für Schritt, wie Sie die Bilderkennung durch die strategische Platzierung von Rechtecken optimieren. Erweitern Sie Ihre .NET‑Anwendungen mit diesem unverzichtbaren Wissen.
 
 ## Vorverarbeitungsfilter für Bilder in der OCR-Bilderkennung
 
- Verbessern Sie die OCR-Genauigkeit mit Aspose.OCR für .NET, indem Sie es erkunden[Vorverarbeitungsfilter](./preprocessing-filters-for-image/)Laden Sie es jetzt herunter und erfahren Sie, wie Sie Ihre Bilder vor der Erkennung verfeinern. Dieses Tutorial gewährleistet eine nahtlose Integration und steigert die Genauigkeit und Effizienz.
+ Verbessern Sie die OCR‑Genauigkeit mit Aspose.OCR für .NET, indem Sie es erkunden[Vorverarbeitungsfilter](./preprocessing-filters-for-image/)Laden Sie es jetzt herunter und erfahren Sie, wie Sie Ihre Bilder vor der Erkennung verfeinern. Dieses Tutorial gewährleistet eine nahtlose Integration und steigert die Genauigkeit und Effizienz.
 
 ## Ergebniskorrektur mit Rechtschreibprüfung in der OCR-Bilderkennung
 
- Erzielen Sie eine beispiellose OCR-Genauigkeit mit[Aspose.OCR für .NET](./result-correction-with-spell-checking/). Unser Tutorial zur Ergebniskorrektur mit Rechtschreibprüfung ermöglicht es Ihnen, Wörterbücher anzupassen, Rechtschreibungen zu korrigieren und eine fehlerfreie Texterkennung mühelos sicherzustellen. Tauchen Sie mit Aspose.OCR in eine Welt der Präzision ein.
+ Erzielen Sie eine beispiellose OCR‑Genauigkeit mit[Aspose.OCR für .NET](./result-correction-with-spell-checking/). Unser Tutorial zur Ergebniskorrektur mit Rechtschreibprüfung ermöglicht es Ihnen, Wörterbücher anzupassen, Rechtschreibungen zu korrigieren und eine fehlerfreie Texterkennung mühelos sicherzustellen. Tauchen Sie mit Aspose.OCR in eine Welt der Präzision ein.
 
 ## Mehrseitiges Ergebnis als Dokument in der OCR-Bilderkennung speichern
 
@@ -129,45 +129,37 @@ Verbessern Sie die OCR-Genauigkeit mit Aspose.OCR für .NET. Korrigieren Sie die
 Nutzen Sie das Potenzial von Aspose.OCR für .NET. Mit dieser umfassenden Schritt‑für‑Schritt‑Anleitung können Sie mehrseitige OCR‑Ergebnisse mühelos als Dokumente speichern.
 ### [Text aus Bild mit Aspose OCR GPU in C# erkennen](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
 Entdecken Sie, wie Sie mit Aspose OCR GPU in C# Text aus Bildern erkennen und die Leistung steigern.
-
 ### [Bildvorverarbeitung für OCR in C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./preprocess-image-ocr-in-c-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie Bildvorverarbeitung in C# durchführen, um OCR‑Ergebnisse zu optimieren – ein umfassender Leitfaden.
-
 ### [Wie man die OCR‑Genauigkeit in C# mit Aspose OCR verbessert](./how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/)
 Steigern Sie die OCR‑Genauigkeit in C# mit Aspose OCR durch bewährte Techniken und Optimierungen.
-
 ### [Wie man asynchrones OCR in C# – Vollständige Schritt‑für‑Schritt‑Anleitung](./how-to-async-ocr-in-c-complete-step-by-step-guide/)
 Erfahren Sie, wie Sie asynchrones OCR in C# implementieren und die Leistung Ihrer Anwendung steigern.
-
 ### [Vorverarbeitung von Bild-OCR in C# – Komplettanleitung mit Filtern](./preprocess-image-ocr-in-c-complete-guide-with-filters/)
-Entdecken Sie, wie Sie Bild-OCR in C# mit verschiedenen Filtern vorverarbeiten, um die Erkennungsgenauigkeit zu steigern.
-### [Wie Sie Aspose OCR mit GPU verwenden – Schritt-für‑Schritt‑Anleitung](./how-to-use-aspose-ocr-with-gpu-step-by-step-guide/)
+Entdecken Sie, wie Sie Bild-OCR in C# mit verschiedenen Filtern vorverarbeiten, um die Erkennungsgenauität zu steigern.
+### [Wie Sie Aspose OCR mit GPU verwenden – Schritt‑für‑Schritt‑Anleitung](./how-to-use-aspose-ocr-with-gpu-step-by-step-guide/)
 Erfahren Sie, wie Sie Aspose OCR mithilfe von GPU‑Beschleunigung für schnellere Texterkennung einsetzen.
 ### [Texte aus PNG-Bildern extrahieren mit C# – Batch-OCR mit Aspose OCR](./extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/)
 Erfahren Sie, wie Sie mehrere PNG-Bilder per Batch mit C# und Aspose OCR verarbeiten und Text extrahieren.
-### [C# OCR-Tutorial: Text aus Bild mit Vorverarbeitung erkennen](./c-ocr-tutorial-recognize-text-from-image-with-preprocessing/)
+### [C# OCR‑Tutorial: Text aus Bild mit Vorverarbeitung erkennen](./c-ocr-tutorial-recognize-text-from-image-with-preprocessing/)
 Erfahren Sie, wie Sie mit Aspose.OCR für .NET Text aus Bildern erkennen und Vorverarbeitungsfilter anwenden, um die Genauigkeit zu steigern.
 ### [Text aus Bild mit Aspose OCR erkennen – GPU‑beschleunigtes C#‑Tutorial](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 Nutzen Sie GPU‑Beschleunigung, um Text aus Bildern schnell und präzise mit Aspose OCR in C# zu erkennen.
-
-### [Wie man ein Bild begradigt und den Kontrast erhöht, um die OCR-Genauigkeit zu verbessern](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
-Erfahren Sie, wie Sie Bilder ausrichten und den Kontrast steigern, um die OCR-Erkennungsgenauigkeit zu maximieren.
-### [Bild in PDF konvertieren in C# – Vollständiger OCR-Leitfaden](./convert-image-to-pdf-in-c-complete-ocr-guide/)
+### [Wie man ein Bild begradigt und den Kontrast erhöht, um die OCR‑Genauigkeit zu verbessern](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
+Erfahren Sie, wie Sie Bilder ausrichten und den Kontrast steigern, um die OCR‑Erkennungsgenauigkeit zu maximieren.
+### [Bild in PDF konvertieren in C# – Vollständiger OCR‑Leitfaden](./convert-image-to-pdf-in-c-complete-ocr-guide/)
 Erfahren Sie, wie Sie Bilder mit Aspose.OCR in PDFs umwandeln und dabei die OCR‑Funktion vollständig nutzen.
-
 ### [Bild‑zu‑PDF‑OCR mit Aspose OCR in C#: Schritt‑für‑Schritt‑Anleitung](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 Erfahren Sie, wie Sie mit Aspose OCR in C# Bilder in durchsuchbare PDFs umwandeln – vollständige Schritt‑für‑Schritt‑Anleitung.
-
 ### [Bildvorverarbeitung für OCR in C# – Genauigkeit mit Aspose OCR steigern](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 Erfahren Sie, wie Sie Bildvorverarbeitungsfilter in C# anwenden, um die OCR‑Genauigkeit mit Aspose OCR zu erhöhen.
 ### [Wie man Batch-OCR in C# mit der Aspose OCR Engine durchführt](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 Erfahren Sie, wie Sie mehrere Bilder in C# stapelweise mit der Aspose OCR Engine verarbeiten.
-### [OCR auf PNG mit GPU ausführen – Vollständiger C#-Leitfaden](./run-ocr-on-png-with-gpu-complete-c-guide/)
+### [OCR auf PNG mit GPU ausführen – Vollständiger C#‑Leitfaden](./run-ocr-on-png-with-gpu-complete-c-guide/)
 Erfahren Sie, wie Sie OCR auf PNG-Bildern mithilfe von GPU‑Beschleunigung in C# implementieren.
-### [OCR-Vorverarbeitungspipeline – Wie man Text aus einem Bild in C# erkennt](./ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
+### [OCR‑Vorverarbeitungspipeline – Wie man Text aus einem Bild in C# erkennt](./ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 Erfahren Sie, wie Sie mit einer Vorverarbeitungspipeline Text aus Bildern in C# präzise erkennen.
-
-### [c# OCR-Tutorial – Text aus Bild mit GPU‑Beschleunigung erkennen](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
+### [c# OCR‑Tutorial – Text aus Bild mit GPU‑Beschleunigung erkennen](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 Erfahren Sie, wie Sie mit GPU‑Beschleunigung Text aus Bildern in C# erkennen.
 ### [Texterkennung aus Bild mit GPU‑beschleunigtem OCR in C#](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
 Nutzen Sie GPU‑Beschleunigung, um Text aus Bildern schnell und präzise mit Aspose.OCR in C# zu erkennen.
@@ -207,7 +199,7 @@ Steigern Sie die OCR‑Genauigkeit, indem Sie Bild‑OCR mit Aspose OCR ausführ
 Nutzen Sie die GPU‑Beschleunigung, um OCR‑Ergebnisse in C# schneller zu erzielen und die Erkennungsgenauigkeit zu steigern.
 ### [Konsolen‑Logger in C# erstellen – Vollständige Anleitung zum automatischen Download & Korrektur von OCR‑Texten](./create-console-logger-in-c-full-guide-to-enable-auto-downloa/)
 Erstellen Sie einen Konsolen‑Logger in C# zur automatischen Protokollierung, automatischen Downloads und Korrektur von OCR‑Texten.
-### [Text aus Bild mit C# extrahieren – Vollständiger OCR-Leitfaden](./extract-text-from-image-with-c-complete-ocr-guide/)
+### [Text aus Bild mit C# extrahieren – Vollständiger OCR‑Leitfaden](./extract-text-from-image-with-c-complete-ocr-guide/)
 Erfahren Sie, wie Sie mit Aspose.OCR und C# Text aus Bildern extrahieren – Schritt für Schritt von der Bildvorbereitung bis zur Ergebnis‑Speicherung.
 ### [OCR mit Aspose OCR verbessern – Vollständiger C#‑Leitfaden](./how-to-improve-ocr-with-aspose-ocr-complete-c-guide/)
 Erfahren Sie, wie Sie die OCR‑Genauigkeit mit Aspose OCR und C# optimieren – Schritt für Schritt von der Bildvorbereitung bis zur Ergebnis‑Speicherung.
@@ -219,7 +211,7 @@ Nutzen Sie die GPU‑Beschleunigung von Aspose OCR, um Text aus Bildern in C# sc
 Erfahren Sie, wie Sie mit Aspose.OCR für .NET durchsuchbare PDFs in C# generieren – Schritt‑für‑Schritt‑Anleitung.
 ### [Text aus Bild in C# extrahieren – Auto‑Rotate OCR‑ und Deskew‑Leitfaden](./extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/)
 Nutzen Sie die Auto‑Rotate‑ und Deskew‑Funktionen von Aspose.OCR, um Texte aus Bildern in C# präzise zu extrahieren.
-### [Texterkennung aus PNG mit Aspose OCR – GPU‑beschleunigtes Batch‑Demo](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
+### [Texterkennung aus PNG mit GPU‑beschleunigtem OCR in C#](./recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/)
 Demonstriert die GPU‑beschleunigte Stapelverarbeitung von PNG‑Bildern zur schnellen Texterkennung mit Aspose OCR.
 ### [Durchsuchbares PDF mit Aspose OCR in C# erstellen](./create-searchable-pdf-with-aspose-ocr-in-c/)
 Erfahren Sie, wie Sie mit Aspose OCR in C# ein durchsuchbares PDF aus Bilddateien generieren.
@@ -229,7 +221,9 @@ Erfahren Sie, wie Sie OCR‑Leistung steigern und Text aus Bildern effizient ext
 Erfahren Sie, wie Sie Bildverzerrungen korrigieren und die OCR‑Präzision in C# mit Aspose.OCR steigern.
 ### [Wie man die OCR‑Genauigkeit in C# verbessert – Komplett‑Leitfaden](./how-to-improve-ocr-accuracy-in-c-complete-guide/)
 Erfahren Sie, wie Sie mit gezielten Einstellungen und Vorverarbeitung die OCR‑Genauigkeit in C# maximieren.
-### [Aspose OCR GPU: Text aus TIFF‑Bild mit C# erkennen](./aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/)
+### [Aspose OCR GPU: Schnelle Texterkennung mit C#](./aspose-ocr-gpu-fast-text-recognition-with-c/)
+Nutzen Sie GPU‑Beschleunigung, um Text mit Aspose OCR in C# schnell zu erkennen und die Leistung Ihrer Anwendung zu steigern.
+### [Wie man OCR auf TIFF‑Bild mit C# erkennt](./aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/)
 Nutzen Sie die GPU‑Beschleunigung von Aspose OCR, um Text aus TIFF‑Bildern effizient mit C# zu extrahieren.
 ### [Wie man Bilder entzerrt und die OCR‑Genauigkeit steigert – Vollständige Aspose OCR‑Anleitung](./how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/)
 Erfahren Sie, wie Sie Bildentzerrung anwenden, um die OCR‑Erkennungsrate mit Aspose OCR signifikant zu erhöhen.
@@ -259,9 +253,9 @@ Verarbeiten Sie mehrere JPG‑Scans parallel in C# mit Aspose.OCR, um die OCR‑
 Erfahren Sie, wie Sie den GPU‑Speicherverbrauch bei der OCR‑Verarbeitung in C# steuern und optimieren.
 ### [Texterkennung Bild mit Aspose OCR C# – Vollständiger Vorverarbeitungs‑Leitfaden](./recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/)
 Erfahren Sie, wie Sie mit Aspose OCR C# Text aus Bildern extrahieren und die Vorverarbeitung vollständig optimieren.
-### [Wie man ein Bild in C# entzerrt – Vollständiger OCR-Leitfaden](./how-to-deskew-image-in-c-complete-ocr-guide/)
+### [Wie man ein Bild in C# entzerrt – Vollständiger OCR‑Leitfaden](./how-to-deskew-image-in-c-complete-ocr-guide/)
 Lernen Sie, wie Sie schiefe Bilder in C# entzerren und die OCR‑Genauigkeit erhöhen.
-### [Wie man ein Bild in C# entzerrt – Vollständiger OCR-Vorverarbeitungsleitfaden](./how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/)
+### [Wie man ein Bild in C# entzerrt – Vollständiger OCR‑Vorverarbeitungsleitfaden](./how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/)
 Erfahren Sie, wie Sie Bildverzerrungen korrigieren und die OCR‑Genauigkeit mit einer umfassenden C#‑Entzerrungs‑Anleitung steigern.
 ### [OCR auf Bild ausführen – Vollständiger C#‑Leitfaden](./run-ocr-on-image-complete-c-guide/)
 Erfahren Sie, wie Sie OCR in C# vollständig implementieren und Ergebnisse effizient verarbeiten.
@@ -273,7 +267,7 @@ Erfahren Sie, wie Sie Bilder in C# optimal vorverarbeiten, um die OCR‑Genauigk
 Erfahren Sie, wie Sie mit Aspose OCR GPU‑Beschleunigung aktivieren, das Speicherlimit setzen und TIF‑Bilder effizient verarbeiten.
 ### [Wie man GPU in C# OCR‑Engine aktiviert – Vollständiger Programmierleitfaden](./how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/)
 Erfahren Sie, wie Sie die GPU‑Beschleunigung in der C# OCR‑Engine aktivieren und die Leistung Ihrer Texterkennung steigern.
-### [GPU-OCR in C# aktivieren – Komplettanleitung für schnellere Textextraktion](./enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/)
+### [GPU‑OCR in C# aktivieren – Komplettanleitung für schnellere Textextraktion](./enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/)
 Erfahren Sie, wie Sie die GPU‑Beschleunigung in Aspose.OCR für .NET aktivieren, um die Texterkennung deutlich zu beschleunigen.
 ### [OCR‑Vorverarbeitungsschritte in C# – Genauigkeit mit Aspose.OCR steigern](./ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/)
 Erfahren Sie, wie Sie OCR‑Vorverarbeitung in C# implementieren, um die Erkennungsgenauigkeit mit Aspose.OCR zu maximieren.
@@ -281,18 +275,19 @@ Erfahren Sie, wie Sie OCR‑Vorverarbeitung in C# implementieren, um die Erkennu
 Nutzen Sie die GPU, um OCR‑Leistung in C# zu steigern. Schritt‑für‑Schritt‑Anleitung zur Aktivierung und Optimierung mit Aspose.OCR.
 ### [OCR‑Ressourcen in Aspose.OCR vorladen – Vollständige Setup‑Anleitung](./preload-ocr-resources-in-aspose-ocr-complete-setup-guide/)
 Laden Sie OCR‑Ressourcen vorab, um die Erkennungsleistung zu steigern und die Initialisierung zu beschleunigen.
-### [Text aus Bild in C# erkennen – Vollständiges OCR-Beispiel](./recognize-text-from-image-in-c-full-ocr-example/)
+### [Text aus Bild in C# erkennen – Vollständiges OCR‑Beispiel](./recognize-text-from-image-in-c-full-ocr-example/)
 Ein vollständiges C#‑Beispiel, das zeigt, wie man mit Aspose.OCR Text aus Bildern erkennt und Ergebnisse speichert.
 ### [Bildvorverarbeitung für OCR in C# – vollständiger Programmierleitfaden](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
 Erfahren Sie, wie Sie Bilder in C# für die OCR optimal vorverarbeiten und die Erkennungsgenauigkeit steigern.
 ### [Texterkennung aus Bild mit Aspose OCR GPU](./recognize-text-from-image-using-aspose-ocr-gpu/)
 Nutzen Sie die GPU‑Beschleunigung von Aspose OCR, um Text aus Bildern schneller und präziser zu erkennen.
-### [Bild entzerren in C# – vollständiger Aspose.OCR-Leitfaden](./how-to-deskew-image-in-c-complete-aspose-ocr-guide/)
+### [Bild entzerren in C# – vollständiger Aspose.OCR‑Leitfaden](./how-to-deskew-image-in-c-complete-aspose-ocr-guide/)
 Erfahren Sie, wie Sie Bilder mit Aspose.OCR in C# entzerren und die OCR‑Genauigkeit steigern.
 ### [Texterkennung aus Bild in ASP.NET Core – Upload für OCR](./recognize-text-from-image-in-asp-net-core-upload-for-ocr/)
 Erfahren Sie, wie Sie in ASP.NET Core Bilder hochladen und mit Aspose.OCR Text extrahieren.
 ### [OCR auf Bild mit Aspose – Vollständiger C#‑Leitfaden](./perform-ocr-on-image-with-aspose-complete-c-guide/)
 Erfahren Sie, wie Sie mit Aspose.OCR in C# ein Bild vollständig analysieren und Text extrahieren – Schritt für Schritt.
+### [Wie man den Rechtschreibprüfungs-Postprozessor mit Aspose OCR und KI ausführt](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
 
 ## Häufig gestellte Fragen
 

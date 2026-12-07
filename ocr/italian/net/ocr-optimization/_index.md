@@ -62,6 +62,9 @@ Salva senza sforzo i risultati OCR multipagina come documenti con Aspose.OCR per
 Utilizzando l'elenco dei tutorial Aspose.OCR per .NET, puoi accedere a risorse aggiuntive e rimanere aggiornato sugli ultimi progressi nell'ottimizzazione OCR. Immergiti nel mondo della precisione e dell'efficienza con i tutorial Aspose.OCR per .NET.
 
 ## Tutorial di Ottimizzazione OCR
+### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+
+
 ### [Esegui OCR su Immagine con Accelerazione GPU – Guida Completa C#](./perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/)
 Scopri come sfruttare la GPU per accelerare l'OCR su immagini con Aspose.OCR per .NET usando C#.
 ### [Come correggere l'inclinazione dell'immagine in C# – Guida completa alla pre‑elaborazione OCR](./how-to-deskew-image-in-c-full-ocr-pre-processing-guide/)

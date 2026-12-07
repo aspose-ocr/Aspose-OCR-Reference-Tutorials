@@ -58,7 +58,7 @@ weight: 25
 ### [C# 中的 OCR 前處理步驟 – 使用 Aspose.OCR 提升準確度](./ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/)
 了解如何在 C# 中使用 Aspose.OCR 的前處理功能，提升 OCR 識別精度與效能的完整教學。
 ### [在 C# 中預處理圖像以進行 OCR – 完整程式設計指南](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
-學習如何在 C# 中使用 Aspose.OCR 進行圖像預處理，提升 OCR 準確度的完整步驟指南。
+深入了解如何在 C# 中使用 Aspose.OCR 進行圖像預處理，提升文字辨識精度與效能。
 
 ## 在 OCR 圖像辨識中使用拼寫檢查進行結果校正
 
@@ -124,41 +124,18 @@ weight: 25
 ### [使用 Aspose OCR 進行影像文字辨識 – GPU 加速 C# 教程](./recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
 探索使用 Aspose OCR 的 GPU 加速功能，以 C# 執行影像文字辨識，提高效能與準確度。
 
-
-
-
-
-
-
 ### [在 OCR 影像辨識中校正圖像傾斜並提升對比度](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 ### [在 C# 中將圖像轉換為 PDF – 完整 OCR 指南](./convert-image-to-pdf-in-c-complete-ocr-guide/)
 本完整指南教您如何在 C# 中使用 Aspose.OCR 將圖像轉換為 PDF，涵蓋從 OCR 識別到 PDF 生成的全流程。
-
-
-
-
-
-
 
 ### [在 C# 中使用 Aspose OCR 引擎批次 OCR](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 使用 Aspose OCR 引擎在 C# 中批次處理 OCR 任務，提高效率與準確性。
 ### [在 C# 中預處理圖像 OCR – 提升 Aspose OCR 準確度](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 
-
-
-
-
-
-
 ### [C# OCR 教程 – 使用 GPU 加速辨識影像文字](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 利用 GPU 加速，快速且高效地從影像中辨識文字的完整 C# 教學。
 ### [預處理影像以提升 OCR 準確度 – 使用 Aspose OCR](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 了解如何使用 Aspose OCR 進行影像預處理，以提升文字辨識的準確性與效能。
-
-
-
-
-
 
 ### [從圖像提取文字 – 完整的 C# OCR 指南（含噪聲降低）](./extract-text-from-image-complete-c-ocr-guide-with-noise-redu/)
 ### [Aspose OCR GPU：使用 C# 進行快速文字辨識](./aspose-ocr-gpu-fast-text-recognition-with-c/)
@@ -293,14 +270,14 @@ A: Aspose 提供永久授權與訂閱授權，您可依部署需求與預算選�
 **最後更新：** 2025-12-22  
 **測試環境：** Aspose.OCR for .NET（最新穩定版）  
 **作者：** Aspose
-### [在 C# 中使用 GPU 加速 OCR 從圖像辨識文字](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
+### [在 C# 中使用 GPU 加速 OCR – 完整 C# 指南](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
 利用 GPU 加速的 Aspose.OCR，在 C# 應用程式中快速且高效地從圖像提取文字。
-### [在 C# 中使用 Aspose OCR GPU 辨識圖像文字](./recognize-text-from-image-using-aspose-ocr-gpu-in-c/)
-利用 GPU 加速的 Aspose OCR，在 C# 應用程式中快速且高精度地提取圖像文字。
-### [使用 Aspose OCR 執行 OCR – GPU 加速 C# 指南](./how-to-perform-ocr-with-aspose-ocr-gpu-accelerated-c-guide/)
-### [使用 Aspose OCR 進行圖像 OCR – GPU 加速 C# 指南](./how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/)
-### [在 C# 中提取圖像文字 – 完整 OCR 教學](./extract-text-from-image-in-c-complete-ocr-guide/)
-### [在 C# 中使用 Aspose OCR 進行圖像 OCR – GPU 加速 C# 指南](./how-to-ocr-image-with-aspose-ocr-gpu-c-guide/)
+### [在 C# 中使用 Aspose OCR GPU 從圖像辨識文字](./recognize-text-from-image-with-aspose-ocr-gpu-in-c/)
+利用 GPU 加速的 Aspose OCR，快速從圖像中提取文字，提升效能與精確度。
+### [在 C# 中使用 Aspose OCR 與 AI 執行拼寫檢查後處理](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+結合 Aspose OCR 與 AI 進行拼寫檢查後處理，提高文字辨識準確度。
+### [在 C# 中使用 Aspose OCR GPU 從圖像辨識文字 – 完整 C# 教程](./recognize-text-from-image-with-aspose-ocr-gpu-c-guide/)
+利用 GPU 加速的 Aspose OCR，快速從圖像中提取文字，提升效能與精確度。
 ### [在 C# 中使用 Aspose OCR 將圖像轉為 PDF OCR：逐步指南](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 說明如何在 C# 中使用 Aspose OCR 將圖像轉換為可搜尋的 PDF，完整步驟指引。
 

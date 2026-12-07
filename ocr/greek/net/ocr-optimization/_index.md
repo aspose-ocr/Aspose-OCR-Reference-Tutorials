@@ -138,15 +138,15 @@ weight: 25
 Εξερευνήστε την απρόσκοπτη ενσωμάτωση OCR με το Aspose.OCR για .NET. Αναγνωρίστε κείμενο από εικόνες με ακρίβεια.
 ### [Προετοιμάστε ορθογώνια στο OCR Image Recognition](./prepare-rectangles/)
 Ξεκλειδώστε τις δυνατότητες του Aspose.OCR για .NET με τον ολοκληρωμένο οδηγό μας. Μάθετε βήμα προς βήμα πώς να προετοιμάζετε ορθογώνια για αναγνώριση εικόνας. Αναβαθμίστε τις εφαρμογές σας .NET με απρόσκοπτη ενσωμάτωση OCR.
-### [Προεπεξεργασία φίλτρων για εικόνα στην Αναγνώριση εικόνας OCR](./preprocessing-filters-for-image/)
+### [Preprocessing filters for image in OCR Image Recognition](./preprocessing-filters-for-image/)
 Εξερευνήστε το Aspose.OCR για .NET. Ενισχύστε την ακρίβεια OCR με φίλτρα προεπεργασίας. Κάντε λήψη τώρα για απρόσκοπτη ενσωμάτωση.
 ### [Διόρθωση αποτελεσμάτων με ορθογραφικό έλεγχο στην αναγνώριση εικόνας OCR](./result-correction-with-spell-checking/)
 Βελτιώστε την ακρίβεια OCR με το Aspose.OCR για .NET. Διορθώστε την ορθογραφία, προσαρμόστε τα λεξικά και επιτύχετε την αναγνώριση κειμένου χωρίς σφάλματα χωρίς κόπο.
 ### [Πώς να χρησιμοποιήσετε το Aspose OCR με GPU – Οδηγός βήμα‑βήμα](./how-to-use-aspose-ocr-with-gpu-step-by-step-guide/)
 Ανακαλύψτε πώς να εκμεταλλευτείτε την επιτάχυνση GPU με το Aspose OCR για βέλτιστη απόδοση.
-### [Προεπεξεργασία εικόνας OCR σε C# – Πλήρης οδηγός με φίλτρα](./preprocess-image-ocr-in-c-complete-guide-with-filters/)
+### [Preprocess Image OCR in C# – Complete guide with filters](./preprocess-image-ocr-in-c-complete-guide-with-filters/)
 Μάθετε πώς να προετοιμάσετε εικόνες για OCR σε C# χρησιμοποιώντας διάφορα φίλτρα για βέλτιστη ακρίβεια.
-### [Εξαγωγή κειμένου από εικόνες PNG με C# – Batch OCR χρησιμοποιώντας Aspose OCR](./extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/)
+### [Extract text from images PNG with C# – Batch OCR using Aspose OCR](./extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/)
 Μάθετε πώς να εξάγετε κείμενο από πολλαπλά αρχεία PNG σε C# χρησιμοποιώντας το Aspose OCR για μαζική επεξεργασία.
 ### [c# OCR σεμινάριο: Αναγνώριση κειμένου από εικόνα με προεπεξεργασία](./c-ocr-tutorial-recognize-text-from-image-with-preprocessing/)
 Μάθετε πώς να αναγνωρίζετε κείμενο από εικόνες με προεπεξεργασία χρησιμοποιώντας Aspose.OCR σε C#.
@@ -160,10 +160,10 @@ weight: 25
 Μάθετε πώς να μετατρέψετε εικόνες σε PDF χρησιμοποιώντας το Aspose.OCR σε C# με πλήρη διαδικασία OCR.
 ### [Πώς να εκτελέσετε Batch OCR σε C# με τη μηχανή Aspose OCR](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 Μάθετε πώς να επεξεργάζεστε μεγάλους όγκους εικόνων με OCR σε C# χρησιμοποιώντας τη μηχανή Aspose OCR.
-### [Προεπεξεργασία εικόνας OCR σε C# – Βελτιώστε την ακρίβεια με το Aspose OCR](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
+### [Preprocess Image OCR in C# – Complete guide to boost accuracy with Aspose OCR](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 Ανακαλύψτε πώς να προετοιμάσετε εικόνες OCR σε C# για μέγιστη ακρίβεια χρησιμοποιώντας το Aspose OCR.
-### [Προεπεξεργασία εικόνας για OCR – Βελτιώστε την ακρίβεια με Aspose OCR](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
-Αναβαθμίστε την ακρίβεια OCR με προεπεξεργασία εικόνας χρησιμοποιώντας το Aspose OCR.
+### [Preprocess Image for OCR – Boost Accuracy with Aspose OCR](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
+Αναβαθμίστε την ακρίβεια OCR με προεπεξεργασία εικόνας χρησιμοποιώντας Aspose OCR.
 ### [c# OCR σεμινάριο – Αναγνώριση κειμένου από εικόνα με επιτάχυνση GPU](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 Εκμεταλλευτείτε την επιτάχυνση GPU για γρήγορη και ακριβή αναγνώριση κειμένου από εικόνες με το Aspose.OCR σε C#.
 ### [recognize text from image using GPU‑accelerated OCR in C#](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
@@ -175,10 +175,10 @@ weight: 25
 Μάθετε πώς να εφαρμόζετε φίλτρα προεπεξεργασίας στο Aspose OCR για βελτιωμένη ακρίβεια εξαγωγής κειμένου.
 ### [c# OCR οδηγός – Εξαγωγή κειμένου από εικόνες με επιτάχυνση GPU](./c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/)
 Ανακαλύψτε πώς να χρησιμοποιήσετε την επιτάχυνση GPU για γρήγορη εξαγωγή κειμένου από εικόνες με Aspose.OCR σε C#.
-### [Προεπεξεργασία εικόνας OCR σε C# – Πλήρης οδηγός για βελτίωση της ακρίβειας](./preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/)
+### [Preprocess Image OCR in C# – Complete guide for improving accuracy](./preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/)
 Ανακαλύψτε τεχνικές προεπεξεργασίας εικόνας σε C# για μεγιστοποίηση της ακρίβειας OCR.
 ### [Πώς να κάνετε Batch OCR σε C# – Πλήρης οδηγός για εξαγωγή κειμένου από εικόνες](./how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/)
-Μάθετε πώς να επεξεργάζεστε μεγάλες ποσότητες εικόνων με OCR σε C#, βήμα‑βήμα οδηγίες για αποδοτική εξαγωγή κειμένου.
+Μάθετε πώς να επεξεργάζεστε μεγάλες ποσότητες εικόνων με OCR σε C# βήμα‑βήμα οδηγίες για αποδοτική εξαγωγή κειμένου.
 ### [Πώς να εκτελέσετε OCR σε C# – Πλήρης οδηγός με προεπεξεργασία](./how-to-perform-ocr-in-c-complete-guide-with-pre-processing/)
 Μάθετε βήμα‑βήμα πώς να υλοποιήσετε OCR σε C# με πλήρη προεπεξεργασία εικόνας για βέλτιστα αποτελέσματα.
 ### [Πώς να ενεργοποιήσετε την GPU για OCR σε C# – Αναγνώριση κειμένου](./how-to-enable-gpu-for-ocr-in-c-recognize-text/)
@@ -189,7 +189,7 @@ weight: 25
 Μάθετε πώς να ευθυγραμμίσετε εικόνες για βέλτιστη αναγνώριση OCR με C# χρησιμοποιώντας Aspose.OCR.
 ### [Preprocess Image OCR in C# – Complete Guide to Clean, Contrast‑Boosted Text Extraction](./preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/)
 ### [Result Correction with Spell Checking in OCR Image Recognition](./result-correction-with-spellchecking/)
-### [Πώς να διορθώσετε την κλίση εικόνας και να εκτελέσετε OCR σε C# – Πλήρης Οδηγός](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
+### [Πώς να διορθώσετε την κλίση της εικόνας και να εκτελέσετε OCR σε C# – Πλήρης Οδηγός](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
 Μάθετε πώς να ευθυγραμμίσετε εικόνες και να εφαρμόσετε OCR με Aspose.OCR σε C# βήμα‑βήμα.
 ### [Παράδειγμα Aspose OCR – Ενεργοποίηση ορθογραφικού ελέγχου και διόρθωση σφαλμάτων σε C#](./aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/)
 Ενεργοποιήστε τον ορθογραφικό έλεγχο στο Aspose OCR και διορθώστε σφάλματα κειμένου σε εφαρμογές C#.
@@ -230,7 +230,7 @@ weight: 25
 ### [Δημιουργία PDF με δυνατότητα αναζήτησης με Aspose OCR – Πλήρης Οδηγός Προγραμματισμού](./create-searchable-pdf-with-aspose-ocr-complete-programming-g/)
 Μάθετε πώς να μετατρέψετε εικόνες σε αναζητήσιμα PDF χρησιμοποιώντας Aspose OCR με βήμα‑βήμα οδηγίες προγραμματισμού.
 ### [Πώς να διορθώσετε την κλίση εικόνας – Πλήρης οδηγός C# για προεπεξεργασία OCR](./how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/)
-Μάθετε πώς να αφαιρέσετε την κλίση από εικόνες με Aspose.OCR σε C#, βελτιώνοντας την ακρίβεια του OCR.
+Μάθετε πώς να αφαιρέσετε την κλίση από εικόνες με Aspose.OCR σε C# βελτιώνοντας την ακρίβεια του OCR.
 ### [Πώς να διορθώσετε την κλίση εικόνας με Aspose OCR – Πλήρης οδηγός C#](./how-to-deskew-image-with-aspose-ocr-complete-c-guide/)
 Μάθετε πώς να αφαιρέσετε την κλίση από εικόνες χρησιμοποιώντας Aspose OCR σε C# για βελτιωμένη ακρίβεια OCR.
 ### [Πώς να κάνετε Batch OCR σε C# – Γρήγορος τρόπος εξαγωγής κειμένου από αρχεία PNG](./how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
@@ -245,7 +245,7 @@ weight: 25
 Μάθετε πώς να χρησιμοποιήσετε την επιτάχυνση GPU με Aspose.OCR σε C# για γρήγορη εξαγωγή κειμένου από αποδείξεις.
 ### [Ομαδική OCR Εικόνων σε C# – Παράλληλη OCR Σαρωμένων JPG](./batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/)
 Μάθετε πώς να επεξεργάζεστε πολλαπλές JPG σαρώσεις ταυτόχρονα με Aspose.OCR σε C# για γρήγορη εξαγωγή κειμένου.
-### [Αναγνώριση κειμένου σε εικόνα με Aspose OCR C# – Πλήρης Οδηγός Προεπεξεργασίας](./recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/)
+### [Αναγνώριση κειμένου από εικόνα με Aspose OCR C# – Πλήρης Οδηγός Προεπεξεργασίας](./recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/)
 Μάθετε πώς να βελτιστοποιήσετε την αναγνώριση κειμένου σε εικόνες με Aspose OCR C#, εφαρμόζοντας πλήρη προεπεξεργασία για μέγιστη ακρίβεια.
 ### [Περιορισμός χρήσης μνήμης GPU σε C# OCR – Πλήρης Οδηγός](./limit-gpu-memory-usage-in-c-ocr-complete-guide/)
 Μάθετε πώς να περιορίσετε τη μνήμη GPU κατά την εκτέλεση OCR σε C# για βέλτιστη απόδοση και σταθερότητα.
@@ -278,6 +278,9 @@ weight: 25
 ### [Προεπεξεργασία εικόνας για OCR σε C# – Πλήρης προγραμματιστικός οδηγός](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
 ### [Εκτέλεση OCR σε εικόνα με Aspose – Πλήρης οδηγός C#](./perform-ocr-on-image-with-aspose-complete-c-guide/)
 Οδηγός βήμα‑βήμα για την υλοποίηση OCR σε εικόνα με Aspose χρησιμοποιώντας C#.
+
+### [Πώς να εκτελέσετε postprocessor ορθογραφικού ελέγχου με Aspose OCR και AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+Μάθετε πώς να ενσωματώσετε AI‑βασισμένο ορθογραφικό postprocessor στο Aspose OCR για βελτιωμένη ακρίβεια.
 
 ## Συχνές Ερωτήσεις
 

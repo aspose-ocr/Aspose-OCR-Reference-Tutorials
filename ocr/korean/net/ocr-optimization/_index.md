@@ -59,7 +59,7 @@ Aspose.OCR for .NET를 사용하여 [전처리 필터](./preprocessing-filters-f
 ### [C#에서 이미지 OCR 전처리 – 필터를 활용한 완전 가이드](./preprocess-image-ocr-in-c-complete-guide-with-filters/)
 .NET용 Aspose.OCR으로 이미지 전처리 필터를 적용해 OCR 정확도를 높이는 방법을 단계별로 안내합니다.
 ### [OCR 이미지 인식에서 맞춤법 검사를 통한 결과 수정](./result-correction-with-spell-checking/)
-.NET용 Aspose.OCR을 사용하여 OCR 정확도를 향상하세요. 철자를 수정하고, 사전을 사용자 정의하고, 오류 없는 텍스트 인식을 쉽게 달성할 수 있습니다.
+.NET용 Aspose.OCR을 사용하여 OCR 정확도를 향상하세요. 철자를 수정하고, 사전을 사용자 정의하고, 오류 없는 텍스트 인식을 쉽게 달성합니다.
 ### [OCR 이미지 인식에서 여러 페이지 결과를 문서로 저장](./save-multipage-result-as-document/)
 .NET용 Aspose.OCR의 잠재력을 활용해 보세요. 이 포괄적인 단계별 가이드를 사용하여 여러 페이지의 OCR 결과를 문서로 쉽게 저장할 수 있습니다.
 ### [GPU와 함께 Aspose OCR 사용 방법 – 단계별 가이드](./how-to-use-aspose-ocr-with-gpu-step-by-step-guide/)
@@ -247,7 +247,7 @@ Aspose.OCR 사용 전 OCR 리소스를 사전 로드하고 최적의 성능을 �
 ### [Aspose OCR GPU를 사용한 이미지 텍스트 인식](./recognize-text-from-image-using-aspose-ocr-gpu/)
 Aspose OCR GPU를 활용해 이미지에서 텍스트를 빠르고 정확하게 인식하는 방법을 안내합니다.
 ### [C#에서 이미지 기울기 보정하기 – 완전한 Aspose.OCR 가이드](./how-to-deskew-image-in-c-complete-aspose-ocr-guide/)
-Aspose.OCR를 사용해 C#에서 이미지의 기울기를 자동으로 보정하고 정확한 텍스트 인식을 구현하는 방법을 단계별로 안내합니다.
+Aspose OCR를 사용해 C#에서 이미지의 기울기를 자동으로 보정하고 정확한 텍스트 인식을 구현하는 방법을 단계별로 안내합니다.
 ### [C#에서 OCR을 위한 이미지 전처리 – 완전한 프로그래밍 가이드](./preprocess-image-for-ocr-in-c-complete-programming-guide/)
 Aspose.OCR와 함께 C#에서 이미지 전처리 과정을 단계별로 배워 OCR 정확도를 높이세요.
 ### [ASP.NET Core에서 이미지 텍스트 인식 – 업로드를 통한 OCR](./recognize-text-from-image-in-asp-net-core-upload-for-ocr/)
@@ -256,6 +256,9 @@ Aspose와 C#을 활용해 이미지에서 텍스트를 추출하는 전체 과�
 
 ### [C#에서 이미지에서 PDF OCR 수행 – 단계별 가이드](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 C#에서 Aspose OCR을 사용해 이미지를 PDF로 변환하고 OCR을 수행하는 단계별 가이드입니다.
+
+### [Aspose OCR 및 AI를 사용한 맞춤법 검사 후처리 실행 방법](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
+Aspose OCR과 AI를 결합해 맞춤법 검사 후처리를 적용하고 텍스트 정확도를 높이는 단계별 가이드.
 
 ## 자주 묻는 질문
 
