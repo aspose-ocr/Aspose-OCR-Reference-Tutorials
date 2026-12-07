@@ -45,7 +45,7 @@ tags:
 - spellcheck
 - Aspose
 - C#
-title: How to run spellcheck postprocessor using Aspose OCR and AI
+title: Run Aspose OCR spellcheck postprocessor with AI in C#
 url: /net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
@@ -168,7 +168,7 @@ Now you invoke the core operation that the tutorial is built around – **run sp
 
 ```csharp
 // Execute the spell‑check processor on the OCR result
-ai.RunPostprocessor(ocrResult);
+ai.RunPostProcessor(ocrResult);
 ```
 
 The method modifies the internal state of `spellChecker`. No return value is needed because the processor stores its output internally.
@@ -179,7 +179,7 @@ After the post‑processor finishes, you can read the corrected text from the pr
 
 ```csharp
 // The processor returns a list; the first element corresponds to the input page
-var corrected = spellChecker.GetResult()[0].RecognitionText;
+var corrected = spellChecker.GetResults()[0].RecognitionText;
 
 // Show the corrected text in the console
 Console.WriteLine("CORRECTED RESULT");
@@ -254,12 +254,12 @@ class Program
         // -------------------------------------------------
         // Step 5: Run spell‑check post‑processor
         // -------------------------------------------------
-        ai.RunPostprocessor(ocrResult);
+        ai.RunPostProcessor(ocrResult);
 
         // -------------------------------------------------
         // Step 6: Retrieve corrected text
         // -------------------------------------------------
-        string corrected = spellChecker.GetResult()[0].RecognitionText;
+        string corrected = spellChecker.GetResults()[0].RecognitionText;
         Console.WriteLine("CORRECTED RESULT");
         Console.WriteLine(corrected);
 
@@ -284,14 +284,12 @@ If you encounter an exception like `ModelNotFoundException`, double‑check that
 | Question | Answer |
 |----------|--------|
 | **Do I need an internet connection?** | Only for the first run when the model is auto‑downloaded. Subsequent runs use the cached files. |
-| **Can I run the processor on multiple pages?** | Yes. After `RunPostprocessor`, each page’s corrected text is accessible via `spellChecker.GetResult()[i]`. |
+| **Can I run the processor on multiple pages?** | Yes. After `RunPostProcessor`, each page’s corrected text is accessible via `spellChecker.GetResults()[i]`. |
 | **Is the spell‑check processor thread‑safe?** | The `AsposeAI` instance is not thread‑safe. Create a separate instance per thread or protect calls with a lock. |
 | **What if I want to disable auto‑download?** | Set `AllowAutoDownload = false` and manually place the model files in `DirectoryModelPath`. |
-| **How do I change the language of the spell‑check model?** | Use a different model package (e.g., `en‑spell‑check.bin` for English, `fr‑spell‑check.bin` for French
+| **How do I change the language of the spell‑check model?** | Use a different model package (e.g., `en‑spell‑check.bin` for English, `fr‑spell‑check.bin` for French) |
 
-
-## What Should You Learn Next?
-
+## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
