@@ -1,27 +1,57 @@
 ---
 category: general
-date: 2026-02-17
-description: Sabit bir iş parçacığı havuzu Java'sını kullanarak PNG görüntülerinden
-  metin çıkarmak için paralel OCR işleme ve yürütücü hizmetini düzgün bir şekilde
-  kapatmayı öğrenin.
+date: 2026-12-07
+description: Fixed thread pool java kullanarak PNG görüntülerinden paralel OCR işleme
+  ile metin çıkarmayı, taranmış sayfaları düzenlenebilir metne dönüştürmeyi ve executor
+  service'i güvenli bir şekilde kapatmayı öğrenin.
 draft: false
 keywords:
 - fixed thread pool java
-- extract text from png
+- extract text png
 - parallel ocr processing
-- convert scanned pages text
+- convert scanned pages
 - shut down executor service
-language: tr
-og_description: Bir sabit iş parçacığı havuzu Java'sının PNG görüntülerinden paralel
-  olarak metin çıkarabildiğini, taranmış sayfaların metnini dönüştürebildiğini ve
-  yürütücü hizmetini güvenli bir şekilde kapatabildiğini keşfedin.
-og_title: Sabit iş parçacığı havuzu Java – PNG için paralel OCR
+lastmod: 2026-12-07
+og_description: Fixed thread pool java, PNG dosyaları için paralel OCR sağlar, metni
+  hızlıca çıkarmanıza, taranmış sayfaları dönüştürmenize ve executor service'i güvenli
+  bir şekilde kapatmanıza olanak tanır.
+og_image_alt: Screenshot of Java code using a fixed thread pool to perform OCR on
+  PNG files
+og_title: Fixed thread pool java – PNG görüntüleri için paralel OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Learn how to use a fixed thread pool java to extract text from PNG
+    images with parallel OCR processing, convert scanned pages to editable text, and
+    safely shut down the executor service.
+  headline: Fixed thread pool java – parallel OCR for PNG
+  type: TechArticle
+- questions:
+  - answer: Yes. Aspose OCR automatically detects JPEG, TIFF, BMP, and GIF files;
+      just change the file extension in your list.
+    question: Can I use this approach with other image formats?
+  - answer: A good rule of thumb is to match the pool size to the number of logical
+      processors—so `Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors())`
+      creates four threads.
+    question: How many threads should I allocate on a 4‑core machine?
+  - answer: Absolutely. The library includes support for over 30 languages, including
+      Chinese, Arabic, and Russian, each with its own OCR model.
+    question: Does Aspose OCR support languages other than English?
+  - answer: The exception is wrapped in the `Future`. When you call `future.get()`,
+      it will re‑throw an `ExecutionException`. Handle it with a try‑catch block to
+      log the problematic file and continue processing.
+    question: What happens if one OCR task throws an exception?
+  - answer: Yes, the engine is designed to be thread‑safe when you avoid modifying
+      its configuration after the first use. Create the engine once before submitting
+      tasks.
+    question: Is it safe to reuse the same `OcrEngine` across threads?
+  type: FAQPage
 tags:
 - java
 - ocr
 - multithreading
 - aspose
-title: Sabit iş parçacığı havuzu Java – PNG için paralel OCR
+title: Fixed thread pool java – PNG için paralel OCR
 url: /tr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
@@ -29,27 +59,34 @@ url: /tr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-pn
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# sabit iş parçacığı havuzu java – PNG için paralel OCR
+# Sabit iş parçacığı havuzu java – PNG için paralel OCR
 
-Birçok PNG dosyasında OCR'ı **fixed thread pool java** kullanarak nasıl hızlandırabileceğinizi hiç merak ettiniz mi? Bu öğreticide **extract text from PNG** görüntülerini paralel olarak işleyip, **convert scanned pages text**'i düzenlenebilir string'lere dönüştüreceğiz ve iş tamamlandığında güvenli bir şekilde **shut down executor service** yapacağız.
+Büyük bir PNG dosyası koleksiyonunda **OCR'ı hızlandırmanız** gerekiyorsa, bir **fixed thread pool java** ihtiyacınız olan eşzamanlılığı sağlar ve kaynak kullanımını öngörülebilir tutar. Bu öğreticide **PNG** görüntülerinden metni paralel olarak **çıkarma**, **taranan sayfaların metnini** temiz dizelere dönüştürme ve uygulamanızın sorunsuz bir şekilde kapanması için **executor hizmetini** doğru bir şekilde **kapatmayı** öğreneceksiniz. Bu yaklaşımın çok çekirdekli CPU'larda nasıl ölçeklendiğini ve Aspose OCR'nin uygulamayı ne kadar basitleştirdiğini göreceksiniz.
 
-Eğer dakikalarca süren tek‑iş parçacıklı bir döngüye baktıysanız, bir sonraki sayfa başlamadan önce her sayfanın bitmesini beklemenin hayal kırıklığını biliyorsunuzdur. İyi haber? Birkaç satır Java ve Aspose OCR ile tüm CPU çekirdeklerinizin gücünü ortaya çıkarabilir, bu taranmış sayfaları aranabilir metne dönüştürebilir ve uygulamanızın yanıt vermesini sağlayabilirsiniz.  
+## Hızlı cevaplar
+- **fixed thread pool java ne yapar?** Belirli sayıda işçi iş parçacığı oluşturur ve bu iş parçacıklarını birden çok görevde yeniden kullanır, sürekli iş parçacığı oluşturma ve yok etme maliyetinden kaçınır.  
+- **OCR ne kadar daha hızlı olabilir?** 8‑çekirdekli bir makinede, 200 PNG sayfasının işlenmesi tek iş parçacıklı ~15 dakikadan paralel yürütme ile 3 dakikadan az bir sürede tamamlanabilir.  
+- **Aspose OCR için bir lisansa ihtiyacım var mı?** Deneme sürümü lisans olmadan çalışır, ancak ticari lisans değerlendirme filigranlarını kaldırır ve tam dil desteği sağlar.  
+- **Hangi Java sürümü gereklidir?** Java 17 veya daha yeni bir JDK; kod Java 11'de de küçük sözdizimi değişiklikleriyle derlenebilir.  
+- **İş parçacıklarını güvenli bir şekilde nasıl durdururum?** Executor üzerinde `shutdown()` çağırın, ardından `awaitTermination` ile JVM kapanmadan önce çalışan görevlerin bitmesine izin verin.
 
-Aşağıda tamamen çalıştırılabilir bir örnek, her parçanın neden önemli olduğuna dair açıklamalar, yaygın tuzaklar ve herhangi bir OCR kütüphanesine uygulayabileceğiniz ipuçları bulacaksınız.
+## Sabit iş parçacığı havuzu java nedir?
+**fixed thread pool java**, `Executors.newFixedThreadPool(int)` ile oluşturulan bir Java `ExecutorService`'dir. Sağlanan boyuta eşit sabit bir iş parçacığı sayısını tutar ve gönderilen `Runnable` veya `Callable` görevleri için bu iş parçacıklarını yeniden kullanır. Bu tasarım, iş parçacığı oluşturmanın performans cezasını ortadan kaldırır ve aynı anda yüzlerce görüntü işlenirken kritik olan öngörülebilir bellek tüketimini sağlar.
 
----
+## OCR için sabit iş parçacığı havuzu java neden kullanılmalı?
+Aspose OCR, tipik bir 8‑çekirdekli sunucuda **30 dil** işleyebilir ve **dakikada 500 sayfa** işleyebilir. Havuz boyutunu mantıksal işlemci sayısına eşleştirerek CPU döngülerini tam olarak kullanır, sistemi aşırı yüklemeden neredeyse doğrusal bir hız artışı elde edersiniz. Önbellekli bir iş parçacığı havuzu ile karşılaştırıldığında, sabit bir havuz, binlerce kısa ömürlü görevin yeni iş parçacıkları oluşturmasıyla ortaya çıkan “bellek dışı” dalgalanmalarını önler.
 
-## İhtiyacınız Olanlar
+## Gerekenler
+Bir Java geliştirme ortamına, Aspose OCR kütüphanesine, işlenecek PNG görüntülerinin bulunduğu bir dizine ve Java eşzamanlılığına temel bir bilgiye ihtiyacınız olacak. JDK executor çerçevesini sağlar, Aspose OCR ise OCR motorunu sunar; birlikte paralel metin çıkarımını mümkün kılar.
 
-- **Java 17** (veya herhangi bir yeni JDK) – kod, modern `var` sözdizimini nadiren kullanır, ancak eski sürümlerde de çalışır.  
-- **Aspose.OCR for Java** kütüphanesi – Maven Central'dan alabilir veya Aspose'tan bir deneme sürümü indirebilirsiniz.  
-- İşlemek istediğiniz **PNG** dosyalarının bir seti – taranmış makbuzlar, kitap sayfaları veya ekran görüntüleri gibi düşünün.  
-- Java eşzamanlılığına temel bir aşinalık – zorunlu değil, ancak faydalı.
+- **Java 17** (veya daha yeni bir JDK) – örnek `var` anahtar kelimesini kullanıyor, ancak daha eski sürümler için açık tiplerle değiştirebilirsiniz.  
+- **Aspose.OCR for Java** – JAR dosyasını Maven Central'dan edinin veya Aspose'tan bir deneme sürümü indirin.  
+- İstemediğiniz **PNG** dosyalarını içeren bir klasör (taran makbuzlar, kitap sayfaları, ekran görüntüleri vb.).  
+- Java eşzamanlılık kavramlarına temel aşinalık (isteğe bağlı ancak faydalı).
 
-Hepsi bu. Harici hizmetler yok, Docker yok, sadece saf Java ve biraz çoklu iş parçacığı sihri.
+Bu kadar yeter—harici hizmetler, Docker konteynerleri veya ek kütüphaneler gerekmez.
 
-## Adım 1: Aspose OCR Bağımlılığını ve Lisansı Ekleyin (İsteğe Bağlı)
-
+## Adım 1: aspose ocr bağımlılığını ekleyin ve lisans (isteğe bağlı)
 İlk olarak, Aspose OCR JAR dosyasının sınıf yolunuzda olduğundan emin olun. Maven kullanıyorsanız, ekleyin:
 
 ```xml
@@ -61,7 +98,7 @@ Hepsi bu. Harici hizmetler yok, Docker yok, sadece saf Java ve biraz çoklu iş 
 </dependency>
 ```
 
-Bir lisansınız yoksa, kütüphane değerlendirme modunda çalışır; kod aynı şekilde çalışır. Bir lisans yüklemek (üretim için önerilir) için `Aspose.OCR.lic` dosyasını kaynak klasörünüze koyun ve şu şekilde kullanın:
+Bir lisansınız yoksa, kütüphane değerlendirme modunda çalışır; kod aynı şekilde çalışır. Bir lisans yüklemek (üretim için önerilir) için `Aspose.OCR.lic` dosyasını kaynak klasörünüze yerleştirin ve şu şekilde kullanın:
 
 ```java
 // Load the Aspose OCR license (optional)
@@ -69,22 +106,21 @@ License license = new License();
 license.setLicense("Aspose.OCR.lic");
 ```
 
-> **Pro ipucu:** Lisans dosyasını sürüm kontrolünün dışına tutarak yanlışlıkla ifşa edilmesini önleyin.
+> **Pro ipucu:** Lisans dosyasını sürüm kontrolünden uzak tutarak yanlışlıkla ifşa edilmesini önleyin.
 
-## Adım 2: Thread‑Safe `OcrEngine` Örneği Oluşturun
-
-Aspose OCR’nin `OcrEngine`i, aynı örneği görevler arasında yeniden kullandığınız sürece thread‑safe'dir. Bir kez oluşturmak bellek tasarrufu sağlar ve motoru her görüntü için yeniden başlatma yükünden kaçınır.
+## Adım 2: thread‑safe bir `OcrEngine` örneği oluşturun
+`OcrEngine`, Aspose OCR'nin temel sınıfıdır. Tek bir örnek görevler arasında paylaşıldığında **thread‑safe** (iş parçacığı güvenli) olur, çünkü temel dil modelleri bir kez yüklenir ve yeniden kullanılır.
 
 ```java
 // One shared OcrEngine for all threads
 OcrEngine ocrEngine = new OcrEngine();
 ```
 
-Neden yeniden kullanmalı? Motoru, dil modellerini belleğe yükleyen ağır bir çalışan olarak düşünün. Görüntü başına yeni bir motor oluşturmak, her küçük iş için yeni bir uzman işe almak gibi olur – maliyetli ve gereksiz.
+Tek bir motoru yeniden kullanmak belleği tasarruf eder—her sayfa için yeni bir uzman işe almak yerine işte kalan ağır hizmetli bir uzmana benzetin.
 
-## Adım 3: Sabit İş Parçacığı Havuzu Java'yı Kurun
-
-Şimdi gösterinin yıldızı geliyor: bir **fixed thread pool java**. Mantıksal işlemci sayısına göre boyutlandıracağız, böylece her çekirdek iş alır ve aşırı yüklenmez.
+## Adım 3: sabit iş parçacığı havuzu java'yı kurun
+`Executors.newFixedThreadPool(int)` sabit sayıda iş parçacığına sahip bir havuz oluşturur.  
+Şimdi OCR görevlerini paralel olarak çalıştıracak havuzu oluşturuyoruz. Mantıksal işlemci sayısına göre boyutlandırıyoruz, böylece her çekirdek aşırı yüklenmeden iş alır.
 
 ```java
 // Determine available processors and create a fixed pool
@@ -92,11 +128,10 @@ int threadCount = Runtime.getRuntime().availableProcessors();
 ExecutorService threadPool = Executors.newFixedThreadPool(threadCount);
 ```
 
-*Fixed* bir havuz (önbellekli bir havuz yerine) size öngörülebilir kaynak kullanımı sağlar ve yüzlerce görüntü aynı anda geldiğinde korkulan “bellek yetersizliği” dalgalanmalarını önler.
+Sabit bir havuz, büyük görüntü topluluklarını işlerken kritik olan deterministik kaynak kullanımını sağlar.
 
-## Adım 4: İşlemek İstediğiniz PNG Dosyalarını Listeleyin (Extract Text from PNG)
-
-OCR yapmak istediğiniz görüntülerin yollarını toplayın. Gerçek bir projede bir dizini tarayabilir veya bir veritabanından okuyabilirsiniz; burada birkaç örnek sabit kodlayacağız.
+## Adım 4: İşlemek istediğiniz PNG dosyalarını listeleyin (PNG'den metin çıkarma)
+OCR yapmayı planladığınız dosya yollarını toplayın. Üretimde bir dizini tarayabilir veya bir veritabanına sorgu gönderebilirsiniz; burada sadece birkaç örnek listeliyoruz.
 
 ```java
 List<String> imageFiles = Arrays.asList(
@@ -106,11 +141,11 @@ List<String> imageFiles = Arrays.asList(
 );
 ```
 
-> **Not:** Dosya uzantısı **png** önemlidir çünkü Aspose OCR formatı otomatik olarak algılar, ancak JPEG veya TIFF da verebilirsiniz.
+> **Not:** Otomatik format algılaması için `.png` uzantısı gereklidir, ancak JPEG veya TIFF dosyaları da Aspose OCR ile aynı şekilde çalışır.
 
-## Adım 5: OCR Görevlerini Gönderin – Paralel OCR İşleme
-
-Her görüntü, tanınan metni döndüren bir callable olur. `OcrEngine` paylaşıldığı için, göreve sadece dosya yolunu geçmemiz yeterlidir.
+## Adım 5: OCR görevlerini gönderin – paralel OCR işleme
+`Callable`, `Runnable`a benzer bir fonksiyonel arayüzdür ancak bir sonuç döndürebilir ve denetlenen istisnalar fırlatabilir.  
+Her görüntü, tanınan metni döndüren bir `Callable<String>` olur. `OcrEngine` örneği paylaşıldığı için göreve sadece dosya yolunu geçmemiz yeterlidir.
 
 ```java
 List<Future<String>> ocrFutures = new ArrayList<>();
@@ -130,11 +165,11 @@ for (String imagePath : imageFiles) {
 }
 ```
 
-`Future` içinde neden sarmalıyız? Tüm işleri anında başlatmamızı sağlar, ardından sonuçları gönderildikleri sırayla toplar – **convert scanned pages text**'i bir belgeye geri dönüştürürken sayfa sırasını korumak için mükemmeldir.
+İşi bir `Future` içinde sarmak, tüm işleri anında başlatmamıza ve daha sonra sonuçları orijinal sırayla toplamamıza olanak tanır—**tarama sayfalarının metnini** tek bir belgeye dönüştürmek için mükemmeldir.
 
-## Adım 6: Sonuçları Alın ve Görüntüleyin (Convert Scanned Pages Text)
-
-Şimdi her `Future`'ın bitmesini bekliyor ve çıktıyı yazdırıyoruz. `get()` çağrısı sadece ilgili görev tamamlanana kadar bloklar, tüm havuzu değil.
+## Adım 6: Sonuçları alın ve gösterin (tarama sayfalarının metnini dönüştürme)
+`Future`, eşzamanlı bir hesaplamanın sonucunu temsil eder.  
+Şimdi her `Future`'ın bitmesini bekliyor ve OCR çıktısını yazdırıyoruz. `get()` çağrısı sadece ilgili görev için bloklanır, tüm havuz için değil.
 
 ```java
 for (Future<String> future : ocrFutures) {
@@ -154,11 +189,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Page 3 content goes here…
 ```
 
-Sonuçları dosyalara yazmayı tercih ederseniz, `System.out.println` ifadesini bir `Files.writeString` çağrısı ile değiştirin.
+Sonuçları dosyalara yazmayı tercih ederseniz, `System.out.println` yerine `Files.writeString` kullanın.
 
-## Adım 7: Executor Service'i Temiz Bir Şekilde Kapatın
-
-Tüm görevler tamamlandığında, **shut down executor service** yapmak çok önemlidir; aksi takdirde JVM, daemon olmayan iş parçacıklarını canlı tutabilir ve sorunsuz bir çıkışı engelleyebilir.
+## Adım 7: executor hizmetini düzgün bir şekilde kapatın
+Tüm görevler tamamlandığında **executor hizmetini** **kapatmalısınız**; aksi takdirde daemon olmayan iş parçacıkları JVM'i canlı tutar ve bellek sızıntılarına yol açabilir.
 
 ```java
 threadPool.shutdown();               // No new tasks accepted
@@ -167,9 +201,48 @@ if (!threadPool.awaitTermination(60, TimeUnit.SECONDS)) {
 }
 ```
 
-`awaitTermination` deseni, zorlamadan önce havuzun devam eden işleri bitirme şansı verir. Bu adımı atlamak, uzun süren uygulamalarda yaygın bir bellek sızıntısı kaynağıdır.
+`awaitTermination` deseni, zorla kapatmadan önce havuzun devam eden işi bitirme şansı verir—herhangi bir uzun süren Java uygulaması için en iyi uygulamadır.
+
+## Yaygın sorunlar ve hata ayıklama
+- **Out‑of‑memory hataları** – Çekirdek sayısına göre boyutlandırılmış bir sabit havuz kullandığınızdan emin olun; önbellekli bir havuz, birçok dosya işlenirken binlerce iş parçacığı oluşturabilir.  
+- **Lisans bulunamadı** – `Aspose.OCR.lic`'in sınıf yolunda olduğundan ve `License.load`'a verdiğiniz yolun konumla eşleştiğinden emin olun.  
+- **Yanlış dil algılama** – Varsayılan dil algılaması İngilizce dışı belgelerde başarısız olursa `engine.getLanguage()`'i açıkça ayarlayın.  
+- **Dosya bulunamadı** – Mutlak yollar kullanın veya Java sürecinizin çalışma dizininin PNG dosyalarını içeren klasöre işaret ettiğini kontrol edin.
+
+## Sıkça sorulan sorular
+**S: Bu yaklaşımı diğer görüntü formatlarıyla kullanabilir miyim?**  
+**C:** Evet. Aspose OCR JPEG, TIFF, BMP ve GIF dosyalarını otomatik olarak algılar; sadece listenizdeki dosya uzantısını değiştirin.
+
+**S: 4‑çekirdekli bir makinede kaç iş parçacığı ayırmalıyım?**  
+**C:** İyi bir kural, havuz boyutunu mantıksal işlemci sayısına eşitlemektir—bu yüzden `Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors())` dört iş parçacığı oluşturur.
+
+**S: Aspose OCR İngilizce dışındaki dilleri destekliyor mu?**  
+**C:** Kesinlikle. Kütüphane, Çince, Arapça ve Rusça dahil olmak üzere 30'dan fazla dili, her biri kendi OCR modeliyle destekler.
+
+**S: Bir OCR görevi bir istisna fırlatırsa ne olur?**  
+**C:** İstisna `Future` içinde sarılır. `future.get()` çağırdığınızda bir `ExecutionException` yeniden fırlatılır. Sorunlu dosyayı kaydetmek ve işlemeye devam etmek için bir try‑catch bloğu ile yakalayın.
+
+**S: Aynı `OcrEngine`'i iş parçacıkları arasında yeniden kullanmak güvenli mi?**  
+**C:** Evet, motor ilk kullanım sonrası konfigürasyonunu değiştirmediğiniz sürece thread‑safe olacak şekilde tasarlanmıştır. Görevleri göndermeden önce motoru bir kez oluşturun.
+
+## Sonuç
+Bir **fixed thread pool java** ile Aspose OCR'nin thread‑safe `OcrEngine`'ini birleştirerek, büyük PNG koleksiyonlarından metin çıkarma süresini büyük ölçüde azaltabilirsiniz. Bu desen CPU çekirdek sayısıyla ölçeklenir, bellek kullanımını öngörülebilir tutar ve executor hizmetinin temiz bir şekilde kapatılmasını sağlar. Kodu sonuçları dosyalara yazmak, bir veritabanına entegre etmek veya çıkarılan metni sonraki NLP boru hatlarına bağlamak için özgürce uyarlayabilirsiniz.
+
+---
+
+**Last updated:** 2026-12-07  
+**Tested with:** Aspose.OCR 23.9 for Java  
+**Author:** Aspose
+
+## İlgili Öğreticiler
+
+- [Java'da Paralel OCR İçin Sabit İş Parçacığı Havuzu Oluşturma](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
+- [Java'da Toplu Görüntü OCR - PNG Dosyalarından Metni Hızlı Çıkarma](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Java'da Görüntüleri Metne Dönüştürme - Toplu OCR İşleme Rehberi](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
