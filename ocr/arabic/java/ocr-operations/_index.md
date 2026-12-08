@@ -145,8 +145,12 @@ weight: 21
 دليل خطوة بخطوة للتعرف على النص من ملفات PNG باستخدام Aspose OCR في Java.
 ### [كيفية التعرف على النص من PNG في Java باستخدام Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 دليل خطوة بخطوة للتعرف على النص من ملفات PNG باستخدام Aspose OCR في Java.
+### [كيفية التعرف على نص صور PNG باستخدام OCR في Java](./how-to-recognize-text-png-images-with-java-ocr/)
+دليل خطوة بخطوة للتعرف على النص في صور PNG باستخدام Aspose.OCR للـ Java.
 ### [التعرف على نص PNG باستخدام Aspose OCR – دليل Java كامل](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
 دليل شامل يشرح كيفية التعرف على النص في ملفات PNG باستخدام Aspose OCR مع Java خطوة بخطوة.
+### [التعرف على نص PNG باستخدام Aspose OCR – دليل Java كامل](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
+دليل شامل يوضح كيفية التعرف على النص في ملفات PNG باستخدام Aspose OCR مع Java خطوة بخطوة.
 ### [التعرف على نص PNG باستخدام Aspose OCR – دليل Java كامل](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
 دليل شامل يوضح كيفية التعرف على النص في ملفات PNG باستخدام Aspose OCR مع Java خطوة بخطوة.
 ### [التعرف على نص PNG باستخدام Aspose OCR – دليل Java كامل](./recognize-text-png-with-java-complete-aspose-ocr-guide/)

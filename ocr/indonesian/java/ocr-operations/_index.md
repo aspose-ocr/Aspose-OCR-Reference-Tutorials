@@ -155,7 +155,7 @@ Panduan lengkap untuk mengenali teks PDF menggunakan Aspose OCR di Java, mencaku
 ### [Mengenali teks dari PNG dengan Aspose OCR – Panduan Java Lengkap](./recognize-text-from-png-with-aspose-ocr-full-java-guide/)
 Panduan lengkap mengenali teks pada gambar PNG menggunakan Aspose OCR dengan Java, mencakup langkah‑langkah detail untuk hasil akurat.
 ### [Buat PDF Dapat Dicari dari Gambar dengan Java – Panduan Langkah‑per‑Langkah](./create-searchable-pdf-from-image-with-java-step-by-step-guid/)
-Panduan langkah‑demi‑langkah untuk membuat PDF yang dapat dicari dari gambar menggunakan Java dan Aspose.OCR.
+Panduan langkah‑demi‑langkah membuat PDF yang dapat dicari dari gambar menggunakan Java dan Aspose.OCR.
 ### [Jalankan OCR pada Gambar dengan Java – Ekstrak Teks Thai dari PNG](./run-ocr-on-image-with-java-extract-thai-text-from-png/)
 Panduan lengkap mengekstrak teks Thai dari gambar PNG menggunakan Aspose.OCR dengan Java, langkah demi langkah untuk hasil akurat.
 ### [Cara Mengaktifkan OCR di Java dengan Aspose – Panduan Langkah‑per‑Langkah](./how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/)
@@ -207,8 +207,10 @@ Panduan lengkap membuat PDF yang dapat dicari dengan Java menggunakan Aspose.OCR
 Panduan lengkap mengonversi gambar menjadi teks di Java menggunakan Aspose OCR, mencakup langkah‑langkah detail untuk hasil akurat.
 ### [Tutorial Lisensi Aspose OCR – Panduan Penyiapan Java](./aspose-ocr-license-tutorial-java-setup-guide/)
 Panduan lengkap mengatur lisensi Aspose OCR di proyek Java Anda untuk mengaktifkan fitur penuh.
-### [Mengenali Teks PNG dengan Java – Panduan Lengkap Aspose OCR](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
-Panduan lengkap untuk mengenali teks pada gambar PNG menggunakan Aspose OCR dengan Java, meliputi langkah‑langkah detail untuk hasil akurat.
+### [Mengenali Teks PNG dengan Aspose OCR – Panduan Java Lengkap](./recognize-text-png-with-aspose-ocr-full-java-guide/)
+Panduan lengkap mengekstrak teks dari file PNG menggunakan Aspose.OCR untuk Java dengan langkah‑langkah praktis.
+### [Mengenali teks PNG dengan Aspose OCR – Panduan Lengkap](./recognize-text-from-png-with-aspose-ocr-full-java-guide/)
+Panduan lengkap mengenali teks pada gambar PNG menggunakan Aspose OCR dengan Java, mencakup langkah‑langkah detail untuk hasil akurat.
 ### [Mengenali teks dari PNG di Java – Panduan Lengkap Aspose OCR](./recognize-text-from-png-in-java-complete-aspose-ocr-guide/)
 Panduan lengkap mengenali teks pada gambar PNG menggunakan Aspose OCR dengan Java, mencakup langkah‑langkah detail untuk hasil akurat.
 ### [Mengenali Teks Dari Gambar dengan Aspose OCR – Panduan Java Lengkap](./recognize-text-from-image-with-aspose-ocr-complete-java-guid/)
@@ -264,3 +266,5 @@ Panduan lengkap untuk membuat PDF yang dapat dicari menggunakan Aspose OCR denga
 
 {{< /blocks/products/pf/main-wrap-class >}}
 {{< blocks/products/products-backtop-button >}}
+
+### [Cara mengenali teks gambar PNG dengan OCR Java](./how-to-recognize-text-png-images-with-java-ocr/)

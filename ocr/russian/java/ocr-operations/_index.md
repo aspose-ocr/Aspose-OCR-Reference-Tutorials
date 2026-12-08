@@ -189,7 +189,7 @@ weight: 21
 
 ### [Руководство по лицензированию Aspose OCR – настройка Java](./aspose-ocr-license-tutorial-java-setup-guide/)
 Пошаговое руководство по установке и активации лицензии Aspose OCR в Java‑приложениях.
-### [Распознавание текста PNG с Java – Полный гид Aspose OCR](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
+### [Распознавание текста PNG с Aspose OCR – Полный Java туториал](./recognize-text-from-png-with-aspose-ocr-full-java-guide/)
 Полный туториал по распознаванию текста в PNG‑изображениях с Aspose OCR для Java.
 ### [Распознавание текста из PNG в Java – Полный гид по Aspose OCR](./recognize-text-from-png-in-java-complete-aspose-ocr-guide/)
 Полный пошаговый туториал по распознаванию текста из PNG‑изображений с использованием Aspose OCR в Java.
@@ -253,6 +253,9 @@ A: Обрабатывайте TIFF‑изображения частями ил�
 
 ### [Как распознать текст из PNG в Java с Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 Пошаговое руководство по распознаванию текста из PNG‑изображений в Java с помощью Aspose OCR.
+
+### [Как распознать текст PNG‑изображений с Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+Пошаговое руководство по распознаванию текста на PNG‑изображениях с использованием Aspose.OCR в Java.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

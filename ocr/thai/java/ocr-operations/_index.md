@@ -71,7 +71,7 @@ weight: 21
 
 ## OCR Operations Tutorials
 ### [Performing OCR with Detect Areas Mode in Aspose.OCR](./perform-ocr-detect-areas-mode/)
-ปลดล็อกพลังของการสกัดข้อความจากภาพด้วย Aspose.OCR for Java คู่มือครบถ้วนเกี่ยวกับ OCR ด้วย Detect Areas Mode  
+ปลดล็อกศักยภาพที่แท้จริงของการสกัดข้อความจากภาพด้วย **Detect Areas Mode**  
 ### [Performing OCR with Language Selection in Aspose.OCR](./perform-ocr-language-selection/)
 ปลดล็อกการสกัดข้อความที่แม่นยำจากภาพด้วย Aspose.OCR for Java ทำตามคู่มือขั้นตอน‑ต่อ‑ขั้นตอนเพื่อ OCR ที่แม่นยำด้วยการเลือกภาษา  
 ### [OCR Recognizing PDF Documents in Aspose.OCR for Java](./recognize-pdf/)
@@ -93,7 +93,7 @@ weight: 21
 ### [สร้าง PDF ที่ค้นหาได้จากไฟล์สแกน – คู่มือ Java](./create-searchable-pdf-from-scanned-files-java-guide/)
 เรียนรู้วิธีแปลงไฟล์สแกนเป็น PDF ที่ค้นหาได้ด้วย Aspose.OCR for Java  
 ### [ลบลายน้ำการประเมินใน Aspose OCR – คู่มือใบอนุญาต Java ฉบับเต็ม](./remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/)
-วิธีลบลายน้ำการประเมินและเปิดใช้งานใบอนุญาตเต็มใน Aspose OCR สำหรับ Java
+วิธีลบลายน้ำการประเมินและเปิดใช้งานใบอนุญาตเต็มใน Aspose OCR สำหรับ Java  
 ### [วิธีใช้ OCR ใน Java – ดึงข้อความจาก PDF ด้วย Aspose.OCR](./how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/)
 เรียนรู้ขั้นตอนการใช้ OCR ใน Java เพื่อดึงข้อความจากไฟล์ PDF ด้วย Aspose.OCR อย่างละเอียดและง่ายดาย  
 ### [จดจำข้อความจากภาพด้วย Aspose OCR – Java Tutorial](./recognize-text-from-image-with-aspose-ocr-java-tutorial/)
@@ -198,11 +198,7 @@ weight: 21
 ### [คู่มือใบอนุญาต Aspose OCR – การตั้งค่า Java](./aspose-ocr-license-tutorial-java-setup-guide/)
 ### [จดจำข้อความ PNG ด้วย Java – คู่มือ Aspose OCR ฉบับสมบูรณ์](./recognize-text-png-with-java-complete-aspose-ocr-guide/)
 ### [จดจำข้อความจาก PNG ใน Java – คู่มือ Aspose OCR ฉบับเต็ม](./recognize-text-from-png-in-java-complete-aspose-ocr-guide/)
-เรียนรู้ขั้นตอนเต็มเพื่อจดจำข้อความจากไฟล์ PNG ด้วย Aspose OCR ใน Java  
-### [จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Java ฉบับเต็ม](./recognize-text-from-image-with-aspose-ocr-complete-java-guid/)
-เรียนรู้ขั้นตอนเต็มเพื่อจดจำข้อความจากภาพด้วย Aspose OCR ใน Java อย่างละเอียด
 ### [รับเส้นทางเต็มของ Java – คู่มือฉบับสมบูรณ์](./get-absolute-path-java-complete-guide/)
-เรียนรู้วิธีการดึงเส้นทางเต็มของไฟล์ใน Java อย่างละเอียดและครบถ้วน  
 ### [ดาวน์โหลดทรัพยากรทั้งหมดใน C# – คู่มือการโหลดล่วงหน้า](./download-all-resources-in-c-guide-to-preloading-assets/)
 ### [สร้าง PDF ที่ค้นหาได้จากภาพด้วย OCR – คู่มือ Java](./create-searchable-pdf-from-image-with-ocr-java-tutorial/)
 แปลงไฟล์ภาพให้เป็น PDF ที่ค้นหาได้ด้วย Aspose.OCR for Java พร้อมขั้นตอนครบถ้วน  
@@ -213,8 +209,8 @@ weight: 21
 
 เรียนรู้วิธีสกัดข้อความจากไฟล์ PNG ด้วย Aspose OCR ใน Java อย่างละเอียดและแม่นยำ  
 
-
-
+### [วิธีจดจำข้อความจากภาพ PNG ด้วย Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+เรียนรู้วิธีจดจำข้อความจากภาพ PNG ด้วย Java OCR อย่างละเอียดและง่ายดาย  
 
 ## คำถามที่พบบ่อย
 

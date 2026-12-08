@@ -144,7 +144,7 @@ Ein Beispiel, das zeigt, wie man mit Aspose OCR für Java Text aus einem definie
 Ein umfassender Leitfaden, um Text aus HEIC‑Dateien mit Aspose.OCR für Java zu extrahieren und weiterzuverarbeiten.
 ### [Text aus PNG mit Aspose OCR – Vollständiges Java‑Tutorial](./recognize-text-from-png-with-aspose-ocr-full-java-guide/)
 Entfesseln Sie die Leistungsfähigkeit der Texterkennung aus PNG‑Dateien mit Aspose OCR – ein umfassendes Java‑Tutorial.
-### [OCR auf Bild mit Java ausführen – Thai-Text aus PNG extrahieren](./run-ocr-on-image-with-java-extract-thai-text-from-png/)
+### [OCR auf Bild mit Java – Vollständige Aspose OCR Anleitung](./run-ocr-on-image-with-java-extract-thai-text-from-png/)
 Extrahieren Sie thailändischen Text aus PNG‑Bildern mit Aspose.OCR für Java. Schritt‑für‑Schritt‑Anleitung für genaue OCR.
 ### [PDF-Text mit Aspose OCR in Java erkennen – Vollständige Anleitung](./recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 Erfahren Sie, wie Sie PDF‑Text mit Aspose OCR in Java vollständig erkennen und verarbeiten.
@@ -186,8 +186,8 @@ Erstellen Sie ein durchsuchbares PDF mit OCR in Java – umfassende Schritt‑f�
 Erfahren Sie, wie Sie schiefe Bilder mit Aspose.OCR für Java korrigieren, um die OCR‑Genauigkeit zu verbessern.
 ### [Erstellen durchsuchbares PDF in Java – Vollständige Anleitung](./create-searchable-pdf-in-java-full-guide/)
 Vollständiger Leitfaden zum Erstellen durchsuchbarer PDFs in Java mit Aspose.OCR.
-### [Aspose OCR Java Beispiel: Text aus Bild erkennen](./aspose-ocr-java-example-recognize-text-from-image-java/)
-Ein einfaches Beispiel, das zeigt, wie man mit Aspose OCR für Java Text aus einem Bild extrahiert.
+### [Aspose OCR Java Beispiel: Bild schnell in Text umwandeln](./aspose-ocr-java-example-convert-image-to-text-fast/)
+Ein einfaches Beispiel, das zeigt, wie Sie mit Aspose.OCR für Java ein Bild in durchsuchbaren Text umwandeln.
 ### [Durchsuchbares PDF aus TIFF mit Aspose OCR (Java) – Vollständiger Leitfaden](./create-searchable-pdf-from-tiff-with-aspose-ocr-java-full-gu/)
 Erfahren Sie, wie Sie aus TIFF‑Dateien durchsuchbare PDFs mit Aspose OCR für Java erstellen.
 ### [OCR-Lizenz-URL in Java laden – Testwasserzeichen entfernen](./load-ocr-license-url-in-java-remove-trial-watermark/)
@@ -202,7 +202,7 @@ Erfahren Sie, wie Sie Ihre Aspose OCR‑Lizenz in Java einrichten und aktivieren
 Ein umfassendes Tutorial, das die vollständige OCR‑Verarbeitung von PNG‑Dateien mit Aspose OCR in Java erklärt.
 ### [Texterkennung aus PNG in Java – Vollständiger Aspose OCR‑Leitfaden](./recognize-text-from-png-in-java-complete-aspose-ocr-guide/)
 Entfesseln Sie die OCR‑Leistung für PNG‑Bilder in Java mit Aspose OCR – ein vollständiger Leitfaden zu Einrichtung, Verarbeitung und Best Practices.
-### [Text aus PNG in Java mit Aspose OCR erkennen](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
+### [Text aus PNG mit Aspose OCR erkennen](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
 Erfahren Sie, wie Sie PNG‑Bilder in Java mit Aspose OCR in Text umwandeln.
 ### [Bildtext mit Aspose OCR erkennen – vollständiger Java‑Leitfaden](./recognize-text-from-image-with-aspose-ocr-complete-java-guid/)
 Ein umfassender Leitfaden zur Texterkennung aus Bildern mit Aspose OCR in Java.
@@ -251,6 +251,8 @@ Erstellen Sie ein durchsuchbares PDF aus einem Bild mithilfe von OCR in Java. Sc
 Erfahren Sie, wie Sie mehrere Bilder in Java stapelweise in Text umwandeln und OCR effizient verarbeiten.
 ### [Durchsuchbares PDF mit Aspose OCR erstellen – Schritt‑für‑Schritt‑Anleitung](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Erstellen Sie ein durchsuchbares PDF mit Aspose OCR. Folgen Sie unserer Schritt‑für‑Schritt‑Anleitung für einfache Umsetzung.
+### [Wie man Text aus PNG‑Bildern mit Java OCR erkennt](./how-to-recognize-text-png-images-with-java-ocr/)
+Erfahren Sie, wie Sie PNG‑Bilder mit Aspose.OCR für Java in Text umwandeln.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

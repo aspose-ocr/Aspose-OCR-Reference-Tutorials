@@ -151,18 +151,8 @@ Pełny przewodnik po wyodrębnianiu tekstu z plików HEIC w Javie przy użyciu A
 Kompletny przewodnik po rozpoznawaniu tekstu PDF w Javie przy użyciu Aspose OCR, obejmujący wszystkie kluczowe kroki.
 ### [Rozpoznawanie tekstu z PNG przy użyciu Aspose OCR – Pełny samouczek OCR w Javie](./recognize-text-from-png-with-aspose-ocr-full-java-ocr-tutorial/)
 Kompletny przewodnik po rozpoznawaniu tekstu z plików PNG w Javie przy użyciu Aspose OCR, obejmujący wszystkie kluczowe kroki.
-### [Utwórz przeszukiwalny PDF z obrazu w Javie – przewodnik krok po kroku](./create-searchable-pdf-from-image-with-java-step-by-step-guid/)
-Kompletny przewodnik, jak przekształcić obraz w przeszukiwalny plik PDF przy użyciu Aspose.OCR w Javie.
-### [Uruchom OCR na obrazie w Javie – wyodrębnij tajski tekst z PNG](./run-ocr-on-image-with-java-extract-thai-text-from-png/)
-Odblokuj możliwość wyodrębniania tajskiego tekstu z plików PNG w Javie przy użyciu Aspose.OCR.
-### [Jak włączyć OCR w Javie z Aspose – przewodnik krok po kroku](./how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/)
-Krok po kroku pokażemy, jak włączyć OCR w aplikacji Java przy użyciu Aspose, aby uzyskać szybkie i dokładne wyniki.
-### [Utwórz przeszukiwalny PDF z obrazu przy użyciu OCR w Javie](./create-searchable-pdf-from-image-with-ocr-java/)
-Odblokuj możliwość konwersji obrazu do przeszukiwalnego PDF przy użyciu Aspose.OCR w Javie.
-### [Jak używać OCR w Javie – wyodrębnić tekst z obrazu z korektą pisowni](./how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
-Odblokuj możliwość wyodrębniania tekstu z obrazów w Javie z automatyczną korektą pisowni, zwiększając dokładność wyników OCR.
-### [Tworzenie przeszukiwalnego PDF z obrazu – przewodnik krok po kroku w Javie](./create-searchable-pdf-from-image-step-by-step-java-guide/)
-Krok po kroku pokażemy, jak przy użyciu Aspose.OCR w Javie przekształcić obraz w przeszukiwalny plik PDF.
+### [Jak rozpoznać tekst z obrazów PNG w Javie przy użyciu OCR](./how-to-recognize-text-png-images-with-java-ocr/)
+Szybki przewodnik, jak w Javie rozpoznać tekst w plikach PNG przy użyciu Aspose.OCR, zapewniając wysoką dokładność.
 ### [Rozpoznawanie tekstu z obrazu w Javie – Pełny przewodnik Aspose OCR](./recognize-text-from-image-with-java-complete-aspose-ocr-guid/)
 Kompletny przewodnik po rozpoznawaniu tekstu z obrazu w Javie przy użyciu Aspose OCR, zawierający wszystkie niezbędne kroki.
 ### [Wykonywanie OCR na PDF przy użyciu Aspose OCR w Javie – Kompletny przewodnik](./perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/)
