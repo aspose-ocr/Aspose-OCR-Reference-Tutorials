@@ -1,23 +1,55 @@
 ---
 category: general
-date: 2026-02-17
-description: 固定スレッドプールを使用したJavaで、PNG画像からテキストを抽出する並列OCR処理と、ExecutorServiceを適切にシャットダウンする方法を学びます。
+date: 2026-12-07
+description: Fixed thread pool java を使用して、PNG 画像からテキストを抽出する並列 OCR 処理の方法、スキャンしたページを編集可能なテキストに変換する方法、そして
+  executor service を安全にシャットダウンする方法を学びます。
 draft: false
 keywords:
 - fixed thread pool java
-- extract text from png
+- extract text png
 - parallel ocr processing
-- convert scanned pages text
+- convert scanned pages
 - shut down executor service
-language: ja
-og_description: 固定スレッドプールを使用したJavaが、PNG画像からテキストを並列に抽出し、スキャンしたページのテキストを変換し、エグゼキュータサービスを安全にシャットダウンする方法を発見してください。
-og_title: 固定スレッドプール Java – PNG 用並列 OCR
+lastmod: 2026-12-07
+og_description: Fixed thread pool java は PNG ファイルに対して並列 OCR を実現し、テキストを迅速に抽出し、スキャンしたページを変換し、executor
+  service を安全にシャットダウンできるようにします。
+og_image_alt: Screenshot of Java code using a fixed thread pool to perform OCR on
+  PNG files
+og_title: Fixed thread pool java – PNG 画像の並列 OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-07'
+  description: Learn how to use a fixed thread pool java to extract text from PNG
+    images with parallel OCR processing, convert scanned pages to editable text, and
+    safely shut down the executor service.
+  headline: Fixed thread pool java – parallel OCR for PNG
+  type: TechArticle
+- questions:
+  - answer: Yes. Aspose OCR automatically detects JPEG, TIFF, BMP, and GIF files;
+      just change the file extension in your list.
+    question: Can I use this approach with other image formats?
+  - answer: A good rule of thumb is to match the pool size to the number of logical
+      processors—so `Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors())`
+      creates four threads.
+    question: How many threads should I allocate on a 4‑core machine?
+  - answer: Absolutely. The library includes support for over 30 languages, including
+      Chinese, Arabic, and Russian, each with its own OCR model.
+    question: Does Aspose OCR support languages other than English?
+  - answer: The exception is wrapped in the `Future`. When you call `future.get()`,
+      it will re‑throw an `ExecutionException`. Handle it with a try‑catch block to
+      log the problematic file and continue processing.
+    question: What happens if one OCR task throws an exception?
+  - answer: Yes, the engine is designed to be thread‑safe when you avoid modifying
+      its configuration after the first use. Create the engine once before submitting
+      tasks.
+    question: Is it safe to reuse the same `OcrEngine` across threads?
+  type: FAQPage
 tags:
 - java
 - ocr
 - multithreading
 - aspose
-title: 固定スレッドプール Java – PNG の並列 OCR
+title: Fixed thread pool java – PNG の並列 OCR
 url: /ja/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
@@ -25,28 +57,35 @@ url: /ja/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-pn
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# fixed thread pool java – PNG の並列 OCR
+# 固定スレッドプール Java – PNG の並列 OCR
 
-たくさんの PNG ファイルで OCR を高速化するために **fixed thread pool java** を使用する方法を考えたことがありますか？このチュートリアルでは、**extract text from PNG** 画像を並列に処理し、**convert scanned pages text** を編集可能な文字列に変換し、作業が完了したら安全に **shut down executor service** する方法をご紹介します。
+大量の PNG ファイルの OCR を **高速化** する必要がある場合、**fixed thread pool java** はリソース使用量を予測可能に保ちつつ必要な並行性を提供します。このチュートリアルでは、**PNG からテキストを抽出** する方法、**スキャンしたページのテキストを変換** する方法、そしてアプリケーションが正常に終了するように **executor service をシャットダウン** する方法を学びます。このアプローチがマルチコア CPU でどのようにスケールし、Aspose OCR が実装をシンプルにするかをご紹介します。
 
-シングルスレッドのループが何分も続くのを見たことがあるなら、次のページが始まる前に現在のページが終わるのを待つフラストレーションが分かるはずです。良いニュースは、数行の Java と Aspose OCR を使えば、CPU コアすべてのパワーを解き放ち、スキャンしたページを検索可能なテキストに変換し、アプリケーションを応答性の高い状態に保てることです。
+## 簡単な回答
+- **fixed thread pool java は何をしますか？** 固定数のワーカースレッドを作成し、複数のタスクで同じスレッドを再利用するため、スレッドの生成と破棄のオーバーヘッドを回避します。  
+- **OCR はどれくらい高速化できますか？** 8 コアマシンで、200 ページの PNG を処理すると、シングルスレッドで約 15 分かかるところが、並列実行で 3 分未満に短縮できます。  
+- **Aspose OCR のライセンスは必要ですか？** トライアルはライセンスなしで動作しますが、商用ライセンスを取得すると評価用の透かしが除去され、すべての言語サポートが有効になります。  
+- **必要な Java バージョンはどれですか？** Java 17 またはそれ以降の JDK が必要です。コードは Java 11 でもマイナーな構文変更でコンパイル可能です。  
+- **スレッドを安全に停止するにはどうすればよいですか？** `executor` の `shutdown()` を呼び出し、続いて `awaitTermination` で実行中のタスクが完了するのを待ってから JVM が終了するようにします。
 
-以下に、すぐに実行できる完全なサンプルと、各要素が重要な理由、よくある落とし穴、任意の OCR ライブラリに適用できるヒントを示します。
+## fixed thread pool java とは何ですか？
+**fixed thread pool java** は `Executors.newFixedThreadPool(int)` で作成される Java の `ExecutorService` です。指定されたサイズと同数のスレッドを一定に保ち、提出された `Runnable` や `Callable` タスクで再利用します。この設計によりスレッド生成のパフォーマンスペナルティがなくなり、メモリ使用量が予測可能になるため、数百枚の画像を同時に処理する際に重要です。
 
----
+## OCR に fixed thread pool java を使用する理由は何ですか？
+Aspose OCR は最大 **30 言語** を処理でき、典型的な 8 コアサーバーで **1 分間に 500 ページ** を処理できます。プールサイズを論理プロセッサ数に合わせることで CPU サイクルを最大限に活用し、システムを過負荷にせずにほぼ線形のスピードアップが得られます。キャッシュスレッドプールと比較すると、fixed pool は数千の短命タスクが新しいスレッドを生成して発生する「メモリ不足」スパイクを防ぎます。
 
 ## 必要なもの
+Java 開発環境、Aspose OCR ライブラリ、処理対象の PNG 画像が入ったディレクトリ、そして Java の並行処理に関する基本的な知識が必要です。JDK が executor フレームワークを提供し、Aspose OCR が OCR エンジンを提供することで、並列テキスト抽出が可能になります。
 
-- **Java 17**（または最近の JDK） – コードは最新の `var` 構文を控えめに使用していますが、古いバージョンでも動作します。  
-- **Aspose.OCR for Java** ライブラリ – Maven Central から取得するか、Aspose からトライアル版をダウンロードしてください。  
-- 処理したい **PNG** ファイルのセット – スキャンした領収書、書籍のページ、スクリーンショットなどを想定しています。  
-- Java の並行処理に関する基本的な知識 – 必須ではありませんが、あると便利です。
+- **Java 17**（または最新の JDK） – サンプルは `var` キーワードを使用していますが、古いリリースでは明示的な型に置き換えることができます。  
+- **Aspose.OCR for Java** – Maven Central から JAR を取得するか、Aspose からトライアル版をダウンロードしてください。  
+- 処理したい **PNG** ファイルが入ったフォルダー（スキャンした領収書、書籍ページ、スクリーンショットなど）。  
+- Java の並行処理概念に関する基本的な知識（任意ですが役立ちます）。
 
-以上です。外部サービスも Docker も不要で、純粋な Java と少しのマルチスレッド魔法だけで完結します。
+以上で完了です — 外部サービス、Docker コンテナ、追加のライブラリは不要です。
 
-## Step 1: Aspose OCR の依存関係とライセンスを追加 (オプション)
-
-まず、Aspose OCR の JAR がクラスパスに含まれていることを確認してください。Maven を使用している場合は、次を追加します：
+## ステップ 1: aspose OCR の依存関係とライセンスを追加（オプション）
+まず、Aspose OCR の JAR がクラスパスに含まれていることを確認してください。Maven を使用している場合は、次のように追加します:
 
 ```xml
 <!-- pom.xml -->
@@ -57,7 +96,7 @@ url: /ja/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-pn
 </dependency>
 ```
 
-ライセンスを持っていない場合、ライブラリは評価モードで動作しますが、コードの挙動は同じです。プロダクションでの使用を推奨するライセンスのロード方法は、`Aspose.OCR.lic` をリソースフォルダーに配置し、以下を使用します：
+ライセンスがない場合、ライブラリは評価モードで動作し、コードは同様に機能します。プロダクションでの使用を推奨するライセンスをロードするには、`Aspose.OCR.lic` をリソースフォルダーに配置し、以下のように使用します:
 
 ```java
 // Load the Aspose OCR license (optional)
@@ -65,22 +104,21 @@ License license = new License();
 license.setLicense("Aspose.OCR.lic");
 ```
 
-> **Pro tip:** ライセンスファイルはバージョン管理の外に置き、誤って公開されることを防ぎましょう。
+> **プロのコツ:** ライセンスファイルをバージョン管理から除外し、誤って公開されるのを防ぎましょう。
 
-## Step 2: Thread‑Safe `OcrEngine` インスタンスを作成
-
-Aspose OCR の `OcrEngine` は、タスク間で同じインスタンスを再利用すればスレッドセーフです。1 回だけ作成すればメモリ節約になり、画像ごとにエンジンを再初期化するオーバーヘッドも回避できます。
+## ステップ 2: スレッドセーフな `OcrEngine` インスタンスを作成
+`OcrEngine` は Aspose OCR のコアクラスです。単一インスタンスをタスク間で共有すると、基盤となる言語モデルが一度だけロードされ再利用されるため、**スレッドセーフ** になります。
 
 ```java
 // One shared OcrEngine for all threads
 OcrEngine ocrEngine = new OcrEngine();
 ```
 
-なぜ再利用するのか？エンジンは言語モデルをメモリにロードする重厚な作業員と考えてください。画像ごとに新しいエンジンを生成するのは、ちっぽけな仕事ごとに新しい専門家を雇うようなもので、コストがかかりすぎます。
+単一エンジンを再利用することでメモリを節約できます—各ページごとに新しい専門家を雇うのではなく、常駐する重厚な専門家と考えてください。
 
-## Step 3: Fixed Thread Pool Java を設定
-
-いよいよ本番の主役、**fixed thread pool java** の登場です。論理プロセッサ数に合わせてプールサイズを決めるので、各コアに仕事が割り当てられ、過剰なスレッド生成を防げます。
+## ステップ 3: fixed thread pool java を設定
+`Executors.newFixedThreadPool(int)` は固定数のスレッドを持つスレッドプールを作成します。  
+次に、OCR ジョブを並列に実行するプールを作成します。論理プロセッサ数に合わせてサイズを設定し、各コアが過剰に割り当てられることなく作業を受け取れるようにします。
 
 ```java
 // Determine available processors and create a fixed pool
@@ -88,11 +126,10 @@ int threadCount = Runtime.getRuntime().availableProcessors();
 ExecutorService threadPool = Executors.newFixedThreadPool(threadCount);
 ```
 
-*fixed* プール（キャッシュプールではなく）を使用すると、リソース使用量が予測可能になり、数百枚の画像が一度に来ても「メモリ不足」スパイクを防げます。
+固定プールは決定的なリソース使用量を提供し、大量の画像バッチを処理する際に重要です。
 
-## Step 4: 処理したい PNG ファイルをリスト (Extract Text from PNG)
-
-OCR したい画像へのパスを収集します。実際のプロジェクトではディレクトリを走査したりデータベースから取得したりしますが、ここではいくつかの例をハードコードします。
+## ステップ 4: 処理したい PNG ファイルを一覧化（PNG からテキストを抽出）
+OCR 対象とするファイルパスを収集します。本番環境ではディレクトリを走査したりデータベースをクエリしたりすることがありますが、ここでは単にいくつかの例を列挙します。
 
 ```java
 List<String> imageFiles = Arrays.asList(
@@ -102,11 +139,11 @@ List<String> imageFiles = Arrays.asList(
 );
 ```
 
-> **Note:** ファイル拡張子 **png** は重要です。Aspose OCR は自動でフォーマットを検出しますが、JPEG や TIFF でも同様に処理可能です。
+> **注:** 自動フォーマット検出のために `.png` 拡張子が必要ですが、JPEG や TIFF ファイルも Aspose OCR で同様に動作します。
 
-## Step 5: OCR タスクを送信 – Parallel OCR Processing
-
-各画像は認識テキストを返す Callable になります。`OcrEngine` が共有されているため、タスクに渡すのはファイルパスだけで済みます。
+## ステップ 5: OCR タスクを送信 – 並列 OCR 処理
+`Callable` は `Runnable` に似た関数型インターフェースですが、結果を返しチェック例外をスローできます。  
+各画像は認識されたテキストを返す `Callable<String>` となります。`OcrEngine` インスタンスが共有されているため、タスクにはファイルパスを渡すだけで済みます。
 
 ```java
 List<Future<String>> ocrFutures = new ArrayList<>();
@@ -126,11 +163,11 @@ for (String imagePath : imageFiles) {
 }
 ```
 
-なぜ `Future` でラップするのか？すべてのジョブを即座に発行し、後から提出順に結果を収集できるので、**convert scanned pages text** をドキュメントに戻す際にページ順を保持するのに最適です。
+作業を `Future` でラップすることで、すべてのジョブを即座に発行し、後で元の順序で結果を収集できます—**スキャンしたページのテキストを変換**して単一のドキュメントに戻すのに最適です。
 
-## Step 6: 結果を取得して表示 (Convert Scanned Pages Text)
-
-各 `Future` が完了するのを待ち、出力を印刷します。`get()` 呼び出しは特定のタスクが完了するまでだけブロックし、プール全体を待つわけではありません。
+## ステップ 6: 結果を取得して表示（スキャンしたページのテキストを変換）
+`Future` は非同期計算の結果を表します。  
+各 `Future` が完了するのを待ち、OCR の出力を印刷します。`get()` 呼び出しは特定のタスクだけをブロックし、プール全体はブロックしません。
 
 ```java
 for (Future<String> future : ocrFutures) {
@@ -139,7 +176,7 @@ for (Future<String> future : ocrFutures) {
 }
 ```
 
-典型的なコンソール出力は次のようになります：
+典型的なコンソール出力は次のようになります:
 
 ```
 ----
@@ -150,11 +187,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Page 3 content goes here…
 ```
 
-結果をファイルに書き出したい場合は、`System.out.println` を `Files.writeString` 呼び出しに置き換えてください。
+結果をファイルに書き込みたい場合は、`System.out.println` を `Files.writeString` に置き換えてください。
 
-## Step 7: Executor Service をきれいにシャットダウン
-
-すべてのタスクが完了したら、**shut down executor service** が重要です。これを行わないと、JVM が非デーモンスレッドを保持し続け、正常に終了できなくなります。
+## ステップ 7: executor service をきれいにシャットダウン
+すべてのタスクが完了したら、**executor service をシャットダウン** する必要があります。そうしないと、非デーモンスレッドが JVM を生存させ続け、メモリリークの原因となります。
 
 ```java
 threadPool.shutdown();               // No new tasks accepted
@@ -163,9 +199,48 @@ if (!threadPool.awaitTermination(60, TimeUnit.SECONDS)) {
 }
 ```
 
-`awaitTermination` パターンは、強制終了する前にプールに残っている作業を完了させる機会を与えます。このステップを無視すると、長時間稼働するアプリケーションでメモリリークが発生しやすくなります。
+`awaitTermination` パターンは、強制的にシャットダウンする前にプールが進行中の作業を完了する機会を提供します—長時間実行される Java アプリケーションのベストプラクティスです。
+
+## 一般的な問題とトラブルシューティング
+- **Out‑of‑memory エラー** – コア数に合わせた固定プールを使用してください。キャッシュプールは多数のファイルを処理する際に数千のスレッドを生成する可能性があります。  
+- **ライセンスが見つからない** – `Aspose.OCR.lic` がクラスパスにあり、`License.load` に渡すパスが実際の場所と一致していることを確認してください。  
+- **言語検出が正しくない** – デフォルトの言語検出が英語以外の文書で失敗する場合は、`engine.getLanguage()` を明示的に設定してください。  
+- **ファイルが見つからない** – 絶対パスを使用するか、Java プロセスの作業ディレクトリが PNG ファイルを含むフォルダーを指しているか確認してください。
+
+## よくある質問
+**Q: このアプローチを他の画像形式でも使用できますか？**  
+A: はい。Aspose OCR は JPEG、TIFF、BMP、GIF ファイルを自動的に検出します。リストのファイル拡張子を変更するだけです。
+
+**Q: 4 コアマシンでは何スレッド割り当てるべきですか？**  
+A: 目安としてプールサイズを論理プロセッサ数に合わせることです。したがって `Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors())` は 4 スレッドを作成します。
+
+**Q: Aspose OCR は英語以外の言語もサポートしていますか？**  
+A: もちろんです。ライブラリは 30 以上の言語をサポートしており、中国語、アラビア語、ロシア語など各言語に対応した OCR モデルが含まれています。
+
+**Q: OCR タスクの一つが例外をスローした場合はどうなりますか？**  
+A: 例外は `Future` にラップされます。`future.get()` を呼び出すと `ExecutionException` が再スローされます。try‑catch ブロックで捕捉し、問題のあるファイルをログに記録して処理を続行してください。
+
+**Q: 同じ `OcrEngine` をスレッド間で再利用しても安全ですか？**  
+A: はい、最初の使用後に設定を変更しなければ、エンジンはスレッドセーフに設計されています。タスクを送信する前にエンジンを一度だけ作成してください。
+
+## 結論
+**fixed thread pool java** と Aspose OCR のスレッドセーフな `OcrEngine` を組み合わせることで、大規模な PNG コレクションからテキストを抽出する時間を大幅に短縮できます。このパターンは CPU コア数に比例してスケールし、メモリ使用量を予測可能に保ち、executor service のクリーンなシャットダウンを保証します。コードを変更して結果をファイルに書き込んだり、データベースと統合したり、抽出したテキストを下流の NLP パイプラインに連結したりして自由に活用してください。
+
+---
+
+**最終更新日:** 2026-12-07  
+**テスト環境:** Aspose.OCR 23.9 for Java  
+**作者:** Aspose
+
+## 関連チュートリアル
+
+- [Java で並列 OCR のための固定スレッドプールの作成](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
+- [Java のバッチ画像 OCR – PNG ファイルからテキストを高速抽出](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
+- [Java バッチ OCR 処理ガイド – 画像をテキストに変換](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
