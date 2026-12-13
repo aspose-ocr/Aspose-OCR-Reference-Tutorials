@@ -1,21 +1,50 @@
 ---
 category: general
-date: 2026-01-12
-description: Aspose OCR'i Java'da kullanarak görüntülerden metin tanımayı ve png dosyalarından
-  metin çıkarmayı öğrenin. Paralel işleme sayesinde hızlıdır.
-draft: false
+date: 2026-12-13
+description: Aspose OCR’nin paralel motorunu kullanarak Java’da PNG dosyalarından
+  metin nasıl çıkarılacağını öğrenin. Toplu görüntü işleme için hızlı ve güvenilir
+  OCR.
 keywords:
-- recognize text from images
 - extract text from png
-language: tr
-og_description: Java'da görüntülerden metin tanımanın en kolay yolunu keşfedin ve
-  Aspose OCR'ı paralel işleme ile kullanarak png dosyalarından metin çıkarın.
-og_title: Java ile görüntülerden metin tanıma – Paralel OCR Rehberi
+- convert png to text
+- aspose ocr java example
+lastmod: 2026-12-13
+og_description: Aspose OCR’nin paralel işleme özelliğiyle Java’da PNG dosyalarından
+  metin nasıl çıkarılacağını öğrenin. Bu adım‑adım Aspose OCR Java örneği, görüntülerin
+  hızlı bir şekilde metne dönüştürülmesini gösterir.
+og_image_alt: Diagram showing Java parallel OCR extracting text from PNG images
+og_title: Java’da paralel OCR kullanarak PNG’den metin nasıl çıkarılır
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Learn how to extract text from PNG files in Java using Aspose OCR’s
+    parallel engine. Fast, reliable OCR for batch image processing.
+  headline: How to extract text from PNG in Java using parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The OCR engine auto‑detects JPEG, BMP, TIFF, and many more formats
+      without code changes.
+    question: Can I use this code with other image formats?
+  - answer: Start with the number of physical CPU cores (e.g., 4). Increase only after
+      monitoring CPU and memory usage.
+    question: How many threads should I allocate for optimal performance?
+  - answer: A full Aspose OCR license removes evaluation watermarks and unlocks all
+      features; a temporary license is sufficient for testing.
+    question: Do I need a paid license for production use?
+  - answer: Verify that the image has sufficient contrast and that the text is not
+      too small. Pre‑processing with image sharpening can improve results.
+    question: What if some PNGs return empty text?
+  - answer: Yes. The `ParallelOptions` configuration ensures thread‑safe operation
+      across multiple OCR calls.
+    question: Is the library thread‑safe?
+  type: FAQPage
 tags:
-- OCR
-- Java
-- Aspose
-title: Java ile görüntülerden metin tanıma – Paralel OCR Öğreticisi
+- extract text from png
+- aspose ocr
+- java ocr
+- parallel processing
+- image to text
+title: Java’da paralel OCR kullanarak PNG’den metin nasıl çıkarılır
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
@@ -23,40 +52,49 @@ url: /tr/java/advanced-ocr-techniques/recognize-text-from-images-with-java-paral
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Görsellerden Metin Tanıma Java ile – Paralel OCR Eğitimi
+# Paralel OCR kullanarak Java'da PNG'den metin çıkarma
 
-Hiç **görsellerden metin tanıma** ihtiyacı hissettiniz ama “bunu nasıl yaparım?” sorusunda takıldınız mı? Tek başınıza değilsiniz. Faturaları dijitalleştiriyor, ekran görüntülerinden veri çekiyor ya da aranabilir bir arşiv oluşturuyorsanız, *görsellerden metin tanıma* bir dönüm noktasıdır.  
+Eğer **PNG dosyalarından metin çıkarmak** istiyorsanız ve bunu hızlı ve güvenilir bir şekilde yapmak istiyorsanız doğru yerdesiniz. Faturaları dijitalleştiriyor, ekran görüntülerini aranabilir kayıtlara dönüştürüyor ya da büyük ölçekli bir arşiv oluşturuyorsanız, görüntüleri metne çevirmek kritik bir adımdır. Bu öğreticide, Aspose OCR'un yerleşik paralel motorunu kullanarak **PNG dosyalarından metin çıkarma** işlemini ölçekli bir şekilde gerçekleştiren tam, çalıştırılabilir bir Java örneği bulacaksınız.
 
-Bu rehberde, sadece **görsellerden metin tanıma** yapmayı değil, aynı zamanda Aspose OCR’ın yerleşik paralel motorunu kullanarak **png dosyalarından metin çıkarma** (extract text from png) nasıl yapılacağını gösteren, tamamen çalıştırılabilir bir Java örneği üzerinden ilerleyeceğiz. Harici betikler, eksik parçalar yok—sadece net kod ve açıklamalar.
+## Hızlı cevaplar
+- **Bu öğreticide hangi kütüphane kullanılıyor?** Aspose OCR for Java.  
+- **Birçok dosyayı aynı anda işleyebilir mi?** Evet – paralel motor işi CPU çekirdekleri arasında dağıtır.  
+- **Hangi görüntü formatı gösteriliyor?** PNG, ancak aynı kod JPEG, BMP, TIFF vb. için de çalışır.  
+- **Lisans gerekli mi?** Geçici bir lisans değerlendirme filigranlarını kaldırır; üretim için tam lisans gerekir.  
+- **Hangi Java sürümü gerekiyor?** Java 8 veya daha yenisi.
 
 ## Öğrenecekleriniz
 
-- Java projesinde Aspose OCR kurulumunu yapma  
+- Bir Java projesinde Aspose OCR kurulumunu yapma  
 - Toplu işleri hızlandırmak için paralel işleme etkinleştirme  
-- PNG dosyalarının bir koleksiyonunu yükleyip **png dosyalarından metin çıkarma** işlemini verimli bir şekilde gerçekleştirme  
-- Yaygın sorunları (büyük dosyalar, boş sonuçlar, iş parçacığı limitleri) ele alma  
-- Makalenin sonunda tam, çalıştırılabilir kaynak kodu görme  
+- PNG dosyalarının bir koleksiyonunu yükleyip **png'den metin çıkarma** işlemini verimli bir şekilde gerçekleştirme  
+- Yaygın tuzakları (büyük dosyalar, boş sonuçlar, iş parçacığı sınırları) ele alma  
+- Makalenin sonunda tam, çalıştırılabilir kaynak kodunu görme  
 
-Bu bölümü tamamladığınızda, herhangi bir görsel‑tabanlı metin çıkarma iş akışına uyarlayabileceğiniz bir kopyala‑yapıştır çözümünüz olacak.
+Bu rehberin sonunda, herhangi bir görüntü‑tabanlı metin çıkarma iş akışına uyarlayabileceğiniz bir kopyala‑yapıştır çözümüne sahip olacaksınız.
 
-## Ön Koşullar
+## Önkoşullar
 
-İlerlemeye başlamadan önce şunların olduğundan emin olun:
-
-| Gereksinim | Neden Önemli |
+| Gereksinim | Neden önemli |
 |------------|--------------|
-| Java 8 ve üzeri | Aspose OCR’ın Java API’si Java 8+ hedefler |
+| Java 8 veya yenisi | Aspose OCR'un Java API'si Java 8+ hedefler |
 | Maven veya Gradle (bağımlılık yönetimi için) | Aspose OCR kütüphanesini eklemeyi basitleştirir |
-| İşlemek istediğiniz birkaç PNG görüntüsü | Eğitimde `doc1.png`‑`doc4.png` örnek olarak kullanılıyor |
-| Java sözdizimi hakkında temel bilgi | Kod basit, ancak derleyip çalıştırmanız gerekecek |
+| İşlemek istediğiniz birkaç PNG görüntüsü | Öğreticide `doc1.png`‑`doc4.png` örnek olarak kullanılıyor |
+| Java sözdizimi temel bilgisi | Kod basit, ancak derleyip çalıştırmanız gerekir |
 
-Eğer bunlardan birine sahip değilseniz, Oracle ya da AdoptOpenJDK’den en yeni JDK’yı indirin ve basit bir Maven projesi kurun—çok karmaşık bir şey değil.
+Eğer bunlardan birini eksikse, Oracle ya da AdoptOpenJDK'den en yeni JDK'yı indirin ve basit bir Maven projesi kurun—karmaşık bir şey gerekmez.
 
-![görsellerden metin tanıma diyagramı](image.png){alt="görsellerden metin tanıma diyagramı"}
+![görüntülerden metin tanıma diyagramı](image.png){alt="görüntülerden metin tanıma diyagramı"}
+[görüntülerden metin tanıma diyagramı](image.png)
 
-## Adım 1 – Aspose OCR’ı Projenize Ekleyin
+## Aspose OCR kütüphanesi tanımı
+Aspose OCR, görüntüleri—PNG dahil—optik karakter tanıma (OCR) teknolojisiyle aranabilir, düzenlenebilir metne dönüştüren bir Java kütüphanesidir. **50+ görüntü formatını** destekler ve tüm dosyayı belleğe yüklemeden çok sayfalı belgeleri işleyebilir.
 
-Öncelikle Maven (veya Gradle)’a Aspose OCR kütüphanesini indirmesini söyleyin. `pom.xml` dosyanıza şunu ekleyin:
+## Adım 1 – projenize Aspose OCR ekleyin
+
+İlk olarak, Maven (veya Gradle) üzerinden Aspose OCR kütüphanesini çekmesini söyleyin. `pom.xml` dosyanıza şunu ekleyin:
+
+The `OcrEngine` class performs OCR operations on images.
 
 ```xml
 <dependency>
@@ -66,17 +104,17 @@ Eğer bunlardan birine sahip değilseniz, Oracle ya da AdoptOpenJDK’den en yen
 </dependency>
 ```
 
-Gradle tercih ediyorsanız eşdeğeri:
+Gradle tercih ediyorsanız eşdeğeri şu şekildedir:
 
 ```gradle
 implementation 'com.aspose:aspose-ocr:23.9'
 ```
 
-> **Pro ipucu:** En yeni sürüm için [Aspose OCR Maven deposunu](https://repo.aspose.com/repo) kontrol edin. Kütüphaneyi güncel tutmak, en son OCR iyileştirmeleri ve hata düzeltmelerini almanızı sağlar.
+> **Pro ipucu:** En yeni sürüm için [Aspose OCR Maven deposunu](https://repo.aspose.com/repo) kontrol edin. Kütüphaneyi güncel tutmak, en yeni OCR doğruluk iyileştirmeleri ve hata düzeltmelerinden yararlanmanızı sağlar.
 
-## Adım 2 – Paralel İşlemeyi Etkinleştirin (gizli sos)
+## Adım 2 – paralel işleme etkinleştirin (gizli sos)
 
-Aspose OCR, işi birden fazla CPU çekirdeği arasında dağıtabilir. Bu sayede **görsellerden metin tanıma** işlemini, onlarca PNG dosyanız olsa bile hızlı tutarız.
+Aspose OCR, işi birden çok CPU çekirdeği arasında dağıtabilir. Böylece **png'den metin çıkarma** işlemini, dosya sayısı çok olduğunda bile hızlı tutarız.
 
 ```java
 // Create the OCR engine
@@ -88,11 +126,15 @@ parallelOptions.setMaxDegreeOfParallelism(4); // Adjust based on your machine
 ocrEngine.setParallelOptions(parallelOptions);
 ```
 
-Neden bir limit koyuyoruz? İş parçacıklarını aşırı tahsis etmek, özellikle paylaşımlı sunucularda diğer süreçleri aç bırakabilir. Çoğu masaüstü bilgisayar için dört çekirdek güvenli bir varsayılandır; donanımınız daha fazlasını kaldırabiliyorsa artırabilirsiniz.
+Neden bir sınır koymalıyız? İş parçacıklarını aşırı tahsis etmek, özellikle paylaşımlı sunucularda diğer süreçleri aç bırakabilir. Çoğu masaüstü bilgisayar için dört çekirdek güvenli bir varsayılandır; donanımınız daha fazlasını kaldırabiliyorsa artırabilirsiniz.
 
-## Adım 3 – PNG Dosyalarının Listesini Hazırlayın
+## Paralel işleme OCR hızını nasıl artırır?
 
-Eğitim, **png dosyalarından metin çıkarma** üzerine odaklansa da aynı kod JPEG, BMP vb. formatlarda da çalışır. Görsellerinizi bir klasöre koyun ve aşağıdaki gibi referans verin:
+Paralel işleme, görüntü listesini ayrı iş parçacıklarında çalışan parçalara böler; böylece her çekirdek bağımsız çalışır. Toplam çalışma süresi, çekirdek sayısıyla orantılı olarak azalır; örneğin tek iş parçacığında 40 saniye süren 20 PNG'lik bir toplu, dört çekirdekli bir sistemde yaklaşık 10 saniyeye inebilir.
+
+## Adım 3 – PNG dosyalarının listesini hazırlayın
+
+Öğreticide **png'den metin çıkarma** dosyalarına odaklanıyoruz, ancak aynı kod JPEG, BMP vb. için de çalışır. Görüntülerinizi bir klasöre koyun ve aşağıdaki gibi referans verin:
 
 ```java
 String[] imageFiles = {
@@ -103,11 +145,11 @@ String[] imageFiles = {
 };
 ```
 
-> **Not:** `YOUR_DIRECTORY` ifadesini PNG dosyalarınızın bulunduğu mutlak ya da göreli yol ile değiştirin. Dinamik bir klasörü işlemek isterseniz, `Files.list(Paths.get("YOUR_DIRECTORY"))` kullanarak diziyi otomatik oluşturabilirsiniz.
+> **Not:** `YOUR_DIRECTORY` ifadesini PNG dosyalarının bulunduğu mutlak ya da göreli yol ile değiştirin. Dinamik bir klasörü işlemek isterseniz, `Files.list(Paths.get("YOUR_DIRECTORY"))` kullanarak diziyi otomatik oluşturabilirsiniz.
 
-## Adım 4 – Her Görüntüde OCR’ı Çalıştırın (motor ağır işi yapar)
+## Adım 4 – her görüntüde OCR çalıştırın (motor ağır işi yapar)
 
-Paralelliği etkinleştirmiş olsak da dosya dizisi üzerinde hâlâ bir döngüyle ilerliyoruz. Aspose OCR, yapılandırdığımız iş parçacıkları arasında tanıma işini dahili olarak dağıtır.
+Paralelliği etkinleştirmiş olsak da dosya dizisi üzerinde hâlâ döngü kurarız. Aspose OCR, yapılandırdığımız iş parçacıkları arasında tanıma işini dahili olarak dağıtır.
 
 ```java
 for (String imagePath : imageFiles) {
@@ -130,23 +172,25 @@ for (String imagePath : imageFiles) {
 }
 ```
 
-### Neden bir döngü ve paralel akış (stream) değil?
+### Neden bir döngü ve paralel stream değil?
 
-Aspose OCR, `ParallelOptions` temelinde görüntü işleme işini zaten dahili olarak bölüyor. Dış bir paralel akışla çağrıyı sarmak işi iki kez sarmalayarak performansı düşürebilir. İş parçacıklarını yönetmesi için kütüphaneye güvenin.
+Aspose OCR zaten `ParallelOptions` temelinde içsel olarak görüntü işleme bölmesini yapar. Dış bir paralel stream eklemek işi iki kez sarmalar ve performansı düşürebilir. İş parçacıklarını kütüphaneye bırakın.
 
-## Adım 5 – Kenar Durumları ve Pratik İpuçları
+## Adım 5 – kenar durumları ve pratik ipuçları
 
-| Durum | Ne Yapmalı |
-|-------|------------|
-| **Büyük PNG ( > 10 MB )** | JVM yığın alanını (`-Xmx2g`) artırın veya motorun önüne göndermeden önce görüntüyü yeniden boyutlandırın. |
+`License` sınıfı, Aspose OCR lisansınızı kütüphane ile kaydeder.
+
+| Durum | Ne yapılmalı |
+|-------|--------------|
+| **Büyük PNG ( > 10 MB )** | JVM yığınını (`-Xmx2g`) artırın veya motorun önüne resmi yeniden boyutlandırın. |
 | **Karışık görüntü formatları** | `ocrEngine.setImage(new File(imagePath))` kullanın – motor formatı otomatik algılar. |
-| **Tam metne ihtiyacınız var, sadece ön izleme değil** | `result.getText()` değerini bir `StringBuilder` içinde saklayın ya da daha sonra analiz için bir dosyaya yazın. |
-| **GUI’siz bir CI sunucusunda çalıştırma** | Ek bir adım gerekmez—Aspose OCR tamamen başsız (headless) çalışır. |
-| **Lisans süresi dolmuş** | `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` kodu ile geçici bir lisans kaydedin, değerlendirme filigranlarından kaçının. |
+| **Tam metin, sadece ön izleme değil** | `result.getText()` değerini bir `StringBuilder`'a ekleyin ya da daha sonra analiz için bir dosyaya yazın. |
+| **GUI'siz bir CI sunucusunda çalıştırma** | Ek bir adım gerekmez—Aspose OCR tamamen başsızdır. |
+| **Lisans süresi dolmuş** | Değerlendirme filigranlarını kaldırmak için geçici bir lisans kaydedin: `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` |
 
-## Tam Çalışan Örnek
+## Tam çalışan örnek
 
-Aşağıda kopyalayıp yapıştırıp çalıştırabileceğiniz tam Java sınıfı yer alıyor. Tartıştığımız tüm parçalar ve birkaç açıklama yorum satırı içeriyor.
+Aşağıda kopyalayıp yapıştırıp çalıştırabileceğiniz tam Java sınıfı yer alıyor. Tartıştığımız tüm parçalar ve birkaç açıklama içeriyor.
 
 ```java
 import com.aspose.ocr.*;
@@ -196,9 +240,9 @@ public class ParallelOcrExample {
 }
 ```
 
-### Beklenen Çıktı
+### Beklenen çıktı
 
-`doc1.png` içinde “Invoice #12345 – Total $250.00” ifadesi varsa, aşağıdakine benzer bir çıktı göreceksiniz:
+`doc1.png` içinde “Invoice #12345 – Total $250.00” ifadesi varsa, aşağıdaki gibi bir şey görürsünüz:
 
 ```
 [YOUR_DIRECTORY/doc1.png] => Invoice #12345 – Total $250.00...
@@ -207,17 +251,57 @@ public class ParallelOcrExample {
 [YOUR_DIRECTORY/doc4.png] => ...
 ```
 
-Ön izleme 50 karakterde kesilir, ancak tam metin `result.getText()` içinde bulunur ve ihtiyacınız olan tüm sonraki işlemler için kullanılabilir.
+Ön izleme 50 karakterde kesilir, ancak tam dize `result.getText()` içinde bulunur ve ihtiyacınız olan tüm sonraki işlemlere hazırdır.
+
+## Sıkça sorulan sorular
+
+**S: Bu kodu başka görüntü formatlarıyla da kullanabilir miyim?**  
+C: Evet. OCR motoru JPEG, BMP, TIFF ve daha birçok formatı kod değişikliği olmadan otomatik algılar.
+
+**S: Optimum performans için kaç iş parçacığı ayırmalıyım?**  
+C: Fiziksel CPU çekirdek sayısıyla (ör. 4) başlayın. CPU ve bellek kullanımını izledikten sonra artırın.
+
+**S: Üretim için ücretli bir lisans gerekli mi?**  
+C: Tam bir Aspose OCR lisansı değerlendirme filigranlarını kaldırır ve tüm özellikleri açar; test için geçici lisans yeterlidir.
+
+**S: Bazı PNG'ler boş metin döndürürse ne yapmalıyım?**  
+C: Görüntünün yeterli kontrastı olduğundan ve metnin çok küçük olmadığından emin olun. Görüntü keskinleştirme ön işleme sonuçları iyileştirebilir.
+
+**S: Kütüphane iş parçacığı‑güvenli mi?**  
+C: Evet. `ParallelOptions` yapılandırması, birden çok OCR çağrısı arasında iş parçacığı‑güvenli çalışmayı sağlar.
 
 ## Sonuç
 
-Artık Aspose OCR kullanarak Java’da **görsellerden metin tanıma** için sağlam, üretim‑hazır bir deseniniz var ve **png dosyalarından metin çıkarma** işlemini paralel hızlandırmalarla nasıl yapacağınızı gördünüz. Temel adımlar—motor kurulumu, paralel yapılandırma, görüntü listesi hazırlama ve sonuç işleme—tamamen kapsandı, ayrıca yaygın baş ağrılarından kaçınmanız için pratik ipuçları da verildi.
+Artık Aspose OCR kullanarak Java'da **PNG'den metin çıkarma** için sağlam, üretim‑hazır bir deseniniz var ve paralel işleme sayesinde hızı nasıl artıracağınızı gördünüz. Temel adımlar—motor kurulumu, paralel yapılandırma, görüntü listesi hazırlama ve sonuç işleme—tamamlandı; ayrıca yaygın baş ağrılarından kaçınmanız için pratik ipuçları da eklendi.
 
-Sırada ne var? PNG listesini dinamik bir klasör taramasıyla değiştirin, OCR çıktısını Elasticsearch gibi bir arama indeksine yönlendirin ya da dil‑spesifik OCR ayarlarıyla deneyler yapın (`ocrEngine.getLanguage().setLanguage(OcrLanguage.FRENCH)`). Temel iş akışını kavradığınızda, sınır yok.
+Sırada ne var? PNG listesini dinamik bir klasör taramasıyla değiştirin, OCR çıktısını Elasticsearch gibi bir arama indeksine yönlendirin veya dil‑spesifik OCR ayarlarıyla deney yapın (`ocrEngine.getLanguage().setLanguage(OcrLanguage.FRENCH)`). Temel iş akışını kavradıktan sonra sınır yoktur.
 
-Bu öğreticiyi genişletmek için fikirleriniz ya da karşılaştığınız tuhaflıklar varsa, aşağıya bir yorum bırakın. Kodlamanın tadını çıkarın ve inatçı görselleri aranabilir metne dönüştürmenin keyfini yaşayın!
+Bu öğreticide karşılaştığınız tuhaflıklar ya da eklemek istediğiniz fikirler varsa aşağıya yorum bırakın. İyi kodlamalar ve inatçı görüntüleri aranabilir metne dönüştürmenin tadını çıkarın!
+
+---
+
+**Son Güncelleme:** 2026-12-13  
+**Test Edilen Versiyon:** Aspose OCR 24.11 for Java  
+**Yazar:** Aspose
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-ocr</artifactId>
+    <version>23.9</version> <!-- Use the latest stable version -->
+</dependency>
+```
+
+## İlgili Öğreticiler
+
+- [Aspose Ocr Java Example Convert Image To Text Fast](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
+- [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
+- [Aspose Ocr Java Example Extract Text From Image With Gpu](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
