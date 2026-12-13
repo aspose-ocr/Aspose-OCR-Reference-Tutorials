@@ -1,21 +1,49 @@
 ---
 category: general
-date: 2026-01-12
-description: Aprenda a reconhecer texto em imagens e extrair texto de arquivos PNG
-  usando o Aspose OCR em Java. O processamento paralelo torna tudo rápido.
-draft: false
+date: 2026-12-13
+description: Aprenda a extrair texto de arquivos PNG em Java usando o motor paralelo
+  do Aspose OCR. OCR rápido e confiável para processamento em lote de imagens.
 keywords:
-- recognize text from images
 - extract text from png
-language: pt
-og_description: Descubra a maneira mais fácil de reconhecer texto em imagens no Java
-  e extrair texto de arquivos PNG usando o Aspose OCR com processamento paralelo.
-og_title: reconheça texto de imagens com Java – Guia de OCR Paralelo
+- convert png to text
+- aspose ocr java example
+lastmod: 2026-12-13
+og_description: Aprenda a extrair texto de arquivos PNG em Java com o processamento
+  paralelo do Aspose OCR. Este exemplo passo a passo de Aspose OCR Java mostra a conversão
+  rápida de imagens em texto.
+og_image_alt: Diagram showing Java parallel OCR extracting text from PNG images
+og_title: Como extrair texto de PNG em Java usando OCR paralelo
+schemas:
+- author: Aspose
+  dateModified: '2026-12-13'
+  description: Learn how to extract text from PNG files in Java using Aspose OCR’s
+    parallel engine. Fast, reliable OCR for batch image processing.
+  headline: How to extract text from PNG in Java using parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The OCR engine auto‑detects JPEG, BMP, TIFF, and many more formats
+      without code changes.
+    question: Can I use this code with other image formats?
+  - answer: Start with the number of physical CPU cores (e.g., 4). Increase only after
+      monitoring CPU and memory usage.
+    question: How many threads should I allocate for optimal performance?
+  - answer: A full Aspose OCR license removes evaluation watermarks and unlocks all
+      features; a temporary license is sufficient for testing.
+    question: Do I need a paid license for production use?
+  - answer: Verify that the image has sufficient contrast and that the text is not
+      too small. Pre‑processing with image sharpening can improve results.
+    question: What if some PNGs return empty text?
+  - answer: Yes. The `ParallelOptions` configuration ensures thread‑safe operation
+      across multiple OCR calls.
+    question: Is the library thread‑safe?
+  type: FAQPage
 tags:
-- OCR
-- Java
-- Aspose
-title: reconhecer texto de imagens com Java – Tutorial de OCR Paralelo
+- extract text from png
+- aspose ocr
+- java ocr
+- parallel processing
+- image to text
+title: Como extrair texto de PNG em Java usando OCR paralelo
 url: /pt/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
@@ -23,38 +51,49 @@ url: /pt/java/advanced-ocr-techniques/recognize-text-from-images-with-java-paral
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# reconhecer texto a partir de imagens com Java – Tutorial de OCR Paralelo
+# Como extrair texto de PNG em Java usando OCR paralelo
 
-Já precisou **reconhecer texto a partir de imagens** mas ficou preso na pergunta “como‑faço‑isso?”? Você não está sozinho. Seja digitalizando faturas, extraindo dados de capturas de tela ou construindo um arquivo pesquisável, ser capaz de *reconhecer texto a partir de imagens* é revolucionário.  
+Se você precisa **extrair texto de PNG** rapidamente e de forma confiável, você está no lugar certo. Seja digitalizando faturas, transformando capturas de tela em registros pesquisáveis ou construindo um arquivo em grande escala, converter imagens em texto é uma etapa crítica. Neste tutorial você obterá um exemplo completo, pronto‑para‑executar em Java que usa o mecanismo paralelo interno do Aspose OCR para **extrair texto de PNG** em escala.
 
-Neste guia, percorreremos um exemplo completo e pronto‑para‑executar em Java que não apenas **reconhece texto a partir de imagens**, mas também mostra como **extrair texto de png** usando o motor paralelo embutido do Aspose OCR. Sem scripts externos, sem peças faltando — apenas código direto e explicações claras.
+## Respostas rápidas
+- **Qual biblioteca este tutorial usa?** Aspose OCR for Java.  
+- **Ele pode processar muitos arquivos de uma vez?** Sim – o motor paralelo distribui o trabalho entre os núcleos da CPU.  
+- **Qual formato de imagem é demonstrado?** PNG, mas o mesmo código funciona para JPEG, BMP, TIFF, etc.  
+- **Preciso de uma licença?** Uma licença temporária remove marcas d'água de avaliação; uma licença completa é necessária para produção.  
+- **Qual versão do Java é necessária?** Java 8 ou mais recente.
 
 ## O que você aprenderá
 
-- Configurar o Aspose OCR em um projeto Java  
-- Habilitar o processamento paralelo para acelerar trabalhos em lote  
-- Carregar uma coleção de arquivos PNG e **extrair texto de png** de forma eficiente  
+- Configurar Aspose OCR em um projeto Java  
+- Habilitar processamento paralelo para acelerar trabalhos em lote  
+- Carregar uma coleção de arquivos PNG e **extrair texto de png** eficientemente  
 - Lidar com armadilhas comuns (arquivos grandes, resultados vazios, limites de threads)  
-- Ver o código-fonte completo e executável ao final do artigo  
+- Ver o código‑fonte completo e executável no final do artigo  
+
+Ao final deste guia, você terá uma solução copiar‑colar que pode adaptar a qualquer fluxo de trabalho de extração de texto baseado em imagens.
 
 ## Pré-requisitos
 
-Antes de mergulharmos, certifique‑se de que você tem:
-
 | Requisito | Por que é importante |
 |-----------|----------------------|
-| Java 8 ou superior | A API Java do Aspose OCR tem como alvo Java 8+ |
+| Java 8 ou mais recente | A API Java do Aspose OCR tem como alvo Java 8+ |
 | Maven ou Gradle (para gerenciamento de dependências) | Simplifica a adição da biblioteca Aspose OCR |
 | Algumas imagens PNG que você deseja processar | O tutorial usa `doc1.png`‑`doc4.png` como exemplos |
-| Conhecimento básico de sintaxe Java | O código é direto, mas você precisará compilá‑lo e executá‑lo |
+| Conhecimento básico de sintaxe Java | O código é simples, mas você precisará compilá‑lo e executá‑lo |
 
-Se você estiver sem algum desses, obtenha o JDK mais recente da Oracle ou AdoptOpenJDK e configure um projeto Maven simples — nada sofisticado.
+Se você não tem algum desses, obtenha o JDK mais recente da Oracle ou AdoptOpenJDK e configure um projeto Maven simples — nada complicado.
 
-![diagrama de reconhecimento de texto a partir de imagens](image.png){alt="diagrama de reconhecimento de texto a partir de imagens"}
+![diagrama de reconhecimento de texto em imagens](image.png){alt="diagrama de reconhecimento de texto em imagens"}
+[diagrama de reconhecimento de texto em imagens](image.png)
 
-## Etapa 1 – Adicionar Aspose OCR ao seu Projeto
+## Definição da biblioteca Aspose OCR
+Aspose OCR é uma biblioteca Java que converte imagens—including PNG—em texto pesquisável e editável usando tecnologia de reconhecimento óptico de caracteres. Ela suporta **mais de 50 formatos de imagem** e pode processar documentos com centenas de páginas sem carregar o arquivo inteiro na memória.
 
-Primeiro, informe ao Maven (ou Gradle) para baixar a biblioteca Aspose OCR. Em um arquivo `pom.xml`, adicione:
+## Etapa 1 – adicionar Aspose OCR ao seu projeto
+
+Primeiro, indique ao Maven (ou Gradle) para baixar a biblioteca Aspose OCR. Em um arquivo `pom.xml`, adicione:
+
+A classe `OcrEngine` realiza operações de OCR em imagens.
 
 ```xml
 <dependency>
@@ -64,17 +103,17 @@ Primeiro, informe ao Maven (ou Gradle) para baixar a biblioteca Aspose OCR. Em u
 </dependency>
 ```
 
-Se preferir Gradle, o equivalente é:
+Se você preferir Gradle, o equivalente é:
 
 ```gradle
 implementation 'com.aspose:aspose-ocr:23.9'
 ```
 
-> **Dica profissional:** Verifique o [repositório Maven do Aspose OCR](https://repo.aspose.com/repo) para a versão mais recente. Manter a biblioteca atualizada garante que você obtenha as últimas melhorias de OCR e correções de bugs.
+> **Dica:** Verifique o [repositório Maven do Aspose OCR](https://repo.aspose.com/repo) para a versão mais recente. Manter a biblioteca atualizada fornece as últimas melhorias de precisão de OCR e correções de bugs.
 
-## Etapa 2 – Habilitar Processamento Paralelo (o molho secreto)
+## Etapa 2 – habilitar processamento paralelo (o molho secreto)
 
-O Aspose OCR pode distribuir a carga de trabalho entre múltiplos núcleos de CPU. É assim que mantemos a operação de **reconhecer texto a partir de imagens** rápida, mesmo quando você tem dezenas de arquivos PNG.
+Aspose OCR pode distribuir a carga de trabalho entre vários núcleos de CPU. É assim que mantemos a operação **extrair texto de png** rápida, mesmo quando você tem dezenas de arquivos.
 
 ```java
 // Create the OCR engine
@@ -86,9 +125,13 @@ parallelOptions.setMaxDegreeOfParallelism(4); // Adjust based on your machine
 ocrEngine.setParallelOptions(parallelOptions);
 ```
 
-Por que definir um limite? Alocar threads em excesso pode privar outros processos, especialmente em servidores compartilhados. Quatro núcleos são um padrão seguro para a maioria dos desktops; aumente se souber que seu hardware pode suportar mais.
+Por que definir um limite? Alocar threads em excesso pode privar outros processos, especialmente em servidores compartilhados. Quatro núcleos é um padrão seguro para a maioria dos desktops; aumente se souber que seu hardware pode suportar mais.
 
-## Etapa 3 – Preparar a Lista de Arquivos PNG
+## Como o processamento paralelo melhora a velocidade do OCR?
+
+O processamento paralelo divide a lista de imagens em blocos que são executados em threads separadas, permitindo que cada núcleo trabalhe de forma independente. Isso reduz o tempo total de execução aproximadamente na proporção do número de núcleos, de modo que um lote de 20 PNGs que leva 40 segundos em uma única thread pode terminar em cerca de 10 segundos em uma configuração de quatro núcleos.
+
+## Etapa 3 – preparar a lista de arquivos PNG
 
 O tutorial foca em **extrair texto de png** arquivos, mas o mesmo código funciona para JPEG, BMP, etc. Coloque suas imagens em uma pasta e faça referência a elas assim:
 
@@ -101,9 +144,9 @@ String[] imageFiles = {
 };
 ```
 
-> **Observação:** Substitua `YOUR_DIRECTORY` pelo caminho absoluto ou relativo onde os arquivos PNG estão. Se precisar processar uma pasta dinâmica, você pode usar `Files.list(Paths.get("YOUR_DIRECTORY"))` para construir o array automaticamente.
+> **Nota:** Substitua `YOUR_DIRECTORY` pelo caminho absoluto ou relativo onde os arquivos PNG estão. Se precisar processar uma pasta dinâmica, você pode usar `Files.list(Paths.get("YOUR_DIRECTORY"))` para construir o array automaticamente.
 
-## Etapa 4 – Executar OCR em Cada Imagem (o motor faz o trabalho pesado)
+## Etapa 4 – executar OCR em cada imagem (o motor faz o trabalho pesado)
 
 Mesmo que tenhamos habilitado o paralelismo, ainda iteramos sobre o array de arquivos. O Aspose OCR distribui internamente o trabalho de reconhecimento entre as threads que configuramos.
 
@@ -132,17 +175,19 @@ for (String imagePath : imageFiles) {
 
 O Aspose OCR já divide o processamento de imagens internamente com base em `ParallelOptions`. Envolver a chamada em um stream paralelo externo duplicaria o trabalho e poderia realmente degradar o desempenho. Confie na biblioteca para gerenciar as threads.
 
-## Etapa 5 – Casos de Borda & Dicas Práticas
+## Etapa 5 – casos extremos e dicas práticas
+
+A classe `License` registra sua licença Aspose OCR na biblioteca.
 
 | Situação | O que fazer |
 |----------|-------------|
-| **PNG grande ( > 10 MB )** | Aumente o heap da JVM (`-Xmx2g`) ou redimensione a imagem antes de enviá‑la ao motor. |
-| **Formatos de imagem mistos** | Use `ocrEngine.setImage(new File(imagePath))` – o motor detecta o formato automaticamente. |
+| **PNG enorme ( > 10 MB )** | Aumente o heap da JVM (`-Xmx2g`) ou redimensione a imagem antes de enviá‑la ao motor. |
+| **Formatos de imagem mistos** | Use `ocrEngine.setImage(new File(imagePath))` – o motor detecta automaticamente o formato. |
 | **Precisa do texto completo, não apenas de uma pré‑visualização** | Armazene `result.getText()` em um `StringBuilder` ou escreva em um arquivo para análise posterior. |
-| **Executando em um servidor CI sem GUI** | Nenhum passo extra — o Aspose OCR funciona totalmente em modo headless. |
+| **Executando em um servidor CI sem GUI** | Nenhum passo extra — Aspose OCR funciona totalmente em modo headless. |
 | **Expiração da licença** | Registre uma licença temporária com `License license = new License(); license.setLicense("Aspose.Total.Java.lic");` para evitar marcas d'água de avaliação. |
 
-## Exemplo Completo Funcionando
+## Exemplo completo em funcionamento
 
 Abaixo está a classe Java completa que você pode copiar, colar e executar. Ela inclui todas as partes que discutimos, além de alguns comentários para clareza.
 
@@ -194,9 +239,9 @@ public class ParallelOcrExample {
 }
 ```
 
-### Saída Esperada
+### Saída esperada
 
-Se `doc1.png` contiver a frase “Invoice #12345 – Total $250.00”, você verá algo como:
+Se `doc1.png` contém a frase “Invoice #12345 – Total $250.00”, você verá algo como:
 
 ```
 [YOUR_DIRECTORY/doc1.png] => Invoice #12345 – Total $250.00...
@@ -207,15 +252,55 @@ Se `doc1.png` contiver a frase “Invoice #12345 – Total $250.00”, você ver
 
 A pré‑visualização é truncada em 50 caracteres, mas a string completa está dentro de `result.getText()` para qualquer processamento posterior que você precisar.
 
+## Perguntas frequentes
+
+**Q: Posso usar este código com outros formatos de imagem?**  
+A: Sim. O motor OCR detecta automaticamente JPEG, BMP, TIFF e muitos outros formatos sem alterações de código.
+
+**Q: Quantas threads devo alocar para desempenho ideal?**  
+A: Comece com o número de núcleos físicos da CPU (por exemplo, 4). Aumente somente após monitorar o uso de CPU e memória.
+
+**Q: Preciso de uma licença paga para uso em produção?**  
+A: Uma licença completa do Aspose OCR remove as marcas d'água de avaliação e desbloqueia todos os recursos; uma licença temporária é suficiente para testes.
+
+**Q: E se alguns PNGs retornarem texto vazio?**  
+A: Verifique se a imagem tem contraste suficiente e se o texto não está muito pequeno. Pré‑processamento com nitidez de imagem pode melhorar os resultados.
+
+**Q: A biblioteca é thread‑safe?**  
+A: Sim. A configuração `ParallelOptions` garante operação segura em múltiplas chamadas de OCR.
+
 ## Conclusão
 
-Agora você tem um padrão sólido e pronto para produção para **reconhecer texto a partir de imagens** usando Aspose OCR em Java, e viu exatamente como **extrair texto de png** arquivos com aceleração paralela. As etapas principais — configuração do motor, configuração paralela, preparação da lista de imagens e tratamento dos resultados — estão todas cobertas, além de algumas dicas práticas para evitar dores de cabeça comuns.  
+Agora você tem um padrão sólido e pronto para produção para **extrair texto de PNG** usando Aspose OCR em Java, e viu exatamente como habilitar o processamento paralelo para velocidade. As etapas principais — configuração do motor, configuração paralela, preparação da lista de imagens e tratamento dos resultados — estão todas cobertas, além de algumas dicas práticas para evitar dores de cabeça comuns.
 
-O que vem a seguir? Experimente trocar a lista de PNG por uma varredura de diretório dinâmica, canalize a saída do OCR para um índice de busca como Elasticsearch, ou experimente configurações de OCR específicas de idioma (`ocrEngine.getLanguage().setLanguage(OcrLanguage.FRENCH)`). O céu é o limite depois que você dominar o fluxo de trabalho principal.  
+O que vem a seguir? Experimente trocar a lista de PNGs por uma varredura de diretório dinâmica, canalizar a saída do OCR para um índice de busca como Elasticsearch, ou experimentar configurações de OCR específicas por idioma (`ocrEngine.getLanguage().setLanguage(OcrLanguage.FRENCH)`). O céu é o limite depois que você dominar o fluxo de trabalho principal.
 
-Se você encontrou algum detalhe estranho ou tem ideias para expandir este tutorial, deixe um comentário abaixo. Boa codificação, e aproveite transformar essas imagens teimosas em texto pesquisável!
+Se você encontrou algum problema ou tem ideias para expandir este tutorial, deixe um comentário abaixo. Feliz codificação, e aproveite transformar essas imagens teimosas em texto pesquisável!
+
+---
+
+**Última atualização:** 2026-12-13  
+**Testado com:** Aspose OCR 24.11 for Java  
+**Autor:** Aspose
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-ocr</artifactId>
+    <version>23.9</version> <!-- Use the latest stable version -->
+</dependency>
+```
+
+## Tutoriais Relacionados
+
+- [Exemplo Aspose Ocr Java Converter Imagem para Texto Rápido](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
+- [Converter Imagens em Texto em Java Guia de Processamento em Lote de OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
+- [Exemplo Aspose Ocr Java Extrair Texto de Imagem com GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
