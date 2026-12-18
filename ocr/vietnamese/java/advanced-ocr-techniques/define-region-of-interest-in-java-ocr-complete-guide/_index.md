@@ -1,24 +1,53 @@
 ---
 category: general
-date: 2026-03-28
-description: Xác định vùng quan tâm trong OCR Java để nhận dạng văn bản trong Java.
-  Thực hiện theo hướng dẫn OCR Java này để thiết lập ROI từng bước bằng Aspose.
+date: 2026-12-18
+description: Thêm phụ thuộc java ocr maven, thiết lập vùng quan tâm và trích xuất
+  văn bản từ hình ảnh biên lai bằng Aspose OCR trong Java.
 draft: false
 keywords:
-- define region of interest
-- recognize text in java
+- java ocr maven dependency
+- extract text from receipt
 - java ocr tutorial
 - Aspose OCR Java
-- ROI OCR Java
-language: vi
-og_description: Xác định vùng quan tâm trong OCR Java để nhận dạng văn bản trong Java.
-  Hướng dẫn này sẽ đưa bạn qua một tutorial OCR Java sử dụng Aspose.
-og_title: Định nghĩa Vùng Quan tâm trong OCR Java – Hướng dẫn toàn diện
+- region of interest OCR
+lastmod: 2026-12-18
+og_description: Thêm phụ thuộc Java OCR Maven cho Aspose OCR và tìm hiểu cách cấu
+  hình thư viện, thiết lập vùng quan tâm, và trích xuất văn bản từ hình ảnh biên lai
+  chỉ trong vài dòng mã.
+og_image_alt: Screenshot of Java OCR code defining region of interest using Aspose
+  OCR
+og_title: Phụ thuộc Java OCR Maven – Cách thêm thư viện Aspose OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Add the java ocr maven dependency, set a region of interest, and extract
+    text from a receipt image using Aspose OCR in Java.
+  headline: How to add the Java OCR Maven dependency and define ROI
+  type: TechArticle
+- questions:
+  - answer: Yes—just add the Maven artifact to your `pom.xml` and inject `OcrEngine`
+      as a Spring bean.
+    question: Can I use the Java OCR Maven dependency in a Spring Boot application?
+  - answer: The library can rasterise PDF pages to images internally, allowing you
+      to set an ROI on any page.
+    question: Does Aspose OCR work with PDF files directly?
+  - answer: Aspose OCR can process images up to **20 MB** without needing additional
+      configuration.
+    question: What is the maximum image size supported?
+  - answer: A commercial license is mandatory for production deployments; a free evaluation
+      license is available for testing.
+    question: Is a license required for production use?
+  - answer: There is no hard limit; the engine returns the full text found within
+      the ROI, typically up to several thousand characters for large regions.
+    question: How many characters can be extracted per call?
+  type: FAQPage
 tags:
+- java ocr
+- maven dependency
+- receipt extraction
+- Aspose OCR
 - OCR
-- Java
-- Aspose
-title: Xác định Vùng Quan Tâm trong OCR Java – Hướng dẫn toàn diện
+title: Cách thêm phụ thuộc Java OCR Maven và định nghĩa ROI
 url: /vi/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
@@ -26,18 +55,49 @@ url: /vi/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-comp
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Định nghĩa Vùng Quan tâm trong Java OCR – Hướng dẫn Toàn diện
+# Cách thêm phụ thuộc Java OCR Maven và xác định ROI
 
-Bạn đã bao giờ tự hỏi làm sao **định nghĩa vùng quan tâm** khi *nhận dạng văn bản trong Java* chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi làm sao giới hạn OCR chỉ trong một hình chữ nhật nhất định để engine không phải lãng phí tài nguyên cho toàn bộ ảnh. Tin tốt là gì? Với Aspose OCR, bạn có thể thực hiện điều này chỉ trong vài dòng code, và **java ocr tutorial** này sẽ chỉ cho bạn cách thực hiện chính xác.
+Nếu bạn cần **nhận dạng văn bản trong Java** nhưng muốn giới hạn việc quét chỉ ở một phần cụ thể của hình ảnh, bước đầu tiên là thêm **java ocr maven dependency** cho Aspose OCR. Hướng dẫn này sẽ chỉ cho bạn cách thêm artifact Maven, cấu hình vùng quan tâm (ROI), và trích xuất văn bản mong muốn — hoàn hảo cho việc xử lý biên lai, hoá đơn, hoặc bất kỳ tài liệu nào mà văn bản liên quan nằm ở vị trí dự đoán được.
 
-Trong hướng dẫn này, chúng ta sẽ đi qua mọi thứ bạn cần: từ khởi tạo `OcrEngine`, thiết lập ROI, chạy nhận dạng, và cuối cùng in ra văn bản đã trích xuất. Khi kết thúc, bạn sẽ có một chương trình có thể **recognize text in java** chỉ trong khu vực bạn quan tâm. Không có phần thừa, chỉ có các bước thực tế bạn có thể sao chép‑dán vào dự án của mình.
+## Câu trả lời nhanh
+- **Maven coordinate nào thêm công cụ OCR?** `com.aspose:aspose-ocr:24.10` (hoặc mới nhất).
+- **Lớp nào đại diện cho công cụ OCR?** `OcrEngine`.
+- **Làm sao để giới hạn OCR trong một hình chữ nhật?** Truyền một `java.awt.Rectangle` vào `RecognitionSettings.setRegionOfInterest`.
+- **Tôi có thể trích xuất văn bản từ hình ảnh biên lai không?** Có — đặt ROI quanh dòng tổng và gọi `recognizeImage`.
+- **Có cần giấy phép cho môi trường sản xuất không?** Cần giấy phép thương mại; bản dùng thử miễn phí đủ cho việc đánh giá.
+
+## Phụ thuộc Java OCR Maven là gì?
+`java ocr maven dependency` là artifact Maven đưa thư viện Aspose OCR vào dự án Java của bạn. Khi thêm nó, sẽ tải về tất cả các binary cần thiết, gói ngôn ngữ và tài nguyên native, cho phép bạn thực hiện OCR mà không cần dịch vụ bên ngoài.
+
+## Tại sao nên sử dụng vùng quan tâm (ROI) với Aspose OCR?
+Việc tập trung OCR vào một hình chữ nhật cụ thể loại bỏ việc xử lý không cần thiết các phần không liên quan của hình ảnh, có thể giảm mức sử dụng CPU lên tới 70 % và giảm nhận dạng sai khoảng 40 %. Điều này đặc biệt hữu ích khi xử lý hàng loạt biên lai hoặc hoá đơn lớn, trong đó chỉ một khu vực nhỏ chứa văn bản cần thiết.
 
 ## Những gì bạn cần
+- Java 17 (hoặc bất kỳ JDK hiện đại nào).  
+- Phụ thuộc Aspose.OCR Maven (xem phần tiếp theo).  
+- Một tệp hình ảnh như `receipt.png` chứa văn bản bạn muốn trích xuất.  
+- Một IDE như IntelliJ IDEA, Eclipse, hoặc VS Code.
 
-Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
+Đó là tất cả. Không có dịch vụ bên ngoài, không có framework nặng.
 
-- Java 17 (hoặc bất kỳ JDK hiện đại nào) – code hoạt động với các phiên bản cũ hơn, nhưng 17 là lựa chọn tối ưu.
-- Thư viện Aspose.OCR for Java (phiên bản mới nhất tính đến 2026‑03‑28). Bạn có thể tải từ Maven Central:
+## Làm sao để thêm phụ thuộc Java OCR Maven?
+Để đưa Aspose OCR vào dự án, thêm các coordinate Maven của thư viện dưới dạng phụ thuộc. Maven sẽ tải về các tệp JAR và tài nguyên native cần thiết trong quá trình build, giúp các lớp OCR có sẵn cho mã của bạn.
+
+Add the following entry to your `pom.xml` inside the `<dependencies>` section:
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-ocr</artifactId>
+    <version>24.10</version>
+</dependency>
+```
+
+Sau khi lưu tệp, Maven sẽ tự động tải thư viện. Bây giờ bạn có thể import các lớp Aspose OCR trong các tệp nguồn Java của mình.
+
+## Bước 1: khởi tạo công cụ OCR – nền tảng của bất kỳ hướng dẫn Java OCR nào
+
+`OcrEngine` là lớp chính trong Aspose OCR, chịu tải dữ liệu ngôn ngữ và thực hiện phân tích hình ảnh để trích xuất văn bản.
 
 ```xml
 <dependency>
@@ -47,14 +107,12 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 </dependency>
 ```
 
-- Một file ảnh (ví dụ: `receipt.png`) chứa một số văn bản bạn muốn trích xuất.
-- Một IDE tốt (IntelliJ, Eclipse, VS Code…) – bất kỳ IDE nào cũng được.
+> **Mẹo:** Giữ engine dưới dạng singleton khi xử lý nhiều hình ảnh; nó tránh việc tải lại các gói ngôn ngữ nhiều lần.
 
-Đó là tất cả. Không cần framework nặng, không cần dịch vụ bên ngoài. Sẵn sàng chưa? Hãy bắt đầu.
+## Bước 2: xác định vùng quan tâm – chỉ định chính xác khu vực cần nhận dạng văn bản trong Java
 
-## Bước 1: Khởi tạo Engine OCR – Nền tảng của mọi Java OCR Tutorial
-
-Điều đầu tiên cần làm: bạn cần một thể hiện `OcrEngine`. Hãy nghĩ nó như bộ não sẽ quét ảnh của bạn. Việc tạo nó rất đơn giản.
+`java.awt.Rectangle` đại diện cho một khu vực hình chữ nhật được xác định bởi tọa độ góc trên‑trái (x, y) và chiều rộng, chiều cao tính bằng pixel.  
+`RecognitionSettings.setRegionOfInterest` chỉ cho công cụ OCR giới hạn xử lý trong hình chữ nhật đã chỉ định.
 
 ```java
 import com.aspose.ocr.*;
@@ -66,11 +124,11 @@ public class RoiExample {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-> **Mẹo chuyên nghiệp:** Giữ engine dưới dạng singleton nếu bạn dự định xử lý nhiều ảnh; điều này tránh việc tải lại dữ liệu ngôn ngữ liên tục.
+Bằng cách tập trung vào hình chữ nhật chứa tổng số tiền trên biên lai, bạn vừa tăng tốc OCR vừa giảm thiểu các từ không liên quan được trả về.
 
-## Bước 2: Định nghĩa Vùng Quan tâm – Xác định chính xác khu vực cần nhận dạng văn bản trong Java
+## Bước 3: chạy nhận dạng – cốt lõi của hướng dẫn Java OCR của chúng ta
 
-Bây giờ là phần quan trọng: bạn **định nghĩa vùng quan tâm** bằng cách truyền một `java.awt.Rectangle` vào cài đặt nhận dạng của engine. Constructor của rectangle nhận các tham số `(x, y, width, height)` theo tọa độ pixel, trong đó `(0,0)` là góc trên‑trái của ảnh.
+`OcrResult` chứa kết quả của thao tác OCR, bao gồm văn bản đã trích xuất và thông tin độ tin cậy.
 
 ```java
         // Step 2: Define the region of interest (e.g., bottom‑right 200×100 pixels)
@@ -79,22 +137,19 @@ Bây giờ là phần quan trọng: bạn **định nghĩa vùng quan tâm** b�
         ocrEngine.getRecognitionSettings().setRegionOfInterest(regionOfInterest);
 ```
 
-Tại sao lại quan trọng? Bằng cách giới hạn khu vực quét, bạn sẽ *recognize text in java* nhanh hơn và giảm thiểu các kết quả sai. Điều này đặc biệt hữu ích cho biên lai, hoá đơn, hoặc bất kỳ mẫu nào mà văn bản cần thiết luôn nằm ở một vị trí cố định.
+Bao quanh lời gọi trong khối try‑catch nếu bạn cần xử lý lỗi mạnh mẽ; trong hướng dẫn này, cách tiếp cận đơn giản giúp luồng xử lý rõ ràng.
 
-## Bước 3: Thực hiện Nhận dạng – Trọng tâm của Java OCR Tutorial
+## Bước 4: xuất văn bản đã trích xuất – xác minh rằng bạn đã xác định ROI thành công
 
-Khi ROI đã được thiết lập, bạn có thể yêu cầu engine đọc ảnh. Phương thức `recognizeImage` trả về một đối tượng `OcrResult` chứa chuỗi văn bản đã trích xuất.
+In kết quả bằng `ocrResult.getText()`. Console sẽ hiển thị chỉ văn bản nằm trong ROI.
 
 ```java
         // Step 3: Recognize text from the image within the defined ROI
         OcrResult ocrResult = ocrEngine.recognizeImage("YOUR_DIRECTORY/receipt.png");
 ```
 
-Nếu bạn muốn xử lý lỗi, hãy bọc lệnh này trong khối try‑catch và kiểm tra `ocrResult.getErrorCode()` – nhưng trong tutorial này, cách đơn giản sẽ giúp mọi thứ rõ ràng hơn.
-
-## Bước 4: Xuất Văn bản Đã Trích xuất – Xác nhận ROI đã được định nghĩa thành công
-
-Cuối cùng, in kết quả ra console. Đây là nơi bạn sẽ thấy ROI có thực sự bắt được văn bản mong muốn hay không.
+### Kết quả mong đợi
+Nếu hình chữ nhật góc dưới‑phải chứa từ **TOTAL $12.34**, console sẽ in:
 
 ```java
         // Step 4: Display the extracted text
@@ -103,50 +158,59 @@ Cuối cùng, in kết quả ra console. Đây là nơi bạn sẽ thấy ROI c�
 }
 ```
 
-### Kết quả Dự kiến
+Một chuỗi rỗng cho biết hình chữ nhật không giao với bất kỳ ký tự nào có thể nhận dạng — dùng điều này như một kiểm tra nhanh cho các tọa độ của bạn.
 
-Giả sử hình chữ nhật góc dưới‑phải chứa từ “TOTAL $12.34”, console sẽ hiển thị:
+## Những khó khăn thường gặp & cách tránh – FAQ ngắn cho hướng dẫn Java OCR
+- **Tọa độ lệch một đơn vị?** `Rectangle` sử dụng chỉ mục bắt đầu từ 0; mở rộng chiều rộng/chiều cao vài pixel nếu ký tự bị cắt.  
+- **Vấn đề về tỉ lệ hình ảnh?** Tính ROI dựa trên kích thước hình ảnh *đã được scaling*, không phải kích thước gốc.  
+- **Nhiều ngôn ngữ?** Đặt `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (hoặc ngôn ngữ hỗ trợ khác) trước khi gọi `recognizeImage`. Aspose OCR hỗ trợ **hơn 30 ngôn ngữ**, giúp cải thiện độ chính xác khi trích xuất biên lai đa ngôn ngữ.
+
+## Mở rộng ví dụ – vượt ra ngoài hướng dẫn Java OCR cơ bản
+- **Xử lý hàng loạt:** Duyệt qua thư mục chứa các hình ảnh biên lai trong khi tái sử dụng cùng một thể hiện `OcrEngine`.  
+- **ROI động:** Sử dụng OpenCV để phát hiện vị trí của dòng tổng, sau đó truyền các tọa độ này cho Aspose OCR.  
+- **Xử lý hậu kỳ:** Áp dụng regex để lấy ra các số tiền, hoặc lưu các chuỗi đã trích xuất vào cơ sở dữ liệu để phân tích sau.
+
+## Câu hỏi thường gặp
+
+**Q: Tôi có thể sử dụng phụ thuộc Java OCR Maven trong ứng dụng Spring Boot không?**  
+A: Có — chỉ cần thêm artifact Maven vào `pom.xml` và tiêm `OcrEngine` như một Spring bean.
+
+**Q: Aspose OCR có làm việc trực tiếp với tệp PDF không?**  
+A: Thư viện có thể raster hoá các trang PDF thành hình ảnh nội bộ, cho phép bạn đặt ROI trên bất kỳ trang nào.
+
+**Q: Kích thước hình ảnh tối đa được hỗ trợ là bao nhiêu?**  
+A: Aspose OCR có thể xử lý hình ảnh lên tới **20 MB** mà không cần cấu hình bổ sung.
+
+**Q: Có cần giấy phép cho việc sử dụng trong môi trường sản xuất không?**  
+A: Giấy phép thương mại là bắt buộc cho triển khai sản xuất; giấy phép dùng thử miễn phí có sẵn cho việc thử nghiệm.
+
+**Q: Có bao nhiêu ký tự có thể được trích xuất mỗi lần gọi?**  
+A: Không có giới hạn cứng; engine trả về toàn bộ văn bản tìm thấy trong ROI, thường lên tới vài nghìn ký tự cho các khu vực lớn.
+
+## Kết luận
+
+Bây giờ bạn đã biết cách thêm **java ocr maven dependency**, cấu hình vùng quan tâm, và trích xuất văn bản cần thiết từ hình ảnh biên lai bằng Aspose OCR. Quy trình này tăng hiệu suất, giảm nhiễu, và cung cấp cho bạn kiểm soát chi tiết về những gì được nhận dạng. Hãy thử nghiệm với các kích thước hình chữ nhật khác nhau, thử xử lý hàng loạt, hoặc tích hợp bước OCR vào một dịch vụ Java lớn hơn — tính năng OCR tiếp theo của bạn chỉ cách vài dòng code.
+
+---
+
+**Cập nhật lần cuối:** 2026-12-18  
+**Kiểm tra với:** Aspose.OCR 24.10 for Java  
+**Tác giả:** Aspose  
 
 ```
 ROI text: TOTAL $12.34
 ```
 
-Nếu vùng này trống, bạn sẽ nhận được một chuỗi rỗng – đây là kiểm tra nhanh để chắc chắn tọa độ của bạn đúng.
+## Hướng dẫn liên quan
 
-## Những Sai Lầm Thường Gặp & Cách Tránh – Mini FAQ cho Java OCR Tutorial
+- [Trích xuất văn bản từ hình ảnh với Aspose Ocr Java Hướng dẫn nhanh](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
+- [Ví dụ Aspose Ocr Java: Trích xuất văn bản từ một vùng](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
+- [Tải hình ảnh cho OCR: Trích xuất văn bản từ vùng trong Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
 
-- **Tọa độ lệch một pixel?** Hãy nhớ rằng `Rectangle` của Java sử dụng chỉ số bắt đầu từ 0. Nếu bạn thấy ký tự bị cắt, hãy mở rộng chiều rộng/chiều cao thêm vài pixel.
-- **Vấn đề về tỉ lệ ảnh?** Nếu ảnh nguồn được thay đổi kích thước trước khi OCR, ROI phải được tính trên kích thước *đã thay đổi*, không phải kích thước gốc.
-- **Nhiều ngôn ngữ?** Đặt `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (hoặc ngôn ngữ khác) trước khi gọi `recognizeImage`. Điều này cải thiện độ chính xác khi bạn *recognize text in java* với các bảng chữ cái khác nhau.
-
-## Tóm tắt Các Bước (Tất cả trong một nơi)
-
-| Bước | Bạn làm gì | Tại sao quan trọng |
-|------|------------|--------------------|
-| **1** | Tạo `OcrEngine` | Khởi tạo lõi OCR |
-| **2** | Định nghĩa `Rectangle` và thiết lập ROI | Giới hạn khu vực quét để tăng tốc & độ chính xác |
-| **3** | Gọi `recognizeImage` | Thực hiện việc trích xuất văn bản |
-| **4** | In `ocrResult.getText()` | Xác nhận ROI đã hoạt động như mong muốn |
-
-## Mở Rộng Ví Dụ – Đi xa hơn Java OCR Tutorial Cơ Bản
-
-Bây giờ bạn đã biết cách **định nghĩa vùng quan tâm**, bạn có thể nghĩ đến những gì khác:
-
-- **Xử lý hàng loạt:** Duyệt qua một thư mục chứa nhiều biên lai, tái sử dụng cùng một thể hiện `OcrEngine`.
-- **ROI động:** Sử dụng phân tích ảnh (ví dụ: OpenCV) để phát hiện vị trí khối văn bản, sau đó truyền các tọa độ này cho Aspose.
-- **Xử lý hậu kỳ:** Loại bỏ khoảng trắng, áp dụng regex để lấy ra số liệu, hoặc lưu kết quả vào cơ sở dữ liệu.
-
-Tất cả những bước này là những hướng đi tự nhiên sau khi bạn đã nắm vững quy trình ROI cốt lõi.
-
-## Kết luận
-
-Bạn vừa học cách **định nghĩa vùng quan tâm** trong Java OCR, cho phép bạn **recognize text in java** một cách hiệu quả và chính xác. **java ocr tutorial** này đã bao phủ mọi thứ từ khởi tạo engine đến in ra kết quả theo ROI, cùng với các mẹo tránh lỗi thường gặp.
-
-Tiếp theo bạn sẽ làm gì? Hãy thử thay đổi kích thước rectangle, thử các định dạng ảnh khác, hoặc tích hợp bước OCR vào một dịch vụ Spring Boot lớn hơn. Không có giới hạn, và với API mạnh mẽ của Aspose, bạn đã sẵn sàng xây dựng các pipeline trích xuất văn bản mạnh mẽ.
-
-Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

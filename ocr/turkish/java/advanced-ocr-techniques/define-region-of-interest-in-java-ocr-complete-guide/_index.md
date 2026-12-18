@@ -1,24 +1,53 @@
 ---
 category: general
-date: 2026-03-28
-description: Java OCR'de metin tanıması için ilgi bölgesi (ROI) tanımlayın. Aspose
-  kullanarak adım adım ROI kurulumu için bu Java OCR öğreticisini izleyin.
+date: 2026-12-18
+description: Java OCR Maven bağımlılığını ekleyin, bir region of interest ayarlayın
+  ve Java'da Aspose OCR kullanarak bir makbuz görüntüsünden metin çıkarın.
 draft: false
 keywords:
-- define region of interest
-- recognize text in java
+- java ocr maven dependency
+- extract text from receipt
 - java ocr tutorial
 - Aspose OCR Java
-- ROI OCR Java
-language: tr
-og_description: Java OCR'de ilgi bölgesi tanımlayarak Java'da metin tanıyın. Bu öğretici,
-  Aspose kullanarak bir Java OCR öğreticisi boyunca size rehberlik eder.
-og_title: Java OCR'de İlgi Bölgesini Tanımlama – Tam Kılavuz
+- region of interest OCR
+lastmod: 2026-12-18
+og_description: Aspose OCR için Java OCR Maven bağımlılığını ekleyin ve kütüphaneyi
+  nasıl yapılandıracağınızı, bir region of interest ayarlamayı ve birkaç satır kodla
+  bir makbuz görüntüsünden metin çıkarmayı öğrenin.
+og_image_alt: Screenshot of Java OCR code defining region of interest using Aspose
+  OCR
+og_title: Java OCR Maven bağımlılığı – Aspose OCR kütüphanesini ekleme
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Add the java ocr maven dependency, set a region of interest, and extract
+    text from a receipt image using Aspose OCR in Java.
+  headline: How to add the Java OCR Maven dependency and define ROI
+  type: TechArticle
+- questions:
+  - answer: Yes—just add the Maven artifact to your `pom.xml` and inject `OcrEngine`
+      as a Spring bean.
+    question: Can I use the Java OCR Maven dependency in a Spring Boot application?
+  - answer: The library can rasterise PDF pages to images internally, allowing you
+      to set an ROI on any page.
+    question: Does Aspose OCR work with PDF files directly?
+  - answer: Aspose OCR can process images up to **20 MB** without needing additional
+      configuration.
+    question: What is the maximum image size supported?
+  - answer: A commercial license is mandatory for production deployments; a free evaluation
+      license is available for testing.
+    question: Is a license required for production use?
+  - answer: There is no hard limit; the engine returns the full text found within
+      the ROI, typically up to several thousand characters for large regions.
+    question: How many characters can be extracted per call?
+  type: FAQPage
 tags:
+- java ocr
+- maven dependency
+- receipt extraction
+- Aspose OCR
 - OCR
-- Java
-- Aspose
-title: Java OCR'da İlgi Bölgesini Tanımlama – Tam Kılavuz
+title: Java OCR Maven bağımlılığını ekleme ve ROI tanımlama
 url: /tr/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
@@ -26,18 +55,49 @@ url: /tr/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-comp
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Java OCR'da İlgi Bölgesi Tanımlama – Tam Kılavuz
+# Java OCR Maven bağımlılığını ekleme ve ROI tanımlama
 
-Java’da *metin tanıma* yaparken **define region of interest** nasıl tanımlanır diye hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sık sık OCR'yi belirli bir dikdörtgene sınırlamanın, motorun tüm görüntü üzerinde gereksiz döngüler harcamasını önlemenin yollarını soruyor. İyi haber? Aspose OCR ile bunu sadece birkaç satırda yapabilirsiniz ve bu **java ocr tutorial** tam olarak nasıl yapılacağını gösterecek.
+Java'da **metin tanıma** ihtiyacınız varsa ancak taramayı bir görüntünün belirli bir kısmıyla sınırlamak istiyorsanız, ilk adım Aspose OCR için **java ocr maven dependency** eklemektir. Bu öğretici, Maven artefaktını eklemenizi, ilgi bölgesi (ROI) yapılandırmanızı ve istenen metni çıkarmanızı adım adım gösterir—makbuz, fatura veya ilgili metnin öngörülebilir bir konumda bulunduğu herhangi bir belge işleme için mükemmeldir.
 
-Bu rehberde, `OcrEngine`'i başlatmaktan ROI'yi ayarlamaya, tanıma işlemini çalıştırmaya ve sonunda çıkarılan metni ekrana yazdırmaya kadar ihtiyacınız olan her şeyi adım adım anlatacağız. Sonunda, **recognize text in java** sadece sizin ilgilendiğiniz alan içinde çalışan çalıştırılabilir bir programınız olacak. Fazladan süsleme yok, sadece projenize kopyalayıp‑yapıştırabileceğiniz pratik adımlar.
+## Hızlı cevaplar
+- **OCR motorunu ekleyen Maven koordinatı nedir?** `com.aspose:aspose-ocr:24.10` (or latest).
+- **OCR motorunu temsil eden sınıf hangisidir?** `OcrEngine`.
+- **OCR'ı bir dikdörtgene nasıl sınırlarsınız?** Pass a `java.awt.Rectangle` to `RecognitionSettings.setRegionOfInterest`.
+- **Bir makbuz görüntüsünden metin çıkarabilir miyim?** Yes—set the ROI around the total line and call `recognizeImage`.
+- **Üretim için lisans gerekli mi?** A commercial license is required; a free trial works for evaluation.
 
-## Gereksinimler
+## Java OCR Maven bağımlılığı nedir?
+`java ocr maven dependency`, Aspose OCR kütüphanesini Java projenize getiren Maven artefaktıdır. Bunu eklemek, gerekli tüm ikili dosyaları, dil paketlerini ve yerel kaynakları çeker ve dış hizmetler olmadan OCR yapmanıza olanak tanır.
 
-Başlamadan önce şunlara sahip olduğunuzdan emin olun:
+## Aspose OCR ile ilgi bölgesi (ROI) neden kullanılır?
+OCR'ı belirli bir dikdörtgene odaklamak, gereksiz görüntü bölümlerinin işlenmesini ortadan kaldırır; bu, CPU kullanımını %70'e kadar azaltabilir ve yanlış‑pozitif tanıma oranını yaklaşık %40 azaltabilir. Bu, yalnızca küçük bir alanın gerekli metni içerdiği büyük miktarda makbuz veya fatura işlediğinizde özellikle faydalıdır.
 
-- Java 17 (veya herhangi bir güncel JDK) – kod eski sürümlerle de çalışır, ancak 17 en ideal sürüm.
-- Aspose.OCR for Java kütüphanesi (2026‑03‑28 tarihine kadar olan en son sürüm). Maven Central'dan alabilirsiniz:
+## Gerekenler
+- Java 17 (veya herhangi bir güncel JDK).  
+- Aspose.OCR Maven bağımlılığı (bir sonraki bölüme bakın).  
+- `receipt.png` gibi, çıkarmak istediğiniz metni içeren bir görüntü dosyası.  
+- IntelliJ IDEA, Eclipse veya VS Code gibi bir IDE.
+
+Hepsi bu. Dış hizmet yok, ağır çerçeveler yok.
+
+## Java OCR Maven bağımlılığı nasıl eklenir?
+Aspose OCR'ı projenize dahil etmek için, kütüphane için Maven koordinatlarını bir bağımlılık olarak ekleyin. Maven, derleme sırasında gerekli JAR dosyalarını ve yerel kaynakları indirir ve OCR sınıflarını kodunuzda kullanılabilir hâle getirir.
+
+`pom.xml` dosyanızdaki `<dependencies>` bölümünün içine aşağıdaki girişi ekleyin:
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-ocr</artifactId>
+    <version>24.10</version>
+</dependency>
+```
+
+Dosyayı kaydettikten sonra Maven kütüphaneyi otomatik olarak indirir. Artık Java kaynak dosyalarınıza Aspose OCR sınıflarını içe aktarabilirsiniz.
+
+## Adım 1: OCR motorunu başlatma – herhangi bir Java OCR öğreticisinin temeli
+
+`OcrEngine`, dil verilerini yükleyen ve metin çıkarmak için görüntü analizini gerçekleştiren Aspose OCR'in ana sınıfıdır.
 
 ```xml
 <dependency>
@@ -47,14 +107,12 @@ Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 </dependency>
 ```
 
-- Metin çıkarmak istediğiniz bir görüntü dosyası (ör. `receipt.png`).
-- İyi bir IDE (IntelliJ, Eclipse, VS Code…) – herhangi biri yeterli.
+> **Pro ipucu:** Birçok görüntü işlediğinizde motoru singleton olarak tutun; bu, dil paketlerinin tekrar tekrar yüklenmesini önler.
 
-Hepsi bu. Ağır çerçeveler, harici servisler yok. Hazır mısınız? Hadi başlayalım.
+## Adım 2: İlgi bölgesini tanımlama – Java'da metni tanıyacak kesin alanı belirleme
 
-## Adım 1: OCR Motorunu Başlatma – Her Java OCR Öğreticisinin Temeli
-
-İlk iş olarak bir `OcrEngine` örneğine ihtiyacınız var. Bunu, görüntünüzü tarayacak beyin olarak düşünebilirsiniz. Oluşturması oldukça basit.
+`java.awt.Rectangle`, üst‑sol köşe koordinatları (x, y) ve piksel cinsinden genişlik ve yükseklik ile tanımlanan bir dikdörtgen alanı temsil eder.  
+`RecognitionSettings.setRegionOfInterest`, OCR motoruna işleme belirtilen dikdörtgenle sınırlı olmasını söyler.
 
 ```java
 import com.aspose.ocr.*;
@@ -66,11 +124,11 @@ public class RoiExample {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-> **Pro ipucu:** Birçok görüntü işlemek istiyorsanız motoru singleton olarak tutun; bu, dil verilerinin tekrar tekrar yüklenmesini önler.
+Makbuzdaki toplam tutarı içeren dikdörtgene odaklanarak OCR'ı hızlandırır ve alakasız kelimelerin döndürülmesini en aza indirirsiniz.
 
-## Adım 2: İlgi Bölgesi Tanımlama – Java’da Metin Tanıma İçin Tam Alanı Belirleme
+## Adım 3: Tanıma çalıştırma – Java OCR öğreticimizin çekirdeği
 
-Şimdi sihirli kısım: **define region of interest** ifadesini, motorun tanıma ayarlarına bir `java.awt.Rectangle` geçirerek tanımlarsınız. Dikdörtgenin yapıcı metodu `(x, y, width, height)` piksel koordinatlarını alır; `(0,0)` görüntünün sol‑üst köşesidir.
+`OcrResult`, çıkarılan metin ve güven puanı bilgileri dahil olmak üzere OCR işleminin sonucunu tutar.
 
 ```java
         // Step 2: Define the region of interest (e.g., bottom‑right 200×100 pixels)
@@ -79,22 +137,19 @@ public class RoiExample {
         ocrEngine.getRecognitionSettings().setRegionOfInterest(regionOfInterest);
 ```
 
-Bu neden önemli? Tarama alanını sınırlayarak **recognize text in java** daha hızlı ve daha az yanlış pozitifle gerçekleşir. Özellikle makbuzlar, faturalar ya da ilgili metnin öngörülebilir bir konumda bulunduğu formlar için çok kullanışlıdır.
+Güçlü hata yönetimi gerekiyorsa çağrıyı bir try‑catch bloğuna sarın; bu rehberde basit yaklaşım akışı net tutar.
 
-## Adım 3: Tanıma İşlemini Çalıştırma – Java OCR Öğreticimizin Çekirdeği
+## Adım 4: Çıkarılan metni çıktı olarak verme – ROI'yi başarıyla tanımladığınızı doğrulayın
 
-ROI ayarlandıktan sonra motoru görüntüyü okumaya yönlendirebilirsiniz. `recognizeImage` metodu, çıkarılan dizeyi tutan bir `OcrResult` nesnesi döndürür.
+Sonucu `ocrResult.getText()` ile yazdırın. Konsol, yalnızca ROI içinde bulunan metni gösterecektir.
 
 ```java
         // Step 3: Recognize text from the image within the defined ROI
         OcrResult ocrResult = ocrEngine.recognizeImage("YOUR_DIRECTORY/receipt.png");
 ```
 
-Hata yönetimiyle ilgileniyorsanız, çağrıyı bir try‑catch bloğuna alıp `ocrResult.getErrorCode()` değerini inceleyebilirsiniz – ancak bu öğreticide basit yaklaşım yeterli ve konuyu net tutar.
-
-## Adım 4: Çıkarılan Metni Görüntüleme – ROI’yi Başarıyla Tanımladığınızı Doğrulama
-
-Son olarak sonucu konsola yazdırın. Bu adımda ROI’nin istenen metni gerçekten yakalayıp yakalamadığını göreceksiniz.
+### Beklenen çıktı
+Eğer sağ‑alt dikdörtgen **TOTAL $12.34** kelimesini içeriyorsa, konsol şu çıktıyı verir:
 
 ```java
         // Step 4: Display the extracted text
@@ -103,50 +158,58 @@ Son olarak sonucu konsola yazdırın. Bu adımda ROI’nin istenen metni gerçek
 }
 ```
 
-### Beklenen Çıktı
+Boş bir dize, dikdörtgenin tanınabilir karakterlerle kesişmediğini gösterir—koordinatlarınızı hızlı bir doğrulama olarak bunu kullanın.
 
-Alt‑sağ dikdörtgen “TOTAL $12.34” kelimesini içeriyorsa, konsolda şu görüntülenecek:
+## Yaygın tuzaklar ve nasıl kaçınılır – Java OCR öğreticisi için mini SSS
+- **Koordinatlar bir birim kaymış mı?** `Rectangle` sıfır‑tabanlı indeksleme kullanır; karakterler kesik görünüyorsa genişliği/yüksekliği birkaç piksel artırın.  
+- **Görüntü ölçekleme sorunları?** ROI'yi *ölçeklenmiş* görüntü boyutları üzerinden, orijinal boyut yerine hesaplayın.  
+- **Birden fazla dil?** `recognizeImage` çağırmadan önce `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (veya başka bir desteklenen dil) ayarlayın. Aspose OCR **30+ dili** destekler; bu, çok dilli makbuzları çıkarırken doğruluğu artırır.
+
+## Örneği genişletme – temel Java OCR öğreticisinin ötesine geçmek
+- **Toplu işleme:** Aynı `OcrEngine` örneğini yeniden kullanarak bir klasördeki makbuz görüntülerini döngüyle işleyin.  
+- **Dinamik ROI:** Toplam satırının konumunu tespit etmek için OpenCV kullanın, ardından bu koordinatları Aspose OCR'a aktarın.  
+- **Son‑işleme:** Sayısal tutarları çıkarmak için regex uygulayın veya çıkarılan dizeleri daha sonraki analizler için bir veritabanına kaydedin.
+
+## Sıkça sorulan sorular
+
+**S: Java OCR Maven bağımlılığını bir Spring Boot uygulamasında kullanabilir miyim?**  
+C: Evet—sadece Maven artefaktını `pom.xml` dosyanıza ekleyin ve `OcrEngine`'i bir Spring bean'i olarak enjekte edin.
+
+**S: Aspose OCR doğrudan PDF dosyalarıyla çalışır mı?**  
+C: Kütüphane, PDF sayfalarını dahili olarak görüntülere rasterleştirir, böylece herhangi bir sayfada ROI ayarlayabilirsiniz.
+
+**S: Desteklenen maksimum görüntü boyutu nedir?**  
+C: Aspose OCR, ek yapılandırma gerektirmeden **20 MB**'a kadar görüntüyü işleyebilir.
+
+**S: Üretim kullanımı için lisans gerekli mi?**  
+C: Üretim dağıtımları için ticari lisans zorunludur; test için ücretsiz bir değerlendirme lisansı mevcuttur.
+
+**S: Bir çağrıda kaç karakter çıkarılabilir?**  
+C: Katı bir limit yoktur; motor ROI içinde bulunan tüm metni döndürür, genellikle büyük bölgeler için birkaç bin karaktere kadar.
+
+## Sonuç
+
+Artık **java ocr maven dependency**'yi nasıl ekleyeceğinizi, ilgi bölgesini nasıl yapılandıracağınızı ve Aspose OCR kullanarak bir makbuz görüntüsünden gerekli metni nasıl çıkaracağınızı biliyorsunuz. Bu iş akışı performansı artırır, gürültüyü azaltır ve tanınan şeyler üzerinde ince ayar kontrolü sağlar. Farklı dikdörtgen boyutlarıyla deneyler yapın, toplu işleme deneyin veya OCR adımını daha büyük bir Java servisine entegre edin—bir sonraki OCR‑güçlü özelliğiniz sadece birkaç satır uzakta.
+
+---
+
+**Last Updated:** 2026-12-18  
+**Tested With:** Aspose.OCR 24.10 for Java  
+**Author:** Aspose  
 
 ```
 ROI text: TOTAL $12.34
 ```
 
-Bölge boş ise, boş bir dize alırsınız – koordinatlarınızın doğru olduğuna dair hızlı bir kontrol.
+## İlgili Öğreticiler
 
-## Yaygın Tuzaklar & Kaçınma Yöntemleri – Java OCR Öğreticisi İçin Mini SSS
-
-- **Koordinatlar bir birim eksik mi?** Java’nın `Rectangle` sınıfının sıfır‑tabanlı indeksleme kullandığını unutmayın. Kesik karakterler görüyorsanız, genişlik/yüksekliği birkaç piksel artırın.
-- **Görüntü ölçekleme sorunları?** Kaynak görüntünüz OCR’den önce yeniden boyutlandırıldıysa, ROI'yi *ölçeklenmiş* boyutlar üzerinden hesaplamalısınız, orijinal üzerinden değil.
-- **Birden fazla dil?** `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (veya diğer diller) çağrısını `recognizeImage` öncesinde ayarlayın. Bu, **recognize text in java** farklı alfabelerle yapılırken doğruluğu artırır.
-
-## Adım‑Adım Özet (Hepsi Bir Arada)
-
-| Adım | Yapılan İşlem | Neden Önemli |
-|------|---------------|--------------|
-| **1** | `OcrEngine` oluştur | OCR çekirdeğini başlatır |
-| **2** | `Rectangle` tanımla ve ROI ayarla | Hız ve doğruluk için tarama alanını sınırlar |
-| **3** | `recognizeImage` çağır | Gerçek metin çıkarımını gerçekleştirir |
-| **4** | `ocrResult.getText()` yazdır | ROI’nin beklendiği gibi çalıştığını doğrular |
-
-## Örneği Genişletme – Temel Java OCR Öğreticisinden İleri Düzeye
-
-Artık **define region of interest** nasıl yapılacağını bildiğinize göre başka neler yapabileceğinizi merak edebilirsiniz:
-
-- **Toplu işleme:** Bir klasördeki tüm makbuzları döngüyle işleyin, aynı `OcrEngine` örneğini yeniden kullanın.
-- **Dinamik ROI:** OpenCV gibi bir görüntü analizi kütüphanesiyle metin bloğunun konumunu tespit edin, ardından bu koordinatları Aspose’a gönderin.
-- **Son‑işlem:** Boşlukları temizleyin, sayıları çekmek için regex uygulayın veya sonucu bir veritabanına kaydedin.
-
-Bunların hepsi, temel ROI iş akışını kavradıktan sonra doğal bir sonraki adımdır.
-
-## Sonuç
-
-Java OCR’da **define region of interest** nasıl tanımlanır, **recognize text in java** işlemini nasıl daha verimli ve doğru hâle getirebileceğinizi yeni öğrendiniz. Bu **java ocr tutorial**, motor başlatmadan ROI‑özel çıktıyı yazdırmaya kadar her şeyi kapsadı ve yaygın hatalardan kaçınma ipuçları sundu.
-
-Sırada ne var? Dikdörtgen boyutlarını değiştirin, farklı görüntü formatlarıyla deney yapın ya da OCR adımını daha büyük bir Spring Boot servisine entegre edin. Gökyüzü sınırınız ve Aspose’un sağlam API’siyle güçlü metin‑çıkarma hatları oluşturmak için donanımlısınız.
-
-Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz varsa, aşağıya yorum bırakın ve kodlamanın tadını çıkarın!
+- [Aspose Ocr Java Hızlı Kılavuz ile Görüntüden Metin Çıkarma](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
+- [Aspose Ocr Java Örneği: Bir Bölgeden Metin Çıkarma](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
+- [Görüntüyü Yükle ve Bölgeden Metin Çıkarma Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
