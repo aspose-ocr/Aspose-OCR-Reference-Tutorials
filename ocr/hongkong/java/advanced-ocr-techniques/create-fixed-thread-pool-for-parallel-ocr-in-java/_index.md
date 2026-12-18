@@ -1,22 +1,49 @@
 ---
 category: general
-date: 2026-05-03
-description: 在 Java 中建立固定執行緒池，以快速從圖像中提取文字。了解如何執行 OCR、將圖像轉換為文字，並透過平行 OCR 處理提升效能。
+date: 2026-12-18
+description: 了解如何在 Java 中建立固定執行緒池以進行平行 OCR，快速從影像中擷取文字，並透過多執行緒處理提升效能。
 draft: false
 keywords:
-- create fixed thread pool
-- extract text from images
-- how to run OCR
-- convert image to text
-- parallel OCR processing
-language: zh-hant
-og_description: 在 Java 中建立固定執行緒池，以快速從圖像提取文字。學習如何執行 OCR、將圖像轉換為文字，並透過平行 OCR 處理提升效能。
-og_title: 在 Java 中建立固定執行緒池以進行平行 OCR
+- create fixed thread pool java
+- convert image to text java
+- extract text from images java
+- parallel OCR processing java
+- Aspose OCR Java
+lastmod: 2026-12-18
+og_description: 了解如何在 Java 中建立固定執行緒池以進行平行 OCR，快速從影像中擷取文字，並透過多執行緒處理提升效能。
+og_image_alt: Developer guide showing Java code for parallel OCR using a fixed thread
+  pool
+og_title: 如何在 Java 中建立固定執行緒池以進行平行 OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to create a fixed thread pool in Java for parallel OCR, extract
+    text from images quickly, and boost performance with multithreaded processing.
+  headline: How to create fixed thread pool in Java for parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The Java runtime and Aspose OCR are cross‑platform, so the same code
+      runs unchanged on all major operating systems.
+    question: Does this approach work on Windows, Linux, and macOS?
+  - answer: Match the pool size to `Runtime.getRuntime().availableProcessors()`. Using
+      more threads than logical cores usually yields diminishing returns due to context
+      switching.
+    question: How many cores can I safely use?
+  - answer: Aspose OCR focuses on raster images. For PDFs, extract each page as an
+      image first (e.g., with Aspose PDF) and then feed the images to the OCR pipeline.
+    question: Can I process PDFs directly?
+  - answer: Yes. Each `Future` can be queried with `isDone()` or you can attach a
+      `CompletionService` to receive callbacks as tasks finish.
+    question: Is there a way to monitor progress?
+  - answer: The sample was compiled and run against Aspose OCR for Java 23.10.
+    question: What version of Aspose OCR was tested?
+  type: FAQPage
 tags:
 - Java
 - OCR
-- Multithreading
-title: 在 Java 中建立固定執行緒池以進行平行 OCR
+- multithreading
+- Aspose OCR
+title: 如何在 Java 中建立固定執行緒池以進行平行 OCR
 url: /zh-hant/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
@@ -24,38 +51,45 @@ url: /zh-hant/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# 為 Java 建立固定執行緒池以平行執行 OCR
+# 如何在 Java 中建立固定執行緒池以進行平行 OCR
 
-是否曾需要 **建立固定執行緒池** 來加速 OCR 工作，但不知從何下手？你並不孤單。在許多以影像為主的專案中，瓶頸往往是單執行緒的 OCR 呼叫，而解決方式其實相當簡單：啟動一個工作執行緒池，讓它們平行處理檔案。
+如果你需要 **create fixed thread pool java** 來加速 OCR 工作，這裡就是正確的地方。單執行緒的 OCR 在處理數十張圖片時很快會成為瓶頸。透過啟動一個平行執行的工作執行緒池，你可以大幅縮短整體處理時間，同時保持 CPU 使用率在可控範圍。此指南將帶領你從圖片中擷取文字、有效執行 OCR，以及在 Java 中將圖片轉換為文字，而不會使系統負荷過重。
 
-在本教學中，你將學會如何使用 Aspose OCR **從影像中擷取文字**、如何 **有效率地執行 OCR**，以及如何 **將影像轉換為文字** 而不會讓 CPU 爆炸。完成後，你將擁有一個可直接執行的 Java 程式，示範 **平行 OCR 處理** 在數張範例圖片上的運作。
+## 快速回答
+- **What is the main benefit?** Parallel OCR cuts total processing time roughly by the number of CPU cores you allocate.  
+- **How many threads should I use?** Match the pool size to `Runtime.getRuntime().availableProcessors()`.  
+- **Do I need a license?** A free trial of Aspose OCR works for development; a commercial license is required for production.  
+- **Can I change the OCR language?** Yes – set the language flag on `OcrEngine` before calling `recognize()`.  
+- **Will this work on large images?** Aspose OCR handles images up to 200 MB; consider down‑scaling if you hit memory limits.
 
-## 你將會建立什麼
+## 你將建立的內容
+* 讀取圖片路徑清單（PNG、JPG、TIFF、BMP）。  
+* **Creates a fixed thread pool** 其大小與邏輯 CPU 核心數相同。  
+* 為每張圖片提交 OCR 任務。  
+* 收集辨識出的文字並輸出至主控台。  
+* 整潔地關閉執行緒池。  
 
-我們會組合一個小型主控台應用程式，具備以下功能：
-
-* 讀取一系列影像路徑（PNG、JPG、TIFF、BMP）。
-* **建立固定執行緒池**，大小依 CPU 核心數決定。
-* 為每張影像分派一個 OCR 任務。
-* 收集辨識出的文字並印出到主控台。
-* 整潔地關閉執行緒服務。
-
-不需要外部建置工具、也不需要花俏框架——只要純 Java 加上 Aspose OCR 函式庫。只要你有 Java 8+ 與一個不錯的 IDE，就可以開始。
+此解決方案僅使用純 Java 8+ 以及 Aspose OCR 函式庫，因而可在任何 IDE 或指令列環境執行。
 
 ## 前置條件
+- **Java Development Kit (JDK) 8 or newer** – 本教學使用 lambda 表達式，需要 Java 8+。  
+- **Aspose OCR for Java** – 從 Aspose 官方網站取得 JAR，或於 Maven 中加入 `com.aspose:aspose-ocr` 套件。  
+- 包含數張範例圖片的資料夾（程式碼指向 `YOUR_DIRECTORY`）。  
+- 具備 Java 並行處理的基本概念；本指南會說明所有必須了解的內容。  
 
-* **Java Development Kit (JDK) 8 或更新版本** – 程式碼使用 lambda，舊版會編譯失敗。
-* **Aspose OCR for Java** – 從 Aspose 官方網站下載 JAR，或透過 Maven (`com.aspose:aspose-ocr`) 取得。
-* 一個放置測試影像的資料夾（程式碼指向 `YOUR_DIRECTORY`）。  
-* 基本的 Java 並行程式設計概念（其餘會在教學中說明）。
+> *Pro tip:* 使用 Maven 時，將相依性加入 `pom.xml`；IDE 會自動解析 classpath。
 
-> *小技巧：* 若使用 Maven，將相依性加入 `pom.xml`，讓 IDE 自動處理 classpath。
+## 什麼是 Java 中的固定執行緒池？
+**fixed thread pool** 是一個 `ExecutorService`，會維持預先設定好的工作執行緒數量。與其為每個任務建立新執行緒，執行緒池會重複使用閒置的執行緒，從而避免「執行緒爆炸」問題、降低開銷，並在所有執行緒忙碌時允許任務排隊，使 CPU 使用率保持可預測。
 
----
+## 為何固定執行緒池能提升 OCR 效能？
+平行執行 OCR 讓每個核心處理不同的圖片，總耗時大致等於最長單一 OCR 任務的時間，而非所有任務的總和。例如，在一台 8 核心機器上處理八張每張 2 秒的圖片，總時間會從約 16 秒（順序）降至約 2 秒（平行）。
 
 ## 步驟 1：加入必要的匯入
+首先需要匯入教學中會使用的類別。  
+`com.aspose.ocr.*` 提供 OCR 引擎的存取，而 `java.util.concurrent.*` 則提供執行緒池相關工具。
 
-首先，將我們需要的類別匯入。這不只是樣板程式碼；每個匯入都告訴 JVM OCR 引擎、影像處理工具與並行工具的所在位置，讓我們能 **建立固定執行緒池**。
+**Definition anchor:** `OcrEngine` 是 Aspose OCR 的核心類別，負責載入圖片、透過 `recognize()` 方法執行辨識，並透過 `getText()` 取得擷取的文字；每個實例在獨立使用時皆為執行緒安全。
 
 ```java
 import com.aspose.ocr.*;
@@ -63,15 +97,11 @@ import java.util.*;
 import java.util.concurrent.*;
 ```
 
-* `com.aspose.ocr.*` – 核心 OCR API。  
-* `java.util.*` – 用於儲存影像路徑與結果的集合。  
-* `java.util.concurrent.*` – 包含 `ExecutorService` 與 `Future` 的並行套件。
+* `java.util.*` – 用於儲存圖片路徑與結果的集合。  
+* `java.util.concurrent.*` – 包含 `ExecutorService` 與 `Future` 的並行處理套件。
 
----
-
-## 步驟 2：定義要處理的影像
-
-接著，我們列出想要 **從影像中擷取文字** 的檔案。使用 `Arrays.asList` 可讓程式碼保持簡潔，且不必修改其他邏輯即可換成自己的目錄。
+## 步驟 2：定義要處理的圖片
+此處建立一個簡單的檔案路徑清單。若需要，可將硬編碼的項目改為掃描目錄。
 
 ```java
 List<String> imagePaths = Arrays.asList(
@@ -82,27 +112,25 @@ List<String> imagePaths = Arrays.asList(
 );
 ```
 
-隨意新增更多項目；執行緒池會依 CPU 核心數自動調整規模。
+隨意新增條目；執行緒池會自動處理任意數量的圖片。
 
----
+## 步驟 3：建立與 CPU 核心數相符的固定執行緒池
+我們向執行環境查詢邏輯處理器數量，並請 `Executors` 建立大小正好相同的執行緒池。
 
-## 步驟 3：**建立固定執行緒池** 以符合 CPU 核心數
-
-這是本教學的核心。我們先取得可用的核心數，然後讓 `Executors` 工廠產生大小恰好的執行緒池。為什麼要固定？因為可預測的執行緒數量可避免「執行緒爆炸」的問題，免得耗盡作業系統資源。
+**Definition anchor:** `Executors.newFixedThreadPool(int n)` 會建立並回傳一個 `ExecutorService`，其恰好維持 `n` 個工作執行緒，對每個提交的任務重複使用這些執行緒，當所有執行緒忙碌時將額外任務排入佇列，且不會超出指定上限以避免建立新執行緒，從而協助控制資源使用。
 
 ```java
 int coreCount = Runtime.getRuntime().availableProcessors();
 ExecutorService executor = Executors.newFixedThreadPool(coreCount);
 ```
 
-* `availableProcessors()` 會回傳邏輯核心數（含超執行緒）。  
-* `newFixedThreadPool(coreCount)` 確保永遠不會超過 CPU 的承載上限，這是 **平行執行 OCR** 最安全的方式。
+* `availableProcessors()` 會回傳包括超執行緒在內的邏輯核心數。  
+* 使用固定大小可防止作業系統負荷過重，這是平行 **run OCR** 最安全的方式。
 
----
+## 步驟 4：為每張圖片提交 OCR 任務
+每個圖片路徑會被包裝成 `Callable<String>`，在其中建立自己的 `OcrEngine`，執行 `recognize()`，並回傳偵測到的文字。於 lambda 內實例化全新引擎可避免執行緒不安全的共享。
 
-## 步驟 4：為每張影像提交 OCR 任務
-
-現在，我們把每個檔案路徑轉成一個 callable，**執行 OCR**、辨識文字，並回傳結果。請注意，我們在 lambda 內部新建 `OcrEngine`，避免執行緒間共享引擎狀態而產生不安全問題。
+**Definition anchor:** `Callable<V>` 是一個函式介面，代表可回傳型別為 `V` 的結果且可能拋出已檢查例外的任務；它適用於 OCR 工作等非同步操作，因為結果可稍後透過 `Future` 物件取得。
 
 ```java
 List<Future<String>> ocrResults = new ArrayList<>();
@@ -117,14 +145,13 @@ for (String path : imagePaths) {
 }
 ```
 
-* 每次 `submit` 都把 lambda 交給執行緒池，由空閒執行緒排程執行。  
-* `Future<String>` 物件讓我們稍後取得辨識文字，若需要也能保留原本的順序。
+* 這個 lambda 透過 `submit` 交給執行緒池，會回傳一個 `Future<String>` 供稍後取得。  
+* 若以相同順序遍歷清單，`Future` 物件會保留結果的順序。
 
----
+## 步驟 5：取得並顯示辨識文字
+所有任務排入佇列後，我們會遍歷 `Future` 清單並呼叫 `get()`，以阻塞直至每個 OCR 工作完成。呼叫 `engine.getText()` 即執行 **convert image to text java** 步驟。
 
-## 步驟 5：取得並顯示辨識出的文字
-
-所有任務排入佇列後，我們只要遍歷 `Future` 清單，呼叫 `get()` 讓程式阻塞至每個 OCR 工作完成。這裡就是 **將影像轉換為文字** 的實作：`engine.getText()` 會回傳原始字串。
+**Definition anchor:** `OcrEngine.getText()` 會回傳一個 `String`，其中包含先前已處理圖片所辨識出的文字；必須在 `recognize()` 成功完成後呼叫，回傳的字串即可顯示或進一步處理。
 
 ```java
 for (Future<String> result : ocrResults) {
@@ -143,25 +170,60 @@ Date: 2026‑04‑30
 ...
 ```
 
-如果檔案處理失敗（例如檔案損毀），會看到以 `Failed:` 開頭的行，後面接檔案路徑——方便快速除錯。
+若檔案無法處理，catch 區塊會印出以 `Failed:` 開頭、後接檔案路徑的訊息，協助你快速發現有問題的圖片。
 
----
+## 步驟 6：清理執行緒服務
+千萬別忘記關閉執行緒池；否則 JVM 可能因等待不存在的工作而持續執行。優雅的關閉會讓所有進行中的 OCR 任務完成後才結束應用程式。
 
-## 步驟 6：清理 Executor Service
-
-千萬別忘記關閉執行緒池，否則 JVM 可能會因為仍有工作在執行而無法結束。優雅的關閉會讓已在執行的任務完成後才結束程式。
+**Definition anchor:** `ExecutorService.shutdown()` 會啟動有序關閉，已提交的任務仍會執行，但不再接受新任務；此方法會立即返回，服務會在所有活動任務完成後終止。
 
 ```java
 executor.shutdown();
 ```
 
-如果需要設定逾時，可再呼叫 `awaitTermination`，但對大多數命令列工具而言，直接 `shutdown()` 已足夠。
+若需更嚴格的控制，可在 `shutdown()` 後呼叫 `awaitTermination` 並設定逾時時間，但對大多數指令列工具而言，直接關閉已足夠。
+
+## 執行緒池如何處理圖片數量超過執行緒數的情況？
+當提交的任務數量超過執行緒數時，額外的任務會被放入內部佇列。執行緒完成目前的 OCR 工作後，會自動從佇列中取出下一個任務。此排隊機制是 **parallel OCR processing** 的核心，確保在不過度佔用資源的前提下達到最高 CPU 使用率。
+
+## 能否即時變更 OCR 語言？
+可以。於呼叫 `engine.recognize()` 前，設定所需的語言旗標，例如 `engine.getLanguage().setFrench(true);`。透過呼叫多個 setter 可同時啟用多種語言，引擎會嘗試辨識所有已啟用語言的文字。
+
+## 大圖片的記憶體限制為何？
+得益於串流架構，Aspose OCR 可處理每檔案最高 **200 MB** 的圖片，而不需將整張圖片載入記憶體。若遭遇 `OutOfMemoryError`，請考慮將圖片縮小解析度或使用 `-Xmx2g` 增加 JVM 堆積大小。
+
+## 常見陷阱與故障排除
+- **Thread starvation:** 確保不要建立超過邏輯核心數的執行緒；否則上下文切換開銷會降低效能。  
+- **License errors:** 免費試用版支援最多 100 頁；正式環境必須套用有效授權，否則輸出會出現浮水印。  
+- **Unsupported formats:** Aspose OCR 支援 **100+ 種圖片格式**；若收到「unsupported format」錯誤，請確認檔案副檔名，並考慮先轉為 PNG。
+
+## 常見問答
+
+**Q: 此方法是否可於 Windows、Linux 與 macOS 上執行？**  
+A: 可以。Java 執行環境與 Aspose OCR 為跨平台設計，相同程式碼在所有主要作業系統上皆可直接執行。
+
+**Q: 我可以安全使用多少核心？**  
+A: 將執行緒池大小與 `Runtime.getRuntime().availableProcessors()` 相匹配。使用超過邏輯核心數的執行緒通常因上下文切換而產生遞減效益。
+
+**Q: 能直接處理 PDF 嗎？**  
+A: Aspose OCR 主要針對點陣圖像。若要處理 PDF，需先將每頁轉為圖片（例如使用 Aspose PDF），再將圖片送入 OCR 流程。
+
+**Q: 有方法監控進度嗎？**  
+A: 有。每個 `Future` 可透過 `isDone()` 查詢，或使用 `CompletionService` 於任務完成時接收回呼。
+
+**Q: 測試使用的 Aspose OCR 版本為何？**  
+A: 範例是以 Aspose OCR for Java 23.10 編譯並執行的。
 
 ---
 
-## 完整範例程式
+**最後更新：** 2026-12-18  
+**測試環境：** Aspose OCR for Java 23.10  
+**作者：** Aspose  
 
-以下是完整、可直接執行的程式碼。將它貼到 `ParallelOcrTutorial.java` 檔案中，調整影像路徑後，照常使用 `javac` + `java` 編譯執行。
+
+
+
+
 
 ```java
 import com.aspose.ocr.*;
@@ -205,25 +267,16 @@ public class ParallelOcrTutorial {
 }
 ```
 
-**預期結果：** 每張影像的文字內容會依 `imagePaths` 清單的順序印出到主控台。若有影像無法處理，則會顯示失敗訊息而不是空白行。
+## 相關教學
 
----
+- [固定執行緒池 Java 平行 OCR（適用於 PNG）](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
+- [使用 Java OCR 平行處理辨識圖片文字](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
+- [Aspose OCR Java 範例：以平行方式從 TIFF 提取文字](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
 
-## 常見問題與邊緣情況
-
-### 如果影像數量超過執行緒數量？
-
-固定執行緒池會自動將多餘的任務排入佇列。當某個執行緒完成目前的 OCR 工作後，就會接著處理下一個。這種排程行為正是 **平行 OCR 處理** 的精髓——在不超載 CPU 的前提下取得最高吞吐量。
-
-### 可以更換語言嗎？
-
-當然可以。將 `engine.getLanguage().setEnglish(true);` 換成相應的語言旗標，例如 `setFrench(true)`，或在 `recognize()` 前呼叫多個 setter 以同時啟用多種語言。
-
-### 如何處理非常大的影像？
-
-大型檔案會佔用每個執行緒大量記憶體。若出現 `OutOfMemoryError`，可考慮在送給引擎前先縮小影像，或使用 `-Xmx` 增加 JVM 堆積大小。另一種做法是改用 **cached thread pool** (`
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

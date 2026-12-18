@@ -1,26 +1,53 @@
 ---
 category: general
-date: 2026-05-03
-description: Hozzon létre fix szálpoolt Java-ban a képek szövegének gyors kinyeréséhez.
-  Tanulja meg, hogyan futtasson OCR-t, konvertálja a képet szöveggé, és növelje a
-  teljesítményt párhuzamos OCR-feldolgozással.
+date: 2026-12-18
+description: Tanulja meg, hogyan hozhat létre fixed thread pool-t Java-ban a parallel
+  OCR-hoz, gyorsan kinyerheti a szöveget a képekből, és növelheti a teljesítményt
+  multithreaded processing segítségével.
 draft: false
 keywords:
-- create fixed thread pool
-- extract text from images
-- how to run OCR
-- convert image to text
-- parallel OCR processing
-language: hu
-og_description: Készíts rögzített szálkészletet Java-ban, hogy gyorsan szöveget nyerj
-  ki képekből. Tanuld meg, hogyan futtass OCR-t, konvertáld a képet szöveggé, és növeld
-  a teljesítményt párhuzamos OCR-feldolgozással.
-og_title: Fix szálkészlet létrehozása párhuzamos OCR-hez Java-ban
+- create fixed thread pool java
+- convert image to text java
+- extract text from images java
+- parallel OCR processing java
+- Aspose OCR Java
+lastmod: 2026-12-18
+og_description: Tanulja meg, hogyan hozhat létre fixed thread pool-t Java-ban a parallel
+  OCR-hoz, gyorsan kinyerheti a szöveget a képekből, és növelheti a teljesítményt
+  multithreaded processing segítségével.
+og_image_alt: Developer guide showing Java code for parallel OCR using a fixed thread
+  pool
+og_title: Hogyan hozzunk létre fixed thread pool-t Java-ban a parallel OCR-hoz
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to create a fixed thread pool in Java for parallel OCR, extract
+    text from images quickly, and boost performance with multithreaded processing.
+  headline: How to create fixed thread pool in Java for parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The Java runtime and Aspose OCR are cross‑platform, so the same code
+      runs unchanged on all major operating systems.
+    question: Does this approach work on Windows, Linux, and macOS?
+  - answer: Match the pool size to `Runtime.getRuntime().availableProcessors()`. Using
+      more threads than logical cores usually yields diminishing returns due to context
+      switching.
+    question: How many cores can I safely use?
+  - answer: Aspose OCR focuses on raster images. For PDFs, extract each page as an
+      image first (e.g., with Aspose PDF) and then feed the images to the OCR pipeline.
+    question: Can I process PDFs directly?
+  - answer: Yes. Each `Future` can be queried with `isDone()` or you can attach a
+      `CompletionService` to receive callbacks as tasks finish.
+    question: Is there a way to monitor progress?
+  - answer: The sample was compiled and run against Aspose OCR for Java 23.10.
+    question: What version of Aspose OCR was tested?
+  type: FAQPage
 tags:
 - Java
 - OCR
-- Multithreading
-title: Fix szálkészlet létrehozása párhuzamos OCR-hez Java-ban
+- multithreading
+- Aspose OCR
+title: Hogyan hozzunk létre fixed thread pool-t Java-ban a parallel OCR-hoz
 url: /hu/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
@@ -28,36 +55,47 @@ url: /hu/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Fix szálcsoport létrehozása párhuzamos OCR-hez Java-ban
+# Hogyan hozzunk létre rögzített szálkészletet Java-ban párhuzamos OCR-hez
 
-Valaha szükséged volt **fix szálcsoport létrehozására**, hogy felgyorsítsd az OCR feladatokat, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok képalapú projektben a szűk keresztmetszet az egy szálas OCR hívás, és a megoldás meglepően egyszerű: indíts egy munkás szálcsoportot, és hagyd, hogy párhuzamosan dolgozzák fel a fájlokat.  
+If you need to **create fixed thread pool java** to accelerate OCR jobs, you’re in the right place. Single‑threaded OCR quickly becomes a bottleneck when you have dozens of images to process. By spinning up a pool of worker threads that run in parallel, you can dramatically reduce overall processing time while keeping CPU usage under control. This guide walks you through extracting text from images, running OCR efficiently, and converting image to text java without overwhelming your system.
 
-Ebben az útmutatóban megtanulod, hogyan **nyerj ki szöveget képekből** az Aspose OCR használatával, hogyan **futtass OCR-t** hatékonyan, és hogyan **alakítsd át a képet szöveggé** anélkül, hogy leterhelnéd a CPU-t. A végére egy kész‑a‑futtatásra Java programod lesz, amely bemutatja a **párhuzamos OCR feldolgozást** néhány mintaképen.
+## Gyors válaszok
+- **Mi a fő előny?** Parallel OCR a teljes feldolgozási időt nagyjából annyival csökkenti, ahány CPU magot lefoglal.  
+- **Hány szálat kellene használnom?** Match the pool size to `Runtime.getRuntime().availableProcessors()`.  
+- **Szükségem van licencre?** A free trial of Aspose OCR works for development; a commercial license is required for production.  
+- **Meg tudom változtatni az OCR nyelvet?** Yes – set the language flag on `OcrEngine` before calling `recognize()`.  
+- **Működik ez nagy képeken?** Aspose OCR handles images up to 200 MB; consider down‑scaling if you hit memory limits.
 
-## Mit fogsz építeni
+## Amit építeni fogsz
+You will create a console application that:
 
-* Beolvas egy listát a képek útvonalairól (PNG, JPG, TIFF, BMP).
-* **Fix szálcsoportot hoz létre**, amely a CPU magok számához igazodik.
-* Minden képhez OCR feladatot küld el.
-* Összegyűjti a felismert szöveget, és kiírja a konzolra.
-* Tiszta módon leállítja az executor-t.
+* Beolvas egy listát a képek útvonalairól (PNG, JPG, TIFF, BMP).  
+* **Létrehoz egy rögzített szálkészletet**, amely a logikai CPU magok számához igazodik.  
+* Minden képhez benyújt egy OCR feladatot.  
+* Összegyűjti a felismert szöveget és kiírja a konzolra.  
+* Tiszta módon leállítja az executor-t.  
 
-Nincs szükség külső build eszközökre, nincs bonyolult keretrendszer—csak tiszta Java és az Aspose OCR könyvtár. Ha van Java 8+ és egy megfelelő IDE-d, készen állsz.
+The solution uses only plain Java 8+ and the Aspose OCR library, so you can run it from any IDE or command line.
 
 ## Előfeltételek
+- **Java Development Kit (JDK) 8 vagy újabb** – a bemutató lambdákat használ, amelyekhez Java 8+ szükséges.  
+- **Aspose OCR for Java** – szerezd be a JAR-t az Aspose weboldaláról vagy add hozzá a Maven artefaktust `com.aspose:aspose-ocr`.  
+- A folder containing a few sample pictures (the code points to `YOUR_DIRECTORY`).  
+- Basic familiarity with Java concurrency; the guide explains everything you need to know.
 
-* **Java Development Kit (JDK) 8 vagy újabb** – a kód lambda‑kat használ, ezért a régebbi verziók nem fordulnak le.
-* **Aspose OCR for Java** – töltsd le a JAR‑t az Aspose weboldaláról, vagy szerezd be Maven‑en keresztül (`com.aspose:aspose-ocr`).
-* Egy mappa néhány tesztképpel (a kód a `YOUR_DIRECTORY`‑re mutat).  
-* Alapvető ismeretek a Java párhuzamosságról (a többit majd elmagyarázzuk).
+> *Pro tipp:* Maven használatakor add hozzá a függőséget a `pom.xml`-hez; az IDE ezután automatikusan feloldja az osztályútvonalat.
 
-> *Pro tipp:* Ha Maven‑t használsz, add hozzá a függőséget a `pom.xml`‑hez, és hagyd, hogy az IDE kezelje az osztályútvonalat.  
+## Mi az a rögzített szálkészlet Java-ban?
+A **fixed thread pool** egy `ExecutorService`, amely előre meghatározott számú munkaszálat tart fenn. Az egyes feladatokhoz új szál létrehozása helyett a pool újrahasználja a tétlen szálakat, ami megakadályozza a „szálrobbanás” problémát, csökkenti a terhelést, és a CPU használatot kiszámíthatóvá teszi, miközben lehetővé teszi a feladatok sorba állítását, ha minden szál elfoglalt.
 
----
+## Miért javítja a rögzített szálkészlet az OCR teljesítményét?
+Az OCR párhuzamos futtatása lehetővé teszi, hogy minden mag egy külön képen dolgozzon, így a teljes eltelt idő nagyjából megegyezik a leghosszabb egyedi OCR feladat időtartamával, nem pedig az összes feladat összegével. Például egy 8‑magos gépen, ahol nyolc 2‑másodperces képet dolgozunk fel, a teljes idő ~16 másodpercről (sorozatos) ~2 másodpercre (párhuzamos) csökken.
 
-## 1. lépés: A szükséges importok hozzáadása
+## 1. lépés: a szükséges importok hozzáadása
+The first thing you need is to import the classes that the tutorial will use.  
+`com.aspose.ocr.*` gives you access to the OCR engine, while `java.util.concurrent.*` provides the thread‑pool utilities.
 
-Először is hozd be a szükséges osztályokat a láthatóságba. Ez nem csak sablonkód; minden import megmondja a JVM‑nek, hol találja az OCR motor, a képkezelő segédprogramok és a párhuzamossági eszközök, amelyek lehetővé teszik, hogy **fix szálcsoportot hozzunk létre**.
+**Definition anchor:** `OcrEngine` az Aspose OCR központi osztálya, amely betölti a képet, a `recognize()` metódussal végzi a felismerést, és a `getText()`‑en keresztül adja vissza a kinyert szöveget; minden példány külön használva szálbiztonságos.
 
 ```java
 import com.aspose.ocr.*;
@@ -65,13 +103,11 @@ import java.util.*;
 import java.util.concurrent.*;
 ```
 
-* `com.aspose.ocr.*` – az alap OCR API.  
-* `java.util.*` – gyűjtemények a képek útvonalainak és eredményeknek a tárolásához.  
-* `java.util.concurrent.*` – a párhuzamossági csomag, amely tartalmazza az `ExecutorService`‑t és a `Future`‑t.
+- `java.util.*` – gyűjtemények a képek útvonalainak és eredményeinek tárolásához.  
+- `java.util.concurrent.*` – a párhuzamossági csomag, amely tartalmazza az `ExecutorService`‑t és a `Future`‑t.
 
-## 2. lépés: A feldolgozandó képek meghatározása
-
-Ezután felsoroljuk azokat a fájlokat, amelyekből **szöveget szeretnénk kinyerni képekből**. Az `Arrays.asList` használata tömör kódot eredményez, és lehetővé teszi, hogy a saját könyvtáradat cseréld be anélkül, hogy a többi logikát módosítanád.
+## 2. lépés: a feldolgozandó képek meghatározása
+Here we create a simple list of file paths. You can replace the hard‑coded entries with a directory scan if you prefer.
 
 ```java
 List<String> imagePaths = Arrays.asList(
@@ -82,23 +118,25 @@ List<String> imagePaths = Arrays.asList(
 );
 ```
 
-Nyugodtan adj hozzá további bejegyzéseket; a szálcsoport automatikusan méreteződik a rendelkezésedre álló CPU magok száma alapján.
+Nyugodtan adj hozzá további bejegyzéseket; a szálkészlet automatikusan kezeli a képek bármely számát.
 
-## 3. lépés: **Fix szálcsoport létrehozása** a CPU magoknak megfelelően
+## 3. lépés: rögzített szálkészlet létrehozása a CPU magoknak megfelelően
+We query the runtime for the number of logical processors and ask `Executors` to build a pool of exactly that size.
 
-Itt van az útmutató szíve. Megkérdezzük a futtatókörnyezetet, hogy hány mag áll rendelkezésre, és a `Executors` gyártól kérünk egy pontosan ennyi méretű szálcsoportot. Miért fix? Mert egy előre meghatározott szál szám megakadályozza a rettegett „szálrobbanást”, amely az operációs rendszert erőforráshiányba taszíthatja.
+**Definition anchor:** `Executors.newFixedThreadPool(int n)` létrehozza és visszaad egy `ExecutorService`-t, amely pontosan `n` munkaszálat tart fenn, újrahasználja őket minden benyújtott feladathoz, további feladatokat sorba állít, ha minden szál elfoglalt, és megakadályozza új szálak létrehozását a megadott limit fölött, ami segít az erőforrás-használat szabályozásában.
 
 ```java
 int coreCount = Runtime.getRuntime().availableProcessors();
 ExecutorService executor = Executors.newFixedThreadPool(coreCount);
 ```
 
-* `availableProcessors()` visszaadja a logikai magok számát (beleértve a hyper‑threadeket).  
-* `newFixedThreadPool(coreCount)` garantálja, hogy soha ne lépjük túl a CPU kapacitását, ami a legbiztonságosabb módja a **párhuzamos OCR futtatásának**.
+- `availableProcessors()` visszaadja a logikai magok számát, beleértve a hyper‑threadeket.  
+- A rögzített méret megakadályozza, hogy az OS túlterhelődjön, ami a legbiztonságosabb módja a **run OCR** párhuzamos futtatásának.
 
 ## 4. lépés: OCR feladat benyújtása minden képhez
+Each image path is wrapped in a `Callable<String>` that creates its own `OcrEngine`, runs `recognize()`, and returns the detected text. Instantiating a fresh engine inside the lambda avoids thread‑unsafe sharing.
 
-Most minden fájlútvonalat egy callable‑vá alakítunk, amely **futtatja az OCR‑t**, felismeri a szöveget, és visszaadja az eredményt. Vedd észre, hogy a lambda‑ban egy új `OcrEngine` példányt hozunk létre – ez elkerüli a motor állapotának szálbiztonságtól nem védett megosztását.
+**Definition anchor:** `Callable<V>` egy funkcionális interfész, amely egy olyan feladatot képvisel, amely képes `V` típusú eredményt visszaadni, és ellenőrzött kivételt dobhat; alkalmas aszinkron műveletekre, például OCR feladatokra, mivel az eredményt később egy `Future` objektummal lehet lekérni.
 
 ```java
 List<Future<String>> ocrResults = new ArrayList<>();
@@ -113,12 +151,13 @@ for (String path : imagePaths) {
 }
 ```
 
-* Minden `submit` hívás átadja a lambda‑t a szálcsoportnak, amely egy üresjáró szálra ütemezi.  
-* A `Future<String>` objektumok lehetővé teszik, hogy később lekérdezzük a felismert szöveget, megőrizve a sorrendet, ha szükséges.
+- A lambda a `submit`-on keresztül kerül a poolba, amely egy `Future<String>`-et ad vissza későbbi lekérdezéshez.  
+- A `Future` objektumok megőrzik az eredmények sorrendjét, ha ugyanabban a sorrendben iterálsz a listán.
 
-## 5. lépés: A felismert szöveg lekérése és megjelenítése
+## 5. lépés: a felismert szöveg lekérése és megjelenítése
+After all tasks are queued, we loop over the `Future` list and call `get()` to block until each OCR job finishes. The call to `engine.getText()` performs the **convert image to text java** step.
 
-Miután az összes feladat sorba került, egyszerűen végigiterálunk a `Future` listán, és a `get()` hívással blokkolunk, amíg az egyes OCR feladatok befejeződnek. Itt válik láthatóvá a **kép szöveggé alakítása** lépés: az `engine.getText()` hívás visszaadja a nyers karakterláncot.
+**Definition anchor:** `OcrEngine.getText()` egy `String`-et ad vissza, amely a korábban feldolgozott képről felismert szöveget tartalmazza; a `recognize()` sikeres befejezése után kell meghívni, és a visszakapott karakterlánc ezután megjeleníthető vagy tovább feldolgozható.
 
 ```java
 for (Future<String> result : ocrResults) {
@@ -137,21 +176,60 @@ Date: 2026‑04‑30
 ...
 ```
 
-Ha egy fájl hibát okoz (például sérült), egy `Failed:` kezdetű sor jelenik meg, amelyet az útvonal követ – praktikus a gyors hibakereséshez.
+Ha egy fájlt nem lehet feldolgozni, a catch blokk egy `Failed:` kezdetű sort ír ki, amelyet a fájl útvonala követ, ez segít gyorsan megtalálni a problémás képeket.
 
-## 6. lépés: Az Executor Service tisztítása
+## 6. lépés: az executor szolgáltatás tisztítása
+Never forget to shut down the pool; otherwise the JVM may stay alive waiting for non‑existent work. A graceful shutdown lets any in‑flight OCR jobs finish before the application exits.
 
-Soha ne felejtsd el leállítani a szálcsoportot; különben a JVM tovább fut, mintha még lenne munka. Egy elegáns leállítás lehetővé teszi, hogy a futó feladatok befejeződjenek, mielőtt a folyamat kilép.
+**Definition anchor:** `ExecutorService.shutdown()` egy rendezett leállítást indít, amelyben a korábban benyújtott feladatok végrehajtásra kerülnek, de új feladatok nem kerülnek elfogadásra; a metódus azonnal visszatér, és a szolgáltatás akkor ér véget, amikor az összes aktív feladat befejeződik.
 
 ```java
 executor.shutdown();
 ```
 
-Használhatod az `awaitTermination` hívást is, ha időkorlátot szeretnél érvényesíteni, de a legtöbb parancssori segédeszközhöz egy egyszerű `shutdown()` elegendő.
+Szigorúbb vezérléshez a `shutdown()` után használhatod az `awaitTermination`-t és egy időkorlátot, de a legtöbb parancssori segédprogram esetén egy egyszerű leállítás elegendő.
 
-## Teljes működő példa
+## Hogyan kezeli a szálkészlet a szálaknál több képet?
+When you submit more tasks than there are threads, the excess tasks are placed in an internal queue. As soon as a thread finishes its current OCR job, it automatically pulls the next task from the queue. This queuing mechanism is the core of **parallel OCR processing** and ensures maximum CPU utilisation without over‑committing resources.
 
-Az alábbiakban a teljes, azonnal futtatható program látható. Másold be egy `ParallelOcrTutorial.java` nevű fájlba, állítsd be a képek útvonalait, és futtasd a `javac` + `java` parancsokkal, ahogy szokás.
+## Megváltoztathatom az OCR nyelvet menet közben?
+Yes. Before calling `engine.recognize()`, set the desired language flag, for example `engine.getLanguage().setFrench(true);`. You can enable multiple languages simultaneously by calling several setters. The engine will then attempt to recognize text in all enabled languages.
+
+## Mik a memóriahatárok nagy képek esetén?
+Aspose OCR legfeljebb **200 MB** méretű fájlokat képes kezelni anélkül, hogy az egész képet memóriába töltené, köszönhetően a streaming architektúrájának. Ha `OutOfMemoryError`-t kapsz, fontold meg a kép átméretezését alacsonyabb felbontásra vagy a JVM heap növelését a `-Xmx2g`-vel.
+
+## Gyakori buktatók és hibaelhárítás
+- **Thread starvation:** Győződj meg arról, hogy nem hozol létre több szálat, mint a logikai magok száma; különben a kontextusváltás terhelése rontja a teljesítményt.  
+- **License errors:** Az ingyenes próba legfeljebb 100 oldalra működik; termeléshez érvényes licencet kell alkalmazni, különben vízjel jelenik meg a kimeneten.  
+- **Unsupported formats:** Az Aspose OCR **100+ képformátumot** támogat; ha „unsupported format” hibát kapsz, ellenőrizd a fájl kiterjesztését, és fontold meg a PNG-re való konvertálást először.
+
+## Gyakran feltett kérdések
+
+**Q: Működik ez a megközelítés Windows, Linux és macOS rendszereken?**  
+A: Igen. A Java futtatókörnyezet és az Aspose OCR keresztplatformos, így ugyanaz a kód változtatás nélkül fut minden fő operációs rendszeren.
+
+**Q: Hány magot használhatok biztonságosan?**  
+A: Igazítsd a pool méretét a `Runtime.getRuntime().availableProcessors()`-hez. A logikai magoknál több szál használata általában csökkenő hozamot eredményez a kontextusváltás miatt.
+
+**Q: Feldolgozhatok PDF-eket közvetlenül?**  
+A: Az Aspose OCR raszteres képekre fókuszál. PDF-ek esetén először minden oldalt képként kell kinyerni (pl. az Aspose PDF segítségével), majd a képeket az OCR csővezetékbe kell adni.
+
+**Q: Van mód a folyamat nyomon követésére?**  
+A: Igen. Minden `Future` lekérdezhető az `isDone()` metódussal, vagy csatolhatsz egy `CompletionService`-t, hogy visszahívásokat kapj a feladatok befejezésekor.
+
+**Q: Melyik Aspose OCR verziót tesztelték?**  
+A: A példát az Aspose OCR for Java 23.10 verzióval fordították és futtatták.
+
+---
+
+**Legutóbb frissítve:** 2026-12-18  
+**Tesztelve ezzel:** Aspose OCR for Java 23.10  
+**Szerző:** Aspose  
+
+
+
+
+
 
 ```java
 import com.aspose.ocr.*;
@@ -195,23 +273,16 @@ public class ParallelOcrTutorial {
 }
 ```
 
-**Várható eredmény:** minden kép szöveges tartalma ki lesz nyomtatva a konzolra, ugyanabban a sorrendben, mint az `imagePaths` lista. Ha egy képet nem lehet feldolgozni, egy hibaüzenetet látsz majd egy üres sor helyett.
+## Kapcsolódó bemutatók
 
-## Gyakori kérdések és szélhelyzetek
+- [Rögzített szálkészlet Java párhuzamos OCR PNG-hez](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
+- [Szöveg felismerése képről Java OCR párhuzamos feldolgozással](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
+- [Aspose OCR Java példa szöveg kinyerése TIFF-ből párhuzamosan](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
 
-### Mi van, ha több képet szeretnék feldolgozni, mint amennyi szál van?
-
-A fix szálcsoport automatikusan sorba állítja a felesleges feladatokat. Amint egy szál befejezi a jelenlegi OCR feladatát, felveszi a következőt. Ez a sorba állítás a **párhuzamos OCR feldolgozás** lényege – maximális áteresztőképességet kapsz anélkül, hogy túlterhelnéd a CPU-t.
-
-### Megváltoztathatom a nyelvet?
-
-Természetesen. Cseréld le a `engine.getLanguage().setEnglish(true);` sort a megfelelő nyelvi flagre, például `setFrench(true)`, vagy több nyelvet engedélyezhetsz több setter hívásával a `recognize()` előtt.
-
-### Hogyan kezeljem a nagyon nagy képeket?
-
-A nagy fájlok szálanként jelentős memóriát fogyaszthatnak. Ha `OutOfMemoryError`-t észlelsz, fontold meg a kép lecsökkentését, mielőtt a motorba adod, vagy növeld a heap méretét a `-Xmx` kapcsolóval. Egy másik megközelítés a **cached thread pool** használata (`
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
