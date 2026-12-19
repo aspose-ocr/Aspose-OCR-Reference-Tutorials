@@ -90,11 +90,8 @@ Naučte se krok za krokem, jak pomocí Aspose.OCR v .NET provést OCR na obrázk
 ### [Jak provést OCR na obrázku v C# pomocí Aspose.OCR](./how-to-perform-ocr-on-image-in-c-using-aspose-ocr/)
 Naučte se, jak v C# pomocí Aspose.OCR provést OCR na obrázku a získat výsledek.
 
-### [Spusťte OCR na obrázku s Aspose OCR – Kompletní průvodce C#](./run-ocr-on-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# provést OCR na obrázku a získat podrobný výsledek.
-
-### [Jak dávkově provádět OCR soubory v C# – kompletní ukázkový kód](./how-to-batch-ocr-files-in-c-full-code-example/)
-Naučte se pomocí Aspose.OCR v .NET provádět dávkové OCR soubory s kompletním příkladem kódu.
+### [Jak provést OCR na PNG v C# – Kompletní průvodce s Aspose](./run-ocr-on-png-in-c-complete-guide-with-aspose/)
+Naučte se, jak pomocí Aspose.OCR v C# provést OCR na PNG souborech a získat přesné výsledky.
 
 ### [Jak provést OCR v C# – Průvodce převodem obrázku na JSON](./how-to-perform-ocr-in-c-convert-image-to-json-guide/)
 Naučte se pomocí Aspose.OCR v .NET provést OCR na obrázku a získat výsledek ve formátu JSON.
@@ -403,87 +400,6 @@ Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podr
 ### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
 Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
 
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
-### [Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce](./multilingual-text-recognition-in-c-with-aspose-ocr-complete/)
-Kompletní průvodce rozpoznáváním textu v různých jazycích pomocí Aspose OCR v C#.
-
-### [Extrahovat text z obrázku pomocí Aspose OCR – Kompletní průvodce C#](./extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-Naučte se, jak pomocí Aspose OCR v C# extrahovat text z obrázků pomocí podrobného krok za krokem průvodce.
-
-### [Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání](./how-to-ocr-pdf-with-aspose-convert-export-search/)
-Naučte se, jak pomocí Aspose OCR převést PDF, exportovat výsledek a umožnit vyhledávání textu.
-
 ### [Jak provést OCR na obrázku v C# – Kompletní průvodce Aspose OCR](./perform-ocr-on-image-in-c-complete-aspose-ocr-guide/)
 Naučte se krok za krokem, jak pomocí Aspose.OCR v .NET provést OCR na obrázku a získat výsledek.
 
@@ -492,6 +408,9 @@ Naučte se, jak v C# pomocí Aspose.OCR provést OCR na obrázku a získat výsl
 
 ### [Jak provést OCR na PNG obrázcích s Aspose.OCR v C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 Naučte se, jak v C# pomocí Aspose.OCR provést OCR na PNG obrázcích a získat přesné výsledky.
+
+### [Provést OCR na obrázku s Aspose.OCR v C# – kompletní průvodce](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+Naučte se, jak pomocí Aspose.OCR v C# provést OCR na obrázku a získat podrobný výsledek.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

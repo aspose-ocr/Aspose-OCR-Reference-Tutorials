@@ -29,6 +29,9 @@ url: /zh/net/text-recognition/
 
 释放 Aspose.OCR for .NET 的强大功能。学习轻松获取 JSON 格式的 OCR 结果。通过本分步指南增强您的图像识别能力。
 
+### [Perform OCR on image with Aspose.OCR in C# – complete guide](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+
+
 ### [在 C# 中识别图像文字 – 完整指南及 JSON 导出](./recognize-image-text-in-c-full-guide-with-json-export/)
 使用 Aspose.OCR for .NET，完整步骤教您在 C# 中识别图像文字并导出为 JSON 格式。
 

@@ -37,6 +37,9 @@ url: /ar/net/text-recognition/
 
 أطلق العنان لإمكانات التعرف الضوئي على الحروف في .NET باستخدام Aspose.OCR. قم باستخراج النص من ملفات PDF بسهولة ودمجها بسلاسة في تطبيقاتك. يوفر هذا البرنامج التعليمي دليلاً شاملاً للتعرف على النص في ملفات PDF، مما يضمن تجربة تكامل سلسة وفعالة.
 
+### [Perform OCR on image with Aspose.OCR in C# – complete guide](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+
+
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 

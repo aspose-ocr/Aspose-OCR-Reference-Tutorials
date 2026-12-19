@@ -43,6 +43,9 @@ url: /zh-hant/net/text-recognition/
 
 準備好徹底改變您的 .NET 應用程式了嗎？深入研究我們的文字辨識教學並利用 Aspose.OCR 的強大功能來準確、有效率地識別圖像中的文字。立即下載並踏上增強 OCR 功能的旅程。
 ## 文字辨識教程
+### [Perform OCR on image with Aspose.OCR in C# – complete guide](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+
+
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
