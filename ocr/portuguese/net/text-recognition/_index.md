@@ -29,6 +29,9 @@ Explore os recursos do Aspose.OCR for .NET e transforme a maneira como você lid
 
 Liberte todo o potencial do Aspose.OCR para .NET aprendendo como obter resultados de OCR no formato JSON sem esforço. Este guia passo a passo garante uma jornada tranquila para aprimorar seus recursos de reconhecimento de imagem. Aumente a eficiência do seu aplicativo com os recursos robustos e a tecnologia líder do setor do Aspose.OCR.
 
+### [Perform OCR on image with Aspose.OCR in C# – complete guide](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+
+
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 
 

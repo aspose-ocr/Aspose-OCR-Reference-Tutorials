@@ -127,7 +127,7 @@ PNG 이미지에서 텍스트를 인식하는 C# OCR 튜토리얼을 통해 Aspo
 ### [Aspose OCR을 사용하여 중국어 텍스트 인식하는 방법 – 전체 가이드](./how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/)
 Aspose OCR를 활용해 .NET에서 중국어 텍스트를 정확히 인식하는 전체 가이드를 단계별로 안내합니다.
 ### [C#에서 Aspose.OCR을 사용하여 이미지에서 텍스트 추출하는 방법](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
-Aspose.OCR을 활용해 C#에서 이미지의 텍스트를 추출하는 단계별 가이드.
+Aspose.OCR를 활용해 C#에서 이미지의 텍스트를 추출하는 단계별 가이드.
 
 ### [C# OCR 튜토리얼 – PNG 영수증에서 힌디어 텍스트 추출](./c-ocr-tutorial-extract-hindi-text-from-png-receipts/)
 Aspose.OCR를 사용해 .NET C#에서 PNG 형식 영수증의 힌디어 텍스트를 정확히 추출하는 단계별 가이드를 제공합니다.
@@ -142,6 +142,8 @@ C# 콘솔 애플리케이션에서 로거를 설정하고 OCR 텍스트의 맞�
 
 ### [C#에서 PNG 이미지에 OCR 수행하는 방법](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
 C#와 Aspose.OCR을 사용해 PNG 이미지에서 텍스트를 인식하는 단계별 가이드입니다.
+### [C#에서 Aspose.OCR로 이미지에 OCR 수행 – 완전 가이드](./perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/)
+C#과 Aspose.OCR을 활용해 이미지에 OCR을 수행하는 전체 단계별 가이드입니다.
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
