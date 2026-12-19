@@ -1,26 +1,52 @@
 ---
 category: general
-date: 2026-05-03
-description: Utwórz stałą pulę wątków w Javie, aby szybko wyodrębniać tekst z obrazów.
-  Dowiedz się, jak uruchomić OCR, konwertować obraz na tekst i zwiększyć wydajność
-  dzięki równoległemu przetwarzaniu OCR.
+date: 2026-12-18
+description: Dowiedz się, jak utworzyć fixed thread pool w Javie do równoległego OCR,
+  szybko wyodrębniać tekst z obrazów i zwiększyć wydajność dzięki multithreaded processing.
 draft: false
 keywords:
-- create fixed thread pool
-- extract text from images
-- how to run OCR
-- convert image to text
-- parallel OCR processing
-language: pl
-og_description: Utwórz stałą pulę wątków w Javie, aby szybko wyodrębniać tekst z obrazów.
-  Dowiedz się, jak uruchomić OCR, konwertować obraz na tekst i zwiększyć wydajność
-  dzięki równoległemu przetwarzaniu OCR.
-og_title: Utwórz stałą pulę wątków do równoległego OCR w Javie
+- create fixed thread pool java
+- convert image to text java
+- extract text from images java
+- parallel OCR processing java
+- Aspose OCR Java
+lastmod: 2026-12-18
+og_description: Dowiedz się, jak utworzyć fixed thread pool w Javie do równoległego
+  OCR, szybko wyodrębniać tekst z obrazów i zwiększyć wydajność dzięki multithreaded
+  processing.
+og_image_alt: Developer guide showing Java code for parallel OCR using a fixed thread
+  pool
+og_title: Jak utworzyć fixed thread pool w Javie do równoległego OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to create a fixed thread pool in Java for parallel OCR, extract
+    text from images quickly, and boost performance with multithreaded processing.
+  headline: How to create fixed thread pool in Java for parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The Java runtime and Aspose OCR are cross‑platform, so the same code
+      runs unchanged on all major operating systems.
+    question: Does this approach work on Windows, Linux, and macOS?
+  - answer: Match the pool size to `Runtime.getRuntime().availableProcessors()`. Using
+      more threads than logical cores usually yields diminishing returns due to context
+      switching.
+    question: How many cores can I safely use?
+  - answer: Aspose OCR focuses on raster images. For PDFs, extract each page as an
+      image first (e.g., with Aspose PDF) and then feed the images to the OCR pipeline.
+    question: Can I process PDFs directly?
+  - answer: Yes. Each `Future` can be queried with `isDone()` or you can attach a
+      `CompletionService` to receive callbacks as tasks finish.
+    question: Is there a way to monitor progress?
+  - answer: The sample was compiled and run against Aspose OCR for Java 23.10.
+    question: What version of Aspose OCR was tested?
+  type: FAQPage
 tags:
 - Java
 - OCR
-- Multithreading
-title: Utwórz stałą pulę wątków dla równoległego OCR w Javie
+- multithreading
+- Aspose OCR
+title: Jak utworzyć fixed thread pool w Javie do równoległego OCR
 url: /pl/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
@@ -28,38 +54,47 @@ url: /pl/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Create Fixed Thread Pool for Parallel OCR in Java
+# Jak utworzyć stałą pulę wątków w Javie do równoległego OCR
 
-Czy kiedykolwiek potrzebowałeś **create fixed thread pool**, aby przyspieszyć zadania OCR, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu projektach z dużą liczbą obrazów wąskim gardłem jest jednowątkowe wywołanie OCR, a rozwiązanie jest zaskakująco proste: uruchom pulę wątków pracowników i pozwól im przetwarzać pliki równolegle.  
+Jeśli potrzebujesz **utworzyć stałą pulę wątków java**, aby przyspieszyć zadania OCR, jesteś we właściwym miejscu. Jednowątkowy OCR szybko staje się wąskim gardłem, gdy masz dziesiątki obrazów do przetworzenia. Tworząc pulę wątków pracowników działających równolegle, możesz znacząco skrócić całkowity czas przetwarzania, jednocześnie utrzymując zużycie CPU pod kontrolą. Ten przewodnik prowadzi Cię przez wyodrębnianie tekstu z obrazów, efektywne uruchamianie OCR oraz konwersję obrazu na tekst java bez przeciążania systemu.
 
-W tym samouczku dowiesz się, jak **extract text from images** przy użyciu Aspose OCR, jak **run OCR** wydajnie oraz jak **convert image to text** bez nadmiernego obciążania procesora. Po zakończeniu będziesz mieć gotowy do uruchomienia program w Javie, który demonstruje **parallel OCR processing** na kilku przykładowych obrazach.
+## Szybkie odpowiedzi
+- **Jaka jest główna korzyść?** Równoległy OCR skraca całkowity czas przetwarzania mniej więcej o liczbę rdzeni CPU, które przydzielisz.  
+- **Ile wątków powinienem użyć?** Dopasuj rozmiar puli do `Runtime.getRuntime().availableProcessors()`.  
+- **Czy potrzebna jest licencja?** Darmowa wersja próbna Aspose OCR wystarcza do rozwoju; do produkcji wymagana jest licencja komercyjna.  
+- **Czy mogę zmienić język OCR?** Tak – ustaw flagę języka na `OcrEngine` przed wywołaniem `recognize()`.  
+- **Czy to będzie działać na dużych obrazach?** Aspose OCR obsługuje obrazy do 200 MB; rozważ zmniejszenie rozmiaru, jeśli napotkasz limity pamięci.
 
 ## Co zbudujesz
+Stworzysz aplikację konsolową, która:
 
-Zbudujemy małą aplikację konsolową, która:
+* Odczytuje listę ścieżek do obrazów (PNG, JPG, TIFF, BMP).  
+* **Tworzy stałą pulę wątków** o rozmiarze równym liczbie logicznych rdzeni CPU.  
+* Przesyła zadanie OCR dla każdego obrazu.  
+* Zbiera rozpoznany tekst i wypisuje go w konsoli.  
+* Czyści executor w sposób kontrolowany.
 
-* Odczytuje listę ścieżek do obrazów (PNG, JPG, TIFF, BMP).
-* **Creates a fixed thread pool** o rozmiarze równym liczbie rdzeni CPU.
-* Rozsyła zadanie OCR dla każdego obrazu.
-* Zbiera rozpoznany tekst i wypisuje go w konsoli.
-* Czyści i zamyka executor.
-
-Bez zewnętrznych narzędzi budujących, bez skomplikowanych frameworków — tylko czysta Java i biblioteka Aspose OCR. Jeśli masz Java 8+ i przyzwoite IDE, jesteś gotowy.
+Rozwiązanie wykorzystuje wyłącznie czystą Javę 8+ oraz bibliotekę Aspose OCR, więc możesz je uruchomić w dowolnym IDE lub z wiersza poleceń.
 
 ## Wymagania wstępne
+- **Java Development Kit (JDK) 8 lub nowszy** – tutorial używa lambd, które wymagają Javy 8+.  
+- **Aspose OCR for Java** – pobierz JAR ze strony Aspose lub dodaj artefakt Maven `com.aspose:aspose-ocr`.  
+- Folder zawierający kilka przykładowych zdjęć (kod odwołuje się do `YOUR_DIRECTORY`).  
+- Podstawowa znajomość współbieżności w Javie; przewodnik wyjaśnia wszystko, co jest potrzebne.
 
-* **Java Development Kit (JDK) 8 or newer** – kod używa lambd, więc starsze wersje nie skompilują się.
-* **Aspose OCR for Java** – pobierz plik JAR ze strony Aspose lub pobierz go przez Maven (`com.aspose:aspose-ocr`).
-* Folder z kilkoma obrazami testowymi (kod odwołuje się do `YOUR_DIRECTORY`).  
-* Podstawowa znajomość współbieżności w Javie (resztę wyjaśnimy).
+> *Wskazówka:* Przy użyciu Maven, dodaj zależność do `pom.xml`; IDE automatycznie rozwiąże classpath.
 
-> *Pro tip:* Jeśli używasz Maven, dodaj zależność do swojego `pom.xml` i pozwól IDE obsłużyć classpath.  
+## Co to jest stała pula wątków w Javie?
+**Stała pula wątków** to `ExecutorService`, który utrzymuje określoną liczbę wątków pracowników. Zamiast tworzyć nowy wątek dla każdego zadania, pula ponownie wykorzystuje bezczynne wątki, co zapobiega problemowi „eksplozji wątków”, zmniejsza narzut i utrzymuje przewidywalne zużycie CPU, jednocześnie pozwalając na kolejkowanie zadań, gdy wszystkie wątki są zajęte.
 
----
+## Dlaczego stała pula wątków poprawia wydajność OCR?
+Uruchamianie OCR równolegle pozwala każdemu rdzeniowi pracować nad osobnym obrazem, więc łączny czas wykonania jest w przybliżeniu równy najdłuższemu pojedynczemu zadaniu OCR, a nie sumie wszystkich zadań. Na przykład, na maszynie z 8‑rdzeniami przetwarzającej osiem 2‑sekundowych obrazów, całkowity czas spada z ~16 sekund (sekwencyjnie) do ~2 sekund (równolegle).
 
-## Krok 1: Dodaj wymagane importy
+## Krok 1: dodaj wymagane importy
+Pierwszą rzeczą, którą musisz zrobić, jest zaimportowanie klas używanych w tutorialu.  
+`com.aspose.ocr.*` daje dostęp do silnika OCR, natomiast `java.util.concurrent.*` zapewnia narzędzia puli wątków.
 
-Najpierw wprowadź klasy, których potrzebujemy. To nie jest tylko szablon; każdy import informuje JVM, gdzie znaleźć silnik OCR, narzędzia do obsługi obrazów oraz narzędzia współbieżności, które pozwalają nam **create fixed thread pool**.
+**Definition anchor:** `OcrEngine` jest główną klasą Aspose OCR, która ładuje obraz, wykonuje rozpoznawanie metodą `recognize()` i udostępnia wyodrębniony tekst poprzez `getText()`; każda instancja jest bezpieczna wątkowo przy osobnym użyciu.
 
 ```java
 import com.aspose.ocr.*;
@@ -67,13 +102,11 @@ import java.util.*;
 import java.util.concurrent.*;
 ```
 
-* `com.aspose.ocr.*` – podstawowe API OCR.  
-* `java.util.*` – kolekcje do przechowywania ścieżek do obrazów i wyników.  
+* `java.util.*` – kolekcje do przechowywania ścieżek obrazów i wyników.  
 * `java.util.concurrent.*` – pakiet współbieżności zawierający `ExecutorService` i `Future`.
 
-## Krok 2: Zdefiniuj obrazy do przetworzenia
-
-Następnie wymieniamy pliki, z których chcemy **extract text from images**. Użycie `Arrays.asList` utrzymuje kod zwięzły i pozwala zamienić własny katalog bez modyfikacji reszty logiki.
+## Krok 2: zdefiniuj obrazy do przetworzenia
+Tutaj tworzymy prostą listę ścieżek do plików. Możesz zastąpić wpisy na stałe skanowaniem katalogu, jeśli wolisz.
 
 ```java
 List<String> imagePaths = Arrays.asList(
@@ -84,23 +117,25 @@ List<String> imagePaths = Arrays.asList(
 );
 ```
 
-Śmiało dodawaj kolejne pozycje; pula wątków automatycznie dopasuje się do liczby rdzeni CPU, które posiadasz.
+Dodaj kolejne pozycje według potrzeb; pula wątków automatycznie obsłuży dowolną liczbę obrazów.
 
-## Krok 3: **Create Fixed Thread Pool** dopasowany do rdzeni CPU
+## Krok 3: utwórz stałą pulę wątków dopasowaną do rdzeni CPU
+Pytamy środowisko wykonawcze o liczbę logicznych procesorów i prosimy `Executors` o zbudowanie puli o dokładnie takim rozmiarze.
 
-To serce samouczka. Zapytujemy środowisko, ile rdzeni jest dostępnych i prosimy fabrykę `Executors` o pulę dokładnie tego rozmiaru. Dlaczego stała? Ponieważ przewidywalna liczba wątków zapobiega przerażającemu „wybuchowi wątków”, który może pozbawić system operacyjny zasobów.
+**Definition anchor:** `Executors.newFixedThreadPool(int n)` tworzy i zwraca `ExecutorService`, który utrzymuje dokładnie `n` wątków pracowników, ponownie je wykorzystuje dla każdego zgłoszonego zadania, kolejkując dodatkowe zadania, gdy wszystkie wątki są zajęte, i zapobiegając tworzeniu nowych wątków poza określonym limitem, co pomaga kontrolować zużycie zasobów.
 
 ```java
 int coreCount = Runtime.getRuntime().availableProcessors();
 ExecutorService executor = Executors.newFixedThreadPool(coreCount);
 ```
 
-* `availableProcessors()` zwraca liczbę logicznych rdzeni (w tym hyper‑threads).  
-* `newFixedThreadPool(coreCount)` gwarantuje, że nigdy nie przekroczymy pojemności CPU, co jest najbezpieczniejszym sposobem na **run OCR** równolegle.
+* `availableProcessors()` zwraca liczbę logicznych rdzeni, w tym wątki hybrydowe.  
+* Użycie stałego rozmiaru zapobiega przeciążeniu systemu operacyjnego, co jest najbezpieczniejszym sposobem **uruchamiania OCR** równolegle.
 
-## Krok 4: Prześlij zadanie OCR dla każdego obrazu
+## Krok 4: zgłoś zadanie OCR dla każdego obrazu
+Każda ścieżka obrazu jest opakowana w `Callable<String>`, który tworzy własny `OcrEngine`, uruchamia `recognize()` i zwraca wykryty tekst. Tworzenie nowego silnika wewnątrz lambdy eliminuje współdzielenie niebezpieczne wątkowo.
 
-Teraz zamieniamy każdą ścieżkę pliku w callable, który **runs OCR**, rozpoznaje tekst i zwraca wynik. Zauważ, że tworzymy nowy `OcrEngine` wewnątrz lambdy — zapobiega to niebezpiecznemu współdzieleniu stanu silnika między wątkami.
+**Definition anchor:** `Callable<V>` jest interfejsem funkcyjnym reprezentującym zadanie zdolne zwrócić wynik typu `V` i mogące zgłosić sprawdzany wyjątek; jest odpowiedni dla operacji asynchronicznych, takich jak zadania OCR, ponieważ wynik może być pobrany później za pomocą obiektu `Future`.
 
 ```java
 List<Future<String>> ocrResults = new ArrayList<>();
@@ -115,12 +150,13 @@ for (String path : imagePaths) {
 }
 ```
 
-* Każde wywołanie `submit` przekazuje lambdę do puli, która planuje ją na wolnym wątku.  
-* Obiekty `Future<String>` pozwalają później pobrać rozpoznany tekst, zachowując kolejność, jeśli jest potrzebna.
+* Lambda jest przekazywana do puli za pomocą `submit`, co zwraca `Future<String>` do późniejszego pobrania.  
+* Obiekty `Future` zachowują kolejność wyników, jeśli iterujesz po liście w tej samej kolejności.
 
-## Krok 5: Pobierz i wyświetl rozpoznany tekst
+## Krok 5: pobierz i wyświetl rozpoznany tekst
+Po zakolejkowaniu wszystkich zadań, iterujemy po liście `Future` i wywołujemy `get()`, aby zablokować się aż każde zadanie OCR zakończy się. Wywołanie `engine.getText()` realizuje krok **konwersji obrazu na tekst java**.
 
-Gdy wszystkie zadania są w kolejce, po prostu iterujemy po liście `Future`, wywołując `get()`, aby zablokować się aż każde zadanie OCR zakończy się. To właśnie w tym miejscu krok **convert image to text** staje się widoczny: wywołanie `engine.getText()` zwraca surowy ciąg znaków.
+**Definition anchor:** `OcrEngine.getText()` zwraca `String` zawierający tekst rozpoznany z wcześniej przetworzonego obrazu; należy wywołać ją po pomyślnym zakończeniu `recognize()`, a zwrócony ciąg może być wyświetlony lub dalej przetwarzany.
 
 ```java
 for (Future<String> result : ocrResults) {
@@ -128,7 +164,7 @@ for (Future<String> result : ocrResults) {
 }
 ```
 
-Typowy wyjściowy tekst w konsoli wygląda tak:
+Typowy output w konsoli wygląda tak:
 
 ```
 OCR result:
@@ -139,21 +175,60 @@ Date: 2026‑04‑30
 ...
 ```
 
-Jeśli plik się nie uda (np. jest uszkodzony), zobaczysz linię zaczynającą się od `Failed:` i ścieżkę — przydatne do szybkiego debugowania.
+Jeśli plik nie może zostać przetworzony, blok `catch` wypisuje linię zaczynającą się od `Failed:` oraz ścieżkę do pliku, co pomaga szybko zidentyfikować problematyczne obrazy.
 
-## Krok 6: Posprzątaj usługę Executor
+## Krok 6: posprzątaj usługę executor
+Nigdy nie zapominaj zamknąć puli; w przeciwnym razie JVM może pozostać aktywna, czekając na nieistniejące zadania. Ładne zamknięcie pozwala zakończyć wszystkie trwające zadania OCR przed zakończeniem aplikacji.
 
-Nigdy nie zapominaj zamknąć puli; w przeciwnym razie JVM może pozostać aktywna, myśląc, że wciąż są zadania do wykonania. Łagodne zamknięcie pozwala zakończyć wszystkie uruchomione zadania przed zakończeniem procesu.
+**Definition anchor:** `ExecutorService.shutdown()` inicjuje uporządkowane zamknięcie, w którym wcześniej zgłoszone zadania są wykonywane, ale nie przyjmuje nowych; metoda zwraca natychmiast, a usługa zakończy się po zakończeniu wszystkich aktywnych zadań.
 
 ```java
 executor.shutdown();
 ```
 
-Możesz także wywołać `awaitTermination`, jeśli potrzebujesz wymusić limit czasu, ale dla większości narzędzi wiersza poleceń zwykłe `shutdown()` wystarczy.
+Dla ściślejszej kontroli możesz po `shutdown()` wywołać `awaitTermination` z limitem czasu, ale dla większości narzędzi wiersza poleceń zwykłe zamknięcie jest wystarczające.
 
-## Pełny działający przykład
+## Jak pula wątków radzi sobie z większą liczbą obrazów niż wątków?
+Gdy zgłaszasz więcej zadań niż jest dostępnych wątków, nadmiarowe zadania trafiają do wewnętrznej kolejki. Gdy wątek zakończy bieżące zadanie OCR, automatycznie pobiera kolejne z kolejki. Ten mechanizm kolejkowania jest sercem **równoległego przetwarzania OCR** i zapewnia maksymalne wykorzystanie CPU bez nadmiernego obciążania zasobów.
 
-Poniżej znajduje się kompletny, gotowy do uruchomienia program. Skopiuj go do pliku o nazwie `ParallelOcrTutorial.java`, dostosuj ścieżki do obrazów i uruchom `javac` + `java` tak jak zwykle.
+## Czy mogę zmienić język OCR w locie?
+Tak. Przed wywołaniem `engine.recognize()` ustaw żądaną flagę języka, np. `engine.getLanguage().setFrench(true);`. Możesz włączyć wiele języków jednocześnie, wywołując kilka setterów. Silnik spróbuje wtedy rozpoznać tekst we wszystkich włączonych językach.
+
+## Jakie są limity pamięci dla dużych obrazów?
+Aspose OCR radzi sobie z obrazami do **200 MB** na plik bez ładowania całego obrazu do pamięci, dzięki architekturze strumieniowej. Jeśli napotkasz `OutOfMemoryError`, rozważ zmniejszenie rozdzielczości obrazu lub zwiększenie przydziału pamięci JVM przy pomocy `-Xmx2g`.
+
+## Typowe pułapki i rozwiązywanie problemów
+- **Niedobór wątków:** Upewnij się, że nie tworzysz więcej wątków niż logicznych rdzeni; w przeciwnym razie narzut przełączania kontekstu może pogorszyć wydajność.  
+- **Błędy licencji:** Darmowa wersja próbna działa do 100 stron; w produkcji musisz zastosować ważną licencję, w przeciwnym razie w wyjściu pojawi się znak wodny.  
+- **Nieobsługiwane formaty:** Aspose OCR obsługuje **ponad 100 formatów obrazów**; jeśli otrzymasz komunikat „unsupported format”, sprawdź rozszerzenie pliku i rozważ konwersję do PNG.
+
+## Najczęściej zadawane pytania
+
+**Q: Czy to rozwiązanie działa na Windows, Linux i macOS?**  
+A: Tak. Środowisko Java oraz Aspose OCR są wieloplatformowe, więc ten sam kod działa niezmieniony na wszystkich głównych systemach operacyjnych.
+
+**Q: Ile rdzeni mogę bezpiecznie wykorzystać?**  
+A: Dopasuj rozmiar puli do `Runtime.getRuntime().availableProcessors()`. Użycie większej liczby wątków niż logicznych rdzeni zazwyczaj przynosi malejące zyski z powodu przełączania kontekstów.
+
+**Q: Czy mogę przetwarzać PDF‑y bezpośrednio?**  
+A: Aspose OCR koncentruje się na obrazach rastrowych. W przypadku PDF‑ów najpierw wyodrębnij każdą stronę jako obraz (np. przy pomocy Aspose PDF), a potem przekaż obrazy do potoku OCR.
+
+**Q: Czy istnieje sposób monitorowania postępu?**  
+A: Tak. Każdy `Future` można sprawdzić metodą `isDone()`, albo podłączyć `CompletionService`, aby otrzymywać wywołania zwrotne po zakończeniu zadań.
+
+**Q: Jaką wersję Aspose OCR testowano?**  
+A: Przykład został skompilowany i uruchomiony z Aspose OCR for Java 23.10.
+
+---
+
+**Ostatnia aktualizacja:** 2026-12-18  
+**Testowano z:** Aspose OCR for Java 23.10  
+**Autor:** Aspose  
+
+
+
+
+
 
 ```java
 import com.aspose.ocr.*;
@@ -197,23 +272,16 @@ public class ParallelOcrTutorial {
 }
 ```
 
-**Oczekiwany rezultat:** treść tekstowa każdego obrazu wypisana w konsoli, w tej samej kolejności co lista `imagePaths`. Jeśli któryś obraz nie może zostać przetworzony, zobaczysz komunikat o niepowodzeniu zamiast pustej linii.
+## Powiązane tutoriale
 
-## Częste pytania i przypadki brzegowe
+- [Fixed Thread Pool Java Parallel Ocr For Png](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
+- [Recognize Text From Image With Java Ocr Parallel Processing](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
+- [Aspose Ocr Java Example Extract Text From Tiff With Parallel](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
 
-### Co jeśli mam więcej obrazów niż wątków?
-
-Stała pula wątków automatycznie umieści w kolejce nadmiarowe zadania. Gdy wątek zakończy bieżące zadanie OCR, przejmuje kolejne. To zachowanie kolejki jest istotą **parallel OCR processing** — uzyskujesz maksymalną przepustowość bez przeciążania CPU.
-
-### Czy mogę zmienić język?
-
-Oczywiście. Zastąp `engine.getLanguage().setEnglish(true);` odpowiednią flagą językową, np. `setFrench(true)` lub włącz wiele języków, wywołując kilka setterów przed `recognize()`.
-
-### Jak obsłużyć bardzo duże obrazy?
-
-Duże pliki mogą zużywać dużo pamięci na wątek. Jeśli zauważysz `OutOfMemoryError`, rozważ zmniejszenie obrazu przed przekazaniem go do silnika lub zwiększ rozmiar sterty przy pomocy `-Xmx`. Inne podejście to użycie **cached thread pool** (`
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

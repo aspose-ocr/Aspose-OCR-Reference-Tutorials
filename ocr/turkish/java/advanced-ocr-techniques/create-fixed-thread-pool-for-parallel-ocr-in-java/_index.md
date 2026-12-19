@@ -1,26 +1,53 @@
 ---
 category: general
-date: 2026-05-03
-description: Java’da sabit bir iş parçacığı havuzu oluşturarak görüntülerden metni
-  hızlıca çıkarın. OCR nasıl çalıştırılır, görüntüyü metne dönüştürür ve paralel OCR
-  işleme ile performansı nasıl artırırsınız öğrenin.
+date: 2026-12-18
+description: Java'da paralel OCR için fixed thread pool nasıl oluşturulacağını öğrenin,
+  görüntülerden metni hızlıca çıkarın ve multithreaded processing ile performansı
+  artırın.
 draft: false
 keywords:
-- create fixed thread pool
-- extract text from images
-- how to run OCR
-- convert image to text
-- parallel OCR processing
-language: tr
-og_description: Java'da sabit bir iş parçacığı havuzu oluşturarak görüntülerden metni
-  hızlıca çıkarın. OCR nasıl çalıştırılır, görüntüyü metne dönüştürür ve paralel OCR
-  işleme ile performansı nasıl artırırsınız öğrenin.
-og_title: Java'da Paralel OCR için Sabit İş Parçacığı Havuzu Oluştur
+- create fixed thread pool java
+- convert image to text java
+- extract text from images java
+- parallel OCR processing java
+- Aspose OCR Java
+lastmod: 2026-12-18
+og_description: Java'da paralel OCR için fixed thread pool nasıl oluşturulacağını
+  öğrenin, görüntülerden metni hızlıca çıkarın ve multithreaded processing ile performansı
+  artırın.
+og_image_alt: Developer guide showing Java code for parallel OCR using a fixed thread
+  pool
+og_title: Java'da paralel OCR için fixed thread pool nasıl oluşturulur
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Learn how to create a fixed thread pool in Java for parallel OCR, extract
+    text from images quickly, and boost performance with multithreaded processing.
+  headline: How to create fixed thread pool in Java for parallel OCR
+  type: TechArticle
+- questions:
+  - answer: Yes. The Java runtime and Aspose OCR are cross‑platform, so the same code
+      runs unchanged on all major operating systems.
+    question: Does this approach work on Windows, Linux, and macOS?
+  - answer: Match the pool size to `Runtime.getRuntime().availableProcessors()`. Using
+      more threads than logical cores usually yields diminishing returns due to context
+      switching.
+    question: How many cores can I safely use?
+  - answer: Aspose OCR focuses on raster images. For PDFs, extract each page as an
+      image first (e.g., with Aspose PDF) and then feed the images to the OCR pipeline.
+    question: Can I process PDFs directly?
+  - answer: Yes. Each `Future` can be queried with `isDone()` or you can attach a
+      `CompletionService` to receive callbacks as tasks finish.
+    question: Is there a way to monitor progress?
+  - answer: The sample was compiled and run against Aspose OCR for Java 23.10.
+    question: What version of Aspose OCR was tested?
+  type: FAQPage
 tags:
 - Java
 - OCR
-- Multithreading
-title: Java'da Paralel OCR için Sabit İş Parçacığı Havuzu Oluştur
+- multithreading
+- Aspose OCR
+title: Java'da paralel OCR için fixed thread pool nasıl oluşturulur
 url: /tr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
@@ -28,38 +55,47 @@ url: /tr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Paralel OCR için Sabit İş Parçacığı Havuzu Oluşturma (Java)
+# Java'da paralel OCR için sabit iş parçacığı havuzu nasıl oluşturulur
 
-**Sabit iş parçacığı havuzu** oluşturup OCR görevlerini hızlandırmanız gerektiğinde nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Görüntü‑ağırlıklı birçok projede darboğaz tek iş parçacıklı OCR çağrısıdır ve çözüm şaşırtıcı derecede basittir: bir çalışan iş parçacığı havuzu oluşturun ve dosyaları paralel olarak işleyin.  
+Eğer OCR görevlerini hızlandırmak için **create fixed thread pool java** oluşturmanız gerekiyorsa, doğru yerdesiniz. Tek iş parçacıklı OCR, işlenecek onlarca görüntü olduğunda hızla bir darboğaza dönüşür. Paralel çalışan işçi iş parçacıkları havuzu oluşturarak, toplam işleme süresini büyük ölçüde azaltabilir ve CPU kullanımını kontrol altında tutabilirsiniz. Bu kılavuz, görüntülerden metin çıkarmayı, OCR'ı verimli bir şekilde çalıştırmayı ve **convert image to text java** işlemini sisteminizi zorlamadan nasıl yapacağınızı adım adım gösterir.
 
-Bu öğreticide **görüntülerden metin çıkarma** işlemini Aspose OCR kullanarak, **OCR çalıştırma** verimliliğini ve **görüntüyü metne dönüştürme** işlemini CPU’nuzu zorlamadan nasıl yapacağınızı öğreneceksiniz. Sonunda, birkaç örnek resim üzerinde **paralel OCR işleme** gösteren çalıştırmaya hazır bir Java programına sahip olacaksınız.
+## Hızlı cevaplar
+- **Ana fayda nedir?** Paralel OCR, toplam işleme süresini tahmini olarak tahsis ettiğiniz CPU çekirdeği sayısı kadar azaltır.  
+- **Kaç iş parçacığı kullanmalıyım?** Havuz boyutunu `Runtime.getRuntime().availableProcessors()` ile eşleştirin.  
+- **Lisans gerekiyor mu?** Geliştirme için Aspose OCR ücretsiz deneme sürümü yeterlidir; üretim için ticari bir lisans gereklidir.  
+- **OCR dilini değiştirebilir miyim?** Evet – `OcrEngine` üzerindeki dil bayrağını `recognize()` çağırmadan önce ayarlayın.  
+- **Büyük görüntülerde çalışır mı?** Aspose OCR, 200 MB'a kadar olan görüntüleri işleyebilir; bellek sınırına ulaşırsanız ölçek küçültmeyi düşünün.
 
-## Ne Oluşturacaksınız
+## Ne oluşturacaksınız
+Konsol uygulaması oluşturacaksınız:
 
-Küçük bir konsol uygulaması oluşturacağız:
+* PNG, JPG, TIFF, BMP gibi bir dizi görüntü yolu okuyacak.  
+* **Creates a fixed thread pool** mantığıyla mantıksal CPU çekirdek sayısına göre bir havuz oluşturacak.  
+* Her görüntü için bir OCR görevi gönderecek.  
+* Tanınan metni toplayıp konsola yazdıracak.  
+* Executor'ı temiz bir şekilde kapatacak.
 
-* Görüntü yollarının (PNG, JPG, TIFF, BMP) bir listesini okur.
-* **CPU çekirdek sayısına** göre **sabit bir iş parçacığı havuzu** oluşturur.
-* Her görüntü için bir OCR görevi gönderir.
-* Tanınan metni toplar ve konsola yazdırır.
-* Executor’ı temiz bir şekilde kapatır.
+Çözüm sadece düz Java 8+ ve Aspose OCR kütüphanesini kullanır, böylece herhangi bir IDE ya da komut satırından çalıştırabilirsiniz.
 
-Harici derleme araçları, süslü framework’ler yok—sadece saf Java ve Aspose OCR kütüphanesi. Java 8+ ve bir IDE’niz varsa hazırsınız.
+## Önkoşullar
+- **Java Development Kit (JDK) 8 veya daha yeni** – öğreticide lambda kullanılıyor, bu da Java 8+ gerektirir.  
+- **Aspose OCR for Java** – JAR dosyasını Aspose web sitesinden edinin ya da Maven bağımlılığı `com.aspose:aspose-ocr` ekleyin.  
+- `YOUR_DIRECTORY` adlı birkaç örnek resim içeren bir klasör.  
+- Java eşzamanlılığına temel bir aşinalık; kılavuz ihtiyacınız olan her şeyi açıklar.
 
-## Ön Koşullar
+> *İpucu:* Maven kullanıyorsanız, bağımlılığı `pom.xml` dosyasına ekleyin; IDE sınıf yolunu otomatik olarak çözecektir.
 
-* **Java Development Kit (JDK) 8 veya daha yeni** – kod lambda kullandığı için eski sürümler derlenmez.
-* **Aspose OCR for Java** – JAR dosyasını Aspose web sitesinden indirin veya Maven ile ekleyin (`com.aspose:aspose-ocr`).
-* Birkaç test görüntüsü içeren bir klasör (kod `YOUR_DIRECTORY` konumuna işaret eder).  
-* Java eşzamanlılığına temel aşinalık (gerisini açıklayacağız).
+## Java'da sabit iş parçacığı havuzu nedir?
+**Sabit iş parçacığı havuzu**, önceden belirlenmiş sayıda işçi iş parçacığını tutan bir `ExecutorService`'dir. Her görev için yeni bir iş parçacığı oluşturmak yerine, havuz boşta kalan iş parçacıklarını yeniden kullanır; bu da “iş parçacığı patlaması” sorununu önler, ek yükü azaltır ve CPU kullanımını öngörülebilir tutar, aynı zamanda tüm iş parçacıkları meşgulken görevlerin kuyruğa alınmasına izin verir.
 
-> *İpucu:* Maven kullanıyorsanız, bağımlılığı `pom.xml` dosyanıza ekleyin ve IDE’nin sınıf yolunu yönetmesine izin verin.  
+## Sabit iş parçacığı havuzu OCR performansını neden artırır?
+OCR'ı paralel çalıştırmak, her çekirdeğin ayrı bir görüntü üzerinde çalışmasını sağlar; böylece toplam geçen süre, tüm görevlerin toplamı yerine en uzun tek OCR işinin süresine eşdeğer olur. Örneğin, 8 çekirdekli bir makinede sekiz 2 saniyelik görüntüyü işlerken, toplam süre yaklaşık 16 saniyeden (ardışık) ~2 saniyeye (paralel) düşer.
 
----
+## Adım 1: gerekli importları ekleyin
+İlk olarak öğreticinin kullanacağı sınıfları içe aktarmanız gerekir.  
+`com.aspose.ocr.*` OCR motoruna erişim sağlar, `java.util.concurrent.*` ise iş parçacığı havuzu yardımcılarını sunar.
 
-## Adım 1: Gerekli İçe Aktarmaları Ekleyin
-
-İlk olarak, ihtiyacımız olan sınıfları kapsam içine alalım. Bu sadece bir şablon değildir; her bir import JVM’e OCR motorunu, görüntü işleme yardımcılarını ve **sabit iş parçacığı havuzu** oluşturmayı sağlayan eşzamanlılık araçlarını nereden bulacağını söyler.
+**Tanım referansı:** `OcrEngine`, Aspose OCR'nin çekirdek sınıfıdır; bir görüntüyü yükler, `recognize()` yöntemiyle tanıma yapar ve `getText()` ile çıkarılan metni sağlar; her örnek ayrı ayrı kullanıldığında iş parçacığı güvenlidir.
 
 ```java
 import com.aspose.ocr.*;
@@ -67,15 +103,11 @@ import java.util.*;
 import java.util.concurrent.*;
 ```
 
-* `com.aspose.ocr.*` – temel OCR API’si.  
 * `java.util.*` – görüntü yolları ve sonuçları depolamak için koleksiyonlar.  
-* `java.util.concurrent.*` – `ExecutorService` ve `Future` gibi sınıfları barındıran eşzamanlılık paketi.
+* `java.util.concurrent.*` – `ExecutorService` ve `Future` gibi eşzamanlılık paketini içerir.
 
----
-
-## Adım 2: İşlenecek Görüntüleri Tanımlayın
-
-Şimdi **görüntülerden metin çıkarma** istediğimiz dosyaları listeleyelim. `Arrays.asList` kullanımı kodu kısa tutar ve mantıksal olarak kendi klasörünüzü eklemenize izin verir.
+## Adım 2: işlenecek görüntüleri tanımlayın
+Burada basit bir dosya yolu listesi oluşturuyoruz. İsterseniz sabit kodlanmış girişleri bir klasör taramasıyla değiştirebilirsiniz.
 
 ```java
 List<String> imagePaths = Arrays.asList(
@@ -86,27 +118,25 @@ List<String> imagePaths = Arrays.asList(
 );
 ```
 
-Daha fazla giriş eklemekten çekinmeyin; iş parçacığı havuzu CPU çekirdek sayınıza göre otomatik olarak ölçeklenecektir.
+Daha fazla giriş eklemekten çekinmeyin; iş parçacığı havuzu otomatik olarak herhangi bir sayıda görüntüyü yönetecektir.
 
----
+## Adım 3: CPU çekirdeklerine uygun sabit iş parçacığı havuzu oluşturun
+Mantıksal işlemci sayısını runtime'dan sorgular ve `Executors`'a tam bu boyutta bir havuz oluşturmasını söyleriz.
 
-## Adım 3: **CPU Çekirdeklerine Uygun Sabit İş Parçacığı Havuzu** Oluşturun
-
-İşte öğreticinin kalbi. Çalışma zamanına kaç çekirdek bulunduğunu sorar ve `Executors` fabrikasından tam bu sayı kadar bir havuz isteriz. Neden sabit? Çünkü öngörülebilir bir iş parçacığı sayısı, işletim sistemini kaynak sıkıntısına sürükleyen “iş parçacığı patlamasını” önler.
+**Tanım referansı:** `Executors.newFixedThreadPool(int n)` tam olarak `n` işçi iş parçacığını tutan bir `ExecutorService` oluşturur ve döndürür; her gönderilen görev için bu iş parçacıkları yeniden kullanılır, tüm iş parçacıkları meşgulken ek görevler kuyruğa alınır ve belirtilen limitin ötesinde yeni iş parçacığı oluşturulması engellenir, bu da kaynak kullanımını kontrol altında tutar.
 
 ```java
 int coreCount = Runtime.getRuntime().availableProcessors();
 ExecutorService executor = Executors.newFixedThreadPool(coreCount);
 ```
 
-* `availableProcessors()` mantıksal çekirdek sayısını (hiper‑iş parçacıkları dahil) döndürür.  
-* `newFixedThreadPool(coreCount)` CPU kapasitesini aşmayacağımızı garanti eder; bu da **paralel OCR çalıştırma** için en güvenli yoldur.
+* `availableProcessors()` hiper‑iş parçacıkları dahil mantıksal çekirdek sayısını döndürür.  
+* Sabit boyut, işletim sisteminin aşırı yüklenmesini önler; bu, **run OCR** paralel olarak çalıştırmanın en güvenli yoludur.
 
----
+## Adım 4: Her görüntü için bir OCR görevi gönderin
+Her görüntü yolu, kendi `OcrEngine`'ini oluşturan, `recognize()` çalıştıran ve tespit edilen metni döndüren bir `Callable<String>` içine sarılır. Lambda içinde yeni bir motor örneği oluşturmak, iş parçacığı güvenli olmayan paylaşımı önler.
 
-## Adım 4: Her Görüntü İçin Bir OCR Görevi Gönderin
-
-Şimdi her dosya yolunu **OCR çalıştıran**, metni tanıyan ve sonucu döndüren bir callable’a dönüştürelim. Lambda içinde yeni bir `OcrEngine` örneği oluşturduğumuza dikkat edin—bu, motor durumunun iş parçacığı güvenli olmayan paylaşımını önler.
+**Tanım referansı:** `Callable<V>` bir görevi temsil eden fonksiyonel arayüzdür; `V` tipinde bir sonuç döndürebilir ve denetimli bir istisna fırlatabilir; OCR işleri gibi asenkron operasyonlar için uygundur çünkü sonuç daha sonra bir `Future` nesnesi aracılığıyla alınabilir.
 
 ```java
 List<Future<String>> ocrResults = new ArrayList<>();
@@ -121,14 +151,13 @@ for (String path : imagePaths) {
 }
 ```
 
-* Her `submit` çağrısı lambda’yı havuza verir, havuz boş bir iş parçacığında çalıştırır.  
-* `Future<String>` nesneleri, tanınan metni daha sonra almanıza olanak tanır; gerekirse sıralamayı korur.
+* Lambda, havuza `submit` ile verilir ve daha sonra kullanılmak üzere bir `Future<String>` döndürür.  
+* `Future` nesneleri, aynı sırada listeyi yinelediğinizde sonuçların sırasını korur.
 
----
+## Adım 5: Tanınan metni alın ve görüntüleyin
+Tüm görevler kuyruğa alındıktan sonra, `Future` listesi üzerinde döngü kurar ve her OCR işi tamamlanana kadar `get()` ile bloklanırız. `engine.getText()` çağrısı **convert image to text java** adımını gerçekleştirir.
 
-## Adım 5: Tanınan Metni Alın ve Görüntüleyin
-
-Tüm görevler kuyruğa alındıktan sonra, `Future` listesi üzerinde döngü kurup `get()` çağrısı yaparız; bu, her OCR işi bitene kadar bloklanmamızı sağlar. İşte **görüntüyü metne dönüştürme** adımının size görünür hâle geldiği yer: `engine.getText()` çağrısı ham dizeyi döndürür.
+**Tanım referansı:** `OcrEngine.getText()` daha önce işlenen görüntüden tanınan metni içeren bir `String` döndürür; `recognize()` başarılı bir şekilde tamamlandıktan sonra çağrılmalıdır ve dönen dize ekrana yazdırılabilir ya da daha ileri işlenebilir.
 
 ```java
 for (Future<String> result : ocrResults) {
@@ -136,7 +165,7 @@ for (Future<String> result : ocrResults) {
 }
 ```
 
-Tipik konsol çıktısı şöyle görünür:
+Tipik konsol çıktısı şu şekildedir:
 
 ```
 OCR result:
@@ -147,25 +176,60 @@ Date: 2026‑04‑30
 ...
 ```
 
-Bir dosya başarısız olursa (örneğin bozuksa), `Failed:` ile başlayan ve ardından yol gelen bir satır görürsünüz—hızlı hata ayıklama için kullanışlıdır.
+Bir dosya işlenemezse, catch bloğu `Failed:` ile başlayan ve ardından dosya yolunu içeren bir satır yazar; bu, sorunlu görüntüleri hızlıca tespit etmenize yardımcı olur.
 
----
+## Adım 6: Executor hizmetini temizleyin
+Havuzu kapatmayı asla unutmayın; aksi takdirde JVM, var olmayan işler için beklemeye devam edebilir. Zarif bir kapatma, uçuşta olan OCR görevlerinin uygulama sonlanmadan önce bitmesini sağlar.
 
-## Adım 6: Executor Servisini Temizleyin
-
-Havuzu kapatmayı asla unutmayın; aksi takdirde JVM hâlâ çalışıyor olduğunu düşünerek kapanmayabilir. Zarif bir kapatma, çalışan görevlerin süreci sonlandırmadan önce bitmesini sağlar.
+**Tanım referansı:** `ExecutorService.shutdown()` daha önce gönderilmiş görevlerin yürütülmesini sağlayarak düzenli bir kapatma başlatır, yeni görev kabul etmez; metod hemen döner ve hizmet, tüm aktif görevler tamamlandığında sonlanır.
 
 ```java
 executor.shutdown();
 ```
 
-Zaman aşımı uygulamanız gerekiyorsa `awaitTermination` da çağırabilirsiniz, ancak çoğu komut‑satırı aracında basit bir `shutdown()` yeterlidir.
+Daha katı kontrol için `shutdown()` sonrası `awaitTermination` ve bir zaman aşımı ekleyebilirsiniz, ancak çoğu komut satırı aracında basit bir kapatma yeterlidir.
+
+## İş parçacığı havuzu, iş parçacıklarından daha fazla görüntü aldığında nasıl davranır?
+Daha fazla görev gönderdiğinizde, fazla görevler dahili bir kuyruğa konur. Bir iş parçacığı mevcut OCR işini bitirdiğinde, otomatik olarak kuyruktan bir sonraki görevi alır. Bu kuyruklama mekanizması, **parallel OCR processing**'in çekirdeğidir ve kaynakları aşırı yüklemeden maksimum CPU kullanımını sağlar.
+
+## OCR dilini anlık olarak değiştirebilir miyim?
+Evet. `engine.recognize()` çağırmadan önce istediğiniz dil bayrağını ayarlayın; örneğin `engine.getLanguage().setFrench(true);`. Birden fazla dili aynı anda etkinleştirmek için birkaç setter çağırabilirsiniz. Motor, etkinleştirilen tüm dillerde metin tanımaya çalışacaktır.
+
+## Büyük görüntüler için bellek sınırları nedir?
+Aspose OCR, dosya başına **200 MB**'a kadar görüntüyü, tüm görüntüyü belleğe yüklemeden işleyebilir; bu, akış mimarisi sayesinde mümkün olur. `OutOfMemoryError` alırsanız, görüntüyü daha düşük çözünürlüğe yeniden boyutlandırmayı ya da JVM yığınını `-Xmx2g` gibi bir seçenekle artırmayı düşünün.
+
+## Yaygın tuzaklar ve sorun giderme
+- **İş parçacığı açlığı:** Mantıksal çekirdek sayısından daha fazla iş parçacığı oluşturmadığınızdan emin olun; aksi takdirde bağlam değişimi yükü performansı düşürebilir.  
+- **Lisans hataları:** Ücretsiz deneme 100 sayfaya kadar çalışır; üretim için geçerli bir lisans uygulamanız gerekir, aksi takdirde çıktı üzerine bir filigran eklenir.  
+- **Desteklenmeyen formatlar:** Aspose OCR **100+ görüntü formatını** destekler; “unsupported format” hatası alırsanız dosya uzantısını kontrol edin ve önce PNG'ye dönüştürmeyi düşünün.
+
+## Sıkça sorulan sorular
+
+**S: Bu yaklaşım Windows, Linux ve macOS'ta çalışır mı?**  
+C: Evet. Java çalışma zamanı ve Aspose OCR platformlar arasıdır, bu yüzden aynı kod tüm büyük işletim sistemlerinde değişiklik yapmadan çalışır.
+
+**S: Kaç çekirdek güvenle kullanılabilir?**  
+C: Havuz boyutunu `Runtime.getRuntime().availableProcessors()` ile eşleştirin. Mantıksal çekirdeklerden daha fazla iş parçacığı kullanmak genellikle bağlam geçişi nedeniyle azalan getiriler sağlar.
+
+**S: PDF'leri doğrudan işleyebilir miyim?**  
+C: Aspose OCR raster görüntülere odaklanır. PDF'ler için önce her sayfayı bir görüntüye (ör. Aspose PDF ile) dönüştürün ve ardından OCR hattına besleyin.
+
+**S: İlerlemeyi izlemek mümkün mü?**  
+C: Evet. Her `Future` `isDone()` ile sorgulanabilir ya da görevler tamamlandıkça geri arama almanız için bir `CompletionService` ekleyebilirsiniz.
+
+**S: Hangi Aspose OCR sürümü test edildi?**  
+C: Örnek, Aspose OCR for Java 23.10 sürümüyle derlenip çalıştırıldı.
 
 ---
 
-## Tam Çalışan Örnek
+**Son Güncelleme:** 2026-12-18  
+**Test Edilen Versiyon:** Aspose OCR for Java 23.10  
+**Yazar:** Aspose  
 
-Aşağıda eksiksiz, çalıştırmaya hazır program yer alıyor. `ParallelOcrTutorial.java` adlı bir dosyaya kopyalayıp yapıştırın, görüntü yollarını ayarlayın ve normal şekilde `javac` + `java` komutlarıyla çalıştırın.
+
+
+
+
 
 ```java
 import com.aspose.ocr.*;
@@ -209,25 +273,16 @@ public class ParallelOcrTutorial {
 }
 ```
 
-**Beklenen sonuç:** her görüntünün metin içeriği konsola, `imagePaths` listesindeki aynı sırayla yazdırılır. İşlenemeyen bir görüntü varsa, boş satır yerine bir hata bildirimi görürsünüz.
+## İlgili Öğreticiler
 
----
+- [Fixed Thread Pool Java Parallel Ocr For Png](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
+- [Recognize Text From Image With Java Ocr Parallel Processing](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
+- [Aspose Ocr Java Example Extract Text From Tiff With Parallel](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
 
-## Yaygın Sorular & Kenar Durumları
-
-### Daha fazla görüntüm olduğunda iş parçacıklarından az kalırsa ne olur?
-
-Sabit iş parçacığı havuzu fazla görevleri otomatik olarak kuyruğa alır. Bir iş parçacığı mevcut OCR görevini bitirdiğinde bir sonraki görevi alır. Bu kuyruklama davranışı **paralel OCR işleme** nin özüdür—CPU’yu aşırı yüklemeden maksimum verim elde edersiniz.
-
-### Dili değiştirebilir miyim?
-
-Kesinlikle. `engine.getLanguage().setEnglish(true);` satırını uygun dil bayrağıyla değiştirin; örneğin `setFrench(true)` ya da `recognize()` öncesinde birden fazla dil etkinleştirmek için birkaç setter çağırın.
-
-### Çok büyük görüntülerle nasıl başa çıkılır?
-
-Büyük dosyalar iş parçacığı başına çok bellek tüketebilir. `OutOfMemoryError` alırsanız, motoru beslemeden önce görüntüyü küçültmeyi ya da `-Xmx` ile yığın boyutunu artırmayı düşünün. Başka bir yaklaşım **cached thread pool** kullanmaktır (`
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}

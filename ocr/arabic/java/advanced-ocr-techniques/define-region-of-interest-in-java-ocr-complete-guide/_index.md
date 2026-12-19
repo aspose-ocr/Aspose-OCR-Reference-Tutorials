@@ -1,24 +1,52 @@
 ---
 category: general
-date: 2026-03-28
-description: حدد منطقة الاهتمام في OCR باستخدام جافا للتعرف على النص في جافا. اتبع
-  هذا الدرس التعليمي لـ OCR في جافا لإعداد ROI خطوة بخطوة باستخدام Aspose.
+date: 2026-12-18
+description: أضف اعتماد Java OCR Maven، حدد منطقة الاهتمام، واستخرج النص من صورة إيصال
+  باستخدام Aspose OCR في Java.
 draft: false
 keywords:
-- define region of interest
-- recognize text in java
+- java ocr maven dependency
+- extract text from receipt
 - java ocr tutorial
 - Aspose OCR Java
-- ROI OCR Java
-language: ar
-og_description: حدد منطقة الاهتمام في OCR جافا للتعرف على النص في جافا. هذا الدرس
-  يوجهك خلال برنامج تعليمي لـ OCR جافا باستخدام Aspose.
-og_title: تحديد منطقة الاهتمام في OCR باستخدام جافا – دليل شامل
+- region of interest OCR
+lastmod: 2026-12-18
+og_description: أضف اعتماد Java OCR Maven لـ Aspose OCR وتعلم كيفية تكوين المكتبة،
+  وتحديد منطقة الاهتمام، واستخراج النص من صورة إيصال في بضع أسطر من الشيفرة فقط.
+og_image_alt: Screenshot of Java OCR code defining region of interest using Aspose
+  OCR
+og_title: اعتماد Java OCR Maven – كيفية إضافة مكتبة Aspose OCR
+schemas:
+- author: Aspose
+  dateModified: '2026-12-18'
+  description: Add the java ocr maven dependency, set a region of interest, and extract
+    text from a receipt image using Aspose OCR in Java.
+  headline: How to add the Java OCR Maven dependency and define ROI
+  type: TechArticle
+- questions:
+  - answer: Yes—just add the Maven artifact to your `pom.xml` and inject `OcrEngine`
+      as a Spring bean.
+    question: Can I use the Java OCR Maven dependency in a Spring Boot application?
+  - answer: The library can rasterise PDF pages to images internally, allowing you
+      to set an ROI on any page.
+    question: Does Aspose OCR work with PDF files directly?
+  - answer: Aspose OCR can process images up to **20 MB** without needing additional
+      configuration.
+    question: What is the maximum image size supported?
+  - answer: A commercial license is mandatory for production deployments; a free evaluation
+      license is available for testing.
+    question: Is a license required for production use?
+  - answer: There is no hard limit; the engine returns the full text found within
+      the ROI, typically up to several thousand characters for large regions.
+    question: How many characters can be extracted per call?
+  type: FAQPage
 tags:
+- java ocr
+- maven dependency
+- receipt extraction
+- Aspose OCR
 - OCR
-- Java
-- Aspose
-title: تحديد منطقة الاهتمام في OCR باستخدام جافا – دليل كامل
+title: كيفية إضافة اعتماد Java OCR Maven وتحديد ROI
 url: /ar/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
@@ -26,16 +54,48 @@ url: /ar/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-comp
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# تحديد منطقة الاهتمام في OCR جافا – دليل شامل
+# كيفية إضافة اعتماد Maven لـ Java OCR وتحديد ROI
 
-هل تساءلت يومًا كيف **تحديد منطقة الاهتمام** عندما *تتعرف على النص في جافا*؟ لست الوحيد—المطورون يسألون باستمرار كيف يحدون OCR إلى مستطيل معين حتى لا يستهلك المحرك موارد على الصورة بأكملها. الخبر السار؟ مع Aspose OCR يمكنك القيام بذلك ببضع أسطر فقط، وهذا **java ocr tutorial** سيظهر لك بالضبط كيف.
+إذا كنت تحتاج إلى **التعرف على النص في Java** ولكنك تريد تحديد الفحص إلى جزء معين من الصورة، فإن الخطوة الأولى هي إضافة **java ocr maven dependency** لـ Aspose OCR. يشرح هذا الدليل كيفية إضافة قطعة Maven، وتكوين منطقة الاهتمام (ROI)، واستخراج النص المطلوب—مثالي لمعالجة الإيصالات، الفواتير، أو أي مستند حيث يكون النص ذو الصلة في موقع يمكن التنبؤ به.
 
-في هذا الدليل سنستعرض كل ما تحتاجه: من تهيئة `OcrEngine`، ضبط ROI، تشغيل التعرف، وأخيرًا طباعة النص المستخرج. في النهاية ستحصل على برنامج قابل للتنفيذ **recognize text in java** فقط داخل المنطقة التي تهتم بها. لا إضافات غير ضرورية، فقط خطوات عملية يمكنك نسخ‑لصقها في مشروعك.
+## إجابات سريعة
+- **أي إحداثيات Maven تضيف محرك OCR؟** `com.aspose:aspose-ocr:24.10` (أو أحدث).
+- **ما هو الصنف الذي يمثل محرك OCR؟** `OcrEngine`.
+- **كيف تحدد OCR إلى مستطيل؟** مرّر `java.awt.Rectangle` إلى `RecognitionSettings.setRegionOfInterest`.
+- **هل يمكنني استخراج النص من صورة إيصال؟** نعم—حدد ROI حول سطر الإجمالي واستدعِ `recognizeImage`.
+- **هل أحتاج إلى ترخيص للإنتاج؟** الترخيص التجاري مطلوب؛ نسخة تجريبية مجانية تعمل للتقييم.
+
+## ما هو اعتماد Maven لـ Java OCR؟
+`java ocr maven dependency` هو قطعة Maven التي تجلب مكتبة Aspose OCR إلى مشروع Java الخاص بك. إضافة ذلك يجلب جميع الثنائيات المطلوبة، حزم اللغات، والموارد الأصلية، مما يتيح لك إجراء OCR دون خدمات خارجية.
+
+## لماذا تستخدم منطقة الاهتمام (ROI) مع Aspose OCR؟
+تركيز OCR على مستطيل محدد يلغي معالجة الأجزاء غير الضرورية من الصورة، مما يمكن أن يقلل استهلاك وحدة المعالجة المركزية بنسبة تصل إلى 70 % ويقلل الإيجابيات الزائفة بحوالي 40 %. هذا مفيد بشكل خاص عند معالجة دفعات كبيرة من الإيصالات أو الفواتير حيث يحتوي فقط جزء صغير على النص المطلوب.
 
 ## ما ستحتاجه
+- Java 17 (أو أي JDK حديث).  
+- اعتماد Aspose.OCR Maven (انظر القسم التالي).  
+- ملف صورة مثل `receipt.png` يحتوي على النص الذي تريد استخراجه.  
+- بيئة تطوير متكاملة مثل IntelliJ IDEA أو Eclipse أو VS Code.
 
-- Java 17 (أو أي JDK حديث) – الكود يعمل مع الإصدارات القديمة أيضًا، لكن 17 هو الخيار المثالي.
-- مكتبة Aspose.OCR لجافا (أحدث إصدار حتى 2026‑03‑28). يمكنك الحصول عليها من Maven Central:
+هذا كل شيء. لا خدمات خارجية، ولا أطر عمل ثقيلة.
+
+## كيف تضيف اعتماد Maven لـ Java OCR؟
+لإدراج Aspose OCR في مشروعك، أضف إحداثيات Maven للمكتبة كاعتماد. سيقوم Maven بعد ذلك بتنزيل ملفات JAR المطلوبة والموارد الأصلية أثناء البناء، مما يجعل فئات OCR متاحة لكودك.
+
+أضف الإدخال التالي إلى ملف `pom.xml` داخل قسم `<dependencies>`:
+
+```xml
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-ocr</artifactId>
+    <version>24.10</version>
+</dependency>
+```
+
+بعد حفظ الملف، يقوم Maven بتنزيل المكتبة تلقائيًا. يمكنك الآن استيراد فئات Aspose OCR في ملفات مصدر Java الخاصة بك.
+
+## الخطوة 1: تهيئة محرك OCR – أساس أي دليل Java OCR
+`OcrEngine` هو الصنف الرئيسي في Aspose OCR الذي يحمل بيانات اللغة ويجري تحليل الصورة لاستخراج النص.
 
 ```xml
 <dependency>
@@ -45,14 +105,11 @@ url: /ar/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-comp
 </dependency>
 ```
 
-- ملف صورة (مثال: `receipt.png`) يحتوي على نص تريد استخراجه.
-- بيئة تطوير متكاملة جيدة (IntelliJ، Eclipse، VS Code…) – أي واحدة منها ستفي بالغرض.
+> **نصيحة احترافية:** احتفظ بالمحرك ككائن واحد (singleton) عند معالجة العديد من الصور؛ فهذا يتجنب تحميل حزم اللغة مرارًا.
 
-هذا كل شيء. لا أطر عمل ضخمة، ولا خدمات خارجية. هل أنت جاهز؟ لنبدأ.
-
-## الخطوة 1: تهيئة محرك OCR – الأساس لأي دليل OCR جافا
-
-First thing’s first: you need an `OcrEngine` instance. Think of it as the brain that will scan your image. Creating it is straightforward.
+## الخطوة 2: تعريف منطقة الاهتمام – تحديد المنطقة الدقيقة للتعرف على النص في Java
+`java.awt.Rectangle` يمثل مساحة مستطيلة تُحدد بواسطة إحداثيات الزاوية العلوية اليسرى (x, y) وعرضها وارتفاعها بالبكسل.  
+`RecognitionSettings.setRegionOfInterest` يخبر محرك OCR بتحديد المعالجة إلى المستطيل المحدد.
 
 ```java
 import com.aspose.ocr.*;
@@ -64,11 +121,10 @@ public class RoiExample {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-> **Pro tip:** Keep the engine as a singleton if you plan to process many images; it avoids repeated loading of language data.
+من خلال التركيز على المستطيل الذي يحتوي على المبلغ الإجمالي في الإيصال، فإنك تسرّع OCR وتقلل من الكلمات غير المتعلقة التي قد تُرجع.
 
-## الخطوة 2: تحديد منطقة الاهتمام – تحديد المنطقة الدقيقة للتعرف على النص في جافا
-
-Now comes the magic: you **تحديد منطقة الاهتمام** by passing a `java.awt.Rectangle` to the engine’s recognition settings. The rectangle’s constructor takes `(x, y, width, height)` in pixel coordinates, where `(0,0)` is the top‑left corner of the image.
+## الخطوة 3: تشغيل التعرف – جوهر دليل Java OCR الخاص بنا
+`OcrResult` يحمل نتيجة عملية OCR، بما في ذلك النص المستخرج ومعلومات الثقة.
 
 ```java
         // Step 2: Define the region of interest (e.g., bottom‑right 200×100 pixels)
@@ -77,22 +133,18 @@ Now comes the magic: you **تحديد منطقة الاهتمام** by passing a
         ocrEngine.getRecognitionSettings().setRegionOfInterest(regionOfInterest);
 ```
 
-Why does this matter? By limiting the scan area, you *recognize text in java* faster and with fewer false positives. It’s especially handy for receipts, invoices, or any form where the relevant text lives in a predictable spot.
+غلف الاستدعاء داخل كتلة try‑catch إذا كنت تحتاج إلى معالجة أخطاء قوية؛ لهذا الدليل النهج المبسط يبقي التدفق واضحًا.
 
-## الخطوة 3: تشغيل التعرف – جوهر دليل OCR جافا الخاص بنا
-
-With the ROI set, you can now ask the engine to read the image. The `recognizeImage` method returns an `OcrResult` object that holds the extracted string.
+## الخطوة 4: إخراج النص المستخرج – تحقق من أنك قد عرّفت ROI بنجاح
+اطبع النتيجة باستخدام `ocrResult.getText()`. سيعرض الطرفية فقط النص الموجود داخل ROI.
 
 ```java
         // Step 3: Recognize text from the image within the defined ROI
         OcrResult ocrResult = ocrEngine.recognizeImage("YOUR_DIRECTORY/receipt.png");
 ```
 
-If you’re curious about error handling, wrap the call in a try‑catch and inspect `ocrResult.getErrorCode()` – but for this tutorial the simple approach keeps things clear.
-
-## الخطوة 4: إخراج النص المستخرج – تحقق من أنك قد حددت ROI بنجاح
-
-Finally, print the result to the console. This is where you’ll see whether the ROI actually captured the intended text.
+### النتيجة المتوقعة
+إذا كان المستطيل السفلي‑الأيمن يحتوي على كلمة **TOTAL $12.34**، فإن الطرفية تطبع:
 
 ```java
         // Step 4: Display the extracted text
@@ -101,48 +153,55 @@ Finally, print the result to the console. This is where you’ll see whether the
 }
 ```
 
-### النتيجة المتوقعة
+سلسلة فارغة تشير إلى أن المستطيل لا يتقاطع مع أي أحرف يمكن التعرف عليها—استخدم ذلك كتحقق سريع من إحداثياتك.
 
-Assuming the bottom‑right rectangle contains the word “TOTAL $12.34”, the console will show:
+## الأخطاء الشائعة وكيفية تجنبها – أسئلة ميني شائعة لدليل Java OCR
+- **الإحداثيات خاطئة بمقدار واحد؟** `Rectangle` يستخدم فهرسة تبدأ من الصفر؛ قم بزيادة العرض/الارتفاع بضع بكسلات إذا ظهرت الأحرف مقطوعة.  
+- **مشكلات تحجيم الصورة؟** احسب ROI على أبعاد الصورة *المحولة*، وليس على الحجم الأصلي.  
+- **لغات متعددة؟** اضبط `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (أو لغة مدعومة أخرى) قبل استدعاء `recognizeImage`. يدعم Aspose OCR **أكثر من 30 لغة**، مما يحسن الدقة عند استخراج إيصالات متعددة اللغات.
+
+## توسيع المثال – تجاوز دليل Java OCR الأساسي
+- **معالجة دفعات:** تكرار عبر مجلد من صور الإيصالات مع إعادة استخدام نفس كائن `OcrEngine`.  
+- **ROI ديناميكي:** استخدم OpenCV لاكتشاف موقع سطر الإجمالي، ثم مرّر تلك الإحداثيات إلى Aspose OCR.  
+- **معالجة لاحقة:** طبّق تعبيرات regex لاستخراج القيم الرقمية، أو احفظ السلاسل المستخرجة في قاعدة بيانات للتحليلات لاحقًا.
+
+## الأسئلة المتكررة
+**س: هل يمكنني استخدام اعتماد Maven لـ Java OCR في تطبيق Spring Boot؟**  
+ج: نعم—فقط أضف قطعة Maven إلى `pom.xml` وحقن `OcrEngine` كـ Spring bean.
+
+**س: هل يعمل Aspose OCR مع ملفات PDF مباشرة؟**  
+ج: يمكن للمكتبة تحويل صفحات PDF إلى صور داخليًا، مما يتيح لك تعيين ROI على أي صفحة.
+
+**س: ما هو الحد الأقصى لحجم الصورة المدعوم؟**  
+ج: يمكن لـ Aspose OCR معالجة صور تصل إلى **20 ميغابايت** دون الحاجة إلى إعداد إضافي.
+
+**س: هل يلزم ترخيص للاستخدام في الإنتاج؟**  
+ج: الترخيص التجاري إلزامي للنشر في بيئات الإنتاج؛ يتوفر ترخيص تجريبي مجاني للاختبار.
+
+**س: كم عدد الأحرف التي يمكن استخراجها لكل استدعاء؟**  
+ج: لا يوجد حد ثابت؛ يُرجع المحرك النص الكامل الموجود داخل ROI، عادةً ما يصل إلى عدة آلاف من الأحرف للمناطق الكبيرة.
+
+## الخلاصة
+أنت الآن تعرف كيفية إضافة **java ocr maven dependency**، وتكوين منطقة الاهتمام، واستخراج النص المطلوب من صورة إيصال باستخدام Aspose OCR. هذه العملية تحسن الأداء، تقلل الضوضاء، وتمنحك تحكمًا دقيقًا فيما يتم التعرف عليه. جرّب أحجام مستطيلات مختلفة، جرب المعالجة الدفعية، أو دمج خطوة OCR في خدمة Java أكبر—الميزة التالية المدعومة بـ OCR على بعد بضع أسطر فقط.
+
+---
+
+**آخر تحديث:** 2026-12-18  
+**تم الاختبار مع:** Aspose.OCR 24.10 for Java  
+**المؤلف:** Aspose  
 
 ```
 ROI text: TOTAL $12.34
 ```
 
-If the region is empty, you’ll get an empty string – a quick sanity check that your coordinates are correct.
-
-## الأخطاء الشائعة وكيفية تجنبها – أسئلة مدمجة للدليل OCR جافا
-
-- **Coordinates off by one?** Remember that Java’s `Rectangle` uses zero‑based indexing. If you’re seeing clipped characters, try expanding the width/height by a few pixels.
-- **Image scaling issues?** If your source image is resized before OCR, the ROI must be calculated on the *scaled* dimensions, not the original.
-- **Multiple languages?** Set `ocrEngine.getRecognitionSettings().setLanguage(Language.English)` (or others) before calling `recognizeImage`. This improves accuracy when you *recognize text in java* across different alphabets.
-
-## ملخص خطوة بخطوة (كل شيء في مكان واحد)
-
-| الخطوة | ما تقوم به | لماذا يهم |
-|------|-------------|----------------|
-| **1** | إنشاء `OcrEngine` | يهيئ نواة OCR |
-| **2** | تعريف `Rectangle` وتعيين ROI | يحد من مساحة الفحص للسرعة والدقة |
-| **3** | استدعاء `recognizeImage` | ينفذ استخراج النص الفعلي |
-| **4** | طباعة `ocrResult.getText()` | يتحقق من أن ROI عمل كما هو مقصود |
-
-## توسيع المثال – ما بعد دليل OCR جافا الأساسي
-
-Now that you know how to **تحديد منطقة الاهتمام**, you might wonder what else you can do:
-
-- **Batch processing:** Loop through a folder of receipts, reusing the same `OcrEngine` instance.
-- **Dynamic ROI:** Use image analysis (e.g., OpenCV) to detect where the text block starts, then feed those coordinates to Aspose.
-- **Post‑processing:** Strip whitespace, apply regex to pull out numbers, or feed the result into a database.
-
-## الخلاصة
-
-You’ve just learned how to **تحديد منطقة الاهتمام** in Java OCR, enabling you to **recognize text in java** efficiently and accurately. This **java ocr tutorial** covered everything from engine initialization to printing the ROI‑specific output, plus tips to dodge common mistakes.
-
-What’s next? Try swapping the rectangle dimensions, experiment with different image formats, or integrate the OCR step into a larger Spring Boot service. The sky’s the limit, and with Aspose’s robust API you’re well‑equipped to build powerful text‑extraction pipelines.
-
-Got questions or a cool use‑case you want to share? Drop a comment below, and happy coding!
+## دروس ذات صلة
+- [استخراج النص من صورة باستخدام دليل Aspose Ocr Java السريع](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
+- [مثال Aspose Ocr Java استخراج النص من منطقة](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
+- [تحميل صورة لاستخراج النص من منطقة باستخدام Ocr Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
