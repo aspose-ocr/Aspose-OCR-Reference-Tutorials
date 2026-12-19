@@ -1,8 +1,7 @@
 ---
 category: general
 date: 2026-12-18
-description: Perform OCR on image using Aspose.OCR in C#. Learn how to extract text
-  from image, convert image to text, and recognize text from PNG files.
+description: Perform OCR on image using Aspose.OCR in C#. Learn how to extract text from image, convert image to text, and recognize text from PNG files.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
@@ -14,28 +13,21 @@ keywords:
 - read text from image
 language: en
 lastmod: 2026-12-18
-og_description: Perform OCR on image using Aspose.OCR in C#. This tutorial shows you
-  how to extract text from image, convert image to text, and read text from PNG files.
+og_description: Perform OCR on image using Aspose.OCR in C#. This tutorial shows you how to extract text from image, convert image to text, and read text from PNG files.
 og_image_alt: Console screenshot displaying recognized text extracted from a PNG image
-og_title: Extract text from images using Aspose.OCR in C# – step‑by‑step guide
+og_title: Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
 schemas:
 - author: Aspose
   dateModified: '2026-12-18'
-  description: Perform OCR on image using Aspose.OCR in C#. Learn how to extract text
-    from image, convert image to text, and recognize text from PNG files.
-  headline: Extract text from images using Aspose.OCR in C# – step‑by‑step guide
+  description: Perform OCR on image using Aspose.OCR in C#. Learn how to extract text from image, convert image to text, and recognize text from PNG files.
+  headline: Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
   type: TechArticle
 - questions:
-  - answer: Yes. The `Image.Load` method automatically detects the format, so the
-      same code works for JPEG, BMP, TIFF, and GIF.
+  - answer: Yes. The `Image.Load` method automatically detects the format, so the same code works for JPEG, BMP, TIFF, and GIF.
     question: Can I recognize text from JPEG or BMP files?
-  - answer: Set the language to a script that covers both, such as `Language.Cyrillic`.
-      Aspose.OCR can handle mixed scripts without additional calls.
+  - answer: Set the language to a script that covers both, such as `Language.Cyrillic`. Aspose.OCR can handle mixed scripts without additional calls.
     question: What if my image contains both Cyrillic and English characters?
-  - answer: 'Starting with Aspose.OCR 23.3, the `OcrResult` object provides a `Words`
-      collection where each `Word` has a `Confidence` property. Replace the simple
-      `result.Text` output with a loop that reads those values if you need fine‑grained
-      scoring. --- ## Conclusion You now have a complete, production‑ready'
+  - answer: 'Starting with Aspose.OCR 23.3, the `OcrResult` object provides a `Words` collection where each `Word` has a `Confidence` property. Replace the simple `result.Text` output with a loop that reads those values if you need fine‑grained scoring. --- ## Conclusion You now have a complete, production‑ready'
     question: Is there a way to get a confidence score for each word?
   type: FAQPage
 tags:
@@ -43,7 +35,7 @@ tags:
 - C#
 - Aspose
 - Image Processing
-title: Extract text from images using Aspose.OCR in C# – step‑by‑step guide
+title: Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
 url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/
 ---
 
@@ -51,7 +43,7 @@ url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-in-c-complete-gu
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Extract text from images using Aspose.OCR in C# – step‑by‑step guide
+# Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
 
 If you need to **perform OCR on image** files in a .NET project, this guide gives you a ready‑to‑run solution. Using Aspose.OCR you can **extract text from image**, **convert image to text**, and **recognize text from PNG** assets with just a few lines of C# code.
 
