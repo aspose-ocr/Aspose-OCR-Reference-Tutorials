@@ -35,7 +35,7 @@ tags:
 - C#
 - Aspose
 - Image Processing
-title: Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
+title: Extract Text from Images with Aspose.OCR in C# – step‑by‑step guide
 url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-in-c-complete-guide/
 ---
 
@@ -43,7 +43,7 @@ url: /net/text-recognition/perform-ocr-on-image-with-aspose-ocr-in-c-complete-gu
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Perform OCR on images with Aspose.OCR in C# – step‑by‑step guide
+# Extract Text from Images with Aspose.OCR in C# – step‑by‑step guide
 
 If you need to **perform OCR on image** files in a .NET project, this guide gives you a ready‑to‑run solution. Using Aspose.OCR you can **extract text from image**, **convert image to text**, and **recognize text from PNG** assets with just a few lines of C# code.
 
