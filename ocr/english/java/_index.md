@@ -120,15 +120,15 @@ public class SkewAngleExample {
 
 ## OCR basics: unlocking Aspose.OCR's potential in java
 
-Navigate to {{< relref "ocr-basics/_index.md" >}} and embark on a journey to unlock the vast capabilities of Aspose.OCR for Java. This step‑by‑step guide is designed to help you set up your license seamlessly. Dive into the intricacies of OCR basics, from calculating skew angles to extracting text with unparalleled accuracy. Whether you're a novice or an experienced developer, this tutorial will boost your OCR capabilities and ensure a smooth integration process.
+Navigate to [OCR Basics]({{< relref "ocr-basics/_index.md" >}}) and embark on a journey to unlock the vast capabilities of Aspose.OCR for Java. This step‑by‑step guide is designed to help you set up your license seamlessly. Dive into the intricacies of OCR basics, from calculating skew angles to extracting text with unparalleled accuracy. Whether you're a novice or an experienced developer, this tutorial will boost your OCR capabilities and ensure a smooth integration process.
 
 ## OCR Operations: Unleashing the Potential of Aspose.OCR for Java
 
-Head over to {{< relref "ocr-operations/_index.md" >}} for an in‑depth exploration of Aspose.OCR's operational facets in Java. Our comprehensive tutorials cover essential aspects like Detect Areas Mode, Language Selection, and PDF/TIFF recognition. Learn these operations in just a few steps, enabling you to optimise your OCR workflow efficiently. Stay ahead in the OCR game by mastering the techniques presented in this tutorial.
+Head over to [OCR Operations]({{< relref "ocr-operations/_index.md" >}}) for an in‑depth exploration of Aspose.OCR's operational facets in Java. Our comprehensive tutorials cover essential aspects like Detect Areas Mode, Language Selection, and PDF/TIFF recognition. Learn these operations in just a few steps, enabling you to optimise your OCR workflow efficiently. Stay ahead in the OCR game by mastering the techniques presented in this tutorial.
 
 ## Advanced OCR techniques: elevate your java projects
 
-Looking to go beyond the basics? {{< relref "advanced-ocr-techniques/_index.md" >}} is your gateway to effortlessly performing OCR on images using Aspose.OCR for Java. Explore how to extract text seamlessly with high accuracy, enhancing the capabilities of your Java projects. This tutorial is tailored to elevate your text recognition game, providing you with the skills to tackle even the most complex OCR challenges.
+Looking to go beyond the basics? [Advanced OCR Techniques]({{< relref "advanced-ocr-techniques/_index.md" >}}) is your gateway to effortlessly performing OCR on images using Aspose.OCR for Java. Explore how to extract text seamlessly with high accuracy, enhancing the capabilities of your Java projects. This tutorial is tailored to elevate your text recognition game, providing you with the skills to tackle even the most complex OCR challenges.
 
 ## Common issues & troubleshooting tips
 - **Skewed images** – Use the `calculateSkewAngle()` method before recognition.  
@@ -174,9 +174,9 @@ A: Pre‑process the image (binarization, noise removal), calculate and correct 
 
 ## Related Tutorials
 
-- {{< relref "ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/_index.md" >}} – Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial
-- {{< relref "ocr/java/ocr-operations/perform-ocr-detect-areas-mode/_index.md" >}} – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
-- {{< relref "ocr/java/ocr-basics/set-license/_index.md" >}} – How to Set License and Verify Aspose.OCR License in Java
+- [java ocr example – Recognize Text Image with Aspose OCR – Full Java OCR Tutorial]({{< relref "ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/_index.md" >}}) – Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial
+- [How to Perform OCR with Detect Areas Mode in Aspose.OCR]({{< relref "ocr/java/ocr-operations/perform-ocr-detect-areas-mode/_index.md" >}}) – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
+- [How to Verify Aspose.OCR License in Java]({{< relref "ocr/java/ocr-basics/set-license/_index.md" >}}) – How to Set License and Verify Aspose.OCR License in Java
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 

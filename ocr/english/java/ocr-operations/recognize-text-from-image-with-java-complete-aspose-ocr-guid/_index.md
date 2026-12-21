@@ -200,9 +200,9 @@ Feel free to drop a comment if you run into any snags, or share how you customiz
 
 ## Related Tutorials
 
-- {{< relref "/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/" >}} – recognize text image with Aspose OCR – Full Java OCR Tutorial
-- {{< relref "/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/" >}} – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
-- {{< relref "/ocr/english/java/ocr-operations/perform-ocr-language-selection/" >}} – How to OCR Image Text with Language Using Aspose.OCR
+- [java ocr example – Recognize Text Image with Aspose OCR – Full Java OCR Tutorial]({{< relref "/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/" >}}) – recognize text image with Aspose OCR – Full Java OCR Tutorial
+- [How to Perform OCR with Detect Areas Mode in Aspose.OCR]({{< relref "/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/" >}}) – Extract Text from Image Java with Aspose.OCR Detect Areas Mode
+- [How to Perform OCR Skew Correction and Language Selection with Aspose.OCR]({{< relref "/ocr/english/java/ocr-operations/perform-ocr-language-selection/" >}}) – How to OCR Image Text with Language Using Aspose.OCR
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

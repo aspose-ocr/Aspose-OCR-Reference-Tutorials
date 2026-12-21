@@ -371,13 +371,13 @@ Learn to recognize text in C# with Aspose OCR, display character count and load 
 ### [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 Learn how to use Aspose.OCR in C# to accurately recognize Cyrillic text in images with step-by-step guidance.
 
-### {{< relref "create-searchable-pdf-from-tiff-complete-c-guide/_index.md" >}}  
+### [Create searchable PDF from TIFF – Complete C# Guide]({{< relref "create-searchable-pdf-from-tiff-complete-c-guide/_index.md" >}})  
 Learn how to convert TIFF images into searchable PDFs using Aspose.OCR in C#. Follow our comprehensive step-by-step guide.
 
-### {{< relref "how-to-extract-ocr-text-in-c-complete-step-by-step-guide/_index.md" >}}  
+### [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide]({{< relref "how-to-extract-ocr-text-in-c-complete-step-by-step-guide/_index.md" >}})  
 Learn to extract OCR text in C# using Aspose.OCR with a complete step‑by‑step guide for accurate results.
 
-### {{< relref "recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/_index.md" >}}  
+### [recognize text png with Aspose OCR .NET – Full Local OCR Guide]({{< relref "recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/_index.md" >}})  
 Learn how to perform local OCR on PNG images using Aspose.OCR for .NET with a comprehensive step‑by‑step guide.
 ### [Create searchable PDF from TIFF – Complete C# Guide](./create-searchable-pdf-from-tiff-complete-c-guide/)
 ### [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose]({{< relref "how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose" >}})
@@ -392,19 +392,19 @@ Learn how to perform local OCR on PNG images using Aspose.OCR for .NET with a co
 ### [c# ocr tutorial: Extract Text from Image with Aspose OCR](./c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/)
 Learn how to extract text from images using Aspose OCR in C#. Follow our step-by-step guide to integrate OCR capabilities into your .NET projects.
 
-### {{< relref "c-ocr-tutorial-extract-text-from-images-and-export-to-json/_index.md" >}}  
+### [c# OCR tutorial – Extract Text from Images and Export to JSON]({{< relref "c-ocr-tutorial-extract-text-from-images-and-export-to-json/_index.md" >}})  
 Learn how to extract text from images and export the results to JSON using Aspose OCR in C#. Follow our concise step-by-step guide.
 
-### {{< relref "how-to-ocr-image-in-c-convert-jpg-to-epub/_index.md" >}}  
+### [How to OCR Image in C# – Convert JPG to ePub]({{< relref "how-to-ocr-image-in-c-convert-jpg-to-epub/_index.md" >}})  
 Learn to OCR a JPG image in C# and convert the extracted text into an ePub ebook using Aspose OCR.
 
-### {{< relref "recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/_index.md" >}}  
+### [recognize russian text with Aspose OCR C# – Full Multi‑Page PDF Guide]({{< relref "recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/_index.md" >}})  
 Learn how to recognize Russian text in multi‑page PDFs using Aspose OCR with C#. Follow our step-by-step guide for accurate extraction.
 
-### {{< relref "extract-text-from-image-and-convert-to-jsonl-c-guide/_index.md" >}}  
+### [Extract Text from Image and Convert to JSONL – C# Guide]({{< relref "extract-text-from-image-and-convert-to-jsonl-c-guide/_index.md" >}})  
 Learn how to extract text from images and convert the OCR results to JSONL format using Aspose.OCR in C#.
 
-### {{< relref "recognize-chinese-text-offline-complete-c-ocr-tutorial/_index.md" >}}  
+### [recognize chinese text offline – Complete C# OCR Tutorial]({{< relref "recognize-chinese-text-offline-complete-c-ocr-tutorial/_index.md" >}})  
 Learn how to recognize Chinese text offline using Aspose.OCR in C#. Follow our step-by-step guide for offline OCR capabilities.
 ### [c# OCR tutorial – Extract Text from Images and Export to JSON](./c-ocr-tutorial-extract-text-from-images-and-export-to-json/)
 Learn how to extract text from images and export the results to JSON using Aspose OCR in C#. Follow our concise step-by-step guide.
