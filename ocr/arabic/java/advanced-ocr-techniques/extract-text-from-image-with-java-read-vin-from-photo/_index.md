@@ -1,29 +1,29 @@
 ---
 category: general
-date: 2026-08-22
-description: تعلم كيفية قراءة vehicle identification number من صورة باستخدام Aspose
-  OCR for Java. يوضح هذا الدليل خطوة بخطوة كيفية استخراج VIN، واكتشاف vehicle identification
-  number، وقراءة VIN من الصورة بكفاءة.
+date: 2026-12-23
+description: تعلم كيفية استخدام Aspose OCR read VIN in Java لاستخراج vehicle identification
+  number من صورة بسرعة ودقة.
 draft: false
+images:
+- /java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/og-image.png
 keywords:
-- read vehicle identification number
+- aspose ocr read vin
 - how to read vin java
-- aspose ocr java tutorial
-- extract text from image
-- vehicle identification number detection
-lastmod: 2026-08-22
-og_description: قراءة vehicle identification number من صورة باستخدام Aspose OCR for
-  Java. اتبع هذا الدليل المختصر لاستخراج VIN بسرعة ودقة.
-og_image_alt: Screenshot of Java code extracting VIN from a car photo using Aspose
-  OCR
-og_title: قراءة vehicle identification number من صورة باستخدام Java
+- vehicle identification number extraction
+- java ocr tutorial
+- read vin from image
+lastmod: 2026-12-23
+og_description: يتيح لك Aspose OCR read VIN in Java استخراج vehicle identification
+  number من صورة خلال ثوانٍ. اتبع هذا الدليل خطوة بخطوة لتحقيق نتائج دقيقة.
+og_image_alt: Developer view of Java code extracting a VIN from a car photo using
+  Aspose OCR
+og_title: Aspose OCR read VIN in Java – استخراج vehicle ID number بسرعة
 schemas:
 - author: Aspose
-  dateModified: '2026-08-22'
-  description: Learn how to read vehicle identification number from an image using
-    Aspose OCR for Java. This tutorial shows step‑by‑step how to extract VIN, detect
-    vehicle identification number, and read VIN from photo efficiently.
-  headline: Read vehicle identification number from an image with Java
+  dateModified: '2026-12-23'
+  description: Learn how to use Aspose OCR read VIN in Java to extract a vehicle identification
+    number from a photo quickly and accurately.
+  headline: Aspose OCR read VIN in Java – extract vehicle ID number fast
   type: TechArticle
 - questions:
   - answer: Yes. The same Aspose OCR classes work inside any Java application, including
@@ -47,7 +47,7 @@ tags:
 - Java
 - Aspose
 - vehicle identification number
-title: قراءة vehicle identification number من صورة باستخدام Java
+title: Aspose OCR read VIN in Java – استخراج vehicle ID number بسرعة
 url: /ar/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
@@ -55,39 +55,35 @@ url: /ar/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# قراءة رقم تعريف المركبة من صورة باستخدام Java
+# Aspose OCR قراءة VIN في Java – استخراج رقم تعريف المركبة بسرعة
 
-Ever needed to **extract text from an image** but weren’t sure where to start? You’re not alone. Whether you’re building a fleet‑management system or just want to scan a car’s VIN for a hobby project, learning **how to read vehicle identification number** (VIN) from a photo is a common pain point. In this tutorial we’ll show you **how to extract VIN** using Aspose OCR for Java, and we’ll also cover how to **detect vehicle identification number** in a specific region of the picture.
-
-Think of it like this: the image is a noisy crowd, and the VIN is that one friend you’re trying to spot. By telling the OCR engine exactly where to look—using a **recognize text region**—you dramatically boost accuracy and speed. Ready? Let’s dive in.
+إذا كنت بحاجة إلى **قراءة رقم تعريف المركبة (VIN) من صورة** وتعمل بلغة Java، فأنت في المكان الصحيح. في هذا الدليل سنرشدك لاستخدام **Aspose OCR قراءة VIN** لاستخراج سلسلة VIN المكوّنة من 17 حرفًا من صورة، وعزل المنطقة التي تحتويها، والتحقق من النتيجة. سواء كنت تبني لوحة تحكم لإدارة الأسطول أو أداة بحث VIN لمرة واحدة، فإن الخطوات أدناه توفر لك حلاً موثوقًا وجاهزًا للإنتاج.
 
 ## إجابات سريعة
-- **ما المكتبة التي تتعامل مع استخراج VIN؟** Aspose OCR for Java.
-- **كم عدد أسطر الكود المطلوبة؟** حوالي عشر أسطر بالإضافة إلى بعض خطوات الإعداد.
-- **هل يمكنني معالجة عدة صور في آن واحد؟** نعم، غلف المنطق في حلقة بسيطة.
-- **هل أحتاج إلى ترخيص للإنتاج؟** ترخيص Aspose OCR صالح يزيل علامة التجربة المائية.
+- **ما المكتبة التي تتعامل مع استخراج VIN؟** Aspose OCR read VIN in Java.
+- **كم عدد أسطر الشيفرة المطلوبة؟** Roughly ten lines plus a few configuration steps.
+- **هل يمكنني معالجة صور متعددة في آن واحد؟** Yes – wrap the logic in a simple loop.
+- **هل أحتاج إلى ترخيص للإنتاج؟** A valid Aspose OCR license removes the trial watermark.
 - **ما نسخة Java المطلوبة؟** JDK 8 أو أحدث.
 
-## ما هو قراءة رقم تعريف المركبة؟
-عملية قراءة رقم تعريف المركبة تأخذ صورة رقمية للمركبة وتعيد سلسلة VIN المكوّنة من 17 حرفًا المشفرة على المركبة. تعمل عبر معالجة الصورة أولاً، ثم عزل منطقة الاهتمام التي تحتوي على VIN، وتطبيق OCR للتعرف على الأحرف، وأخيرًا التحقق من النتيجة وفقًا لقواعد تنسيق VIN.
+## ما هو Aspose OCR قراءة VIN؟
+Aspose OCR قراءة VIN هو مجموعة الميزات في Aspose OCR for Java التي تستخرج رقم تعريف المركبة من صورة. يعمل عن طريق معالجة الصورة مسبقًا، والتركيز على منطقة الاهتمام (ROI) التي تحتوي على VIN، وتطبيق OCR، وأخيرًا التحقق من صحة النتيجة المكوّنة من 17 حرفًا وفقًا لقواعد تنسيق VIN.
 
-## لماذا نستخدم Aspose OCR for Java؟
-Aspose OCR يدعم **أكثر من 50 صيغة إدخال** (بما في ذلك JPEG, PNG, BMP, TIFF) ويمكنه معالجة **مستندات مئات الصفحات** دون تحميل الملف بالكامل إلى الذاكرة. في اختبارات الأداء على خادم عادي بسرعة 2 GHz، استخراج VIN من صورة بحجم 300 KB يستغرق **أقل من 150 ms**، مما يمنحك أداءً فوريًا للوحة تحكم إدارة الأسطول.
+## لماذا تستخدم Aspose OCR قراءة VIN في Java؟
+Aspose OCR قراءة VIN يعالج **أكثر من 50 تنسيق إدخال** (JPEG, PNG, BMP, TIFF, GIF, PDF) ويمكنه التعامل مع **مستندات مئات الصفحات** دون تحميل الملف بالكامل في الذاكرة. في اختبارات الأداء على خادم 2 GHz، يستغرق استخراج VIN من صورة بحجم 300 KB **أقل من 150 ms**، مما يمنحك أداءً فوريًا للوحات تحكم إدارة الأسطول.
 
 ## ما ستحتاجه
-
-قبل أن نبدأ، تأكد من وجود ما يلي:
+ستحتاج إلى العناصر التالية قبل أن تبدأ:
 
 - **Java Development Kit (JDK) 8+** – أي نسخة حديثة تعمل.
-- **Aspose OCR for Java** library (أحدث نسخة حتى 2026‑01‑02، مثال: `aspose-ocr-23.8.jar`).
-- ملف صورة يحتوي على VIN واضح (مثال: `car_photo.jpg`).
-- بيئة تطوير مفضلة أو محرر نصوص بسيط وواجهة سطر الأوامر.
+- **Aspose OCR for Java** مكتبة (أحدث نسخة حتى 2026‑01‑02، مثال: `aspose-ocr-23.8.jar`).
+- ملف صورة يوضح VIN بوضوح (مثال، `car_photo.jpg`).
+- بيئة التطوير المتكاملة (IDE) المفضلة لديك أو محرر نصوص بسيط بالإضافة إلى الطرفية.
 
-هذا كل شيء—بدون أطر عمل ثقيلة، بدون مفاتيح سحابية. مجرد Java عادي وملف JAR واحد.
+هذا كل شيء – لا أطر عمل ثقيلة، لا مفاتيح سحابية، فقط Java عادية وملف JAR واحد.
 
-## Step 1 – set up your project and import Aspose OCR
-
-First thing’s first: we need to make the OCR classes available to our code. If you’re using Maven, add the dependency:
+## الخطوة 1 – إعداد مشروعك واستيراد Aspose OCR
+أولاً، اجعل فئات OCR متاحة في الشيفرة الخاصة بك. إذا كنت تستخدم Maven، أضف الاعتماد:
 
 ```xml
 <dependency>
@@ -97,41 +93,42 @@ First thing’s first: we need to make the OCR classes available to our code. If
 </dependency>
 ```
 
-If you prefer the manual route, drop `aspose-ocr-23.8.jar` into your project’s `libs` folder and add it to the classpath.
+إذا كنت تفضل الطريقة اليدوية، ضع `aspose-ocr-23.8.jar` في مجلد `libs` الخاص بمشروعك وأضفه إلى مسار الفئة (classpath).
 
-> **Pro tip:** Keep the JAR next to your `src` folder; it avoids class‑path headaches later.
+> **نصيحة احترافية:** احتفظ بملف JAR بجوار مجلد `src`؛ فهذا يتجنب مشاكل مسار الفئة لاحقًا.
 
-## Step 2 – define the region of interest (ROI) that holds the VIN
+## الخطوة 2 – تعريف منطقة الاهتمام (ROI) التي تحتوي على VIN
+معظم صور السيارات تضع VIN في موقع يمكن التنبؤ به – عادةً بالقرب من الزجاج الأمامي أو باب جانب السائق. من خلال إخبار محرك OCR بالضبط أين يبحث، تقلل من الإيجابيات الكاذبة. في Java، يتم تمثيل ROI باستخدام `java.awt.Rectangle`.
 
-Most car photos have the VIN stamped in a predictable spot—usually near the windshield or the driver’s side door. By telling the OCR engine *exactly* where to look, we cut down on false positives. In Java, the ROI is expressed with `java.awt.Rectangle`.
+`java.awt.Rectangle` تمثل مساحة مستطيلة معرفة بـ x, y, العرض، والارتفاع.
 
 ```java
 // Step 2: Define the ROI where the VIN lives (x, y, width, height) in pixels
 Rectangle vinRegion = new Rectangle(120, 450, 400, 80);
 ```
 
-Why these numbers? They’re just an example; you’ll need to tweak them based on your image resolution. The key idea is **recognize text region** that tightly encloses the VIN, nothing more.
+لماذا هذه الأرقام؟ إنها مجرد مثال؛ ستحتاج إلى تعديلها بناءً على دقة الصورة. الفكرة الأساسية هي **منطقة التعرف على النص** التي تحيط بـ VIN بإحكام، ولا شيء أكثر.
 
-## Step 3 – initialize the Aspose OCR engine
-
-Now we spin up the engine. The `AsposeOCR` class is lightweight and doesn’t require licensing for evaluation, but for production you’ll want a valid license file.
+## الخطوة 3 – تهيئة محرك Aspose OCR
+`AsposeOCR` هو الفئة الرئيسية لنقطة الدخول في مكتبة Aspose OCR for Java التي تقوم بالتعرف على النص. تقوم بإنشاء نسخة خفيفة الوزن ويمكنك تحميل ترخيص اختياريًا.
 
 ```java
 // Step 3: Create an Aspose OCR engine instance
 AsposeOCR ocrEngine = new AsposeOCR();
 ```
 
-If you have a license file (`Aspose.OCR.lic`), load it right after construction:
+إذا كان لديك ملف ترخيص (`Aspose.OCR.lic`)، قم بتحميله مباشرة بعد الإنشاء:
 
 ```java
 ocrEngine.setLicense("Aspose.OCR.lic");
 ```
 
-Doing this eliminates the water‑mark that appears in trial mode.
+تحميل الترخيص يزيل علامة مائية التجربة التي تظهر خلاف ذلك.
 
-## Step 4 – run OCR on the specified ROI
+## الخطوة 4 – تشغيل OCR على ROI المحدد
+هذا هو جوهر الحل. تقوم باستدعاء `recognizeImage` مع ثلاثة معطيات: مسار الصورة، اللغة، و ROI التي حددتها مسبقًا.
 
-Here’s the heart of the solution. We call `recognizeImage` with three arguments: the image path, the language, and the ROI we defined earlier.
+طريقة `recognizeImage` تعالج ملف الصورة وتعيد كائن `OcrResult` يحتوي على النص المعترف به.
 
 ```java
 // Step 4: Recognize text within the ROI
@@ -141,11 +138,10 @@ OcrResult ocrResult = ocrEngine.recognizeImage(
         vinRegion); // overload that accepts ROI
 ```
 
-A quick note: `RecognitionLanguage.ENGLISH` works for most VINs because they consist of capital letters and digits. If you ever need to support non‑Latin characters (e.g., Cyrillic plates), swap the enum accordingly.
+ملاحظة سريعة: `RecognitionLanguage.ENGLISH` يعمل لمعظم VINs لأنها تتكون من أحرف كبيرة وأرقام. إذا احتجت يومًا لدعم أحرف غير لاتينية (مثل لوحات سيريليكية)، استبدل الـ enum وفقًا لذلك.
 
-## Step 5 – extract, clean, and validate the VIN
-
-The OCR result may contain stray spaces or line breaks. Let’s trim the output and perform a simple validation: VINs are exactly 17 characters long and contain only letters (except I, O, Q) and digits.
+## الخطوة 5 – استخراج، تنظيف، والتحقق من VIN
+`OcrResult` هو الكائن الذي تُعيده محرك OCR ويحتوي على النص المعترف به ودرجات الثقة. قد يحتوي الناتج الخام على مسافات أو فواصل غير مرغوبة، لذا تقوم بقطعه وتشغيل تحقق بسيط: VINs تتكون بالضبط من 17 حرفًا وتحتوي فقط على أحرف (باستثناء I, O, Q) وأرقام.
 
 ```java
 // Step 5: Clean up the OCR output
@@ -161,11 +157,10 @@ if (isValidVin) {
 }
 ```
 
-Why the regex? It excludes the ambiguous characters I, O, and Q, which the VIN standard forbids. This extra check helps you **detect vehicle identification number** reliably, especially when the image quality isn’t perfect.
+التعبير النمطي يستبعد الأحرف الغامضة I, O, و Q، التي يمنعها معيار VIN. هذا الفحص الإضافي يساعدك على **اكتشاف رقم تعريف المركبة** بشكل موثوق، خاصةً عندما لا تكون جودة الصورة مثالية.
 
-## Full working example
-
-Putting it all together, here’s a complete, ready‑to‑run Java class. Feel free to copy‑paste into `RoiExample.java` and execute.
+## مثال كامل يعمل
+بجمع كل ذلك معًا، إليك فئة Java كاملة وجاهزة للتنفيذ. لا تتردد في نسخ‑لصقها إلى `RoiExample.java` وتشغيلها.
 
 ```java
 import com.aspose.ocr.*;
@@ -202,29 +197,25 @@ public class RoiExample {
 ```
 
 ### النتيجة المتوقعة
-
-If the image contains a clear VIN such as `1HGCM82633A004352`, you’ll see:
+إذا كانت الصورة تحتوي على VIN واضح مثل `1HGCM82633A004352`، سترى:
 
 ```
 Detected VIN: 1HGCM82633A004352
 ```
 
-If the OCR struggles (e.g., blurred characters), the console will display the raw string and a warning, prompting you to tweak the ROI or improve image quality.
+إذا واجه OCR صعوبة (مثلاً، أحرف غير واضحة)، سيعرض الطرفية السلسلة الخام وتحذيرًا، مما يدفعك لتعديل ROI أو تحسين جودة الصورة.
 
-## How to read vehicle identification number in Java?
+## كيف تقرأ رقم تعريف المركبة في Java؟
+حمّل الصورة، ضع `Rectangle` ضيقًا حول لوحة VIN، استدعِ `recognizeImage`، ثم طبّق فحص regex المكوّن من 17 حرفًا—هذا التدفق الكامل يستغرق أقل من 200 ms على حاسوب محمول حديث. الجواب المباشر هو: **استخدم طريقة `recognizeImage` في Aspose OCR مع ROI مركّزة وتحقق من النتيجة باستخدام تعبير نمطي خاص بـ VIN**.
 
-Load the image, set a tight `Rectangle` around the VIN plate, call `recognizeImage`, then apply the 17‑character regex check—this whole flow fits in under 200 ms on a modern laptop. The direct answer is: **use Aspose OCR’s `recognizeImage` method with a focused ROI and validate the result with a VIN‑specific regular expression**.
+## نصائح لتحسين الدقة
+- **زيادة التباين** قبل تمرير الصورة إلى OCR. يمكن لتساوي الهستوجرام البسيط أن يحدث فرقًا كبيرًا.
+- **تغيير الحجم** للصورة بحيث يشغل VIN على الأقل 150 بكسل في الارتفاع؛ محركات OCR تفضّل الخطوط الكبيرة.
+- **تجربة أشكال ROI مختلفة**—أحيانًا يلتقط مستطيل أطول قليلًا الظلال الخفيفة التي تساعد المحرك.
+- **استخدم `RecognitionLanguage.AUTODETECT`** إذا كنت تشك أن VIN قد يحتوي على أحرف غير إنجليزية (نادرًا، لكن ممكن في بعض الأسواق).
 
-## Tips for improving accuracy
-
-- **زيادة التباين** قبل تمرير الصورة إلى OCR. يمكن لتساوي الهيستوجرام البسيط أن يحدث فرقًا كبيرًا.
-- **تغيير الحجم** بحيث يشغل VIN على الأقل 150 px في الارتفاع؛ محركات OCR تفضل الخطوط الأكبر.
-- **تجربة أشكال ROI مختلفة** — أحيانًا يلتقط مستطيل أطول قليلًا الظلال الخفيفة التي تساعد المحرك.
-- **استخدام `RecognitionLanguage.AUTODETECT`** إذا كنت تشك أن VIN قد يحتوي على أحرف غير إنجليزية (نادر، لكن ممكن في بعض الأسواق).
-
-## How to extract VIN from multiple images (batch processing)
-
-To process many photos at once, place all image files in a single directory and iterate over them with a loop that loads each picture, applies the same ROI settings, runs the OCR engine, and stores or prints the validated VIN. This approach keeps memory usage low by reusing a single OCR instance.
+## كيفية استخراج VIN من صور متعددة (معالجة دفعة)
+عالج العديد من الصور مرة واحدة بوضع جميع ملفات الصور في دليل واحد وتكرارها بحلقة تقوم بتحميل كل صورة، وتطبيق نفس إعدادات ROI، وتشغيل محرك OCR، وتخزين أو طباعة VIN المُتحقق منه. هذه الطريقة تحافظ على استهلاك الذاكرة منخفضًا عن طريق إعادة استخدام نسخة OCR واحدة.
 
 ```java
 File folder = new File("YOUR_DIRECTORY");
@@ -237,58 +228,56 @@ for (File imgFile : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(
 }
 ```
 
-That snippet lets you **read VIN from photo** en masse—perfect for inventory audits.
+هذا المقتطف يتيح لك **قراءة VIN من الصور** جماعيًا—مثالي لتدقيق المخزون.
 
-## Common pitfalls and how to avoid them
-
-| المشكلة | لماذا يحدث | الحل |
+## المشكلات الشائعة وكيفية تجنبها
+| Issue | Why it happens | Fix |
 |-------|----------------|-----|
-| *حروف غير مرغوب فيها* | ROI كبير جدًا، يشمل ضوضاء الخلفية | تقليل إحداثيات `Rectangle` |
-| *VIN جزئي* | دقة الصورة منخفضة | تكبير الصورة أو التقاط صورة أفضل |
-| *حروف خاطئة (I/O/Q)* | OCR يفسر الأشكال المتشابهة بشكل خاطئ | معالجة لاحقة باستخدام regex التحقق |
+| *أحرف غير مرغوبة* | ROI كبير جدًا، يشمل ضوضاء الخلفية | ضبط إحداثيات `Rectangle` بإحكام |
+| *VIN جزئي* | دقة الصورة منخفضة جدًا | تكبير الصورة أو التقاط صورة أفضل |
+| *أحرف خاطئة (I/O/Q)* | OCR يفسّر الأشكال المتشابهة بشكل خاطئ | معالجة لاحقة باستخدام regex التحقق |
 | *علامة مائية للترخيص* | التشغيل في وضع التجربة | تطبيق ترخيص Aspose OCR صالح |
 
-## Frequently asked questions
-
-**س: هل يمكنني استخدام هذا النهج في خدمة microservice مبنية على Spring Boot؟**  
-ج: نعم. نفس فئات Aspose OCR تعمل داخل أي تطبيق Java، بما في ذلك Spring Boot؛ فقط قم بحقن منطق OCR كـ service bean.
+## الأسئلة المتكررة
+**س: هل يمكنني استخدام هذا النهج في خدمة مصغرة Spring Boot؟**  
+ج: نعم. نفس فئات Aspose OCR تعمل داخل أي تطبيق Java، بما في ذلك Spring Boot؛ فقط قم بحقن منطق OCR كـ bean خدمة.
 
 **س: هل يدعم Aspose OCR لغات أخرى غير الإنجليزية؟**  
-ج: بالتأكيد. تعداد `RecognitionLanguage` يتضمن الفرنسية، الألمانية، الإسبانية، الصينية، والعديد غيرها. اختر ما يتطابق مع لغة VIN الخاصة بك.
+ج: بالتأكيد. الـ enum `RecognitionLanguage` يتضمن الفرنسية، الألمانية، الإسبانية، الصينية، والعديد غيرها. اختر ما يتطابق مع لغة VIN الخاصة بك.
 
 **س: ما صيغ الصور المدعومة؟**  
 ج: JPEG, PNG, BMP, TIFF, GIF، وحتى صفحات PDF مدعومة مباشرة.
 
-**س: كيف أتعامل مع دفعات كبيرة دون استهلاك الذاكرة؟**  
-ج: عالج الصور واحدة تلو الأخرى وأعد استخدام نسخة واحدة من `AsposeOCR`؛ المكتبة تبث البيانات ولا تحمل الدفعة بالكامل في الذاكرة.
+**س: كيف أتعامل مع دفعات كبيرة جدًا دون استنزاف الذاكرة؟**  
+ج: عالج الصور واحدةً تلو الأخرى وأعد استخدام نسخة `AsposeOCR` واحدة؛ المكتبة تبث البيانات ولا تحمل الدفعة بالكامل في الذاكرة.
 
-**س: هل يمكن الحصول على درجات الثقة لكل حرف مُعرف؟**  
-ج: نعم. كائن `OcrResult` يحتوي على طريقة `getConfidence()` التي تُرجع قيمة عائمة بين 0 و 1 لكل حرف.
+**س: هل هناك طريقة للحصول على درجات الثقة لكل حرف مُعترف به؟**  
+ج: نعم. كائن `OcrResult` يحتوي على طريقة `getConfidence()` التي تُعيد قيمة عائمة بين 0 و 1 لكل حرف.
 
-## Conclusion
+## الخاتمة
+في هذا الدليل أظهرنا كيفية **قراءة رقم تعريف المركبة** باستخدام Aspose OCR في Java، مع التركيز على المشكلة العملية لـ **كيفية استخراج VIN** و **اكتشاف رقم تعريف المركبة**. من خلال تعريف **منطقة التعرف على النص**، تهيئة المحرك، والتحقق من النتيجة، يمكنك بشكل موثوق **قراءة VIN من الصورة** في بضع أسطر من الشيفرة فقط.  
 
-In this guide we showed how to **read vehicle identification number** using Aspose OCR in Java, focusing on the practical problem of **how to extract VIN** and **detect vehicle identification number**. By defining a **recognize text region**, initializing the engine, and validating the result, you can reliably **read VIN from photo** in just a few lines of code.  
+ما التالي؟ جرّب دمج هذا المقتطف في خدمة مصغرة Spring Boot، أو أرسل VIN إلى واجهة برمجة تطبيقات تاريخ المركبة من طرف ثالث. يمكنك أيضًا تجربة مكتبات OCR أخرى (Tesseract، Google Vision) ومقارنة الدقة—معرفة مفيدة دائمًا في عالم معالجة الصور المتطور.
 
-What’s next? Try integrating this snippet into a Spring Boot microservice, or feed the VIN into a third‑party vehicle‑history API. You could also experiment with other OCR libraries (Tesseract, Google Vision) and compare accuracy—knowledge that’s always handy in the ever‑evolving world of image processing.
+برمجة سعيدة، ولتكن OCR دائمًا واضحة كالبلور!
 
-Happy coding, and may your OCR always be crystal‑clear! 
-
-![مثال استخراج النص من صورة](https://example.com/ocr-demo.png "مثال استخراج النص من صورة")
-[مثال استخراج النص من صورة](https://example.com/ocr-demo.png "مثال استخراج النص من صورة")
+![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
+[extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---
 
-**آخر تحديث:** 2026-08-22  
+**آخر تحديث:** 2026-12-23  
 **تم الاختبار مع:** Aspose OCR for Java 23.8  
 **المؤلف:** Aspose
 
 ## دروس ذات صلة
-
-- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع كشف المناطق](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [استخراج النص من صورة Java باستخدام Aspose.OCR وضع الكشف عن المناطق](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [معالجة مسبقة لصورة OCR في Java لتعزيز الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
