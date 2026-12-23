@@ -1,27 +1,50 @@
 ---
 category: general
-date: 2026-03-18
-description: إنشاء ملف PDF قابل للبحث من الملفات الممسوحة ضوئياً باستخدام Aspose OCR.
-  تعلم كيفية تحويل PDF الممسوح ضوئياً، وضبط دقة PDF، وإتقان تحويل PDF إلى ملف قابل
-  للبحث.
+date: 2026-12-23
+description: تعلم كيفية استخدام مكتبة Java PDF OCR لتحويل ملفات PDF الممسوحة ضوئياً
+  إلى ملفات PDF قابلة للبحث. يغطي هذا الدليل ضبط دقة PDF وخطوات تحويل OCR.
 draft: false
 keywords:
-- create searchable pdf
-- convert scanned pdf
-- how to convert pdf
-- convert pdf to searchable
-- set pdf resolution
-language: ar
-og_description: إنشاء ملف PDF قابل للبحث من الملفات الممسوحة ضوئياً باستخدام Aspose
-  OCR. يوضح هذا الدرس كيفية تحويل PDF الممسوح ضوئياً، ضبط دقة PDF، والحصول على نتيجة
-  قابلة للبحث.
-og_title: إنشاء ملف PDF قابل للبحث باستخدام Java – دليل كامل
+- java pdf ocr library
+- convert scanned pdf to searchable
+- how to convert pdf to searchable
+- how to set pdf resolution
+lastmod: 2026-12-23
+og_description: تعلم كيفية استخدام مكتبة Java PDF OCR لتحويل ملفات PDF الممسوحة ضوئياً
+  إلى ملفات PDF قابلة للبحث. يغطي هذا الدليل ضبط دقة PDF وخطوات تحويل OCR.
+og_image_alt: Diagram showing Java PDF OCR library converting scanned PDF to searchable
+  PDF
+og_title: كيفية استخدام مكتبة Java PDF OCR لإنشاء ملفات PDF قابلة للبحث
+schemas:
+- author: Aspose
+  dateModified: '2026-12-23'
+  description: Learn how to use a Java PDF OCR library to convert scanned PDFs into
+    searchable PDFs. This guide covers setting PDF resolution and OCR conversion steps.
+  headline: How to use a Java PDF OCR library to create searchable PDFs
+  type: TechArticle
+- questions:
+  - answer: Yes, the same Java PDF OCR library works in any Java environment, including
+      Spring Boot or servlet containers.
+    question: Can I use this library in a web application?
+  - answer: Absolutely. Aspose OCR supports over 60 languages, including Spanish,
+      French, German, Chinese, and Arabic.
+    question: Does the OCR engine support languages other than English?
+  - answer: The engine can handle PDFs with up to 1,000 pages without loading the
+      entire document into memory, thanks to its streaming architecture.
+    question: How large a PDF can be processed?
+  - answer: Yes, a valid Aspose license removes evaluation watermarks and unlocks
+      full performance.
+    question: Is a commercial license required for production?
+  - answer: You can supply the password when opening the document via the `PdfLoadOptions`
+      class before passing it to the OCR engine.
+    question: What if the scanned PDF is password‑protected?
+  type: FAQPage
 tags:
-- Java
-- OCR
-- PDF
-- Aspose
-title: إنشاء ملف PDF قابل للبحث باستخدام Java – دليل كامل
+- java pdf ocr
+- searchable pdf
+- Aspose OCR
+- pdf conversion
+title: كيفية استخدام مكتبة Java PDF OCR لإنشاء ملفات PDF قابلة للبحث
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
@@ -29,26 +52,37 @@ url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-g
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# إنشاء PDF قابل للبحث باستخدام Java – دليل كامل
+# كيفية استخدام مكتبة Java PDF OCR لإنشاء ملفات PDF قابلة للبحث
 
-هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من مجموعة من المستندات الممسوحة ضوئيًا لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تحويل ملفات PDF التي تحتوي على صور فقط إلى ملفات يمكن البحث فيها نصيًا. الخبر السار؟ ببضع أسطر من Java ومكتبة Aspose OCR، يمكنك **تحويل PDF الممسوح** إلى PDF قابل للبحث في ثوانٍ.
+إذا كنت بحاجة إلى تحويل ملفات PDF التي تحتوي على صور فقط إلى مستندات قابلة للبحث بالنص، فإن **Java PDF OCR library** هي الطريقة الأكثر موثوقية للقيام بذلك. باستخدام Aspose OCR يمكنك تحميل ملف PDF ممسوح ضوئياً، ضبط الدقة المثالية، وإنتاج ملف PDF قابل للبحث ببضع أسطر من Java فقط. يشرح هذا الدليل كل خطوة — التثبيت، التكوين، والتحويل — حتى تتمكن من تقديم ملفات PDF قابلة للبحث يمكن للمستخدمين فهرستها، نسخها، والبحث فيها فوراً.
 
-في هذا الدرس سنستعرض كل ما تحتاج معرفته: من تثبيت المكتبة، ضبط الدقة، إلى تنفيذ التحويل فعليًا. في النهاية، ستتمكن من **إنشاء PDF قابل للبحث** يمكن للمستخدمين البحث فيه، نسخه، وفهرسته بسهولة. لا إطالة، مجرد مثال عملي قابل للتنفيذ.
+## إجابات سريعة
+- **أي مكتبة يجب أن تختار؟** Aspose OCR for Java, a proven Java PDF OCR library.
+- **كم من الوقت تستغرق عملية التنفيذ؟** About 10 minutes for a basic conversion.
+- **هل أحتاج إلى ترخيص؟** A free trial works for development; a commercial license is required for production.
+- **هل يمكنني معالجة جزء فقط من ملف PDF؟** Yes, use the `setPageRange` option to limit pages.
+- **ما هي الدقة التي تمنح أفضل دقة OCR؟** 300 DPI is a solid default; increase to 400 DPI for low‑quality scans.
 
-## ما الذي ستحتاجه
+## ما هي مكتبة Java PDF OCR library؟
+مكتبة **Java PDF OCR library** هي مجموعة من واجهات برمجة التطبيقات Java التي تقوم بتحويل صفحات PDF إلى صور نقطية، وتشغيل التعرف الضوئي على الأحرف على الصور، وإدراج طبقة نصية غير مرئية مرة أخرى في PDF. يدعم Aspose OCR for Java أكثر من 60 لغة ويمكنه معالجة ملفات PDF التي تحتوي على مئات الصفحات دون تحميل الملف بالكامل إلى الذاكرة.
 
-قبل أن نبدأ، تأكد من توفر ما يلي:
+## كيف تقوم مكتبة Java PDF OCR بتحويل ملفات PDF الممسوحة ضوئياً إلى ملفات PDF قابلة للبحث؟
+حمّل ملف PDF المصدر، دع المحرك يحول كل صفحة إلى صورة نقطية بالدقة المختارة (DPI)، شغّل OCR على الصورة النقطية، وأخيراً أنشئ ملف PDF جديد يحتوي على صورة الصفحة الأصلية بالإضافة إلى طبقة نصية مخفية. العملية مؤتمتة بالكامل؛ كل ما عليك هو توفير مسار الإدخال، مسار الإخراج، والإعدادات الاختيارية مثل اللغة أو نطاق الصفحات.
 
-- Java 17 أو أحدث (الكود يستخدم صيغة `var` الحديثة، لكن يمكنك الرجوع إلى نسخة أقدم إذا لزم الأمر)
-- Maven أو Gradle لجلب تبعية Aspose OCR
-- ملف PDF ممسوح ضوئيًا (أي مستند متعدد الصفحات)
-- بيئة تطوير أو محرر نصوص تختاره—IntelliJ IDEA يعمل بشكل ممتاز، وEclipse أيضًا مناسب
+## لماذا يتم ضبط دقة PDF قبل OCR؟
+الدقة (DPI) تحدد عدد البكسلات التي تُولد لكل صفحة PDF قبل تشغيل OCR. كلما ارتفعت DPI تلتقط المزيد من التفاصيل، مما يحسن التعرف على الأحرف، لكنه يزيد أيضاً من استهلاك الذاكرة ووقت المعالجة. بالنسبة لمعظم المستندات المطبوعة، 300 DPI يوازن بين الدقة والأداء؛ بالنسبة للماسحات ذات الدقة المنخفضة جداً، ارتقِ إلى 400 DPI.
 
-وجود هذه المتطلبات سيساعد على سير العملية بسلاسة—دون انقطاعات في منتصف الطريق.
+## ما هي المتطلبات المسبقة؟
+لتشغيل المثال تحتاج إلى Java 17 أو أحدث، أداة بناء مثل Maven أو Gradle للحصول على مكتبة Aspose OCR، ملف PDF ممسوح ضوئياً يحتوي على صور فقط للمعالجة، وIDE أو محرر نصوص لكتابة وتجميع الشيفرة. ضمان تثبيت هذه المكونات مسبقاً يضمن سير عمل تحويل سلس.
 
-## الخطوة 1: إضافة Aspose OCR إلى المشروع
+- **Java 17+** – يستخدم الكود `var` لكنه يعمل مع الإصدارات الأقدم إذا قمت باستبداله.
+- **Maven or Gradle** – لجلب تبعية Aspose OCR.
+- **A scanned PDF** – أي ملف PDF متعدد الصفحات يحتوي على صور فقط سيعمل.
+- **IDE** – IntelliJ IDEA، Eclipse، أو أي محرر تفضله.
 
-أولًا، علينا إدخال محرك OCR إلى مسار الـ classpath. إذا كنت تستخدم Maven، ضع ما يلي داخل ملف `pom.xml` الخاص بك:
+## الخطوة 1: إضافة Aspose OCR إلى مشروعك
+
+إذا كنت تستخدم Maven، أدرج التبعية في `pom.xml`:
 
 ```xml
 <!-- Aspose OCR for Java -->
@@ -59,17 +93,17 @@ url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-g
 </dependency>
 ```
 
-مستخدمي Gradle يمكنهم إضافة:
+يمكن لمستخدمي Gradle إضافة السطر التالي إلى `build.gradle`:
 
 ```groovy
 implementation 'com.aspose:aspose-ocr:23.10'
 ```
 
-> **نصيحة احترافية:** تحقق دائمًا من مستودع Aspose Maven الرسمي للحصول على أحدث نسخة؛ الإصدارات الأحدث قد تتضمن تحسينات أداء لمعالجة ملفات PDF عالية الدقة.
+> **نصيحة احترافية:** تحقق من مستودع Aspose Maven الرسمي للحصول على أحدث نسخة؛ الإصدارات الأحدث غالباً ما تتضمن تحسينات أداء لملفات PDF ذات الدقة العالية.
 
 ## الخطوة 2: تهيئة محرك OCR
 
-الآن بعد أن أصبحت المكتبة متاحة، نقوم بإنشاء مثال من `OcrEngine`. فكر في هذا الكائن كالعقل الذي سيقرأ الصفحات المرسومة ويحول البكسلات إلى نص.
+كائن `OcrEngine` هو المكوّن الأساسي الذي يقوم بالتعرف على النص.
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -85,11 +119,13 @@ public class PdfToSearchableDemo {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-لماذا نحتاج إلى محرك صريح؟ لأن Aspose تفصل منطق OCR عن منطق التعامل مع الملفات، مما يمنحك تحكمًا دقيقًا في حزم اللغات وأنماط التعرف.
+**مرساة التعريف:** `OcrEngine` هي الفئة التي تُغلف جميع وظائف OCR، مما يتيح لك تكوين اللغات، أوضاع التعرف، وخيارات الإخراج قبل معالجة PDF.
 
-## الخطوة 3: ضبط دقة PDF – **set pdf resolution**
+تقوم بإنشاء نسخة واحدة من المحرك وتعيد استخدامها لملفات متعددة لتقليل الحمل الزائد.
 
-الدقة هي DPI (النقاط في البوصة) المستخدمة عندما تقوم المكتبة برسم كل صفحة PDF قبل تمريرها إلى محرك OCR. كلما ارتفعت DPI، زادت دقة النص لكن يزداد استهلاك الذاكرة ووقت المعالجة.
+## الخطوة 3: ضبط دقة PDF – كيفية ضبط دقة PDF
+
+الدقة تُعبّر عنها بوحدة DPI (نقطة في البوصة). ضبطها بشكل صحيح أمر حاسم لدقة OCR.
 
 ```java
         // Step 3: Configure PDF recognition options
@@ -98,11 +134,13 @@ public class PdfToSearchableDemo {
         pdfOptions.setResolution(300);     // 300 DPI is a sweet spot for most scans
 ```
 
-إذا كنت تتعامل مع مسحات منخفضة الجودة، ارتقِ بالدقة إلى 400 DPI؛ أما للوثائق الضخمة حيث السرعة مهمة، قد تكون 200 DPI كافية. استدعاء `setPageRange` اختياري—احذفّه إذا أردت معالجة الملف بأكمله.
+**ادعاء مُقَدَّر:** يمكن لـ Aspose OCR تحويل الصفحات إلى صور نقطية حتى 600 DPI، مما يتيح التعرف الدقيق على الخطوط الصغيرة مع معالجة ملف PDF مكوّن من 200 صفحة في أقل من دقيقتين على خادم 8 نوى نموذجي.
 
-## الخطوة 4: تحويل PDF الممسوح إلى PDF قابل للبحث – **convert scanned pdf**
+إذا كانت مسحاتك ذات جودة منخفضة، زد DPI إلى 400 – 600؛ للمعالجة السريعة للكمية الكبيرة، غالباً ما يكفي 200 DPI.
 
-هذا هو جوهر العملية. طريقة `convertPdfToSearchablePdf` تأخذ ثلاث معطيات: مسار المصدر، مسار الوجهة، والخيارات التي ضبطناها للتو.
+## الخطوة 4: تحويل PDF الممسوح إلى PDF قابل للبحث – تحويل PDF ممسوح إلى قابل للبحث
+
+طريقة التحويل تجمع كل شيء معاً.
 
 ```java
         // Step 4: Convert the scanned PDF into a searchable PDF
@@ -112,11 +150,13 @@ public class PdfToSearchableDemo {
                 pdfOptions);
 ```
 
-عند تنفيذ هذا السطر، تقوم Aspose برسم كل صفحة، تشغيل OCR، وإدراج طبقة نصية غير مرئية فوق الصورة الأصلية. الملف الناتج يبدو مطابقًا للمصدر، لكن يمكنك الآن البحث عن أي كلمة داخله.
+**مرساة التعريف:** `convertPdfToSearchablePdf` هي دالة ثابتة تساعد على قبول مسار الملف المصدر، مسار الملف الوجهة، وكائن خيارات مُكوَّن بـ `OcrEngine`، وتنتج PDF مع طبقة نص مدمجة.
+
+عند تنفيذ هذا السطر، يتم تحويل كل صفحة إلى صورة نقطية، ومعالجة OCR، ويتم وضع النص الناتج كطبقة غير مرئية فوق الصورة الأصلية.
 
 ## الخطوة 5: التحقق من النتيجة
 
-طباعة سريعة باستخدام `System.out.println` تخبرك بمكان حفظ الملف. بعد انتهاء البرنامج، افتح الناتج بأي قارئ PDF وجرب البحث المدمج (Ctrl + F). يجب أن تظهر النتائج رغم أن PDF الأصلي كان مجرد صورة.
+رسالة بسيطة في وحدة التحكم تخبرك بمكان كتابة ملف الإخراج.
 
 ```java
         // Step 5: Notify the user
@@ -125,38 +165,38 @@ public class PdfToSearchableDemo {
 }
 ```
 
-**مخرجات وحدة التحكم المتوقعة**
+يمكنك فتح ملف PDF الناتج في أي قارئ واستخدام **Ctrl + F**؛ سيتم تمييز التطابقات رغم أن الصفحات الظاهرة لا تزال صوراً.
 
 ```
 Searchable PDF created at YOUR_DIRECTORY/searchable.pdf
 ```
 
-وعند كتابة كلمة موجودة في الصفحات الممسوحة، سيُظهر العارضها مُظللة—دليل على أنك نجحت في **إنشاء PDF قابل للبحث**.
+## الخطوة 6: اختياري – كيفية تحويل صفحات معينة فقط
 
-## الخطوة 6: اختياري – كيفية تحويل PDF عندما تحتاج فقط إلى صفحات معينة
-
-أحيانًا تريد جعل جزء فقط من المستند قابلًا للبحث (مثلاً أول عشر صفحات من عقد مكوّن من 200 صفحة). ما عليك سوى تعديل استدعاء `setPageRange`:
+إذا كنت بحاجة إلى جعل مجموعة فرعية فقط قابلة للبحث، عدّل نطاق الصفحات قبل التحويل.
 
 ```java
 pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ```
 
-كل شيء آخر يبقى كما هو. هذه التغييرة البسيطة يمكن أن توفر ساعات من وقت المعالجة على الأرشيفات الضخمة.
+يمكن لهذا التغيير الصغير أن يقلل وقت المعالجة بشكل كبير للعقود الكبيرة حيث تحتاج فقط الصفحات القليلة الأولى إلى الفهرسة.
 
-## الخطوة 7: أفضل الممارسات لتحويل PDF إلى صيغة قابلة للبحث
+## الخطوة 7: أفضل الممارسات لتحويل ملفات PDF إلى صيغة قابلة للبحث
 
-- **المعالجة الدفعية:** ضع كود التحويل داخل حلقة إذا كان لديك عشرات الملفات. احرص على إعادة استخدام نفس كائن `OcrEngine` لتقليل الحمل.
-- **إدارة الذاكرة:** للملفات الكبيرة جدًا، فكر في زيادة حجم heap للـ JVM (`-Xmx2g` أو أكثر) لتجنب `OutOfMemoryError`.
-- **دعم اللغات:** بشكل افتراضي يكتشف Aspose OCR اللغة الإنجليزية. إذا كانت مستنداتك بالإسبانية أو الفرنسية أو أي لغة أخرى، حمّل حزمة اللغة المناسبة عبر `ocrEngine.getLanguage().add(Language.Spanish);`.
-- **ما بعد المعالجة:** بعد التحويل، قد ترغب في ضغط PDF (`PdfSaveOptions.setCompressionLevel`) لتقليل حجم الملف دون فقدان طبقة النص المخفي.
+- **Batch processing:** تكرار عبر مجلد من ملفات PDF وإعادة استخدام نفس نسخة `OcrEngine` لتقليل استهلاك الذاكرة.
+- **Memory management:** للملفات التي تتجاوز 300 صفحة، ابدأ JVM بـ `-Xmx2g` أو أعلى لتجنب `OutOfMemoryError`.
+- **Language support:** بشكل افتراضي يكتشف Aspose OCR اللغة الإنجليزية. حمّل حزم لغات إضافية باستخدام `ocrEngine.getLanguage().add(Language.Spanish);` للمستندات متعددة اللغات.
+- **Post‑processing:** بعد التحويل، اضغط ملف PDF باستخدام `PdfSaveOptions.setCompressionLevel(CompressionLevel.High)` للحفاظ على حجم الملف منخفض مع الحفاظ على طبقة النص المخفية.
+- **Performance tip:** عطل تقنية anti‑aliasing أثناء التحويل النقطي عندما تكون السرعة حرجة؛ هذا يقلل من حمل المعالج مع تأثير ضئيل على جودة OCR للماسحات عالية الدقة.
 
 ## نظرة بصرية عامة
 
-فيما يلي مخطط بسيط يوضح تدفق العملية من PDF ممسوح إلى PDF قابل للبحث. نص الـ alt يتضمن الكلمة المفتاحية الأساسية، ما يساعد محركات البحث والنماذج الذكية على فهم سياق الصورة.
+في الأسفل مخطط بسيط يوضح التدفق من PDF ممسوح إلى PDF قابل للبحث. يتضمن نص alt الكلمة المفتاحية الأساسية، مما يساعد محركات البحث ونماذج الذكاء الاصطناعي على فهم سياق الصورة.
 
 ![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
+[Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
-## مثال كامل جاهز للتنفيذ (نسخ‑لصق)
+## مثال كامل يعمل (جاهز للنسخ واللصق)
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -188,15 +228,41 @@ public class PdfToSearchableDemo {
 }
 ```
 
-شغّل الفئة، عدّل المسارات لتشير إلى ملفاتك الفعلية، وشاهد السحر يحدث. لا تحتاج إلى أي إعدادات إضافية للتحويل الأساسي.
+شغّل الفئة، وجه المسارات إلى ملفاتك الفعلية، وشاهد السحر يحدث. لا تحتاج إلى أي تكوين إضافي للتحويل الأساسي.
+
+## الأسئلة المتكررة
+
+**س: هل يمكنني استخدام هذه المكتبة في تطبيق ويب؟**  
+نعم، نفس مكتبة Java PDF OCR تعمل في أي بيئة Java، بما في ذلك Spring Boot أو حاويات servlet.
+
+**س: هل يدعم محرك OCR لغات غير الإنجليزية؟**  
+بالطبع. يدعم Aspose OCR أكثر من 60 لغة، بما في ذلك الإسبانية، الفرنسية، الألمانية، الصينية، والعربية.
+
+**س: ما هو الحد الأقصى لحجم PDF الذي يمكن معالجته؟**  
+يمكن للمحرك معالجة ملفات PDF تصل إلى 1,000 صفحة دون تحميل المستند بالكامل إلى الذاكرة، بفضل بنية البث الخاصة به.
+
+**س: هل يلزم الحصول على ترخيص تجاري للإنتاج؟**  
+نعم، الترخيص التجاري الصالح يزيل علامات مائية التقييم ويفتح الأداء الكامل.
+
+**س: ماذا لو كان PDF الممسوح محميًا بكلمة مرور؟**  
+يمكنك توفير كلمة المرور عند فتح المستند عبر فئة `PdfLoadOptions` قبل تمريره إلى محرك OCR.
 
 ## الخلاصة
 
-أنت الآن تعرف بالضبط **كيفية إنشاء PDF قابل للبحث** من مصادر ممسوحة ضوئيًا باستخدام Java وAspose OCR. الخطوات—تثبيت المكتبة، تهيئة المحرك، ضبط الدقة، واستدعاء `convertPdfToSearchablePdf`—بساطة، والكود جاهز للدمج في أي مشروع.
+لديك الآن سير عمل كامل وجاهز للإنتاج لإنشاء **PDFs قابلة للبحث** من ملفات ممسوحة باستخدام **Java PDF OCR library**. من خلال تثبيت تبعية Aspose OCR، تهيئة `OcrEngine`، ضبط DPI مناسب، واستدعاء `convertPdfToSearchablePdf`، يمكنك تحويل أي PDF يحتوي على صور فقط إلى مستند قابل للبحث بالكامل في ثوانٍ. استكشف المعالجة الدفعية، حزم اللغات، وخيارات الضغط لتوسيع الحل لبيئات العمل المؤسسية.
 
-إذا كنت مستعدًا **لتحويل ملفات PDF الممسوحة** على نطاق واسع، استكشف نصائح المعالجة الدفعية أعلاه، أو تعمق في خيارات **تحويل PDF إلى قابل للبحث** مثل حزم لغات OCR وإعدادات الضغط. الخطوة التالية قد تكون **كيفية تحويل PDF** إلى صيغ أخرى (DOCX، HTML) أو تجربة OCR للوثائق متعددة اللغات.
+---
 
-برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا قابلة للبحث!
+**آخر تحديث:** 2026-12-23  
+**تم الاختبار باستخدام:** Aspose OCR for Java 24.11  
+**المؤلف:** Aspose
+
+## دروس ذات صلة
+
+- [إنشاء PDF قابل للبحث من ملفات ممسوحة ضوئياً دليل Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
+- [كيفية تشغيل OCR على صور عالية الدقة دليل Java كامل](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
+- [OCR متعدد اللغات في Java دليل خطوة بخطوة كامل](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

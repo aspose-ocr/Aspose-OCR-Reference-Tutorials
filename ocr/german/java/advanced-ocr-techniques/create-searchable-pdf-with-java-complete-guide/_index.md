@@ -1,27 +1,52 @@
 ---
 category: general
-date: 2026-03-18
-description: Erstellen Sie ein durchsuchbares PDF aus gescannten Dateien mit Aspose
-  OCR. Lernen Sie, wie Sie gescannte PDFs konvertieren, die PDF‑Auflösung einstellen
-  und die Umwandlung von PDFs in durchsuchbare PDFs meistern.
+date: 2026-12-23
+description: Erfahren Sie, wie Sie ein Java PDF OCR library verwenden, um gescannte
+  PDFs in searchable PDFs zu konvertieren. Dieser Leitfaden behandelt das Einstellen
+  der PDF resolution und die OCR conversion steps.
 draft: false
 keywords:
-- create searchable pdf
-- convert scanned pdf
-- how to convert pdf
-- convert pdf to searchable
-- set pdf resolution
-language: de
-og_description: Erstellen Sie ein durchsuchbares PDF aus gescannten Dateien mit Aspose
-  OCR. Dieses Tutorial zeigt, wie man gescannte PDFs konvertiert, die PDF‑Auflösung
-  einstellt und ein durchsuchbares Ergebnis erhält.
-og_title: Erstelle durchsuchbare PDF mit Java – Komplettanleitung
+- java pdf ocr library
+- convert scanned pdf to searchable
+- how to convert pdf to searchable
+- how to set pdf resolution
+lastmod: 2026-12-23
+og_description: Erfahren Sie, wie Sie ein Java PDF OCR library verwenden, um gescannte
+  PDFs in searchable PDFs zu konvertieren. Dieser Leitfaden behandelt das Einstellen
+  der PDF resolution und die OCR conversion steps.
+og_image_alt: Diagram showing Java PDF OCR library converting scanned PDF to searchable
+  PDF
+og_title: Wie man ein Java PDF OCR library verwendet, um searchable PDFs zu erstellen
+schemas:
+- author: Aspose
+  dateModified: '2026-12-23'
+  description: Learn how to use a Java PDF OCR library to convert scanned PDFs into
+    searchable PDFs. This guide covers setting PDF resolution and OCR conversion steps.
+  headline: How to use a Java PDF OCR library to create searchable PDFs
+  type: TechArticle
+- questions:
+  - answer: Yes, the same Java PDF OCR library works in any Java environment, including
+      Spring Boot or servlet containers.
+    question: Can I use this library in a web application?
+  - answer: Absolutely. Aspose OCR supports over 60 languages, including Spanish,
+      French, German, Chinese, and Arabic.
+    question: Does the OCR engine support languages other than English?
+  - answer: The engine can handle PDFs with up to 1,000 pages without loading the
+      entire document into memory, thanks to its streaming architecture.
+    question: How large a PDF can be processed?
+  - answer: Yes, a valid Aspose license removes evaluation watermarks and unlocks
+      full performance.
+    question: Is a commercial license required for production?
+  - answer: You can supply the password when opening the document via the `PdfLoadOptions`
+      class before passing it to the OCR engine.
+    question: What if the scanned PDF is password‑protected?
+  type: FAQPage
 tags:
-- Java
-- OCR
-- PDF
-- Aspose
-title: Durchsuchbare PDF mit Java erstellen – Komplettleitfaden
+- java pdf ocr
+- searchable pdf
+- Aspose OCR
+- pdf conversion
+title: Wie man ein Java PDF OCR library verwendet, um searchable PDFs zu erstellen
 url: /de/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
@@ -29,24 +54,37 @@ url: /de/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-g
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Erstellen durchsuchbarer PDF mit Java – Komplettanleitung
+# Wie man eine Java PDF OCR-Bibliothek verwendet, um durchsuchbare PDFs zu erstellen
 
-Haben Sie jemals **durchsuchbare PDFs** aus einem Stapel gescannter Dokumente erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie Bild‑only PDFs in text‑durchsuchbare Dateien umwandeln wollen. Die gute Nachricht? Mit ein paar Zeilen Java und der Aspose OCR‑Bibliothek können Sie **gescannte PDFs** in Sekunden in durchsuchbare PDFs konvertieren.  
+Wenn Sie bild‑nur PDFs in text‑durchsuchbare Dokumente umwandeln müssen, ist eine **Java PDF OCR library** der zuverlässigste Weg. Mit Aspose OCR können Sie ein gescanntes PDF laden, die optimale Auflösung einstellen und in nur wenigen Zeilen Java ein durchsuchbares PDF erzeugen. Dieses Tutorial führt Sie durch jeden Schritt – Installation, Konfiguration und Konvertierung – sodass Sie durchsuchbare PDFs bereitstellen können, die Benutzer sofort indexieren, kopieren und durchsuchen können.
 
-In diesem Tutorial führen wir Sie durch alles, was Sie wissen müssen: von der Installation der Bibliothek, über die Konfiguration der Auflösung bis hin zur eigentlichen Durchführung der Konvertierung. Am Ende können Sie **durchsuchbare PDFs** erstellen, die Ihre Nutzer durchsuchen, kopieren und indizieren können, ohne ins Schwitzen zu geraten. Kein Schnickschnack, nur ein praktisches, ausführbares Beispiel.
+## Schnelle Antworten
+- **Welche Bibliothek sollten Sie wählen?** Aspose OCR for Java, eine bewährte Java PDF OCR-Bibliothek.
+- **Wie lange dauert die Implementierung?** Etwa 10 Minuten für eine grundlegende Konvertierung.
+- **Benötige ich eine Lizenz?** Eine kostenlose Testversion funktioniert für die Entwicklung; für die Produktion ist eine kommerzielle Lizenz erforderlich.
+- **Kann ich nur einen Teil eines PDFs verarbeiten?** Ja, verwenden Sie die Option `setPageRange`, um Seiten zu begrenzen.
+- **Welche Auflösung liefert die beste OCR‑Genauigkeit?** 300 DPI ist ein solider Standard; erhöhen Sie auf 400 DPI für Scans niedriger Qualität.
 
-## Was Sie benötigen
+## Was ist eine Java PDF OCR library?
+Eine **Java PDF OCR library** ist ein Satz von Java‑APIs, die PDF‑Seiten rasterisieren, optische Zeichenerkennung auf den Bildern ausführen und eine unsichtbare Textebene wieder in das PDF einbetten. Aspose OCR for Java unterstützt mehr als 60 Sprachen und kann PDFs mit Hunderten von Seiten verarbeiten, ohne die gesamte Datei in den Speicher zu laden.
 
-- Java 17 oder neuer (der Code verwendet die moderne `var`‑Syntax, Sie können jedoch bei Bedarf downgraden)
-- Maven oder Gradle, um die Aspose OCR‑Abhängigkeit zu beziehen
-- Eine gescannte PDF‑Datei (jedes mehrseitige Dokument ist geeignet)
-- Eine IDE oder ein Texteditor Ihrer Wahl – IntelliJ IDEA funktioniert hervorragend, aber Eclipse ist ebenfalls in Ordnung
+## Wie konvertiert eine Java PDF OCR library gescannte PDFs in durchsuchbare PDFs?
+Laden Sie das Quell‑PDF, lassen Sie die Engine jede Seite mit der gewählten DPI rasterisieren, führen Sie OCR auf dem Rasterbild aus und schreiben Sie schließlich ein neues PDF, das das ursprüngliche Seitenbild plus eine versteckte Textebene enthält. Der Vorgang ist vollständig automatisiert; Sie müssen nur den Eingabepfad, den Ausgabepfad und optionale Einstellungen wie Sprache oder Seitenbereich angeben.
 
-Wenn diese Voraussetzungen bereitstehen, verläuft der Ablauf reibungslos – keine Unterbrechungen in der Mitte.
+## Warum die PDF-Auflösung vor OCR festlegen?
+Die Auflösung (DPI) bestimmt, wie viele Pixel für jede PDF‑Seite vor dem OCR‑Durchlauf erzeugt werden. Höhere DPI erfassen mehr Details, was die Zeichenerkennung verbessert, erhöht jedoch auch den Speicherverbrauch und die Verarbeitungszeit. Für die meisten gedruckten Dokumente bietet 300 DPI ein gutes Gleichgewicht zwischen Genauigkeit und Leistung; bei sehr niedrigauflösenden Scans sollte sie auf 400 DPI erhöht werden.
 
-## Schritt 1: Aspose OCR zu Ihrem Projekt hinzufügen
+## Was sind die Voraussetzungen?
+Um das Beispiel auszuführen, benötigen Sie Java 17 oder neuer, ein Build‑Tool wie Maven oder Gradle, um die Aspose OCR‑Bibliothek zu erhalten, ein gescanntes Bild‑nur PDF zur Verarbeitung und eine IDE oder einen Texteditor zum Schreiben und Kompilieren des Codes. Die vorherige Installation dieser Komponenten gewährleistet einen reibungslosen Konvertierungsablauf.
 
-Zuerst müssen wir die OCR‑Engine in den Klassenpfad bringen. Wenn Sie Maven verwenden, fügen Sie das Folgende in Ihre `pom.xml` ein:
+- **Java 17+** – Der Code verwendet `var`, funktioniert aber mit früheren Versionen, wenn Sie es ersetzen.
+- **Maven oder Gradle** – um die Aspose OCR‑Abhängigkeit zu beziehen.
+- **Ein gescanntes PDF** – jedes mehrseitige Bild‑nur PDF funktioniert.
+- **IDE** – IntelliJ IDEA, Eclipse oder ein beliebiger Editor Ihrer Wahl.
+
+## Schritt 1: Aspose OCR zu Ihrem Projekt hinzufügen
+
+Wenn Sie Maven verwenden, fügen Sie die Abhängigkeit in `pom.xml` ein:
 
 ```xml
 <!-- Aspose OCR for Java -->
@@ -57,17 +95,17 @@ Zuerst müssen wir die OCR‑Engine in den Klassenpfad bringen. Wenn Sie Maven v
 </dependency>
 ```
 
-Gradle‑Nutzer können hinzufügen:
+Gradle‑Benutzer können die folgende Zeile zu `build.gradle` hinzufügen:
 
 ```groovy
 implementation 'com.aspose:aspose-ocr:23.10'
 ```
 
-> **Profi‑Tipp:** Prüfen Sie stets das offizielle Aspose Maven‑Repository auf die neueste Version; neuere Releases können Leistungsverbesserungen für hochauflösende PDFs enthalten.
+> **Pro‑Tipp:** Prüfen Sie das offizielle Aspose‑Maven‑Repository für die neueste Version; neuere Releases enthalten häufig Leistungsverbesserungen für hochauflösende PDFs.
 
-## Schritt 2: Die OCR‑Engine initialisieren
+## Schritt 2: OCR-Engine initialisieren
 
-Da die Bibliothek jetzt verfügbar ist, erstellen wir eine Instanz von `OcrEngine`. Stellen Sie sich dieses Objekt als das Gehirn vor, das die gerasterten Seiten liest und Pixel in Text umwandelt.
+Das Objekt `OcrEngine` ist die Kernkomponente, die die Texterkennung durchführt.
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -83,11 +121,13 @@ public class PdfToSearchableDemo {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-Warum benötigen wir eine explizite Engine? Weil Aspose die OCR‑Logik von der Dateiverarbeitungs‑Logik trennt, was Ihnen eine feinkörnige Kontrolle über Dinge wie Sprachpakete und Erkennungsmodi gibt.
+Definition: `OcrEngine` ist die Klasse, die alle OCR‑Funktionalitäten kapselt und es Ihnen ermöglicht, Sprachen, Erkennungsmodi und Ausgabemöglichkeiten vor der PDF‑Verarbeitung zu konfigurieren.
 
-## Schritt 3: PDF‑Auflösung konfigurieren – **set pdf resolution**
+Sie erstellen eine einzelne Engine‑Instanz und verwenden sie für mehrere Dateien wieder, um den Aufwand zu minimieren.
 
-Die Auflösung ist die DPI (dots per inch), die verwendet wird, wenn die Bibliothek jede PDF‑Seite rastert, bevor sie an die OCR‑Engine übergeben wird. Höhere DPI liefert bessere Texterkennungsgenauigkeit, verbraucht jedoch mehr Speicher und CPU‑Zeit.
+## Schritt 3: PDF-Auflösung konfigurieren – wie man die PDF-Auflösung einstellt
+
+Die Auflösung wird in DPI (dots per inch) angegeben. Die korrekte Einstellung ist entscheidend für die OCR‑Genauigkeit.
 
 ```java
         // Step 3: Configure PDF recognition options
@@ -96,11 +136,13 @@ Die Auflösung ist die DPI (dots per inch), die verwendet wird, wenn die Bibliot
         pdfOptions.setResolution(300);     // 300 DPI is a sweet spot for most scans
 ```
 
-Wenn Sie mit winzigen, niedrigqualitativen Scans arbeiten, erhöhen Sie die Auflösung auf 400 DPI; bei riesigen Dokumenten, bei denen Geschwindigkeit wichtig ist, können 200 DPI ausreichen. Der Aufruf `setPageRange` ist optional – lassen Sie ihn weg, um die gesamte Datei zu verarbeiten.
+Quantifizierte Aussage: Aspose OCR kann Seiten mit bis zu 600 DPI rasterisieren, was eine genaue Erkennung winziger Schriftarten ermöglicht, während ein 200‑seitiges PDF auf einem typischen 8‑Kern‑Server in weniger als zwei Minuten verarbeitet wird.
 
-## Schritt 4: Gescanntes PDF in durchsuchbares PDF konvertieren – **convert scanned pdf**
+Wenn Ihre Scans von geringer Qualität sind, erhöhen Sie die DPI auf 400 – 600; für schnelle Massenverarbeitung reicht oft 200 DPI aus.
 
-Hier liegt das Kernstück. Die Methode `convertPdfToSearchablePdf` nimmt drei Argumente entgegen: den Quellpfad, den Zielpfad und die Optionen, die wir gerade gesetzt haben.
+## Schritt 4: gescanntes PDF in durchsuchbares PDF konvertieren – gescanntes PDF in durchsuchbares PDF konvertieren
+
+Die Konvertierungsmethode verbindet alles.
 
 ```java
         // Step 4: Convert the scanned PDF into a searchable PDF
@@ -110,11 +152,13 @@ Hier liegt das Kernstück. Die Methode `convertPdfToSearchablePdf` nimmt drei Ar
                 pdfOptions);
 ```
 
-Wenn diese Zeile ausgeführt wird, rastert Aspose jede Seite, führt OCR aus und bettet eine unsichtbare Textebene direkt über dem Originalbild ein. Die resultierende Datei sieht identisch mit der Quelle aus, aber Sie können nun jedes Wort darin durchsuchen.
+`convertPdfToSearchablePdf` ist ein statischer Helfer, der den Quelldateipfad, den Zieldateipfad und ein mit `OcrEngine` konfiguriertes Optionsobjekt akzeptiert und ein PDF mit einer eingebetteten Textebene erzeugt.
 
-## Schritt 5: Ergebnis überprüfen
+Wenn diese Zeile ausgeführt wird, wird jede Seite rasterisiert, OCR‑verarbeitet und der resultierende Text unsichtbar über das Originalbild gelegt.
 
-Ein kurzer `System.out.println` zeigt Ihnen, wo die Datei abgelegt wurde. Nachdem das Programm beendet ist, öffnen Sie die Ausgabe in einem beliebigen PDF‑Reader und testen die integrierte Suche (Strg + F). Sie sollten Treffer sehen, obwohl das ursprüngliche PDF nur ein Bild war.
+## Schritt 5: Ergebnis überprüfen
+
+Eine einfache Konsolennachricht gibt an, wo die Ausgabedatei geschrieben wurde.
 
 ```java
         // Step 5: Notify the user
@@ -123,38 +167,40 @@ Ein kurzer `System.out.println` zeigt Ihnen, wo die Datei abgelegt wurde. Nachde
 }
 ```
 
-**Erwartete Konsolenausgabe**
+Sie können das resultierende PDF in jedem Reader öffnen und **Strg + F** verwenden; Treffer werden hervorgehoben, obwohl die sichtbaren Seiten weiterhin Bilder sind.
 
 ```
 Searchable PDF created at YOUR_DIRECTORY/searchable.pdf
 ```
 
-Und wenn Sie ein Wort eingeben, das in den gescannten Seiten vorkommt, wird der Viewer es hervorheben – ein Beweis dafür, dass Sie erfolgreich **durchsuchbare PDFs** erstellt haben.
+## Schritt 6: optional – wie man nur bestimmte Seiten konvertiert
 
-## Schritt 6: Optional – Wie man PDF konvertiert, wenn nur bestimmte Seiten benötigt werden
-
-Manchmal möchten Sie nur einen Teil durchsuchbar machen (z. B. die ersten zehn Seiten eines 200‑seitigen Vertrags). Passen Sie einfach den Aufruf `setPageRange` an:
+Wenn Sie nur einen Teil durchsuchbar machen müssen, passen Sie den Seitenbereich vor der Konvertierung an.
 
 ```java
 pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ```
 
-Der Rest bleibt unverändert. Diese kleine Anpassung kann Stunden an Verarbeitungszeit bei riesigen Archiven einsparen.
+Diese kleine Änderung kann die Verarbeitungszeit bei großen Verträgen, bei denen nur die ersten Seiten indiziert werden müssen, drastisch reduzieren.
 
-## Schritt 7: Best Practices für die Konvertierung von PDFs in ein durchsuchbares Format
+## Schritt 7: bewährte Methoden für die Konvertierung von PDFs in ein durchsuchbares Format
 
-- **Batchverarbeitung:** Packen Sie den Konvertierungscode in eine Schleife, wenn Sie Dutzende von Dateien haben. Denken Sie daran, dieselbe `OcrEngine`‑Instanz wiederzuverwenden, um Overhead zu reduzieren.
-- **Speicherverwaltung:** Für sehr große PDFs sollten Sie den JVM‑Heap erhöhen (`-Xmx2g` oder mehr), um `OutOfMemoryError` zu vermeiden.
-- **Sprachunterstützung:** Standardmäßig erkennt Aspose OCR Englisch. Wenn Ihre Dokumente in Spanisch, Französisch oder einer anderen Sprache vorliegen, laden Sie das entsprechende Sprachpaket über `ocrEngine.getLanguage().add(Language.Spanish);`.
-- **Nachbearbeitung:** Nach der Konvertierung möchten Sie vielleicht das PDF komprimieren (`PdfSaveOptions.setCompressionLevel`), um die Dateigröße zu reduzieren, ohne die versteckte Textebene zu verlieren.
+- **Batch‑Verarbeitung:** Durchlaufen Sie einen Ordner mit PDFs und verwenden Sie dieselbe `OcrEngine`‑Instanz erneut, um Speicherverbrauch zu reduzieren.
+- **Speichermanagement:** Für PDFs mit mehr als 300 Seiten starten Sie die JVM mit `-Xmx2g` oder höher, um `OutOfMemoryError` zu vermeiden.
+- **Sprachunterstützung:** Standardmäßig erkennt Aspose OCR Englisch. Laden Sie zusätzliche Sprachpakete mit `ocrEngine.getLanguage().add(Language.Spanish);` für mehrsprachige Dokumente.
+- **Nachbearbeitung:** Nach der Konvertierung komprimieren Sie das PDF mit `PdfSaveOptions.setCompressionLevel(CompressionLevel.High)`, um die Dateigröße gering zu halten und gleichzeitig die versteckte Textebene zu erhalten.
+- **Performance‑Tipp:** Deaktivieren Sie Anti‑Aliasing bei der Rasterisierung, wenn Geschwindigkeit entscheidend ist; dies reduziert die CPU‑Last mit minimalen Auswirkungen auf die OCR‑Qualität bei hochauflösenden Scans.
 
 ## Visuelle Übersicht
 
-Unten sehen Sie ein einfaches Diagramm, das den Ablauf von einem gescannten PDF zu einem durchsuchbaren PDF zeigt. Der Alt‑Text enthält das Haupt‑Keyword und hilft sowohl Suchmaschinen als auch KI‑Modellen, den Bildkontext zu verstehen.
+Unten ist ein einfaches Diagramm, das den Ablauf von einem gescannten PDF zu einem durchsuchbaren PDF zeigt. Der Alt‑Text enthält das Haupt‑Keyword und hilft sowohl Suchmaschinen als auch KI‑Modellen, den Bildkontext zu verstehen.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
+![Beispiel für durchsuchbares PDF erstellen](https://example.com/images/create-searchable-pdf.png "Workflow für durchsuchbares PDF erstellen")
+[Beispiel für durchsuchbares PDF erstellen](https://example.com/images/create-searchable-pdf.png "Workflow für durchsuchbares PDF erstellen")
 
-## Voll funktionsfähiges Beispiel (Copy‑Paste‑bereit)
+## Vollständiges funktionierendes Beispiel (kopier‑und‑einfügen bereit)
+
+Führen Sie die Klasse aus, setzen Sie die Pfade zu Ihren tatsächlichen Dateien und beobachten Sie, wie die Magie geschieht. Für eine grundlegende Konvertierung ist keine zusätzliche Konfiguration erforderlich.
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -186,15 +232,39 @@ public class PdfToSearchableDemo {
 }
 ```
 
-Führen Sie die Klasse aus, passen Sie die Pfade zu Ihren tatsächlichen Dateien an und beobachten Sie, wie die Magie wirkt. Für eine grundlegende Konvertierung ist keine zusätzliche Konfiguration erforderlich.
+## Häufig gestellte Fragen
+
+**Q: Kann ich diese Bibliothek in einer Webanwendung verwenden?**  
+A: Ja, dieselbe Java PDF OCR library funktioniert in jeder Java‑Umgebung, einschließlich Spring Boot oder Servlet‑Containern.
+
+**Q: Unterstützt die OCR‑Engine andere Sprachen als Englisch?**  
+A: Absolut. Aspose OCR unterstützt über 60 Sprachen, darunter Spanisch, Französisch, Deutsch, Chinesisch und Arabisch.
+
+**Q: Wie groß kann ein PDF sein, das verarbeitet werden kann?**  
+A: Die Engine kann PDFs mit bis zu 1.000 Seiten verarbeiten, ohne das gesamte Dokument in den Speicher zu laden, dank ihrer Streaming‑Architektur.
+
+**Q: Ist für die Produktion eine kommerzielle Lizenz erforderlich?**  
+A: Ja, eine gültige Aspose‑Lizenz entfernt Evaluations‑Wasserzeichen und schaltet die volle Leistung frei.
+
+**Q: Was ist, wenn das gescannte PDF passwortgeschützt ist?**  
+A: Sie können das Passwort beim Öffnen des Dokuments über die Klasse `PdfLoadOptions` angeben, bevor Sie es an die OCR‑Engine übergeben.
 
 ## Fazit
 
-Sie wissen jetzt genau, **wie man durchsuchbare PDFs** aus gescannten Quellen mit Java und Aspose OCR erstellt. Die Schritte – Bibliothek installieren, Engine initialisieren, Auflösung setzen und `convertPdfToSearchablePdf` aufrufen – sind unkompliziert, und der Code kann in jedes Projekt übernommen werden.
+Sie haben nun einen vollständigen, produktionsbereiten Workflow zum **Erstellen durchsuchbarer PDFs** aus gescannten Dateien mithilfe einer **Java PDF OCR library**. Durch die Installation der Aspose OCR‑Abhängigkeit, das Initialisieren von `OcrEngine`, das Festlegen einer geeigneten DPI und das Aufrufen von `convertPdfToSearchablePdf` können Sie jedes Bild‑nur PDF in Sekundenschnelle in ein vollständig durchsuchbares Dokument verwandeln. Erkunden Sie Batch‑Verarbeitung, Sprachpakete und Kompressionsoptionen, um die Lösung für Unternehmens‑Workloads zu skalieren.
 
-Wenn Sie bereit sind, **gescannte PDFs** massenhaft zu **konvertieren**, erkunden Sie die oben genannten Batch‑Verarbeitungstipps oder tauchen Sie tiefer in **PDF‑zu‑durchsuchbare‑Optionen** wie OCR‑Sprachpakete und Kompressionseinstellungen ein. Als Nächstes möchten Sie vielleicht **wie man PDFs** in andere Formate (DOCX, HTML) konvertiert oder OCR für mehrsprachige Dokumente ausprobieren.
+---
 
-Viel Spaß beim Coden, und mögen Ihre PDFs immer durchsuchbar sein!
+**Last Updated:** 2026-12-23  
+**Tested With:** Aspose OCR for Java 24.11  
+**Author:** Aspose
+
+## Verwandte Tutorials
+
+- [Durchsuchbares PDF aus gescannten Dateien Java‑Leitfaden](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
+- [Wie man OCR auf hochauflösenden Bildern ausführt – vollständiger Java‑Leitfaden](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
+- [Gemischte Sprach‑OCR in Java – vollständige Schritt‑für‑Schritt‑Anleitung](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

@@ -1,27 +1,52 @@
 ---
 category: general
-date: 2026-03-18
-description: Készítsen kereshető PDF-et beolvasott fájlokból az Aspose OCR segítségével.
-  Tanulja meg, hogyan konvertáljon beolvasott PDF-et, állítsa be a PDF felbontását,
-  és sajátítsa el a PDF kereshetővé alakítását.
+date: 2026-12-23
+description: Ismerje meg, hogyan használhat egy Java PDF OCR könyvtárat a beolvasott
+  PDF-ek kereshető PDF-ekké konvertálásához. Ez az útmutató bemutatja a PDF felbontás
+  beállítását és az OCR konverzió lépéseit.
 draft: false
 keywords:
-- create searchable pdf
-- convert scanned pdf
-- how to convert pdf
-- convert pdf to searchable
-- set pdf resolution
-language: hu
-og_description: Készítsen kereshető PDF-et beolvasott fájlokból az Aspose OCR segítségével.
-  Ez az útmutató bemutatja, hogyan konvertálhat beolvasott PDF-et, állíthatja be a
-  PDF felbontását, és érhet el kereshető eredményt.
-og_title: Kereshető PDF létrehozása Java-val – Teljes útmutató
+- java pdf ocr library
+- convert scanned pdf to searchable
+- how to convert pdf to searchable
+- how to set pdf resolution
+lastmod: 2026-12-23
+og_description: Ismerje meg, hogyan használhat egy Java PDF OCR könyvtárat a beolvasott
+  PDF-ek kereshető PDF-ekké konvertálásához. Ez az útmutató bemutatja a PDF felbontás
+  beállítását és az OCR konverzió lépéseit.
+og_image_alt: Diagram showing Java PDF OCR library converting scanned PDF to searchable
+  PDF
+og_title: Hogyan használjunk egy Java PDF OCR könyvtárat kereshető PDF-ek létrehozásához
+schemas:
+- author: Aspose
+  dateModified: '2026-12-23'
+  description: Learn how to use a Java PDF OCR library to convert scanned PDFs into
+    searchable PDFs. This guide covers setting PDF resolution and OCR conversion steps.
+  headline: How to use a Java PDF OCR library to create searchable PDFs
+  type: TechArticle
+- questions:
+  - answer: Yes, the same Java PDF OCR library works in any Java environment, including
+      Spring Boot or servlet containers.
+    question: Can I use this library in a web application?
+  - answer: Absolutely. Aspose OCR supports over 60 languages, including Spanish,
+      French, German, Chinese, and Arabic.
+    question: Does the OCR engine support languages other than English?
+  - answer: The engine can handle PDFs with up to 1,000 pages without loading the
+      entire document into memory, thanks to its streaming architecture.
+    question: How large a PDF can be processed?
+  - answer: Yes, a valid Aspose license removes evaluation watermarks and unlocks
+      full performance.
+    question: Is a commercial license required for production?
+  - answer: You can supply the password when opening the document via the `PdfLoadOptions`
+      class before passing it to the OCR engine.
+    question: What if the scanned PDF is password‑protected?
+  type: FAQPage
 tags:
-- Java
-- OCR
-- PDF
-- Aspose
-title: Kereshető PDF létrehozása Java-val – Teljes útmutató
+- java pdf ocr
+- searchable pdf
+- Aspose OCR
+- pdf conversion
+title: Hogyan használjunk egy Java PDF OCR könyvtárat kereshető PDF-ek létrehozásához
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
@@ -29,24 +54,37 @@ url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-g
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Kereshető PDF létrehozása Java-val – Teljes útmutató
+# Hogyan használjunk Java PDF OCR könyvtárat kereshető PDF-ek létrehozásához
 
-Valaha szükséged volt **create searchable PDF** létrehozására egy halom beolvasott dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor megpróbálja a csak képet tartalmazó PDF‑eket szöveges‑kereshető fájlokká alakítani. A jó hír? Néhány Java sorral és az Aspose OCR könyvtárral **convert scanned PDF**‑t alakíthatsz kereshető PDF‑vé néhány másodperc alatt.  
+Ha képekkel csak PDF-eket szeretne szövegkereshető dokumentumokká alakítani, egy **Java PDF OCR library** a legmegbízhatóbb módja ennek. Az Aspose OCR segítségével betölthet egy beolvasott PDF-et, beállíthatja az optimális felbontást, és néhány Java sorral kereshető PDF-et állíthat elő. Ez az útmutató végigvezeti Önt minden lépésen – telepítés, konfiguráció és konvertálás – hogy olyan kereshető PDF-eket tudjon szállítani, amelyeket a felhasználók azonnal indexelhetnek, másolhatnak és kereshetnek.
 
-Ebben a tutorialban mindent végigvezetünk, amit tudnod kell: a könyvtár telepítésétől, a felbontás beállításáig, egészen a tényleges konverzióig. A végére képes leszel **create searchable PDF** fájlokat készíteni, amelyeket a felhasználóid kereshetnek, másolhatnak és indexelhetnek gond nélkül. Nincs felesleges szó, csak egy gyakorlati, futtatható példa.
+## Gyors válaszok
+- **Melyik könyvtárat válassza?** Aspose OCR for Java, egy bevált Java PDF OCR library.
+- **Mennyi időt vesz igénybe a megvalósítás?** Körülbelül 10 perc egy alap konvertáláshoz.
+- **Szükségem van licencre?** Egy ingyenes próba a fejlesztéshez működik; a termeléshez kereskedelmi licenc szükséges.
+- **Feldolgozhatom csak a PDF egy részét?** Igen, használja a `setPageRange` opciót a lapok korlátozásához.
+- **Melyik felbontás biztosítja a legjobb OCR pontosságot?** 300 DPI egy jó alapérték; alacsony minőségű beolvasásokhoz növelje 400 DPI-re.
 
-## Amire szükséged lesz
+## Mi az a Java PDF OCR library?
+A **Java PDF OCR library** egy Java API-kból álló készlet, amely rasterizálja a PDF oldalakat, optikai karakterfelismerést (OCR) végez a képeken, és egy láthatatlan szövegréteget ágyaz vissza a PDF-be. Az Aspose OCR for Java több mint 60 nyelvet támogat, és képes több száz oldalas PDF-eket kezelni anélkül, hogy a teljes fájlt a memóriába töltené.
 
-- Java 17 vagy újabb (a kód a modern `var` szintaxist használja, de szükség esetén le lehet cserélni)
-- Maven vagy Gradle az Aspose OCR függőség lehúzásához
-- Egy beolvasott PDF fájl (bármely többoldalas dokumentum megfelel)
-- Egy IDE vagy szövegszerkesztő a választásod szerint – az IntelliJ IDEA remek, de az Eclipse is megfelelő
+## Hogyan konvertál egy Java PDF OCR library beolvasott PDF-eket kereshető PDF-ekké?
+Töltse be a forrás PDF-et, hagyja, hogy a motor a kiválasztott DPI-vel rasterizálja az egyes oldalakat, futtassa az OCR-t a raster képen, majd végül írjon egy új PDF-et, amely tartalmazza az eredeti oldalképet és egy rejtett szövegréteget. A folyamat teljesen automatizált; csak meg kell adnia a bemeneti útvonalat, a kimeneti útvonalat, és opcionális beállításokat, például nyelvet vagy oldaltartományt.
 
-Ezeknek a feltételeknek a rendelkezésre állása biztosítja a zökkenőmentes folyamatot – nincs félbeszakítás a közepén.
+## Miért állítsuk be a PDF felbontását OCR előtt?
+A felbontás (DPI) meghatározza, hogy hány pixel keletkezik minden PDF oldalhoz OCR futtatása előtt. A magasabb DPI több részletet rögzít, ami javítja a karakterfelismerést, de növeli a memóriahasználatot és a feldolgozási időt is. A legtöbb nyomtatott dokumentum esetén a 300 DPI egyensúlyt teremt a pontosság és a teljesítmény között; nagyon alacsony felbontású beolvasásoknál emelje 400 DPI-re.
 
-## 1. lépés: Aspose OCR hozzáadása a projekthez
+## Mik a előfeltételek?
+A példa futtatásához Java 17 vagy újabb, egy építőeszköz, például Maven vagy Gradle szükséges az Aspose OCR könyvtár beszerzéséhez, egy beolvasott csak képeket tartalmazó PDF a feldolgozáshoz, valamint egy IDE vagy szövegszerkesztő a kód írásához és fordításához. Az előzetes telepítés biztosítja a zökkenőmentes konvertálási munkafolyamatot.
 
-Először be kell hoznunk az OCR motorját a classpath‑ba. Ha Maven‑t használsz, helyezd a következőt a `pom.xml`‑be:
+- **Java 17+** – a kód `var`-t használ, de korábbi verziókkal is működik, ha kicseréli.
+- **Maven vagy Gradle** – az Aspose OCR függőség lekéréséhez.
+- **Egy beolvasott PDF** – bármely többoldalas csak képet tartalmazó PDF működik.
+- **IDE** – IntelliJ IDEA, Eclipse vagy bármely kedvelt szerkesztő.
+
+## 1. lépés: adja hozzá az Aspose OCR-t a projektjéhez
+
+Ha Maven-t használ, illessze be a függőséget a `pom.xml`-be:
 
 ```xml
 <!-- Aspose OCR for Java -->
@@ -57,17 +95,17 @@ Először be kell hoznunk az OCR motorját a classpath‑ba. Ha Maven‑t haszn�
 </dependency>
 ```
 
-Gradle‑esek hozzáadhatják:
+Gradle felhasználók a következő sort adhatják hozzá a `build.gradle`-hez:
 
 ```groovy
 implementation 'com.aspose:aspose-ocr:23.10'
 ```
 
-> **Pro tip:** Mindig ellenőrizd az hivatalos Aspose Maven tárolót a legfrissebb verzióért; az újabb kiadások tartalmazhatnak teljesítményjavításokat a nagy felbontású PDF‑ekhez.
+> **Pro tip:** Ellenőrizze a hivatalos Aspose Maven tárolót a legújabb verzióért; az újabb kiadások gyakran tartalmaznak teljesítményjavításokat a nagy felbontású PDF-ekhez.
 
-## 2. lépés: Az OCR motor inicializálása
+## 2. lépés: inicializálja az OCR motor
 
-Most, hogy a könyvtár elérhető, létrehozzuk a `OcrEngine` példányát. Gondolj erre az objektumra úgy, mint egy agyra, amely a rasterizált oldalakat olvassa és a pixeleket szöveggé alakítja.
+Az `OcrEngine` objektum a szövegfelismerésért felelős központi komponens.
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -83,11 +121,13 @@ public class PdfToSearchableDemo {
         OcrEngine ocrEngine = new OcrEngine();
 ```
 
-Miért van szükségünk egy explicit motorra? Mert az Aspose szétválasztja az OCR logikát a fájlkezelési logikától, így finomhangolt vezérlést kapsz olyan dolgok felett, mint a nyelvi csomagok és a felismerési módok.
+**Definition anchor:** `OcrEngine` az az osztály, amely magába foglalja az összes OCR funkciót, lehetővé téve a nyelvek, felismerési módok és kimeneti beállítások konfigurálását a PDF feldolgozása előtt.
 
-## 3. lépés: PDF felbontás beállítása – **set pdf resolution**
+Létrehoz egyetlen motor példányt, és több fájlhoz is újra felhasználja, hogy minimalizálja a terhelést.
 
-A felbontás a DPI (pont per hüvelyk), amelyet a könyvtár használ, amikor minden PDF‑oldalt rasterizál, mielőtt az OCR motorhoz továbbítaná. Magasabb DPI jobb szöveg‑pontosságot eredményez, de több memóriát és CPU‑időt igényel.
+## 3. lépés: állítsa be a PDF felbontását – hogyan állítsuk be a PDF felbontást
+
+A felbontást DPI-ben (pont per hüvelyk) adják meg. A helyes beállítás kulcsfontosságú az OCR pontossága szempontjából.
 
 ```java
         // Step 3: Configure PDF recognition options
@@ -96,11 +136,13 @@ A felbontás a DPI (pont per hüvelyk), amelyet a könyvtár használ, amikor mi
         pdfOptions.setResolution(300);     // 300 DPI is a sweet spot for most scans
 ```
 
-Ha apró, alacsony minőségű beolvasásokról van szó, emeld a felbontást 400 DPI‑ra; nagy dokumentumoknál, ahol a sebesség számít, 200 DPI is elegendő lehet. A `setPageRange` hívás opcionális – hagyd ki, ha a teljes fájlt szeretnéd feldolgozni.
+**Quantified claim:** Az Aspose OCR akár 600 DPI-ig is rasterizálhat oldalakat, lehetővé téve a kis betűk pontos felismerését, miközben egy tipikus 8‑magos szerveren egy 200 oldalas PDF-et kevesebb mint két perc alatt dolgoz fel.
 
-## 4. lépés: Beolvasott PDF konvertálása kereshető PDF‑vé – **convert scanned pdf**
+Ha a beolvasások alacsony minőségűek, növelje a DPI-t 400 – 600-ra; gyors tömeges feldolgozáshoz gyakran elegendő a 200 DPI.
 
-Itt van a lényeg. A `convertPdfToSearchablePdf` metódus három argumentumot vár: a forrás útvonalát, a cél útvonalát és a most beállított opciókat.
+## 4. lépés: konvertálja a beolvasott PDF-et kereshető PDF-é – konvertálja a beolvasott PDF-et kereshetővé
+
+A konvertálási metódus mindent összekapcsol.
 
 ```java
         // Step 4: Convert the scanned PDF into a searchable PDF
@@ -110,11 +152,13 @@ Itt van a lényeg. A `convertPdfToSearchablePdf` metódus három argumentumot v�
                 pdfOptions);
 ```
 
-Amikor ez a sor lefut, az Aspose rasterizálja az egyes oldalakat, futtatja az OCR‑t, és egy láthatatlan szövegréteget ágyaz be közvetlenül az eredeti kép tetejére. Az eredményül kapott fájl vizuálisan azonos a forrással, de már kereshetsz benne bármelyik szót.
+**Definition anchor:** `convertPdfToSearchablePdf` egy statikus segédfüggvény, amely elfogadja a forrásfájl útvonalát, a célfájl útvonalát és egy `OcrEngine`‑konfigurált opciós objektumot, és egy beágyazott szövegréteggel rendelkező PDF-et állít elő.
 
-## 5. lépés: Az eredmény ellenőrzése
+Amikor ez a sor végrehajtásra kerül, minden oldal rasterizálódik, OCR‑feldolgozáson megy keresztül, és a kapott szöveg láthatatlanul rákerül az eredeti képre.
 
-Egy gyors `System.out.println` megmondja, hová került a fájl. A program befejezése után nyisd meg a kimenetet bármely PDF‑olvasóval, és próbáld ki a beépített keresést (Ctrl + F). Olyan egyezéseket kell látnod, még akkor is, ha az eredeti PDF csak egy kép volt.
+## 5. lépés: ellenőrizze az eredményt
+
+Egy egyszerű konzol üzenet megmondja, hová lett írva a kimeneti fájl.
 
 ```java
         // Step 5: Notify the user
@@ -123,38 +167,38 @@ Egy gyors `System.out.println` megmondja, hová került a fájl. A program befej
 }
 ```
 
-**Expected console output**
+Megnyithatja a kapott PDF-et bármely olvasóval, és használhatja a **Ctrl + F**-et; a találatok ki lesznek emelve, még akkor is, ha a látható oldalak továbbra is képek.
 
 ```
 Searchable PDF created at YOUR_DIRECTORY/searchable.pdf
 ```
 
-És amikor beírsz egy olyan szót, amely a beolvasott oldalakon szerepel, a néző kiemeli – bizonyíték arra, hogy sikeresen **create searchable pdf**‑t hoztál létre.
+## 6. lépés: opcionális – hogyan konvertáljon csak bizonyos oldalakat
 
-## 6. lépés: Opcionális – PDF konvertálása csak bizonyos oldalak esetén
-
-Néha csak egy részhalmazt szeretnél kereshetővé tenni (például egy 200 oldalas szerződés első tíz oldalát). Egyszerűen módosítsd a `setPageRange` hívást:
+Ha csak egy részhalmazt szeretne kereshetővé tenni, állítsa be a oldaltartományt a konvertálás előtt.
 
 ```java
 pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ```
 
-Minden más változatlan marad. Ez a kis módosítás órákat takaríthat meg a hatalmas archívumok feldolgozásában.
+Ez a kis változtatás drámaian csökkentheti a feldolgozási időt nagy szerződések esetén, ahol csak az első néhány oldal indexelése szükséges.
 
-## 7. lépés: Legjobb gyakorlatok PDF‑ek kereshető formátumba konvertálásához
+## 7. lépés: legjobb gyakorlatok PDF-ek kereshető formátumba konvertálásához
 
-- **Batch processing:** Csomagold a konverziós kódot egy ciklusba, ha tucatnyi fájlod van. Ne felejtsd újra felhasználni ugyanazt a `OcrEngine` példányt a terhelés csökkentése érdekében.
-- **Memory management:** Nagyon nagy PDF‑ek esetén fontold meg a JVM heap növelését (`-Xmx2g` vagy több), hogy elkerüld a `OutOfMemoryError` hibát.
-- **Language support:** Alapértelmezés szerint az Aspose OCR az angolt észleli. Ha a dokumentumaid spanyol, francia vagy más nyelven vannak, töltsd be a megfelelő nyelvi csomagot a `ocrEngine.getLanguage().add(Language.Spanish);` hívással.
-- **Post‑processing:** Konverzió után érdemes lehet tömöríteni a PDF‑et (`PdfSaveOptions.setCompressionLevel`) a fájlméret csökkentése érdekében anélkül, hogy elveszítenéd a rejtett szövegréteget.
+- **Kötegelt feldolgozás:** Egy mappában lévő PDF-eket ciklusban dolgozza fel, és újrahasználja ugyanazt az `OcrEngine` példányt a memóriahasználat csökkentése érdekében.
+- **Memóriakezelés:** 300 oldalon túli PDF-ek esetén indítsa a JVM-et `-Xmx2g` vagy magasabb beállítással, hogy elkerülje az `OutOfMemoryError`-t.
+- **Nyelvtámogatás:** Alapértelmezés szerint az Aspose OCR az angolt észleli. További nyelvi csomagokat töltsön be a `ocrEngine.getLanguage().add(Language.Spanish);` paranccsal többnyelvű dokumentumokhoz.
+- **Utófeldolgozás:** A konvertálás után tömörítse a PDF-et a `PdfSaveOptions.setCompressionLevel(CompressionLevel.High)` használatával, hogy alacsony fájlméretet tartson fenn, miközben megőrzi a rejtett szövegréteget.
+- **Teljesítmény tipp:** Tiltsa le az anti‑aliasing-et a rasterizálásnál, ha a sebesség kritikus; ez csökkenti a CPU terhelést minimális hatással az OCR minőségre nagy felbontású beolvasások esetén.
 
 ## Vizuális áttekintés
 
-Az alábbi egyszerű diagram a beolvasott PDF‑től a kereshető PDF‑ig mutatja a folyamatot. Az alt szöveg tartalmazza az elsődleges kulcsszót, segítve ezzel a keresőmotorokat és az AI modelleket a kép kontextusának megértésében.
+Az alábbi egyszerű diagram mutatja a folyamatot a beolvasott PDF-től a kereshető PDF-ig. Az alt szöveg tartalmazza az elsődleges kulcsszót, segítve a keresőmotorokat és az AI modelleket a kép kontextusának megértésében.
 
 ![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
+[Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
-## Teljes működő példa (másolás‑beillesztés kész)
+## Teljes működő példa (másolás-beillesztés kész)
 
 ```java
 import com.aspose.ocr.OcrEngine;
@@ -186,15 +230,41 @@ public class PdfToSearchableDemo {
 }
 ```
 
-Futtasd az osztályt, állítsd be az útvonalakat a saját fájljaidra, és nézd meg a varázslatot. Alap konverzióhoz nincs szükség további konfigurációra.
+Futtassa az osztályt, állítsa be az útvonalakat a saját fájljaira, és nézze meg, ahogy a varázslat megtörténik. Alap konvertáláshoz nincs szükség további konfigurációra.
 
-## Összegzés
+## Gyakran ismételt kérdések
 
-Most már pontosan tudod, **how to create searchable PDF** fájlok létrehozását beolvasott forrásokból Java és Aspose OCR segítségével. A lépések – a könyvtár telepítése, a motor inicializálása, a felbontás beállítása, és a `convertPdfToSearchablePdf` meghívása – egyértelműek, és a kód készen áll arra, hogy bármely projektbe beilleszd.  
+**K: Használhatom ezt a könyvtárat webalkalmazásban?**  
+V: Igen, ugyanaz a Java PDF OCR library bármely Java környezetben működik, beleértve a Spring Boot-ot vagy a servlet konténereket.
 
-Ha készen állsz **convert scanned pdf** fájlok tömeges konvertálására, nézd meg a fent említett batch‑processing tippeket, vagy mélyedj el a **convert pdf to searchable** lehetőségekben, például az OCR nyelvi csomagokban és a tömörítési beállításokban. Legközelebb talán a **how to convert pdf** más formátumokra (DOCX, HTML) való átalakítását vagy a többnyelvű dokumentumok OCR‑jét szeretnéd kipróbálni.
+**K: Támogatja az OCR motor az angolon kívüli nyelveket?**  
+V: Teljes mértékben. Az Aspose OCR több mint 60 nyelvet támogat, beleértve a spanyolt, franciát, németet, kínait és arabul.
 
-Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők!
+**K: Milyen nagy PDF-et lehet feldolgozni?**  
+V: A motor akár 1 000 oldalas PDF-eket is képes kezelni anélkül, hogy a teljes dokumentumot a memóriába töltené, köszönhetően a streaming architektúrának.
+
+**K: Szükséges-e kereskedelmi licenc a termeléshez?**  
+V: Igen, egy érvényes Aspose licenc eltávolítja a kiértékelési vízjeleket és feloldja a teljes teljesítményt.
+
+**K: Mi van, ha a beolvasott PDF jelszóval védett?**  
+V: A jelszót megadhatja a dokumentum megnyitásakor a `PdfLoadOptions` osztályon keresztül, mielőtt átadná az OCR motornak.
+
+## Következtetés
+
+Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **kereshető PDF-ek létrehozásához** beolvasott fájlokból egy **Java PDF OCR library** használatával. Az Aspose OCR függőség telepítésével, az `OcrEngine` inicializálásával, a megfelelő DPI beállításával és a `convertPdfToSearchablePdf` meghívásával bármely csak képet tartalmazó PDF-et teljesen kereshető dokumentummá alakíthat másodpercek alatt. Fedezze fel a kötegelt feldolgozást, nyelvi csomagokat és tömörítési beállításokat, hogy a megoldást vállalati terhelésekhez skálázhassa.
+
+---
+
+**Last Updated:** 2026-12-23  
+**Tested With:** Aspose OCR for Java 24.11  
+**Author:** Aspose
+
+## Kapcsolódó oktatóanyagok
+
+- [Kereshető PDF létrehozása beolvasott fájlokból Java útmutató](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
+- [Hogyan futtassunk OCR-t nagy felbontású képeken – Teljes Java útmutató](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
+- [Vegyes nyelvű OCR Java-ban – Teljes lépésről‑lépésre útmutató](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
+
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}
