@@ -1,31 +1,30 @@
 ---
 category: general
-date: 2026-08-22
-description: Aspose OCR for Java kullanarak bir görüntüden vehicle identification
-  number'ı nasıl okuyacağınızı öğrenin. Bu öğreticide adım adım VIN'i çıkarma, vehicle
-  identification number'ı tespit etme ve fotoğraftan VIN'i verimli bir şekilde okuma
-  gösterilmektedir.
+date: 2026-12-23
+description: Aspose OCR read VIN in Java'ı kullanarak bir fotoğraftan araç tanımlama
+  numarasını hızlı ve doğru bir şekilde nasıl çıkaracağınızı öğrenin.
 draft: false
+images:
+- /java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/og-image.png
 keywords:
-- read vehicle identification number
+- aspose ocr read vin
 - how to read vin java
-- aspose ocr java tutorial
-- extract text from image
-- vehicle identification number detection
-lastmod: 2026-08-22
-og_description: Aspose OCR for Java kullanarak bir görüntüden vehicle identification
-  number'ı okuyun. VIN'i hızlı ve doğru bir şekilde çıkarmak için bu özlü öğreticiyi
-  izleyin.
-og_image_alt: Screenshot of Java code extracting VIN from a car photo using Aspose
-  OCR
-og_title: Java ile bir görüntüden vehicle identification number'ı okuyun
+- vehicle identification number extraction
+- java ocr tutorial
+- read vin from image
+lastmod: 2026-12-23
+og_description: Aspose OCR read VIN in Java, bir fotoğraftan araç tanımlama numarasını
+  saniyeler içinde çıkarmanızı sağlar. Doğru sonuçlar elde etmek için bu adım adım
+  kılavuzu izleyin.
+og_image_alt: Developer view of Java code extracting a VIN from a car photo using
+  Aspose OCR
+og_title: Aspose OCR read VIN in Java – araç kimlik numarasını hızlıca çıkarın
 schemas:
 - author: Aspose
-  dateModified: '2026-08-22'
-  description: Learn how to read vehicle identification number from an image using
-    Aspose OCR for Java. This tutorial shows step‑by‑step how to extract VIN, detect
-    vehicle identification number, and read VIN from photo efficiently.
-  headline: Read vehicle identification number from an image with Java
+  dateModified: '2026-12-23'
+  description: Learn how to use Aspose OCR read VIN in Java to extract a vehicle identification
+    number from a photo quickly and accurately.
+  headline: Aspose OCR read VIN in Java – extract vehicle ID number fast
   type: TechArticle
 - questions:
   - answer: Yes. The same Aspose OCR classes work inside any Java application, including
@@ -49,7 +48,7 @@ tags:
 - Java
 - Aspose
 - vehicle identification number
-title: Java ile bir görüntüden vehicle identification number'ı okuyun
+title: Aspose OCR read VIN in Java – araç kimlik numarasını hızlıca çıkarın
 url: /tr/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
@@ -57,37 +56,36 @@ url: /tr/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Görselden Java ile araç tanımlama numarasını okuyun
+# Aspose OCR read VIN in Java – araç kimlik numarasını hızlıca çıkar
 
-Her zaman **görselden metin çıkarmak** gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Bir filo yönetim sistemi geliştiriyor olun ya da sadece hobi projesi için bir arabanın VIN'ini taramak isteyin, **araç tanımlama numarasını (VIN) bir fotoğraftan nasıl okuyacağınızı** öğrenmek yaygın bir zorluktur. Bu öğreticide **Aspose OCR for Java** kullanarak **VIN nasıl çıkarılır** göstereceğiz ve ayrıca resmin belirli bir bölgesinde **araç tanımlama numarasını** nasıl **tespit edeceğinizi** ele alacağız.
-
-Bunu şöyle düşünün: Görsel gürültülü bir kalabalık, VIN ise bulmaya çalıştığınız o tek arkadaş. OCR motoruna **metin tanıma bölgesi** kullanarak tam olarak nerede bakması gerektiğini söyleyerek doğruluk ve hızı büyük ölçüde artırırsınız. Hazır mısınız? Hadi başlayalım.
+If you need to **read a vehicle identification number (VIN) from a photo** and you’re working in Java, you’ve come to the right place. In this tutorial we’ll walk you through using **Aspose OCR read VIN** to pull the 17‑character VIN string from an image, isolate the region that contains it, and validate the result. Whether you’re building a fleet‑management dashboard or a one‑off VIN‑lookup tool, the steps below give you a reliable, production‑ready solution.
 
 ## Hızlı cevaplar
-- **VIN çıkarımını hangi kütüphane yönetir?** Aspose OCR for Java.
+- **VIN çıkarımını hangi kütüphane yönetir?** Aspose OCR read VIN in Java.
 - **Kaç satır kod gerekir?** Yaklaşık on satır ve birkaç yapılandırma adımı.
-- **Birden fazla fotoğrafı aynı anda işleyebilir miyim?** Evet, mantığı basit bir döngüye sarabilirsiniz.
+- **Birden fazla fotoğrafı aynı anda işleyebilir miyim?** Evet – mantığı basit bir döngüye sarın.
 - **Üretim için lisansa ihtiyacım var mı?** Geçerli bir Aspose OCR lisansı deneme filigranını kaldırır.
 - **Hangi Java sürümü gereklidir?** JDK 8 veya daha yenisi.
 
-## Araç tanımlama numarasını okuma nedir?
-Araç tanımlama numarasını okuma işlemi, bir aracın dijital fotoğrafını alır ve araçta kodlanmış 17 karakterlik VIN dizisini döndürür. İşlem, önce görüntüyü ön işleme, ardından VIN'i içeren ilgi bölgesini izole etme, OCR uygulayarak karakterleri tanıma ve son olarak sonucu VIN format kurallarına göre doğrulama adımlarını izler.
+## Aspose OCR read VIN nedir?
+Aspose OCR read VIN, Java için Aspose OCR'un bir görüntüden araç kimlik numarasını çıkaran özellik setidir. Görüntüyü ön işleyerek, VIN'i içeren ilgi bölgesi (ROI) üzerine odaklanarak, OCR uygulayarak ve son olarak 17 karakterlik sonucu VIN format kurallarına göre doğrulayarak çalışır.
 
-## Neden Aspose OCR for Java kullanmalı?
-Aspose OCR, **50+ giriş formatını** (JPEG, PNG, BMP, TIFF dahil) destekler ve **yüzlerce sayfalık belgeleri** tüm dosyayı belleğe yüklemeden işleyebilir. Tipik bir 2 GHz sunucuda yapılan benchmark testlerinde, 300 KB bir fotoğraftan VIN çıkarmak **150 ms'nin altında** sürer ve filo yönetimi panoları için gerçek zamanlı performans sağlar.
+## Neden Java’da Aspose OCR read VIN kullanmalısınız?
+Aspose OCR read VIN, **50+ giriş formatını** (JPEG, PNG, BMP, TIFF, GIF, PDF) işler ve **çok sayıda sayfalı belgeleri** tüm dosyayı belleğe yüklemeden işleyebilir. 2 GHz bir sunucuda yapılan benchmark testlerinde, 300 KB bir fotoğraftan VIN çıkarmak **150 ms’nin altında** sürer ve filo yönetimi panoları için gerçek zamanlı performans sağlar.
 
-## Gerekenler
-Kodlamaya başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
+## Gereksinimler
+Başlamadan önce aşağıdaki öğelere ihtiyacınız olacak:
 
 - **Java Development Kit (JDK) 8+** – herhangi bir yeni sürüm çalışır.
 - **Aspose OCR for Java** kütüphanesi (2026‑01‑02 tarihindeki en son sürüm, ör. `aspose-ocr-23.8.jar`).
-- Açık bir VIN içeren bir görüntü dosyası (ör. `car_photo.jpg`).
-- Tercih ettiğiniz bir IDE veya basit bir metin editörü ve bir terminal.
+- VIN'i açıkça gösteren bir görüntü dosyası (örneğin, `car_photo.jpg`).
+- Sevdiğiniz IDE veya basit bir metin düzenleyici ve bir terminal.
 
-Hepsi bu—ağır çerçeveler yok, bulut anahtarları yok. Sadece saf Java ve tek bir JAR.
+Hepsi bu kadar – ağır çerçeveler yok, bulut anahtarları yok, sadece saf Java ve tek bir JAR.
 
-## Adım 1 – Projenizi kurun ve Aspose OCR'i içe aktarın
-İlk olarak, OCR sınıflarını kodumuza erişilebilir hâle getirmemiz gerekiyor. Maven kullanıyorsanız, bağımlılığı ekleyin:
+## Adım 1 – projenizi kurun ve Aspose OCR'yi içe aktarın
+
+İlk olarak, OCR sınıflarını kodunuzda kullanılabilir hale getirin. Maven kullanıyorsanız, bağımlılığı ekleyin:
 
 ```xml
 <dependency>
@@ -97,38 +95,45 @@ Hepsi bu—ağır çerçeveler yok, bulut anahtarları yok. Sadece saf Java ve t
 </dependency>
 ```
 
-Manuel yolu tercih ediyorsanız, `aspose-ocr-23.8.jar` dosyasını projenizin `libs` klasörüne koyun ve sınıf yoluna ekleyin.
+Manuel yolu tercih ediyorsanız, `aspose-ocr-23.8.jar` dosyasını projenizin `libs` klasörüne bırakın ve sınıf yoluna ekleyin.
 
-> **Pro ipucu:** JAR dosyasını `src` klasörünüzün yanına koyun; bu, daha sonra sınıf yolu sorunlarını önler.
+> **Pro ipucu:** JAR dosyasını `src` klasörünüzün yanına koyun; bu daha sonra sınıf yolu sorunlarını önler.
 
-## Adım 2 – VIN'i içeren ilgi bölgesini (ROI) tanımlayın
-Çoğu araba fotoğrafında VIN, genellikle ön camın yakınında veya sürücünün kapısında öngörülebilir bir konuma damgalanmıştır. OCR motoruna *tam olarak* nerede bakması gerektiğini söyleyerek yanlış pozitifleri azaltırız. Java'da ROI, `java.awt.Rectangle` ile ifade edilir.
+## Adım 2 – VIN'i tutan ilgi bölgesini (ROI) tanımlayın
+
+Çoğu araba fotoğrafı VIN'i öngörülebilir bir konuma yerleştirir – genellikle ön camın yakınında veya sürücü tarafı kapısında. OCR motoruna tam olarak nerede bakması gerektiğini söyleyerek yanlış pozitifleri azaltırsınız. Java’da ROI, `java.awt.Rectangle` ile ifade edilir.
+
+`java.awt.Rectangle`, x, y, genişlik ve yükseklik ile tanımlanan dikdörtgen bir alanı temsil eder.
 
 ```java
 // Step 2: Define the ROI where the VIN lives (x, y, width, height) in pixels
 Rectangle vinRegion = new Rectangle(120, 450, 400, 80);
 ```
 
-Bu sayılar neden? Sadece bir örnek; görüntü çözünürlüğünüze göre ayarlamanız gerekecek. Temel fikir, VIN'i sıkıca çevreleyen **metin tanıma bölgesi** tanımlamaktır, başka bir şey değil.
+Bu sayılar neden? Sadece bir örnek; görüntü çözünürlüğünüze göre ayarlamanız gerekir. Ana fikir, VIN'i sıkı bir şekilde çevreleyen **metin tanıma bölgesi** oluşturmaktır, başka bir şey değil.
 
 ## Adım 3 – Aspose OCR motorunu başlatın
-Şimdi motoru çalıştırıyoruz. `AsposeOCR` sınıfı hafiftir ve değerlendirme için lisans gerektirmez, ancak üretim için geçerli bir lisans dosyasına ihtiyacınız olacaktır.
+
+`AsposeOCR`, metin tanıma yapan Aspose OCR for Java kütüphanesinin ana giriş sınıfıdır. Hafif bir örnek oluşturur ve isteğe bağlı olarak bir lisans yüklersiniz.
 
 ```java
 // Step 3: Create an Aspose OCR engine instance
 AsposeOCR ocrEngine = new AsposeOCR();
 ```
 
-Eğer bir lisans dosyanız (`Aspose.OCR.lic`) varsa, oluşturduktan hemen sonra yükleyin:
+Bir lisans dosyanız (`Aspose.OCR.lic`) varsa, oluşturduktan hemen sonra yükleyin:
 
 ```java
 ocrEngine.setLicense("Aspose.OCR.lic");
 ```
 
-Bunu yapmak, deneme modunda görülen filigranı ortadan kaldırır.
+Lisans yüklemek, aksi takdirde görülen deneme filigranını ortadan kaldırır.
 
 ## Adım 4 – Belirtilen ROI üzerinde OCR çalıştırın
-İşte çözümün kalbi. `recognizeImage` metodunu üç argümanla çağırıyoruz: görüntü yolu, dil ve daha önce tanımladığımız ROI.
+
+İşte çözümün çekirdeği. `recognizeImage` metodunu üç argümanla çağırırsınız: görüntü yolu, dil ve daha önce tanımladığınız ROI.
+
+`recognizeImage` metodu bir görüntü dosyasını işler ve tanınan metni içeren bir `OcrResult` döndürür.
 
 ```java
 // Step 4: Recognize text within the ROI
@@ -138,10 +143,11 @@ OcrResult ocrResult = ocrEngine.recognizeImage(
         vinRegion); // overload that accepts ROI
 ```
 
-Kısa bir not: `RecognitionLanguage.ENGLISH` çoğu VIN için çalışır çünkü VIN'ler büyük harf ve rakamlardan oluşur. Eğer Latin dışı karakterleri (ör. Kiril plakalar) desteklemeniz gerekirse, enum'u buna göre değiştirin.
+Kısa bir not: `RecognitionLanguage.ENGLISH`, VIN'lerin çoğu büyük harf ve rakamlardan oluştuğu için çalışır. Eğer Latin dışı karakterleri (ör. Kiril plakalar) desteklemeniz gerekirse, enum'u buna göre değiştirin.
 
 ## Adım 5 – VIN'i çıkarın, temizleyin ve doğrulayın
-OCR sonucu rastgele boşluklar veya satır sonları içerebilir. Çıktıyı kırpıp basit bir doğrulama yapalım: VIN'ler tam 17 karakter uzunluğunda olmalı ve sadece harf (I, O, Q hariç) ve rakam içermelidir.
+
+`OcrResult`, tanınan metni ve güven puanlarını içeren OCR motoru tarafından döndürülen nesnedir. Ham sonuç, gereksiz boşluklar veya satır sonları içerebilir, bu yüzden onu kırpıp basit bir doğrulama yaparsınız: VIN'ler tam olarak 17 karakter uzunluğunda olmalı ve sadece harf (I, O, Q hariç) ve rakamlardan oluşmalıdır.
 
 ```java
 // Step 5: Clean up the OCR output
@@ -157,10 +163,11 @@ if (isValidVin) {
 }
 ```
 
-Neden bu regex? VIN standardı tarafından yasaklanan belirsiz karakterler I, O ve Q'yu dışarı çıkarır. Bu ekstra kontrol, özellikle görüntü kalitesi mükemmel olmadığında **araç tanımlama numarasını** güvenilir bir şekilde **tespit etmenize** yardımcı olur.
+Düzenli ifade, VIN standardının yasakladığı belirsiz karakterler I, O ve Q'yu hariç tutar. Bu ek kontrol, özellikle görüntü kalitesi mükemmel olmadığında **araç kimlik numarasını** güvenilir bir şekilde tespit etmenize yardımcı olur.
 
 ## Tam çalışan örnek
-Hepsini bir araya getirdiğimizde, işte eksiksiz, çalıştırmaya hazır bir Java sınıfı. `RoiExample.java` dosyasına kopyalayıp yapıştırarak çalıştırabilirsiniz.
+
+Hepsini bir araya getirerek, işte tam ve çalıştırmaya hazır bir Java sınıfı. `RoiExample.java` dosyasına kopyalayıp yapıştırarak çalıştırabilirsiniz.
 
 ```java
 import com.aspose.ocr.*;
@@ -197,7 +204,8 @@ public class RoiExample {
 ```
 
 ### Beklenen çıktı
-Görselde `1HGCM82633A004352` gibi net bir VIN varsa, şu çıktıyı göreceksiniz:
+
+Görüntü `1HGCM82633A004352` gibi net bir VIN içeriyorsa, şu çıktıyı görürsünüz:
 
 ```
 Detected VIN: 1HGCM82633A004352
@@ -205,17 +213,17 @@ Detected VIN: 1HGCM82633A004352
 
 OCR zorlanırsa (ör. bulanık karakterler), konsol ham dizeyi ve bir uyarıyı gösterir, ROI'yi ayarlamanız veya görüntü kalitesini artırmanız için sizi yönlendirir.
 
-## Java’da araç tanımlama numarasını nasıl okuyabilirsiniz?
-Görseli yükleyin, VIN plakasının etrafına sıkı bir `Rectangle` ayarlayın, `recognizeImage` metodunu çağırın ve ardından 17 karakterlik regex kontrolünü uygulayın—bu bütün akış modern bir dizüstü bilgisayarda 200 ms'nin altında gerçekleşir. Direkt cevap: **Odaklanmış bir ROI ile Aspose OCR’in `recognizeImage` metodunu kullanın ve sonucu VIN‑özel bir düzenli ifadeyle doğrulayın**.
+## Java’da araç kimlik numarasını nasıl okursunuz?
+Görüntüyü yükleyin, VIN plakasının etrafına sıkı bir `Rectangle` ayarlayın, `recognizeImage` metodunu çağırın ve ardından 17 karakterlik regex kontrolünü uygulayın—bu tüm akış modern bir dizüstü bilgisayarda 200 ms’nin altında gerçekleşir. Doğrudan cevap: **Odaklanmış bir ROI ile Aspose OCR’nin `recognizeImage` metodunu kullanın ve sonucu VIN‑özel bir düzenli ifadeyle doğrulayın**.
 
 ## Doğruluğu artırmak için ipuçları
-- **Kontrastı artırın** OCR'a vermeden önce. Basit histogram eşitlemesi büyük fark yaratabilir.
-- **Yeniden boyutlandırın** görüntüyü, VIN'in en az 150 px yüksekliğinde olmasını sağlayın; OCR motorları daha büyük yazı tiplerini sever.
-- **Farklı ROI şekilleriyle deneyin**—bazen biraz daha uzun bir dikdörtgen, motoru destekleyen hafif gölgeleri yakalar.
+- **Kontrastı artırın** OCR'ye vermeden önce. Basit histogram eşitlemesi büyük fark yaratabilir.
+- **Yeniden boyutlandırın** görüntüyü, böylece VIN yüksekliğinde en az 150 px kaplasın; OCR motorları daha büyük fontları sever.
+- **Farklı ROI şekilleriyle deneyin**—bazen biraz daha yüksek bir dikdörtgen, motoru destekleyen hafif gölgeleri yakalar.
 - **`RecognitionLanguage.AUTODETECT` kullanın** VIN'in İngilizce dışı karakterler içerebileceğini düşünüyorsanız (nadir, ancak bazı pazarlarda mümkün).
 
-## Birden fazla görüntüden VIN çıkarmak (toplu işleme)
-Birçok fotoğrafı aynı anda işlemek için, tüm görüntü dosyalarını tek bir dizine koyun ve her resmi yükleyen, aynı ROI ayarlarını uygulayan, OCR motorunu çalıştıran ve doğrulanmış VIN'i saklayan veya yazdıran bir döngüyle yineleyin. Bu yaklaşım, tek bir OCR örneği yeniden kullanılarak bellek kullanımını düşük tutar.
+## Birden fazla görüntüden VIN'i çıkarmak (toplu işleme)
+Tüm görüntü dosyalarını tek bir dizine koyup bir döngüyle her resmi yükleyerek, aynı ROI ayarlarını uygulayarak, OCR motorunu çalıştırarak ve doğrulanmış VIN'i saklayarak veya yazdırarak birden fazla fotoğrafı aynı anda işleyin. Bu yaklaşım, tek bir OCR örneği yeniden kullanılarak bellek kullanımını düşük tutar.
 
 ```java
 File folder = new File("YOUR_DIRECTORY");
@@ -230,53 +238,55 @@ for (File imgFile : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(
 
 Bu kod parçacığı, **fotoğraftan toplu olarak VIN okumanıza** olanak tanır—envanter denetimleri için mükemmeldir.
 
-## Yaygın tuzaklar ve nasıl önlenir
-| Sorun | Neden olur | Çözüm |
-|-------|------------|-------|
+## Yaygın tuzaklar ve nasıl kaçınılır
+| Sorun | Neden oluşur | Çözüm |
+|-------|--------------|-------|
 | *Garbage characters* | ROI çok büyük, arka plan gürültüsü içeriyor | `Rectangle` koordinatlarını sıkılaştırın |
-| *Partial VIN* | Görüntü çözünürlüğü çok düşük | Görüntüyü büyütün veya daha iyi bir fotoğraf çekin |
+| *Partial VIN* | Görüntü çözünürlüğü çok düşük | Görüntüyü yükseltin veya daha iyi bir fotoğraf çekin |
 | *Wrong characters (I/O/Q)* | OCR benzer şekilleri yanlış yorumluyor | Doğrulama regex'i ile sonradan işleyin |
 | *License water‑mark* | Deneme modunda çalışıyor | Geçerli bir Aspose OCR lisansı uygulayın |
 
-## Sıkça sorulan sorular
+## Sıkça Sorulan Sorular
 **S: Bu yaklaşımı bir Spring Boot mikroservisinde kullanabilir miyim?**  
 C: Evet. Aynı Aspose OCR sınıfları, Spring Boot dahil herhangi bir Java uygulamasında çalışır; OCR mantığını bir servis bean'i olarak enjekte edin.
 
-**S: Aspose OCR İngilizce dışındaki diğer dilleri destekliyor mu?**  
-C: Kesinlikle. `RecognitionLanguage` enum'u Fransızca, Almanca, İspanyolca, Çince ve daha fazlasını içerir. VIN bölgenize uygun olanı seçin.
+**S: Aspose OCR, İngilizce dışındaki diğer dilleri destekliyor mu?**  
+C: Kesinlikle. `RecognitionLanguage` enum'u Fransızca, Almanca, İspanyolca, Çince ve daha birçok dili içerir. VIN yerel ayarınıza uyanı seçin.
 
 **S: Hangi görüntü formatları kabul edilir?**  
 C: JPEG, PNG, BMP, TIFF, GIF ve hatta PDF sayfaları kutudan çıkar çıkmaz desteklenir.
 
-**S: Çok büyük partileri bellek tükenmeden nasıl yönetebilirim?**  
-C: Görüntüleri tek tek işleyin ve tek bir `AsposeOCR` örneğini yeniden kullanın; kütüphane verileri akış olarak işler ve tüm partiyi belleğe yüklemez.
+**S: Çok büyük toplu işlemleri bellek tükenmeden nasıl yönetirim?**  
+C: Görüntüleri tek tek işleyin ve tek bir `AsposeOCR` örneğini yeniden kullanın; kütüphane verileri akış olarak işler ve tüm toplu veriyi belleğe yüklemez.
 
-**S: Tanınan her karakter için güven skorları almak mümkün mü?**  
-C: Evet. `OcrResult` nesnesi, her karakter için 0 ile 1 arasında bir float döndüren `getConfidence()` metodunu içerir.
+**S: Tanınan her karakter için güven puanı almak mümkün mü?**  
+C: Evet. `OcrResult` nesnesi, her karakter için 0 ile 1 arasında bir float döndüren `getConfidence()` metoduna sahiptir.
 
 ## Sonuç
-Bu rehberde, Java’da Aspose OCR kullanarak **araç tanımlama numarasını** nasıl okuyacağınızı gösterdik; **VIN nasıl çıkarılır** ve **araç tanımlama numarası nasıl tespit edilir** sorularına odaklandık. **Metin tanıma bölgesi** tanımlayarak, motoru başlatarak ve sonucu doğrulayarak, sadece birkaç satır kodla **fotoğraftan VIN okuyabilirsiniz**.  
+Bu rehberde, Java’da Aspose OCR kullanarak **araç kimlik numarasını** nasıl **okuyacağınızı** gösterdik; özellikle **VIN'i nasıl çıkaracağınız** ve **araç kimlik numarasını tespit etme** konusuna odaklandık. Bir **metin tanıma bölgesi** tanımlayarak, motoru başlatarak ve sonucu doğrulayarak, sadece birkaç satır kodla **fotoğraftan VIN okuyabilirsiniz**.  
 
-Sırada ne var? Bu kod parçacığını bir Spring Boot mikroservisine entegre etmeyi deneyin veya VIN'i üçüncü taraf bir araç geçmişi API'sine gönderin. Ayrıca diğer OCR kütüphanelerini (Tesseract, Google Vision) deneyebilir ve doğruluklarını karşılaştırabilirsiniz—görüntü işleme dünyasının sürekli evriminde her zaman işe yarayan bir bilgi.
+Sırada ne var? Bu kod parçacığını bir Spring Boot mikroservisine entegre etmeyi deneyin veya VIN'i üçüncü taraf bir araç‑geçmişi API'sine gönderin. Ayrıca diğer OCR kütüphanelerini (Tesseract, Google Vision) deneyebilir ve doğruluklarını karşılaştırabilirsiniz—görüntü işleme dünyasının sürekli evriminde her zaman işe yarayan bir bilgi.
 
-Kodlamaktan keyif alın, ve OCR'ınız her zaman kristal gibi net olsun! 
+Kodlamaktan keyif alın, ve OCR'niz her zaman kristal gibi net olsun! 
 
-![görselden metin çıkarma örneği](https://example.com/ocr-demo.png "görselden metin çıkarma örneği")
-[görselden metin çıkarma örneği](https://example.com/ocr-demo.png "görselden metin çıkarma örneği")
+![görüntüden metin çıkarma örneği](https://example.com/ocr-demo.png "görüntüden metin çıkarma örneği")
+[görüntüden metin çıkarma örneği](https://example.com/ocr-demo.png "görüntüden metin çıkarma örneği")
 
 ---
 
-**Son Güncelleme:** 2026-08-22  
-**Test Edilen:** Aspose OCR for Java 23.8  
+**Son Güncelleme:** 2026-12-23  
+**Test Edilen Versiyon:** Aspose OCR for Java 23.8  
 **Yazar:** Aspose
 
-## İlgili Öğreticiler
+## İlgili öğreticiler
 
-- [Aspose.OCR Detect Areas Mode ile Java’da Görselden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-- [Java’da Görüntü Ön İşleme OCR ile Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-- [Aspose.OCR Kullanarak Görsellerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
+- [Java’da Aspose.OCR Detect Areas Mode ile Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [Java’da Görüntü Ön İşleme Ocr ile Doğruluğu Artırma – Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
+- [Aspose.OCR Kullanarak Görüntülerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
 {{< blocks/products/products-backtop-button >}}
