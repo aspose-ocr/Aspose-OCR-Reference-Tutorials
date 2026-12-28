@@ -237,6 +237,7 @@ public class BatchOcrDemo {
 
         ImagePreprocessingOptions ip = engine.getImagePreprocessingOptions();
         ip.set
+```
 
 
 ## What Should You Learn Next?

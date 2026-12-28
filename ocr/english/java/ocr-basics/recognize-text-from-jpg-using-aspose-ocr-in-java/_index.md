@@ -251,6 +251,7 @@ import com.aspose.ocr.*;
 public class SimpleOcr {
     public static void main(String[] args) throws Exception {
         OcrEngine engine = new OcrEngine();
+```
 
 
 ## What Should You Learn Next?

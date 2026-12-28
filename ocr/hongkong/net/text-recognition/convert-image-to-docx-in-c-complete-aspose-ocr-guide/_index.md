@@ -241,6 +241,7 @@ namespace ImageToDocxDemo
             // Step 4: Save the result as a DOCX file (convert image to DOCX)
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
+```
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 {{< /blocks/products/pf/main-container >}}

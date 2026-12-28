@@ -22,6 +22,7 @@ using Aspose.OCR;
 using System.Drawing;
 
 In this tutorial, we'll guide you through leveraging the power of Aspose.OCR for .NET to enhance your image recognition capabilities. Learn step-by-step how to retrieve choices for recognized characters, ensuring accuracy and efficiency in your applications. Elevate your OCR experience with Aspose.OCR's cutting‑edge features.
+```
 
 ## Get choices for recognized characters in OCR image recognition
 

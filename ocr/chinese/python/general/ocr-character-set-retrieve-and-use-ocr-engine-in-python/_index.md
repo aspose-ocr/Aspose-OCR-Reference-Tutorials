@@ -223,6 +223,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
+```
 
 
 ## 接下来应该学习什么？

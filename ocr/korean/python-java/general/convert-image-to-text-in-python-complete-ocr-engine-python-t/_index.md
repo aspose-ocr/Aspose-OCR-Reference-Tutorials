@@ -225,6 +225,7 @@ print(result.text)
 
 # Clean up
 image
+```
 
 
 ## What Should You Learn Next?

@@ -280,6 +280,7 @@ def main():
     result = run_ocr(engine, img)
 
     # ----
+```
 
 
 ## Co byste se měli naučit dál?

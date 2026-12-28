@@ -286,6 +286,7 @@ print(final_text)
 
 ```
 ✅ CUDA device detected: NVIDIA GeForce RTX 3080
+```
 
 
 ## What Should You Learn Next?

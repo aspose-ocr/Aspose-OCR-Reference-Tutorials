@@ -314,6 +314,7 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
+```
 
 
 ## Wat moet je hierna leren?

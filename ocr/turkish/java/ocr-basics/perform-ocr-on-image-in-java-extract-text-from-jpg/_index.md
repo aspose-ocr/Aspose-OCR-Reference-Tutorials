@@ -255,6 +255,7 @@ public class OcrDemo {
 
         // 2️⃣ OCR motorunu oluşturun
         Ocr
+```
 
 
 ## Sonra Ne Öğrenmelisiniz?

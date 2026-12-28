@@ -179,6 +179,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
+```
 
 
 ## 接下來該學什麼？

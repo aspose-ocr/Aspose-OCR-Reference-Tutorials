@@ -300,6 +300,7 @@ If the model needed to be downloaded, you’ll see a short log line like:
 
 ```
 [Info] Downloading AsposeSpellCheckModel_v1
+```
 
 
 ## What Should You Learn Next?

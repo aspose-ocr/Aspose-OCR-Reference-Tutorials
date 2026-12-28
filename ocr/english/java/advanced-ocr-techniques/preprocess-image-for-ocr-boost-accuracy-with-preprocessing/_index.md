@@ -232,6 +232,7 @@ Save this as `PreprocessDemo.java`, add the Aspose OCR JAR to your classpath (or
 ```bash
 javac -cp "path/to/aspose-ocr.jar" PreprocessDemo.java
 java -cp ".:path/to
+```
 
 
 ## What Should You Learn Next?

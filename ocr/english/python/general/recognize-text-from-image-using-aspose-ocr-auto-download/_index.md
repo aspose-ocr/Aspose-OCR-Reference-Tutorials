@@ -105,6 +105,7 @@ Here’s where the magic happens. By toggling a couple of properties you instruc
 ai = AsposeAI()
 ai.allow_auto_download = "true"          # enable auto‑download from HuggingFace
 ai.hugging_face_repo_id = "Qwen2.5-3B
+```
 
 
 ## What Should You Learn Next?

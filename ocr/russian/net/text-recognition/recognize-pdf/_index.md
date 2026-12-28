@@ -86,7 +86,6 @@ weight: 14
 
 В вашем .NET‑приложении импортируйте пространство имён Aspose.OCR, чтобы получить доступ к функционалу OCR:
 
-``` 
 ```csharp
 using System;
 using System.Collections.Generic;
@@ -94,13 +93,11 @@ using System.Drawing;
 using System.IO;
 using Aspose.OCR;
 ```
-```
 
 ## Шаг 1: Инициализация Aspose.OCR
 
 `AsposeOcr` — основной класс библиотеки Aspose.OCR, выполняющий оптическое распознавание символов на изображениях и PDF‑документах. Здесь мы определяем папку, где хранится наш PDF, и создаём объект `AsposeOcr`, который будет выполнять распознавание.
 
-``` 
 ```csharp
 // The path to the documents directory.
 string dataDir = "Your Document Directory";
@@ -108,33 +105,27 @@ string dataDir = "Your Document Directory";
 // Initialize an instance of AsposeOcr
 AsposeOcr api = new AsposeOcr();
 ```
-```
 
 ## Шаг 2: Указание пути к PDF
 
-``` 
 ```csharp
 // Image Path
 string fullPath = dataDir + "multi_page_1.pdf";
-```
 ```
 
 Замените `multi_page_1.pdf` на имя PDF, который вы хотите обработать. Этот путь будет использоваться OCR‑движком.
 
 ## Шаг 3: Распознавание PDF (OCR многостраничный PDF)
 
-``` 
 ```csharp
 // Recognize image
 List<RecognitionResult> results = api.RecognizePdf(fullPath, new DocumentRecognitionSettings { StartPage = 2, PagesNumber = 2 });
-```
 ```
 
 Метод `RecognizePdf` запускает OCR на указанных страницах. Настройте `StartPage` и `PagesNumber`, чтобы задать любой диапазон, что особенно полезно в сценариях **ocr multi page pdf**.
 
 ## Шаг 4: Вывод результатов
 
-``` 
 ```csharp
 // Print result
 int pageCounter = 0;
@@ -142,7 +133,6 @@ foreach (var result in results)
 {
     PrintRecognitionResult(result, pageCounter++);
 }
-```
 ```
 
 Цикл проходит по каждому `RecognitionResult` страницы и выводит извлечённый текст. **PrintRecognitionResult** — вспомогательный метод, который выводит OCR‑текст в консоль. Вы можете заменить `PrintRecognitionResult` своей логикой для сохранения текста в базе данных или записи в файл.

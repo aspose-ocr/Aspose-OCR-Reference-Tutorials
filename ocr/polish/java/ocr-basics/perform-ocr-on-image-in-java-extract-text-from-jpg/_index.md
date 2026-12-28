@@ -255,6 +255,7 @@ public class OcrDemo {
 
         // 2️⃣ Create the OCR engine
         Ocr
+```
 
 
 ## Co powinieneś nauczyć się dalej?
