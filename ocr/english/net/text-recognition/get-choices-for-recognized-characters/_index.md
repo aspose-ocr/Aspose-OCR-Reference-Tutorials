@@ -179,22 +179,20 @@ You can obtain help through the official Aspose community forum at [Aspose.OCR f
 ### Q5: Is there a free trial available for Aspose.OCR for .NET?
 Yes, a fully functional free trial is available for download from the Aspose website. The trial version includes all features, allowing you to evaluate the character‑choice capabilities without limitation, and it is watermarked only in the output to indicate evaluation status.
 
-## Additional FAQ (AI‑friendly)
+### Q6: How does OCR post processing improve OCR accuracy?
+By examining the alternative characters returned in the recognition characters list, you can apply context‑aware rules (e.g., dictionary checks) to select the most likely glyph, reducing mis‑recognitions.
 
-**Q: How does OCR post processing improve OCR accuracy?**  
-A: By examining the alternative characters returned in the recognition characters list, you can apply context‑aware rules (e.g., dictionary checks) to select the most likely glyph, reducing mis‑recognitions.
+### Q7: Can I filter the recognition characters list to only the top three choices?
+Yes, iterate over each `char[]` and use the first three elements, which represent the highest‑confidence alternatives.
 
-**Q: Can I filter the recognition characters list to only the top three choices?**  
-A: Yes, iterate over each `char[]` and use the first three elements, which represent the highest‑confidence alternatives.
+### Q8: Is the `RecognitionCharactersList` available for all languages?
+The list is populated for all supported languages; however, the richness of alternatives may vary depending on the language model configured in `RecognitionSettings`.
 
-**Q: Is the `RecognitionCharactersList` available for all languages?**  
-A: The list is populated for all supported languages; however, the richness of alternatives may vary depending on the language model configured in `RecognitionSettings`.
+### Q9: What .NET versions are compatible with this tutorial?
+The code works with .NET Framework 4.6+, .NET Core 3.1, .NET 5, and .NET 6+.
 
-**Q: What .NET versions are compatible with this tutorial?**  
-A: The code works with .NET Framework 4.6+, .NET Core 3.1, .NET 5, and .NET 6+.
-
-**Q: Where can I find more Aspose OCR samples?**  
-A: The official Aspose documentation and the GitHub repository contain additional examples and the full **Aspose OCR tutorial** collection.
+### Q10: Where can I find more Aspose OCR samples?
+The official Aspose documentation and the GitHub repository contain additional examples and the full **Aspose OCR tutorial** collection.
 
 ## Conclusion
 

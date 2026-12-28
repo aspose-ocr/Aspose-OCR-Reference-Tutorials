@@ -193,21 +193,24 @@ A4: Join the community at the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/
 
 A5: To unlock all features, visit the purchase page [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+### Q: Does changing the threshold affect language support?
 
-**Q: Does changing the threshold affect language support?**  
 A: No. The threshold only influences image binarization; language recognition remains unchanged.
 
-**Q: Can I set the threshold dynamically based on image analysis?**  
+### Q: Can I set the threshold dynamically based on image analysis?
+
 A: Yes. You can calculate an optimal value (e.g., using Otsu’s method) and assign it to `ThresholdValue` before calling `RecognizeImage`.
 
-**Q: Is the threshold setting available in the cloud API?**  
+### Q: Is the threshold setting available in the cloud API?
+
 A: The cloud version also supports `ThresholdValue` via the JSON request payload.
 
-**Q: What is the default threshold if I don’t specify one?**  
+### Q: What is the default threshold if I don’t specify one?
+
 A: Aspose.OCR uses an adaptive algorithm that selects a suitable threshold automatically.
 
-**Q: Will a higher threshold always improve results?**  
+### Q: Will a higher threshold always improve results?
+
 A: Not necessarily. Too high a value can erase faint characters. Test different values for your specific image set.
 
 ## Conclusion

@@ -196,22 +196,25 @@ A4: Unisciti alla community sul [forum Aspose.OCR](https://forum.aspose.com/c/oc
 
 A5: Per sbloccare tutte le funzionalità, visita la pagina di acquisto [qui](https://purchase.aspose.com/buy).
 
-## Domande frequenti
+### Q6: Cambiare la soglia influisce sul supporto linguistico?
 
-**D: Cambiare la soglia influisce sul supporto linguistico?**  
-R: No. La soglia influisce solo sulla binarizzazione dell'immagine; il riconoscimento della lingua rimane invariato.
+A6: No. La soglia influisce solo sulla binarizzazione dell'immagine; il riconoscimento della lingua rimane invariato.
 
-**D: Posso impostare la soglia dinamicamente in base all'analisi dell'immagine?**  
-R: Sì. Puoi calcolare un valore ottimale (ad esempio usando il metodo di Otsu) e assegnarlo a `ThresholdValue` prima di chiamare `RecognizeImage`.
+### Q7: Posso impostare la soglia dinamicamente in base all'analisi dell'immagine?
 
-**D: L'impostazione della soglia è disponibile nell'API cloud?**  
-R: Anche la versione cloud supporta `ThresholdValue` tramite il payload JSON della richiesta.
+A7: Sì. Puoi calcolare un valore ottimale (ad esempio usando il metodo di Otsu) e assegnarlo a `ThresholdValue` prima di chiamare `RecognizeImage`.
 
-**D: Qual è la soglia predefinita se non ne specifico una?**  
-R: Aspose.OCR utilizza un algoritmo adattivo che seleziona automaticamente una soglia adeguata.
+### Q8: L'impostazione della soglia è disponibile nell'API cloud?
 
-**D: Un valore di soglia più alto migliora sempre i risultati?**  
-R: Non necessariamente. Un valore troppo alto può cancellare caratteri deboli. Prova valori diversi per il tuo set di immagini specifico.
+A8: Anche la versione cloud supporta `ThresholdValue` tramite il payload JSON della richiesta.
+
+### Q9: Qual è la soglia predefinita se non ne specifico una?
+
+A9: Aspose.OCR utilizza un algoritmo adattivo che seleziona automaticamente una soglia adeguata.
+
+### Q10: Un valore di soglia più alto migliora sempre i risultati?
+
+A10: Non necessariamente. Un valore troppo alto può cancellare caratteri deboli. Prova valori diversi per il tuo set di immagini specifico.
 
 ## Conclusione
 

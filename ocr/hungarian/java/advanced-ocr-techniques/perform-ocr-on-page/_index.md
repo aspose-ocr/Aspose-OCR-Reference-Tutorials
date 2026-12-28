@@ -138,8 +138,6 @@ A: A könyvtár Java 8 és újabb verziókkal működik, beleértve a Java 1
 **Q: Van valamilyen teljesítmény tipp?**  
 A: Méretezd előre a nagy képeket körülbelül 300 DPI-re, és távolítsd el a felesleges színcsatornákat; ez körülbelül 40 %-kal csökkentheti a CPU időt képenként.
 
-## Gyakran ismételt kérdések (kiegészítő)
-
 **Q: Támogatja az Aspose.OCR a kézírásos szöveget?**  
 A: Igen, a motor több nyelven is tartalmaz kézírás felismerő modelleket, amelyek a nyomtatott szöveghez hasonló pontosságot biztosítanak.
 

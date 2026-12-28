@@ -196,21 +196,24 @@ R4: Únase a la comunidad en el [foro de Aspose.OCR](https://forum.aspose.com/c/
 
 R5: Para desbloquear todas las funciones, visite la página de compra [aquí](https://purchase.aspose.com/buy).
 
-## Preguntas frecuentes
+### Q: ¿Cambiar el umbral afecta el soporte de idioma?
 
-**P: ¿Cambiar el umbral afecta el soporte de idioma?**  
 R: No. El umbral solo influye en la binarización de la imagen; el reconocimiento de idioma permanece sin cambios.
 
-**P: ¿Puedo establecer el umbral de forma dinámica basándome en el análisis de la imagen?**  
+### Q: ¿Puedo establecer el umbral de forma dinámica basándome en el análisis de la imagen?
+
 R: Sí. Puede calcular un valor óptimo (p. ej., usando el método de Otsu) y asignarlo a `ThresholdValue` antes de llamar a `RecognizeImage`.
 
-**P: ¿La configuración del umbral está disponible en la API en la nube?**  
+### Q: ¿La configuración del umbral está disponible en la API en la nube?
+
 R: La versión en la nube también admite `ThresholdValue` a través del cuerpo de la solicitud JSON.
 
-**P: ¿Cuál es el umbral predeterminado si no especifico uno?**  
+### Q: ¿Cuál es el umbral predeterminado si no especifico uno?
+
 R: Aspose.OCR utiliza un algoritmo adaptativo que selecciona automáticamente un umbral adecuado.
 
-**P: ¿Un umbral más alto siempre mejora los resultados?**  
+### Q: ¿Un umbral más alto siempre mejora los resultados?
+
 R: No necesariamente. Un valor demasiado alto puede borrar caracteres tenues. Pruebe diferentes valores para su conjunto de imágenes específico.
 
 ## Conclusión

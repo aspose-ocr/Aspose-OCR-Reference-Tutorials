@@ -196,22 +196,25 @@ R4 : Rejoignez la communauté sur le [forum Aspose.OCR](https://forum.aspose.c
 
 R5 : Pour débloquer toutes les fonctionnalités, rendez‑vous sur la page d’achat [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
+### Q: Le changement de seuil affecte‑t‑il la prise en charge des langues ?
 
-**Q : Le changement de seuil affecte‑t‑il la prise en charge des langues ?**  
-R : Non. Le seuil n’influence que la binarisation de l’image ; la reconnaissance des langues reste inchangée.
+R: Non. Le seuil n’influence que la binarisation de l’image ; la reconnaissance des langues reste inchangée.
 
-**Q : Puis‑je définir le seuil dynamiquement en fonction de l’analyse de l’image ?**  
-R : Oui. Vous pouvez calculer une valeur optimale (p. ex., en utilisant la méthode d’Otsu) et l’assigner à `ThresholdValue` avant d’appeler `RecognizeImage`.
+### Q: Puis‑je définir le seuil dynamiquement en fonction de l’analyse de l’image ?
 
-**Q : Le réglage du seuil est‑il disponible dans l’API cloud ?**  
-R : La version cloud prend également en charge `ThresholdValue` via le corps de la requête JSON.
+R: Oui. Vous pouvez calculer une valeur optimale (p. ex., en utilisant la méthode d’Otsu) et l’assigner à `ThresholdValue` avant d’appeler `RecognizeImage`.
 
-**Q : Quelle est la valeur du seuil par défaut si je n’en spécifie pas ?**  
-R : Aspose.OCR utilise un algorithme adaptatif qui sélectionne automatiquement un seuil adapté.
+### Q: Le réglage du seuil est‑il disponible dans l’API cloud ?
 
-**Q : Un seuil plus élevé améliore‑t‑il toujours les résultats ?**  
-R : Pas nécessairement. Une valeur trop élevée peut effacer les caractères faibles. Testez différentes valeurs pour votre jeu d’images spécifique.
+R: La version cloud prend également en charge `ThresholdValue` via le corps de la requête JSON.
+
+### Q: Quelle est la valeur du seuil par défaut si je n’en spécifie pas ?
+
+R: Aspose.OCR utilise un algorithme adaptatif qui sélectionne automatiquement un seuil adapté.
+
+### Q: Un seuil plus élevé améliore‑t‑il toujours les résultats ?
+
+R: Pas nécessairement. Une valeur trop élevée peut effacer les caractères faibles. Testez différentes valeurs pour votre jeu d’images spécifique.
 
 ## Conclusion
 

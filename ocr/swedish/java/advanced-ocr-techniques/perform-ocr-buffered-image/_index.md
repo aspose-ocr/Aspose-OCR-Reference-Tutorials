@@ -167,23 +167,6 @@ Ladda bilden i en `BufferedImage` med `ImageIO.read(File)`. Denna metod stödjer
 | Garbled characters | Fel språkinställningar | Använd `api.setLanguage(Language.<desired>)` före `RecognizePage` |
 | Slow performance on large images | Bildens upplösning är för hög | Ändra storlek på bilden eller skicka en skalad `BufferedImage` till API:et |
 
-## Vanliga frågor (tillägg)
-
-**Q1: Kan Aspose.OCR hantera flera språk?**  
-A: Ja – det stödjer 70+ språk direkt. Ställ in målspråket med `api.setLanguage(Language.English)` (eller något annat stödjande språk).
-
-**Q2: Är Aspose.OCR kompatibel med olika bildformat?**  
-A: Absolut. PNG, JPEG, BMP, TIFF och GIF stöds alla.
-
-**Q3: Hur ofta uppdateras Aspose.OCR?**  
-A: Aspose släpper regelbundna uppdateringar. Kontrollera de senaste versionsnoterna på [documentation page](https://reference.aspose.com/ocr/java/).
-
-**Q4: Kan jag prova Aspose.OCR innan jag köper?**  
-A: Ja – en gratis provversion finns tillgänglig [here](https://releases.aspose.com/).
-
-**Q5: Var kan jag få community‑support för Aspose.OCR?**  
-A: Gå med i diskussionen på [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – Snabbreferens för Java OCR‑tutorialen
 
 **Q: Vad är det enklaste sättet att starta en **java ocr tutorial**?**  
@@ -200,6 +183,21 @@ A: Motorn är lättviktig; vanliga bilder (<2 MB) bearbetas på under en sekun
 
 **Q: Hur hanterar jag licensiering i produktion?**  
 A: Ladda din licensfil med `License license = new License(); license.setLicense("Aspose.OCR.lic");` innan du skapar `AsposeOCR`‑instansen.
+
+**Q: Kan Aspose.OCR hantera flera språk?**  
+Ja – det stödjer 70+ språk direkt. Ställ in målspråket med `api.setLanguage(Language.English)` (eller något annat stödjande språk).
+
+**Q: Är Aspose.OCR kompatibel med olika bildformat?**  
+Absolut. PNG, JPEG, BMP, TIFF och GIF stöds alla.
+
+**Q: Hur ofta uppdateras Aspose.OCR?**  
+Aspose släpper regelbundna uppdateringar. Kontrollera de senaste versionsnoterna på [documentation page](https://reference.aspose.com/ocr/java/).
+
+**Q: Kan jag prova Aspose.OCR innan jag köper?**  
+Ja – en gratis provversion finns tillgänglig [here](https://releases.aspose.com/).
+
+**Q: Var kan jag få community‑support för Aspose.OCR?**  
+Gå med i diskussionen på [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
 
 **Senast uppdaterad:** 2026-07-18  
 **Testat med:** Aspose.OCR for Java 24.11 (senaste vid skrivande)  

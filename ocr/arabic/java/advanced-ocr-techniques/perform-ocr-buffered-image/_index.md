@@ -167,23 +167,6 @@ System.out.println("Extracted text: " + result);
 | Garbled characters | إعدادات اللغة خاطئة | استخدم `api.setLanguage(Language.<desired>)` قبل `RecognizePage` |
 | Slow performance on large images | دقة الصورة عالية جدًا | قم بتغيير حجم الصورة أو مرّر `BufferedImage` مُقاسة إلى الـ API |
 
-## الأسئلة المتكررة (إضافية)
-
-**س1: هل يمكن لـ Aspose.OCR التعامل مع لغات متعددة؟**  
-ج: نعم – تدعم أكثر من 70 لغة مباشرة. اضبط اللغة المستهدفة باستخدام `api.setLanguage(Language.English)` (أو أي لغة مدعومة أخرى).
-
-**س2: هل Aspose.OCR متوافق مع صيغ صور مختلفة؟**  
-ج: بالتأكيد. PNG, JPEG, BMP, TIFF, و GIF كلها مدعومة.
-
-**س3: ما مدى تكرار تحديث Aspose.OCR؟**  
-ج: تصدر Aspose تحديثات منتظمة. تحقق من ملاحظات الإصدار الأخيرة على [صفحة الوثائق](https://reference.aspose.com/ocr/java/).
-
-**س4: هل يمكنني تجربة Aspose.OCR قبل الشراء؟**  
-ج: نعم – تجربة مجانية متاحة [هنا](https://releases.aspose.com/).
-
-**س5: أين يمكنني الحصول على دعم المجتمع لـ Aspose.OCR؟**  
-ج: انضم إلى المناقشة على [منتدى Aspose.OCR](https://forum.aspose.com/c/ocr/16).
-
 ## الأسئلة المتكررة – مرجع سريع لتعليم جافا OCR
 
 **س: ما هي أسهل طريقة لبدء **java ocr tutorial**؟**  
@@ -200,6 +183,21 @@ System.out.println("Extracted text: " + result);
 
 **س: كيف أتعامل مع الترخيص في الإنتاج؟**  
 ج: حمّل ملف الترخيص باستخدام `License license = new License(); license.setLicense("Aspose.OCR.lic");` قبل إنشاء مثيل `AsposeOCR`.
+
+**س: هل يمكن لـ Aspose.OCR التعامل مع لغات متعددة؟**  
+ج: نعم – تدعم أكثر من 70 لغة مباشرة. اضبط اللغة المستهدفة باستخدام `api.setLanguage(Language.English)` (أو أي لغة مدعومة أخرى).
+
+**س: هل Aspose.OCR متوافق مع صيغ صور مختلفة؟**  
+ج: بالتأكيد. PNG, JPEG, BMP, TIFF, و GIF كلها مدعومة.
+
+**س: ما مدى تكرار تحديث Aspose.OCR؟**  
+ج: تصدر Aspose تحديثات منتظمة. تحقق من ملاحظات الإصدار الأخيرة على [صفحة الوثائق](https://reference.aspose.com/ocr/java/).
+
+**س: هل يمكنني تجربة Aspose.OCR قبل الشراء؟**  
+ج: نعم – تجربة مجانية متاحة [هنا](https://releases.aspose.com/).
+
+**س: أين يمكنني الحصول على دعم المجتمع لـ Aspose.OCR؟**  
+ج: انضم إلى المناقشة على [منتدى Aspose.OCR](https://forum.aspose.com/c/ocr/16).
 
 **آخر تحديث:** 2026-07-18  
 **تم الاختبار مع:** Aspose.OCR for Java 24.11 (latest at time of writing)  

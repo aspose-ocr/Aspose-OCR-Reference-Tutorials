@@ -196,21 +196,24 @@ A4: Csatlakozzon a közösséghez a [Aspose.OCR fórumon](https://forum.aspose.c
 
 A5: Az összes funkció feloldásához látogassa meg a vásárlási oldalt [itt](https://purchase.aspose.com/buy).
 
-## Gyakran Ismételt Kérdések
+### Q: Befolyásolja a küszöb módosítása a nyelvi támogatást?
 
-**Q: Befolyásolja a küszöb módosítása a nyelvi támogatást?**  
 A: Nem. A küszöb csak a kép binarizálását érinti; a nyelvi felismerés változatlan marad.
 
-**Q: Beállíthatom a küszöböt dinamikusan a képelemzés alapján?**  
+### Q: Beállíthatom a küszöböt dinamikusan a képelemzés alapján?
+
 A: Igen. Kiszámíthat egy optimális értéket (pl. Otsu módszerrel), és a `RecognizeImage` hívása előtt a `ThresholdValue`‑nak adhatja.
 
-**Q: Elérhető a küszöb beállítása a felhő API-ban?**  
+### Q: Elérhető a küszöb beállítása a felhő API-ban?
+
 A: A felhő verzió is támogatja a `ThresholdValue`‑t a JSON kérés payloadben.
 
-**Q: Mi a alapértelmezett küszöb, ha nem adok meg egyet?**  
+### Q: Mi a alapértelmezett küszöb, ha nem adok meg egyet?
+
 A: Az Aspose.OCR adaptív algoritmust használ, amely automatikusan kiválaszt egy megfelelő küszöböt.
 
-**Q: A magasabb küszöb mindig javítja az eredményeket?**  
+### Q: A magasabb küszöb mindig javítja az eredményeket?
+
 A: Nem feltétlenül. A túl magas érték eltüntetheti a gyenge karaktereket. Teszteljen különböző értékeket a saját képkészletén.
 
 ## Következtetés

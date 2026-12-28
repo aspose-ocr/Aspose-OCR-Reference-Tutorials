@@ -174,16 +174,17 @@ A4: [Aspose.OCR 포럼](https://forum.aspose.com/c/ocr/16)에 가입하여 커�
 
 A5: 예, 기능을 살펴볼 수 있는 무료 체험판은 [여기](https://releases.aspose.com/)에서 이용할 수 있습니다.
 
-## 자주 묻는 질문
+### Q6: API가 .NET Core와 작동합니까?
 
-**Q: API가 .NET Core와 작동합니까?**  
-A: 물론입니다. Aspose.OCR은 .NET Core, .NET 5 및 이후 버전과 완벽하게 호환됩니다.
+A6: 물론입니다. Aspose.OCR은 .NET Core, .NET 5 및 이후 버전과 완벽하게 호환됩니다.
 
-**Q: 단일 이미지에서 여러 표를 처리할 수 있나요?**  
-A: 예. `RecognitionResult`를 반복하면서 감지된 각 표를 별도로 추출할 수 있습니다.
+### Q7: 단일 이미지에서 여러 표를 처리할 수 있나요?
 
-**Q: 인식된 표를 CSV로 내보낼 수 있나요?**  
-A: `result.RecognitionText`를 얻은 후 행과 열을 파싱하여 표준 .NET I/O 클래스를 사용해 CSV 파일로 작성할 수 있습니다.
+A7: 예. `RecognitionResult`를 반복하면서 감지된 각 표를 별도로 추출할 수 있습니다.
+
+### Q8: 인식된 표를 CSV로 내보낼 수 있나요?
+
+A8: `result.RecognitionText`를 얻은 후 행과 열을 파싱하여 표준 .NET I/O 클래스를 사용해 CSV 파일로 작성할 수 있습니다.
 
 ---
 

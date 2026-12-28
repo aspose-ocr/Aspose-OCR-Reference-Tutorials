@@ -185,22 +185,25 @@ Bạn có thể nhận trợ giúp qua diễn đàn cộng đồng chính thức
 
 Đúng, một bản dùng thử miễn phí đầy đủ chức năng có sẵn để tải xuống từ trang web Aspose. Phiên bản dùng thử bao gồm tất cả các tính năng, cho phép bạn đánh giá khả năng lựa chọn ký tự mà không bị giới hạn, và chỉ có watermark trong kết quả để chỉ ra trạng thái đánh giá.
 
-## Câu hỏi thường gặp bổ sung (thân thiện AI)
+### Câu 6: Xử lý hậu OCR cải thiện độ chính xác OCR như thế nào?
 
-**H: Xử lý hậu OCR cải thiện độ chính xác OCR như thế nào?**  
-Đ: Bằng cách xem xét các ký tự thay thế trả về trong danh sách `RecognitionCharactersList`, bạn có thể áp dụng các quy tắc dựa trên ngữ cảnh (ví dụ: kiểm tra từ điển) để chọn glyph có khả năng nhất, giảm sai nhận dạng.
+Bằng cách xem xét các ký tự thay thế trả về trong danh sách `RecognitionCharactersList`, bạn có thể áp dụng các quy tắc dựa trên ngữ cảnh (ví dụ: kiểm tra từ điển) để chọn glyph có khả năng nhất, giảm sai nhận dạng.
 
-**H: Tôi có thể lọc danh sách ký tự nhận dạng chỉ lấy ba lựa chọn hàng đầu không?**  
-Đ: Có, lặp qua mỗi `char[]` và sử dụng ba phần tử đầu tiên, chúng đại diện cho các lựa chọn có độ tin cậy cao nhất.
+### Câu 7: Tôi có thể lọc danh sách ký tự nhận dạng chỉ lấy ba lựa chọn hàng đầu không?
 
-**H: `RecognitionCharactersList` có sẵn cho mọi ngôn ngữ không?**  
-Đ: Danh sách được tạo cho tất cả các ngôn ngữ được hỗ trợ; tuy nhiên, độ phong phú của các lựa chọn có thể khác nhau tùy vào mô hình ngôn ngữ được cấu hình trong `RecognitionSettings`.
+Có, lặp qua mỗi `char[]` và sử dụng ba phần tử đầu tiên, chúng đại diện cho các lựa chọn có độ tin cậy cao nhất.
 
-**H: Các phiên bản .NET nào tương thích với hướng dẫn này?**  
-Đ: Mã hoạt động với .NET Framework 4.6+, .NET Core 3.1, .NET 5, và .NET 6+.
+### Câu 8: `RecognitionCharactersList` có sẵn cho mọi ngôn ngữ không?
 
-**H: Tôi có thể tìm thêm mẫu Aspose OCR ở đâu?**  
-Đ: Tài liệu chính thức của Aspose và kho GitHub chứa các ví dụ bổ sung và bộ sưu tập **hướng dẫn Aspose OCR** đầy đủ.
+Danh sách được tạo cho tất cả các ngôn ngữ được hỗ trợ; tuy nhiên, độ phong phú của các lựa chọn có thể khác nhau tùy vào mô hình ngôn ngữ được cấu hình trong `RecognitionSettings`.
+
+### Câu 9: Các phiên bản .NET nào tương thích với hướng dẫn này?
+
+Mã hoạt động với .NET Framework 4.6+, .NET Core 3.1, .NET 5, và .NET 6+.
+
+### Câu 10: Tôi có thể tìm thêm mẫu Aspose OCR ở đâu?
+
+Tài liệu chính thức của Aspose và kho GitHub chứa các ví dụ bổ sung và bộ sưu tập **hướng dẫn Aspose OCR** đầy đủ.
 
 ## Kết luận
 

@@ -165,23 +165,6 @@ System.out.println("Extracted text: " + result);
 | 文字化け | 言語設定が間違っている | `RecognizePage` の前に `api.setLanguage(Language.<desired>)` を使用してください。 |
 | 大きな画像での処理が遅い | 画像解像度が高すぎる | 画像をリサイズするか、スケールされた `BufferedImage` を API に渡してください。 |
 
-## よくある質問 (追加)
-
-**Q1: Aspose.OCR は複数言語に対応していますか？**  
-A: はい – 70 以上の言語を標準でサポートしています。`api.setLanguage(Language.English)`（または他のサポート言語）で対象言語を設定してください。
-
-**Q2: Aspose.OCR はさまざまな画像形式に対応していますか？**  
-A: 完全に対応しています。PNG、JPEG、BMP、TIFF、GIF がすべてサポートされています。
-
-**Q3: Aspose.OCR の更新頻度はどれくらいですか？**  
-A: Aspose は定期的にアップデートをリリースしています。最新のリリースノートは[ドキュメントページ](https://reference.aspose.com/ocr/java/)で確認してください。
-
-**Q4: 購入前に Aspose.OCR を試すことはできますか？**  
-A: はい – 無料トライアルが[こちら](https://releases.aspose.com/)で利用可能です。
-
-**Q5: Aspose.OCR のコミュニティサポートはどこで得られますか？**  
-A: [Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16)でディスカッションに参加してください。
-
 ## FAQ – Java OCR チュートリアルのクイックリファレンス
 
 **Q: **java ocr tutorial** を開始する最も簡単な方法は何ですか？**  
@@ -198,6 +181,21 @@ A: エンジンは軽量で、標準的な画像（<2 MB）は1秒未満で処
 
 **Q: 本番環境でのライセンス管理はどうすればよいですか？**  
 A: `AsposeOCR` インスタンスを作成する前に、`License license = new License(); license.setLicense("Aspose.OCR.lic");` でライセンスファイルをロードしてください。
+
+**Q: Aspose.OCR は複数言語に対応していますか？**  
+はい – 70 以上の言語を標準でサポートしています。`api.setLanguage(Language.English)`（または他のサポート言語）で対象言語を設定してください。
+
+**Q: Aspose.OCR はさまざまな画像形式に対応していますか？**  
+完全に対応しています。PNG、JPEG、BMP、TIFF、GIF がすべてサポートされています。
+
+**Q: Aspose.OCR の更新頻度はどれくらいですか？**  
+Aspose は定期的にアップデートをリリースしています。最新のリリースノートは[ドキュメントページ](https://reference.aspose.com/ocr/java/)で確認してください。
+
+**Q: 購入前に Aspose.OCR を試すことはできますか？**  
+はい – 無料トライアルが[こちら](https://releases.aspose.com/)で利用可能です。
+
+**Q: Aspose.OCR のコミュニティサポートはどこで得られますか？**  
+[Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16)でディスカッションに参加してください。
 
 **最終更新日:** 2026-07-18  
 **テスト環境:** Aspose.OCR for Java 24.11 (執筆時点での最新)  

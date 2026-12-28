@@ -250,8 +250,6 @@ If the image is blank or unreadable, the engine returns an empty string—handle
 
 이미지가 비어 있거나 읽을 수 없는 경우, 엔진은 빈 문자열을 반환합니다—진행하기 전에 `string.IsNullOrWhiteSpace(extractedText)` 로 해당 경우를 처리하세요.
 
-## Frequently Asked Questions (FAQs)
-
 ## 자주 묻는 질문 (FAQs)
 
 **Q: Aspose.OCR이 손글씨 텍스트를 지원하나요?**  

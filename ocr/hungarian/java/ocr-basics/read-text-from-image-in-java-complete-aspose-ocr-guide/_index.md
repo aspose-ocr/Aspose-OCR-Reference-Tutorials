@@ -134,7 +134,22 @@ If the output looks garbled, double‑check:
 2. The image is clear—high contrast and legible characters improve OCR quality.  
 3. Whether spell correction is needed; sometimes turning it off yields a more faithful transcription.
 
-## Gyakran feltett változatok
+## Gyakran feltett kérdések
+
+**Q: Használhatom ezt kereskedelmi alkalmazásban?**  
+**A: Igen, a termeléshez érvényes Aspose licenc szükséges; egy ingyenes próba elérhető értékeléshez.**
+
+**Q: Támogatja az Aspose OCR a többoldalas PDF‑eket?**  
+**A: Teljes mértékben. A motor rasterizálja minden oldalt és sorban feldolgozza őket, összefűzött szöveget visszaadva.**
+
+**Q: Mely Java verziók kompatibilisek?**  
+**A: A könyvtár működik Java 8, 11, 17 és későbbi kiadásokkal.**
+
+**Q: Hogyan javíthatom a pontosságot zajos szkenneléseknél?**  
+**A: Engedélyezd a helyesírás‑javítást, növeld a DPI‑t, és opcionálisan előfeldolgozd a képet (pl. binarizálás) az OCR előtt.**
+
+**Q: Van korlátozás a kép méretére?**  
+**A: Az Aspose OCR képes akár **100 megapixeles** képeket kezelni a teljes fájl memóriába töltése nélkül, streaming architektúrájának köszönhetően.  
 
 ### 1. Szöveg olvasása PDF oldalról
 
@@ -165,23 +180,6 @@ Running this will **recognize text from picture** files, **convert image to text
 - **Alacsony felbontású képek** – Increase the DPI in `EngineOptions` to 300–600 for better accuracy.  
 - **Nem angol szöveg** – Set the language property (`engineOptions.setLanguage(Language.FRENCH)`) before calling `recognize()`.  
 - **Memóriahasználat nagy kötegek esetén** – Reuse a single `OcrEngine` instance and call `reset()` between files to free resources.
-
-## Gyakran feltett kérdések
-
-**Q: Használhatom ezt kereskedelmi alkalmazásban?**  
-**A: Igen, a termeléshez érvényes Aspose licenc szükséges; egy ingyenes próba elérhető értékeléshez.**
-
-**Q: Támogatja az Aspose OCR a többoldalas PDF‑eket?**  
-**A: Teljes mértékben. A motor rasterizálja minden oldalt és sorban feldolgozza őket, összefűzött szöveget visszaadva.**
-
-**Q: Mely Java verziók kompatibilisek?**  
-**A: A könyvtár működik Java 8, 11, 17 és későbbi kiadásokkal.**
-
-**Q: Hogyan javíthatom a pontosságot zajos szkenneléseknél?**  
-**A: Engedélyezd a helyesírás‑javítást, növeld a DPI‑t, és opcionálisan előfeldolgozd a képet (pl. binarizálás) az OCR előtt.**
-
-**Q: Van korlátozás a kép méretére?**  
-**A: Az Aspose OCR képes akár **100 megapixeles** képeket kezelni a teljes fájl memóriába töltése nélkül, streaming architektúrájának köszönhetően.  
 
 ## Következtetés
 

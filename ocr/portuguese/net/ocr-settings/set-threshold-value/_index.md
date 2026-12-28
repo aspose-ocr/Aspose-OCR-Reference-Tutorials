@@ -196,22 +196,25 @@ A4: Junte‑se à comunidade no [fórum Aspose.OCR](https://forum.aspose.com/c/o
 
 A5: Para desbloquear todos os recursos, visite a página de compra [aqui](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes (FAQ)
+### Q6: Alterar o limiar afeta o suporte a idiomas?
 
-**Q: Alterar o limiar afeta o suporte a idiomas?**  
-A: Não. O limiar influencia apenas a binarização da imagem; o reconhecimento de idioma permanece inalterado.
+A6: Não. O limiar influencia apenas a binarização da imagem; o reconhecimento de idioma permanece inalterado.
 
-**Q: Posso definir o limiar dinamicamente com base na análise da imagem?**  
-A: Sim. Você pode calcular um valor ideal (ex.: usando o método de Otsu) e atribuí‑lo a `ThresholdValue` antes de chamar `RecognizeImage`.
+### Q7: Posso definir o limiar dinamicamente com base na análise da imagem?
 
-**Q: A configuração do limiar está disponível na API de nuvem?**  
-A: A versão em nuvem também suporta `ThresholdValue` via o payload JSON da requisição.
+A7: Sim. Você pode calcular um valor ideal (ex.: usando o método de Otsu) e atribuí‑lo a `ThresholdValue` antes de chamar `RecognizeImage`.
 
-**Q: Qual é o limiar padrão se eu não especificar um?**  
-A: Aspose.OCR usa um algoritmo adaptativo que seleciona automaticamente um limiar adequado.
+### Q8: A configuração do limiar está disponível na API de nuvem?
 
-**Q: Um limiar mais alto sempre melhora os resultados?**  
-A: Não necessariamente. Um valor muito alto pode apagar caracteres fracos. Teste diferentes valores para seu conjunto específico de imagens.
+A8: A versão em nuvem também suporta `ThresholdValue` via o payload JSON da requisição.
+
+### Q9: Qual é o limiar padrão se eu não especificar um?
+
+A9: Aspose.OCR usa um algoritmo adaptativo que seleciona automaticamente um limiar adequado.
+
+### Q10: Um limiar mais alto sempre melhora os resultados?
+
+A10: Não necessariamente. Um valor muito alto pode apagar caracteres fracos. Teste diferentes valores para seu conjunto específico de imagens.
 
 ## Conclusão
 

@@ -141,19 +141,20 @@ A4: Sorular sormak ve toplulukla etkileşimde bulunmak için [Aspose.OCR forumun
 ### Q5: Aspose.OCR için geçici lisanslar mevcut mu?
 A5: Evet, kısa vadeli test veya değerlendirme için geçici bir lisansı [buradan](https://purchase.aspose.com/temporary-license/) alabilirsiniz.
 
-## Ek Sıkça Sorulan Sorular
-
-**S: Çok sayfalı bir PDF'den **how to recognize text** nasıl çıkarabilirim?**  
+### Q6: Çok sayfalı bir PDF'den
+A6: how to recognize text** nasıl çıkarabilirim?**
 A: Her PDF sayfasını bir görüntüye (ör. PNG) dönüştürün ve aynı `RecognizeImage` metodunu her sayfada çalıştırın.
 
-**S: Aspose.OCR el yazısı notlar için **text extraction .net** destekliyor mu?**  
+### Q7: Aspose.OCR el yazısı notlar için
+A7: text extraction .net** destekliyor mu?**
 A: Motor el yazısı tanıma içerir, ancak sonuçlar görüntü kalitesi ve el yazısının netliğine bağlıdır.
 
-**S: Toplu olarak **extract text from png** dosyalarını çıkarmanın en iyi yolu nedir?**  
+### Q8: Toplu olarak
+A8: extract text from png** dosyalarını çıkarmanın en iyi yolu nedir?**
 A: Bir klasördeki tüm PNG dosyalarını döngüyle enumerate eden, her biri için `RecognizeImage` çağıran ve çıktıyı bir CSV ya da veritabanına kaydeden bir döngü yazın.
 
-**S: Belirli bir font için doğruluğu artırmak amacıyla OCR motorunu özelleştirebilir miyim?**  
-A: Evet, `AsposeOcr` örneğinde `Language` ve `RecognitionOptions` özelliklerini ayarlayarak tanıma işlemini ince ayar yapabilirsiniz.
+### Q9: Belirli bir font için doğruluğu artırmak amacıyla OCR motorunu özelleştirebilir miyim?
+A9: Evet, `AsposeOcr` örneğinde `Language` ve `RecognitionOptions` özelliklerini ayarlayarak tanıma işlemini ince ayar yapabilirsiniz.
 
 ## Sonuç
 

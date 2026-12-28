@@ -177,22 +177,20 @@ Du kan få hjälp via det officiella Aspose‑community‑forumet på [Aspose.OC
 ### Q5: Finns det en gratis provversion för Aspose.OCR för .NET?
 Ja, en fullt funktionell gratis provversion finns att ladda ner från Aspose‑webbplatsen. Provversionen innehåller alla funktioner, så att du kan utvärdera tecken‑alternativsfunktionerna utan begränsning, och den är endast vattenmärkt i resultatet för att indikera utvärderingsstatus.
 
-## Ytterligare FAQ (AI‑vänlig)
+### Q6: Hur förbättrar OCR‑efterbehandling OCR‑noggrannheten?
+Genom att granska de alternativa tecken som returneras i listan över igenkännings‑tecken kan du tillämpa kontext‑medvetna regler (t.ex. ordboks‑kontroller) för att välja den mest sannolika glyfen, vilket minskar felaktiga igenkänningar.
 
-**Q: Hur förbättrar OCR‑efterbehandling OCR‑noggrannheten?**  
-A: Genom att granska de alternativa tecken som returneras i listan över igenkännings‑tecken kan du tillämpa kontext‑medvetna regler (t.ex. ordboks‑kontroller) för att välja den mest sannolika glyfen, vilket minskar felaktiga igenkänningar.
+### Q7: Kan jag filtrera listan över igenkännings‑tecken till endast de tre bästa alternativen?
+Ja, iterera över varje `char[]` och använd de tre första elementen, som representerar de högst‑trovärdiga alternativen.
 
-**Q: Kan jag filtrera listan över igenkännings‑tecken till endast de tre bästa alternativen?**  
-A: Ja, iterera över varje `char[]` och använd de tre första elementen, som representerar de högst‑trovärdiga alternativen.
+### Q8: Är `RecognitionCharactersList` tillgänglig för alla språk?
+Listan fylls för alla stödda språk; dock kan variationen i alternativ variera beroende på språkmodellen som konfigurerats i `RecognitionSettings`.
 
-**Q: Är `RecognitionCharactersList` tillgänglig för alla språk?**  
-A: Listan fylls för alla stödda språk; dock kan variationen i alternativ variera beroende på språkmodellen som konfigurerats i `RecognitionSettings`.
+### Q9: Vilka .NET‑versioner är kompatibla med den här handledningen?
+Koden fungerar med .NET Framework 4.6+, .NET Core 3.1, .NET 5 och .NET 6+.
 
-**Q: Vilka .NET‑versioner är kompatibla med den här handledningen?**  
-A: Koden fungerar med .NET Framework 4.6+, .NET Core 3.1, .NET 5 och .NET 6+.
-
-**Q: Var kan jag hitta fler Aspose OCR‑exempel?**  
-A: Den officiella Aspose‑dokumentationen och GitHub‑repoet innehåller ytterligare exempel och hela **Aspose OCR‑handlednings**‑samlingen.
+### Q10: Var kan jag hitta fler Aspose OCR‑exempel?
+Den officiella Aspose‑dokumentationen och GitHub‑repoet innehåller ytterligare exempel och hela **Aspose OCR‑handlednings**‑samlingen.
 
 ## Slutsats
 

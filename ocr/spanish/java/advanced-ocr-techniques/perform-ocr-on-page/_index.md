@@ -139,8 +139,6 @@ R: La biblioteca funciona con Java 8 y posteriores, incluyendo Java 11, 17 y
 **P: ¿Algún consejo de rendimiento?**  
 R: Pre‑escalado de imágenes grandes a alrededor de 300 DPI y eliminación de canales de color innecesarios; esto puede reducir el tiempo de CPU aproximadamente un 40 % por imagen.
 
-## Preguntas frecuentes (Adicional)
-
 **P: ¿Aspose.OCR admite texto manuscrito?**  
 R: Sí, el motor incluye modelos para reconocimiento de escritura a mano en varios idiomas, ofreciendo una precisión comparable al texto impreso.
 

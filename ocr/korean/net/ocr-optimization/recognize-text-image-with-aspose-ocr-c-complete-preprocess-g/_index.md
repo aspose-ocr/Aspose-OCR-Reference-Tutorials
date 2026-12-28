@@ -247,8 +247,6 @@ If you run the same code without preprocessing, you’ll likely see garbled char
 
 전처리 없이 동일한 코드를 실행하면 “Invoice #12345” 대신 “Ivn0i#12?5”와 같은 깨진 문자를 보게 될 것입니다.
 
-## Frequently Asked Questions (FAQs)
-
 ## 자주 묻는 질문 (FAQ)
 
 ### Does this work with **Aspose OCR C#** on .NET Core?

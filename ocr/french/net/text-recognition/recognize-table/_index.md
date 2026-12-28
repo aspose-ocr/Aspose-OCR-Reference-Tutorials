@@ -155,36 +155,37 @@ Aspose.OCR pour .NET permet aux développeurs d’**extraire un tableau d’une 
 
 ## FAQ
 
-### Q1 : Aspose.OCR est‑il compatible avec tous les formats d’image ?
+### Q1: Aspose.OCR est‑il compatible avec tous les formats d’image ?
 
-A1 : Aspose.OCR prend en charge un large éventail de formats d’image, dont PNG, JPEG, BMP et GIF. Consultez la [documentation](https://reference.aspose.com/ocr/net/) pour la liste complète.
+A1: Aspose.OCR prend en charge un large éventail de formats d’image, dont PNG, JPEG, BMP et GIF. Consultez la [documentation](https://reference.aspose.com/ocr/net/) pour la liste complète.
 
-### Q2 : Puis‑je personnaliser les paramètres OCR pour des exigences de reconnaissance spécifiques ?
+### Q2: Puis‑je personnaliser les paramètres OCR pour des exigences de reconnaissance spécifiques ?
 
-A2 : Oui, Aspose.OCR propose divers paramètres pour affiner le processus de reconnaissance. Explorez la [documentation](https://reference.aspose.com/ocr/net/) pour plus de détails.
+A2: Oui, Aspose.OCR propose divers paramètres pour affiner le processus de reconnaissance. Explorez la [documentation](https://reference.aspose.com/ocr/net/) pour plus de détails.
 
-### Q3 : Comment obtenir une licence temporaire pour Aspose.OCR ?
+### Q3: Comment obtenir une licence temporaire pour Aspose.OCR ?
 
-A3 : Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) pour les tests et l’évaluation.
+A3: Obtenez une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) pour les tests et l’évaluation.
 
-### Q4 : Où puis‑je trouver le support communautaire pour Aspose.OCR ?
+### Q4: Où puis‑je trouver le support communautaire pour Aspose.OCR ?
 
-A4 : Rejoignez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour échanger avec la communauté et obtenir de l’aide.
+A4: Rejoignez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour échanger avec la communauté et obtenir de l’aide.
 
-### Q5 : Existe‑t‑il un essai gratuit d’Aspose.OCR ?
+### Q5: Existe‑t‑il un essai gratuit d’Aspose.OCR ?
 
-A5 : Oui, vous pouvez accéder à l’essai gratuit [ici](https://releases.aspose.com/) pour explorer les fonctionnalités avant d’acheter.
+A5: Oui, vous pouvez accéder à l’essai gratuit [ici](https://releases.aspose.com/) pour explorer les fonctionnalités avant d’acheter.
 
-## Questions fréquemment posées
+### Q6: L’API fonctionne‑t‑elle avec .NET Core ?
 
-**Q : L’API fonctionne‑t‑elle avec .NET Core ?**  
-R : Absolument. Aspose.OCR est entièrement compatible avec .NET Core, .NET 5 et les versions ultérieures.
+A6: Absolument. Aspose.OCR est entièrement compatible avec .NET Core, .NET 5 et les versions ultérieures.
 
-**Q : Puis‑je traiter plusieurs tableaux dans une même image ?**  
-R : Oui. En itérant sur le `RecognitionResult`, vous pouvez extraire chaque tableau détecté séparément.
+### Q7: Puis‑je traiter plusieurs tableaux dans une même image ?
 
-**Q : Est‑il possible d’exporter le tableau reconnu en CSV ?**  
-R : Après avoir obtenu `result.RecognitionText`, vous pouvez analyser les lignes et colonnes et les écrire dans un fichier CSV à l’aide des classes I/O standard de .NET.
+A7: Oui. En itérant sur le `RecognitionResult`, vous pouvez extraire chaque tableau détecté séparément.
+
+### Q8: Est‑il possible d’exporter le tableau reconnu en CSV ?
+
+A8: Après avoir obtenu `result.RecognitionText`, vous pouvez analyser les lignes et colonnes et les écrire dans un fichier CSV à l’aide des classes I/O standard de .NET.
 
 ---
 

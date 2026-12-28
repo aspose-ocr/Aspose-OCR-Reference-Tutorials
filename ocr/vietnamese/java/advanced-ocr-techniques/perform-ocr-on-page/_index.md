@@ -127,7 +127,6 @@ A: Thư viện hoạt động với Java 8 trở lên, bao gồm Java 11, 17
 **Q: Có mẹo nào về hiệu suất không?**  
 A: Thu phóng trước các hình ảnh lớn tới khoảng 300 DPI và loại bỏ các kênh màu không cần thiết; điều này có thể giảm thời gian CPU khoảng 40 % cho mỗi hình ảnh.
 
-## FAQ (Bổ sung)
 **Q: Aspose.OCR có hỗ trợ văn bản viết tay không?**  
 A: Có, engine bao gồm các mô hình nhận dạng viết tay cho một số ngôn ngữ, cung cấp độ chính xác tương đương với văn bản in.
 

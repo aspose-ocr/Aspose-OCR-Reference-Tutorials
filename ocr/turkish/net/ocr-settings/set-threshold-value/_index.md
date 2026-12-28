@@ -196,22 +196,25 @@ A4: Yardım ve tartışmalar için [Aspose.OCR forumuna](https://forum.aspose.co
 
 A5: Tüm özellikleri etkinleştirmek için satın alma sayfasını [buradan](https://purchase.aspose.com/buy) ziyaret edin.
 
-## Sık Sorulan Sorular
+### Q6: Eşik değerini değiştirmek dil desteğini etkiler mi?
 
-**S: Eşik değerini değiştirmek dil desteğini etkiler mi?**  
-C: Hayır. Eşik yalnızca görüntü ikilileştirmesini etkiler; dil tanıma değişmez.
+A6: Hayır. Eşik yalnızca görüntü ikilileştirmesini etkiler; dil tanıma değişmez.
 
-**S: Eşiği görüntü analizine dayalı dinamik olarak ayarlayabilir miyim?**  
-C: Evet. Optimal bir değer (ör. Otsu yöntemiyle) hesaplayıp `ThresholdValue`'ye atayabilirsiniz.
+### Q7: Eşiği görüntü analizine dayalı dinamik olarak ayarlayabilir miyim?
 
-**S: Bulut API'de eşik ayarı mevcut mu?**  
-C: Bulut sürümü de JSON istek yükü üzerinden `ThresholdValue`'yi destekler.
+A7: Evet. Optimal bir değer (ör. Otsu yöntemiyle) hesaplayıp `ThresholdValue`'ye atayabilirsiniz.
 
-**S: Eşik değeri belirtilmezse varsayılan ne olur?**  
-C: Aspose.OCR, uygun bir eşik seçen adaptif bir algoritma kullanır.
+### Q8: Bulut API'de eşik ayarı mevcut mu?
 
-**S: Daha yüksek bir eşik her zaman daha iyi sonuç verir mi?**  
-C: Kesinlikle değil. Çok yüksek bir değer soluk karakterleri silebilir. Görüntü setinize göre farklı değerler deneyin.
+A8: Bulut sürümü de JSON istek yükü üzerinden `ThresholdValue`'yi destekler.
+
+### Q9: Eşik değeri belirtilmezse varsayılan ne olur?
+
+A9: Aspose.OCR, uygun bir eşik seçen adaptif bir algoritma kullanır.
+
+### Q10: Daha yüksek bir eşik her zaman daha iyi sonuç verir mi?
+
+A10: Kesinlikle değil. Çok yüksek bir değer soluk karakterleri silebilir. Görüntü setinize göre farklı değerler deneyin.
 
 ## Sonuç
 

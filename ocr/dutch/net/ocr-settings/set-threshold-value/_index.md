@@ -196,21 +196,24 @@ A4: Word lid van de community op het [Aspose.OCR forum](https://forum.aspose.com
 
 A5: Om alle functies te ontgrendelen, bezoek de aankooppagina [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+### Q: Heeft het wijzigen van de drempel invloed op taalondersteuning?
 
-**Q: Heeft het wijzigen van de drempel invloed op taalondersteuning?**  
 A: Nee. De drempel beïnvloedt alleen de beeldbinarisatie; taalherkenning blijft ongewijzigd.
 
-**Q: Kan ik de drempel dynamisch instellen op basis van beeldanalyse?**  
+### Q: Kan ik de drempel dynamisch instellen op basis van beeldanalyse?
+
 A: Ja. Je kunt een optimale waarde berekenen (bijv. met de Otsu‑methode) en deze toewijzen aan `ThresholdValue` vóór het aanroepen van `RecognizeImage`.
 
-**Q: Is de drempelinstelling beschikbaar in de cloud‑API?**  
+### Q: Is de drempelinstelling beschikbaar in de cloud‑API?
+
 A: De cloud‑versie ondersteunt ook `ThresholdValue` via de JSON‑verzoekpayload.
 
-**Q: Wat is de standaarddrempel als ik er geen opgeef?**  
+### Q: Wat is de standaarddrempel als ik er geen opgeef?
+
 A: Aspose.OCR gebruikt een adaptief algoritme dat automatisch een geschikte drempel selecteert.
 
-**Q: Zal een hogere drempel altijd de resultaten verbeteren?**  
+### Q: Zal een hogere drempel altijd de resultaten verbeteren?
+
 A: Niet per se. Een te hoge waarde kan vage tekens wissen. Test verschillende waarden voor jouw specifieke beeldset.
 
 ## Conclusie

@@ -185,22 +185,25 @@ Você pode obter ajuda através do fórum oficial da comunidade Aspose em [Aspos
 
 Sim, uma versão de teste totalmente funcional está disponível para download no site da Aspose. A versão de teste inclui todos os recursos, permitindo que você avalie as capacidades de escolha de caracteres sem limitações, e possui marca d'água apenas na saída para indicar o status de avaliação.
 
-## FAQ adicional (amigável à IA)
+### Q6: Como o processamento pós-OCR melhora a precisão do OCR?
 
-**Q: Como o processamento pós-OCR melhora a precisão do OCR?**  
-A: Ao examinar os caracteres alternativos retornados na lista de caracteres de reconhecimento, você pode aplicar regras contextuais (por exemplo, verificações de dicionário) para selecionar o glifo mais provável, reduzindo erros de reconhecimento.
+Ao examinar os caracteres alternativos retornados na lista de caracteres de reconhecimento, você pode aplicar regras contextuais (por exemplo, verificações de dicionário) para selecionar o glifo mais provável, reduzindo erros de reconhecimento.
 
-**Q: Posso filtrar a lista de caracteres de reconhecimento para apenas as três principais escolhas?**  
-A: Sim, itere sobre cada `char[]` e use os três primeiros elementos, que representam as alternativas de maior confiança.
+### Q7: Posso filtrar a lista de caracteres de reconhecimento para apenas as três principais escolhas?
 
-**Q: A `RecognitionCharactersList` está disponível para todos os idiomas?**  
-A: A lista é preenchida para todos os idiomas suportados; porém, a variedade de alternativas pode variar dependendo do modelo de idioma configurado em `RecognitionSettings`.
+Sim, itere sobre cada `char[]` e use os três primeiros elementos, que representam as alternativas de maior confiança.
 
-**Q: Quais versões do .NET são compatíveis com este tutorial?**  
-A: O código funciona com .NET Framework 4.6+, .NET Core 3.1, .NET 5 e .NET 6+.
+### Q8: A `RecognitionCharactersList` está disponível para todos os idiomas?
 
-**Q: Onde posso encontrar mais exemplos de Aspose OCR?**  
-A: A documentação oficial da Aspose e o repositório GitHub contêm exemplos adicionais e a coleção completa de **tutorial Aspose OCR**.
+A lista é preenchida para todos os idiomas suportados; porém, a variedade de alternativas pode variar dependendo do modelo de idioma configurado em `RecognitionSettings`.
+
+### Q9: Quais versões do .NET são compatíveis com este tutorial?
+
+O código funciona com .NET Framework 4.6+, .NET Core 3.1, .NET 5 e .NET 6+.
+
+### Q10: Onde posso encontrar mais exemplos de Aspose OCR?
+
+A documentação oficial da Aspose e o repositório GitHub contêm exemplos adicionais e a coleção completa de **tutorial Aspose OCR**.
 
 ## Conclusão
 

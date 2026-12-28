@@ -190,22 +190,20 @@ A4: Dołącz do społeczności na [forum Aspose.OCR](https://forum.aspose.com/c/
 ### P5: Jak mogę zakupić pełną wersję Aspose.OCR dla .NET?
 A5: Aby odblokować wszystkie funkcje, odwiedź stronę zakupu [tutaj](https://purchase.aspose.com/buy).
 
-## Najczęściej zadawane pytania
+### P6: Czy zmiana progu wpływa na obsługę języków?
+A6: Nie. Próg wpływa tylko na binaryzację obrazu; rozpoznawanie języka pozostaje niezmienione.
 
-**Q: Czy zmiana progu wpływa na obsługę języków?**  
-A: Nie. Próg wpływa tylko na binaryzację obrazu; rozpoznawanie języka pozostaje niezmienione.
+### P7: Czy mogę ustawić próg dynamicznie na podstawie analizy obrazu?
+A7: Tak. Możesz obliczyć optymalną wartość (np. metodą Otsu) i przypisać ją do `ThresholdValue` przed wywołaniem `RecognizeImage`.
 
-**Q: Czy mogę ustawić próg dynamicznie na podstawie analizy obrazu?**  
-A: Tak. Możesz obliczyć optymalną wartość (np. metodą Otsu) i przypisać ją do `ThresholdValue` przed wywołaniem `RecognizeImage`.
+### P8: Czy ustawienie progu jest dostępne w API chmurowym?
+A8: Wersja chmurowa również obsługuje `ThresholdValue` poprzez ładunek żądania JSON.
 
-**Q: Czy ustawienie progu jest dostępne w API chmurowym?**  
-A: Wersja chmurowa również obsługuje `ThresholdValue` poprzez ładunek żądania JSON.
+### P9: Jaki jest domyślny próg, jeśli nie określę go?
+A9: Aspose.OCR używa adaptacyjnego algorytmu, który automatycznie wybiera odpowiedni próg.
 
-**Q: Jaki jest domyślny próg, jeśli nie określę go?**  
-A: Aspose.OCR używa adaptacyjnego algorytmu, który automatycznie wybiera odpowiedni próg.
-
-**Q: Czy wyższy próg zawsze poprawia wyniki?**  
-A: Niekoniecznie. Zbyt wysoka wartość może wymazać słabe znaki. Testuj różne wartości dla konkretnego zestawu obrazów.
+### P10: Czy wyższy próg zawsze poprawia wyniki?
+A10: Niekoniecznie. Zbyt wysoka wartość może wymazać słabe znaki. Testuj różne wartości dla konkretnego zestawu obrazów.
 
 ## Zakończenie
 

@@ -145,19 +145,24 @@ A4: 前往[Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16)提問並與社�
 
 A5: 可以，你可於[此處](https://purchase.aspose.com/temporary-license/)取得臨時授權，用於短期測試或評估。
 
-## 其他常見問題
+### Q6: 我該如何
 
-**Q: 我該如何 **how to recognize text** 從多頁 PDF 中取得文字？**  
+A6: how to recognize text** 從多頁 PDF 中取得文字？**
 A: 將每頁 PDF 轉為影像（例如 PNG），然後對每頁執行相同的 `RecognizeImage` 方法。
 
-**Q: Aspose.OCR 是否支援 **text extraction .net** 以辨識手寫筆記？**  
+### Q7: Aspose.OCR 是否支援
+
+A7: text extraction .net** 以辨識手寫筆記？**
 A: 引擎內建手寫辨識功能，但結果取決於影像品質與手寫字跡的清晰度。
 
-**Q: 大量處理 **extract text from png** 檔案的最佳方法是什麼？**  
+### Q8: 大量處理
+
+A8: extract text from png** 檔案的最佳方法是什麼？**
 A: 撰寫迴圈遍歷資料夾內所有 PNG 檔案，對每個檔案呼叫 `RecognizeImage`，並將結果存入 CSV 或資料庫。
 
-**Q: 我可以自訂 OCR 引擎以提升特定字型的辨識準確度嗎？**  
-A: 可以，透過設定 `AsposeOcr` 例項的 `Language` 與 `RecognitionOptions` 屬性來微調辨識。
+### Q9: 我可以自訂 OCR 引擎以提升特定字型的辨識準確度嗎？
+
+A9: 可以，透過設定 `AsposeOcr` 例項的 `Language` 與 `RecognitionOptions` 屬性來微調辨識。
 
 ## 結論
 

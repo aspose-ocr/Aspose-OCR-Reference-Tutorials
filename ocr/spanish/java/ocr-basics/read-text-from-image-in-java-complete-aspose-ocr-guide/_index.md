@@ -167,20 +167,26 @@ Ejecutar esto **recognize text from picture** archivos, **convert image to text*
 
 ## Preguntas frecuentes
 
-**P: ¿Puedo usar esto en una aplicación comercial?**  
-**R: Sí, se requiere una licencia válida de Aspose para uso en producción; hay una prueba gratuita disponible para evaluación.**
+**¿Puedo usar esto en una aplicación comercial?**
 
-**P: ¿Aspose OCR soporta PDFs multipágina?**  
-**R: Absolutamente. El motor rasteriza cada página y las procesa secuencialmente, devolviendo texto concatenado.**
+**Sí, se requiere una licencia válida de Aspose para uso en producción; hay una prueba gratuita disponible para evaluación.**
 
-**P: ¿Qué versiones de Java son compatibles?**  
-**R: La biblioteca funciona con Java 8, 11, 17 y versiones posteriores.**
+**¿Aspose OCR soporta PDFs multipágina?**
 
-**P: ¿Cómo mejorar la precisión en escaneos ruidosos?**  
-**R: Habilita la corrección ortográfica, incrementa el DPI y, opcionalmente, pre‑procesa la imagen (p. ej., binarización) antes del OCR.**
+**Absolutamente. El motor rasteriza cada página y las procesa secuencialmente, devolviendo texto concatenado.**
 
-**P: ¿Hay un límite al tamaño de la imagen?**  
-**R: Aspose OCR puede manejar imágenes de hasta **100 megapíxeles** sin cargar el archivo completo en memoria, gracias a su arquitectura de transmisión.**
+**¿Qué versiones de Java son compatibles?**
+
+**La biblioteca funciona con Java 8, 11, 17 y versiones posteriores.**
+
+**¿Cómo mejorar la precisión en escaneos ruidosos?**
+
+**Habilita la corrección ortográfica, incrementa el DPI y, opcionalmente, pre‑procesa la imagen (p. ej., binarización) antes del OCR.**
+
+**¿Hay un límite al tamaño de la imagen?**
+
+**Aspose OCR puede manejar imágenes de hasta**  
+100 megapíxeles** sin cargar el archivo completo en memoria, gracias a su arquitectura de transmisión.**
 
 ## Conclusión
 

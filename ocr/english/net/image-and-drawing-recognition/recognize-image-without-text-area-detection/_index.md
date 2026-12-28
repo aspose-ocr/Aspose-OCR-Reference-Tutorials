@@ -145,19 +145,24 @@ A4: Visit the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) to ask quest
 
 A5: Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/) for short‑term testing or evaluation.
 
-## Additional Frequently Asked Questions
+### Q6: How can I
 
-**Q: How can I **how to recognize text** from a multi‑page PDF?**  
+A6: how to recognize text** from a multi‑page PDF?**
 A: Convert each PDF page to an image (e.g., PNG) and run the same `RecognizeImage` method on each page.
 
-**Q: Does Aspose.OCR support **text extraction .net** for handwritten notes?**  
+### Q7: Does Aspose.OCR support
+
+A7: text extraction .net** for handwritten notes?**
 A: The engine includes handwriting recognition, but results depend on image quality and handwriting clarity.
 
-**Q: What is the best way to **extract text from png** files in bulk?**  
+### Q8: What is the best way to
+
+A8: extract text from png** files in bulk?**
 A: Write a loop that enumerates all PNG files in a folder, calls `RecognizeImage` for each, and stores the output in a CSV or database.
 
-**Q: Can I customize the OCR engine to improve accuracy for a specific font?**  
-A: Yes, you can fine‑tune recognition by setting the `Language` and `RecognitionOptions` properties on the `AsposeOcr` instance.
+### Q9: Can I customize the OCR engine to improve accuracy for a specific font?
+
+A9: Yes, you can fine‑tune recognition by setting the `Language` and `RecognitionOptions` properties on the `AsposeOcr` instance.
 
 ## Conclusion
 

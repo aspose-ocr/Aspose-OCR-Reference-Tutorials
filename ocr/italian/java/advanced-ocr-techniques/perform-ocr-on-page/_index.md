@@ -128,7 +128,6 @@ A: La libreria funziona con Java 8 e successive, inclusi Java 11, 17 e le ve
 **Q: Hai consigli per le prestazioni?**  
 A: Pre‑scala le immagini grandi a circa 300 DPI e rimuovi i canali colore non necessari; questo può ridurre il tempo CPU di circa il 40 % per immagine.
 
-## FAQ (Aggiuntive)
 **Q: Aspose.OCR supporta il testo scritto a mano?**  
 A: Sì, il motore include modelli per il riconoscimento della scrittura a mano in diverse lingue, offrendo una precisione comparabile al testo stampato.
 

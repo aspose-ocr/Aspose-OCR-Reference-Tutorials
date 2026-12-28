@@ -176,22 +176,26 @@ Resmi Aspose topluluk forumu üzerinden yardım alabilirsiniz: [Aspose.OCR forum
 ### Q5: Aspose.OCR for .NET için ücretsiz deneme mevcut mu?
 Evet, Aspose web sitesinden indirilebilen tam işlevsel bir ücretsiz deneme mevcuttur. Deneme sürümü tüm özellikleri içerir, karakter‑seçimi yeteneklerini sınırlama olmadan değerlendirmenizi sağlar ve yalnızca çıktıda değerlendirme durumunu göstermek için filigran ekler.
 
-## Ek FAQ (AI‑dostu)
+### Q6: OCR sonrası işleme OCR doğruluğunu nasıl artırır?
 
-**S: OCR sonrası işleme OCR doğruluğunu nasıl artırır?**  
-**C: Tanıma karakter listesinde dönen alternatif karakterleri inceleyerek, bağlam‑duyarlı kurallar (ör. sözlük kontrolleri) uygulayabilir ve en olası glifi seçerek hatalı tanımaları azaltabilirsiniz.**
+### Q7: Tanıma karakter listesinde dönen alternatif karakterleri inceleyerek, bağlam‑duyarlı kurallar (ör. sözlük kontrolleri) uygulayabilir ve en olası glifi seçerek hatalı tanımaları azaltabilirsiniz.
 
-**S: Tanıma karakter listesini yalnızca ilk üç seçeneğe filtreleyebilir miyim?**  
-**C: Evet, her `char[]` üzerinde döngü yapıp ilk üç elemanı kullanabilirsiniz; bunlar en yüksek güvenilirlikteki alternatifleri temsil eder.**
+### Q8: Tanıma karakter listesini yalnızca ilk üç seçeneğe filtreleyebilir miyim?
 
-**S: `RecognitionCharactersList` tüm diller için mevcut mu?**  
-**C: Liste, desteklenen tüm diller için doldurulur; ancak alternatiflerin çeşitliliği, `RecognitionSettings` içinde yapılandırılan dil modeline bağlı olarak değişebilir.**
+### Q9: Evet, her `char[]` üzerinde döngü yapıp ilk üç elemanı kullanabilirsiniz; bunlar en yüksek güvenilirlikteki alternatifleri temsil eder.
 
-**S: Bu öğretici hangi .NET sürümleriyle uyumludur?**  
-**C: Kod, .NET Framework 4.6+, .NET Core 3.1, .NET 5 ve .NET 6+ ile çalışır.**
+### Q10: `RecognitionCharactersList` tüm diller için mevcut mu?
 
-**S: Daha fazla Aspose OCR örneği nerede bulunabilir?**  
-**C: Resmi Aspose dokümantasyonu ve GitHub deposu ek örnekler ve tam **Aspose OCR öğretici** koleksiyonunu içerir.**
+### Q11: Liste, desteklenen tüm diller için doldurulur; ancak alternatiflerin çeşitliliği, `RecognitionSettings` içinde yapılandırılan dil modeline bağlı olarak değişebilir.
+
+### Q12: Bu öğretici hangi .NET sürümleriyle uyumludur?
+
+### Q13: Kod, .NET Framework 4.6+, .NET Core 3.1, .NET 5 ve .NET 6+ ile çalışır.
+
+### Q14: Daha fazla Aspose OCR örneği nerede bulunabilir?
+
+### Q15: Resmi Aspose dokümantasyonu ve GitHub deposu ek örnekler ve tam
+Aspose OCR öğretici** koleksiyonunu içerir.**
 
 ## Sonuç
 

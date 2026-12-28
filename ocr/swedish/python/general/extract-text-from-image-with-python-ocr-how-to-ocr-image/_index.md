@@ -259,14 +259,16 @@ Du bör se de extraherade tecknen skrivas ut i konsolen, vilket bekräftar att d
 
 ## Vanliga frågor
 
-**F: Fungerar detta på PDF‑filer?**  
-**S: Inte direkt. Konvertera PDF‑sidor till bilder först (t.ex. med `pdf2image`) och mata sedan varje bild till aocr.**
+**Fungerar detta på PDF‑filer?**
 
-**F: Hur snabbt är aocr jämfört med Tesseract?**  
-**S: För typiska 300 dpi‑skanningar bearbetar aocr en sida på ~0,3 s på en modern laptop—ungefär dubbelt så snabbt som vanlig Tesseract med standardinställningar.**
+**Inte direkt. Konvertera PDF‑sidor till bilder först (t.ex. med `pdf2image`) och mata sedan varje bild till aocr.**
 
-**F: Kan jag batch‑processa en mapp med bilder?**  
-**S: Absolut. Lägg `main`‑funktionen i en loop över `Path(folder).glob("*.png")` och samla resultaten i en CSV.
+**Hur snabbt är aocr jämfört med Tesseract?**
+
+**För typiska 300 dpi‑skanningar bearbetar aocr en sida på ~0,3 s på en modern laptop—ungefär dubbelt så snabbt som vanlig Tesseract med standardinställningar.**
+
+**Kan jag batch‑processa en mapp med bilder?**  
+Absolut. Lägg `main`‑funktionen i en loop över `Path(folder).glob("*.png")` och samla resultaten i en CSV.
 
 ---
 

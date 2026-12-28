@@ -127,7 +127,6 @@ A: Kütüphane Java 8 ve sonrası, Java 11, 17 ve daha yeni LTS sürümleriy
 **Q: Performans ipuçları var mı?**  
 A: Büyük görüntüleri yaklaşık 300 DPI'ye önceden ölçeklendirin ve gereksiz renk kanallarını kaldırın; bu, görüntü başına CPU süresini yaklaşık %40 azaltabilir.
 
-## SSS (Ek)
 **Q: Aspose.OCR el yazısı metni destekliyor mu?**  
 A: Evet, motor birkaç dilde el yazısı tanıma modelleri içerir ve basılı metne benzer doğruluk sağlar.
 

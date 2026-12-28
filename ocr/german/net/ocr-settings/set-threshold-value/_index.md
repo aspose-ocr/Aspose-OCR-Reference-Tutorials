@@ -196,21 +196,24 @@ A4: Treten Sie der Community im [Aspose.OCR‑Forum](https://forum.aspose.com/c/
 
 A5: Um alle Funktionen freizuschalten, besuchen Sie die Kaufseite [hier](https://purchase.aspose.com/buy).
 
-## Häufig gestellte Fragen
+### Q: Beeinflusst das Ändern des Schwellenwerts die Sprachunterstützung?
 
-**Q: Beeinflusst das Ändern des Schwellenwerts die Sprachunterstützung?**  
 A: Nein. Der Schwellenwert beeinflusst nur die Bildbinarisierung; die Spracherkennung bleibt unverändert.
 
-**Q: Kann ich den Schwellenwert dynamisch basierend auf einer Bildanalyse festlegen?**  
+### Q: Kann ich den Schwellenwert dynamisch basierend auf einer Bildanalyse festlegen?
+
 A: Ja. Sie können einen optimalen Wert berechnen (z. B. mit Otsus Methode) und ihn vor dem Aufruf von `RecognizeImage` der `ThresholdValue` zuweisen.
 
-**Q: Ist die Schwellenwert‑Einstellung in der Cloud‑API verfügbar?**  
+### Q: Ist die Schwellenwert‑Einstellung in der Cloud‑API verfügbar?
+
 A: Die Cloud‑Version unterstützt ebenfalls `ThresholdValue` über das JSON‑Anfrage‑Payload.
 
-**Q: Was ist der Standard‑Schwellenwert, wenn ich keinen angebe?**  
+### Q: Was ist der Standard‑Schwellenwert, wenn ich keinen angebe?
+
 A: Aspose.OCR verwendet einen adaptiven Algorithmus, der automatisch einen geeigneten Schwellenwert auswählt.
 
-**Q: Führt ein höherer Schwellenwert immer zu besseren Ergebnissen?**  
+### Q: Führt ein höherer Schwellenwert immer zu besseren Ergebnissen?
+
 A: Nicht unbedingt. Ein zu hoher Wert kann schwache Zeichen löschen. Testen Sie verschiedene Werte für Ihren spezifischen Bildsatz.
 
 ## Fazit

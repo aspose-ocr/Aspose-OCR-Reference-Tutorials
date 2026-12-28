@@ -171,16 +171,17 @@ A4: [Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16) に参加し
 
 A5: はい、[here](https://releases.aspose.com/) から無料トライアルにアクセスし、機能を試すことができます。
 
-## よくある質問
+### Q6: API は .NET Core で動作しますか？
 
-**Q: API は .NET Core で動作しますか？**  
-A: もちろんです。Aspose.OCR は .NET Core、.NET 5、以降のバージョンと完全に互換性があります。
+A6: もちろんです。Aspose.OCR は .NET Core、.NET 5、以降のバージョンと完全に互換性があります。
 
-**Q: 1 つの画像で複数のテーブルを処理できますか？**  
-A: はい。`RecognitionResult` を反復処理することで、検出された各テーブルを個別に抽出できます。
+### Q7: 1 つの画像で複数のテーブルを処理できますか？
 
-**Q: 認識されたテーブルを CSV にエクスポートできますか？**  
-A: `result.RecognitionText` を取得した後、行と列をパースし、標準の .NET I/O クラスを使用して CSV ファイルに書き出すことができます。
+A7: はい。`RecognitionResult` を反復処理することで、検出された各テーブルを個別に抽出できます。
+
+### Q8: 認識されたテーブルを CSV にエクスポートできますか？
+
+A8: `result.RecognitionText` を取得した後、行と列をパースし、標準の .NET I/O クラスを使用して CSV ファイルに書き出すことができます。
 
 **最終更新日:** 2026-06-19  
 **テスト環境:** Aspose.OCR 24.11 for .NET  

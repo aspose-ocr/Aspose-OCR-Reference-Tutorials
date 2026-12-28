@@ -239,14 +239,16 @@ Si le moteur OCR ne parvient pas à localiser le GPU, vous verrez un avertisseme
 
 ## Questions fréquemment posées  
 
-**Q : Puis‑je utiliser cela pour **extraire du texte d'un tiff** contenant plusieurs pages ?**  
-**R :** Oui. Chargez chaque page avec `new OcrImage("file.tif", pageIndex)` dans une boucle, puis concaténez les résultats.  
+**Puis‑je utiliser cela pour**  
+extraire du texte d'un tiff** contenant plusieurs pages ?**
 
-**Q : Et si je n’ai pas de GPU ?**  
-**R :** Remplacez simplement `ocrEngine.setDevice(OcrDevice.GPU);` par `OcrDevice.CPU`. L'API reste la même, et vous pourrez toujours **reconnaître du texte à partir d'une image**, simplement à une vitesse moindre.  
+**Oui. Chargez chaque page avec `new OcrImage("file.tif", pageIndex)` dans une boucle, puis concaténez les résultats.**
 
-**Q : Quelle est la précision de l'OCR sur les documents numérisés ?**  
-**R :** Aspose OCR indique une précision >95 % sur des scans propres de 300 DPI. Pour les images bruyantes, pré‑traitez avec des filtres (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`) avant d'appeler `recognize()`.  
+**Et si je n’ai pas de GPU ?**  
+Remplacez simplement `ocrEngine.setDevice(OcrDevice.GPU);` par `OcrDevice.CPU`. L'API reste la même, et vous pourrez toujours **reconnaître du texte à partir d'une image**, simplement à une vitesse moindre.  
+
+**Quelle est la précision de l'OCR sur les documents numérisés ?**  
+Aspose OCR indique une précision >95 % sur des scans propres de 300 DPI. Pour les images bruyantes, pré‑traitez avec des filtres (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`) avant d'appeler `recognize()`.  
 
 ---
 

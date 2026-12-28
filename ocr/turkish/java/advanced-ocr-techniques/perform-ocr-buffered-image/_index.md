@@ -168,23 +168,6 @@ System.out.println("Extracted text: " + result);
 | Bozuk karakterler | Yanlış dil ayarları | `RecognizePage`'den önce `api.setLanguage(Language.<desired>)` kullanın |
 | Büyük görüntülerde yavaş performans | Görüntü çözünürlüğü çok yüksek | Görüntüyü yeniden boyutlandırın veya API'ye ölçeklendirilmiş bir `BufferedImage` gönderin |
 
-## Sık Sorulan Sorular (Ek)
-
-**S1: Aspose.OCR birden fazla dili destekleyebilir mi?**  
-C: Evet – kutudan çıkar çıkmaz 70+ dili destekler. Hedef dili `api.setLanguage(Language.English)` (veya başka bir desteklenen dil) ile ayarlayın.
-
-**S2: Aspose.OCR farklı görüntü formatlarıyla uyumlu mu?**  
-C: Kesinlikle. PNG, JPEG, BMP, TIFF ve GIF tümü desteklenir.
-
-**S3: Aspose.OCR ne sıklıkla güncelleniyor?**  
-C: Aspose düzenli güncellemeler yayınlar. En son sürüm notlarını [belgelendirme sayfasında](https://reference.aspose.com/ocr/java/) kontrol edin.
-
-**S4: Aspose.OCR'yi satın almadan deneyebilir miyim?**  
-C: Evet – ücretsiz deneme [burada](https://releases.aspose.com/) mevcuttur.
-
-**S5: Aspose.OCR için topluluk desteğini nereden alabilirim?**  
-C: [Aspose.OCR forumunda](https://forum.aspose.com/c/ocr/16) tartışmaya katılın.
-
 ## SSS – Java OCR Öğreticisi için Hızlı Referans
 
 **S: **java ocr tutorial**'a başlamak için en kolay yol nedir?**  
@@ -201,6 +184,21 @@ C: Motor hafiftir; tipik görüntüler (<2 MB) bir saniyenin altında işlenir
 
 **S: Üretimde lisanslamayı nasıl yönetirim?**  
 C: `AsposeOCR` örneğini oluşturmadan önce lisans dosyanızı `License license = new License(); license.setLicense("Aspose.OCR.lic");` ile yükleyin.
+
+**S: Aspose.OCR birden fazla dili destekleyebilir mi?**  
+Evet – kutudan çıkar çıkmaz 70+ dili destekler. Hedef dili `api.setLanguage(Language.English)` (veya başka bir desteklenen dil) ile ayarlayın.
+
+**S: Aspose.OCR farklı görüntü formatlarıyla uyumlu mu?**  
+Kesinlikle. PNG, JPEG, BMP, TIFF ve GIF tümü desteklenir.
+
+**S: Aspose.OCR ne sıklıkla güncelleniyor?**  
+Aspose düzenli güncellemeler yayınlar. En son sürüm notlarını [belgelendirme sayfasında](https://reference.aspose.com/ocr/java/) kontrol edin.
+
+**S: Aspose.OCR'yi satın almadan deneyebilir miyim?**  
+Evet – ücretsiz deneme [burada](https://releases.aspose.com/) mevcuttur.
+
+**S: Aspose.OCR için topluluk desteğini nereden alabilirim?**  
+[Aspose.OCR forumunda](https://forum.aspose.com/c/ocr/16) tartışmaya katılın.
 
 ---
 

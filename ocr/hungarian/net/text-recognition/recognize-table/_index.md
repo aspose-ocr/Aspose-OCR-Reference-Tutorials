@@ -175,16 +175,17 @@ A4: Csatlakozzon az [Aspose.OCR fórumhoz](https://forum.aspose.com/c/ocr/16), h
 
 A5: Igen, az ingyenes próbát [itt](https://releases.aspose.com/) érheti el, hogy megismerje a funkciókat a vásárlás előtt.
 
-## Gyakran Ismételt Kérdések
+### Q6: Működik az API .NET Core-dal?
 
-**K: Működik az API .NET Core-dal?**  
-V: Teljesen. Az Aspose.OCR teljes mértékben kompatibilis a .NET Core-rel, a .NET 5‑tel és a későbbi verziókkal.
+A6: Teljesen. Az Aspose.OCR teljes mértékben kompatibilis a .NET Core-rel, a .NET 5‑tel és a későbbi verziókkal.
 
-**K: Feldolgozhatok több táblázatot egyetlen képen?**  
-V: Igen. A `RecognitionResult` iterálásával külön-külön kinyerheti a felismert táblázatokat.
+### Q7: Feldolgozhatok több táblázatot egyetlen képen?
 
-**K: Lehetséges a felismert táblázat exportálása CSV-be?**  
-V: A `result.RecognitionText` megszerzése után feldolgozhatja a sorokat és oszlopokat, és a standard .NET I/O osztályokkal CSV fájlba írhatja.
+A7: Igen. A `RecognitionResult` iterálásával külön-külön kinyerheti a felismert táblázatokat.
+
+### Q8: Lehetséges a felismert táblázat exportálása CSV-be?
+
+A8: A `result.RecognitionText` megszerzése után feldolgozhatja a sorokat és oszlopokat, és a standard .NET I/O osztályokkal CSV fájlba írhatja.
 
 ---
 

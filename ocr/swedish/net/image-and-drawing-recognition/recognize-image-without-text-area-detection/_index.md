@@ -141,19 +141,20 @@ A4: Besök [Aspose.OCR‑forumet](https://forum.aspose.com/c/ocr/16) för att st
 ### Q5: Finns tillfälliga licenser för Aspose.OCR?
 A5: Ja, du kan skaffa en tillfällig licens [här](https://purchase.aspose.com/temporary-license/) för korttids‑testning eller utvärdering.
 
-## Ytterligare vanliga frågor
-
-**Q: Hur kan jag **how to recognize text** från en flersidig PDF?**  
+### Q6: Hur kan jag
+A6: how to recognize text** från en flersidig PDF?**
 A: Konvertera varje PDF‑sida till en bild (t.ex. PNG) och kör samma `RecognizeImage`‑metod på varje sida.
 
-**Q: Stöder Aspose.OCR **text extraction .net** för handskrivna anteckningar?**  
+### Q7: Stöder Aspose.OCR
+A7: text extraction .net** för handskrivna anteckningar?**
 A: Motorn inkluderar handskriftsigenkänning, men resultaten beror på bildkvalitet och handskriftens tydlighet.
 
-**Q: Vad är det bästa sättet att **extract text from png** filer i bulk?**  
+### Q8: Vad är det bästa sättet att
+A8: extract text from png** filer i bulk?**
 A: Skriv en loop som enumererar alla PNG‑filer i en mapp, anropar `RecognizeImage` för varje och lagrar resultatet i en CSV‑fil eller databas.
 
-**Q: Kan jag anpassa OCR‑motorn för att förbättra noggrannheten för ett specifikt teckensnitt?**  
-A: Ja, du kan finjustera igenkänning genom att sätta `Language`‑ och `RecognitionOptions`‑egenskaperna på `AsposeOcr`‑instansen.
+### Q9: Kan jag anpassa OCR‑motorn för att förbättra noggrannheten för ett specifikt teckensnitt?
+A9: Ja, du kan finjustera igenkänning genom att sätta `Language`‑ och `RecognitionOptions`‑egenskaperna på `AsposeOcr`‑instansen.
 
 ## Slutsats
 

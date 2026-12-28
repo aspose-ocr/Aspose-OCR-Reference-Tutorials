@@ -130,7 +130,7 @@ Ez a kétlépéses folyamat lehetővé teszi, hogy ugyanazt az OCR logikát alka
 
 ### Q1: Az Aspose.OCR kompatibilis minden képfájlformátummal?
 
-A1: Az Aspose.OCR számos képfájlformátumot támogat, többek között PNG, JPEG, GIF és BMP. Tekintsd meg a [documentation](https://reference.aspose.com/ocr/net/) teljes listáját.
+Az Aspose.OCR számos képfájlformátumot támogat, többek között PNG, JPEG, GIF és BMP. Tekintsd meg a [documentation](https://reference.aspose.com/ocr/net/) teljes listáját.
 
 ### Q2: Használhatom az Aspose.OCR-t asztali és webalkalmazásokhoz egyaránt?
 
@@ -148,19 +148,24 @@ Látogasd meg az [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) oldalt, a
 
 Igen, ideiglenes licencet szerezhetsz [here](https://purchase.aspose.com/temporary-license/) rövid távú teszteléshez vagy értékeléshez.
 
-## Additional Frequently Asked Questions
+### Q6: How can I
 
-**Q: How can I **how to recognize text** from a multi‑page PDF?**  
+how to recognize text** from a multi‑page PDF?**
 A: Konvertáld minden PDF oldalt egy képre (pl. PNG), majd futtasd ugyanazt a `RecognizeImage` metódust minden oldalra.
 
-**Q: Does Aspose.OCR support **text extraction .net** for handwritten notes?**  
+### Q7: Does Aspose.OCR support
+
+text extraction .net** for handwritten notes?**
 A: A motor tartalmaz kézírásfelismerést, de az eredmények a kép minőségétől és a kézírás tisztaságától függenek.
 
-**Q: What is the best way to **extract text from png** files in bulk?**  
+### Q8: What is the best way to
+
+extract text from png** files in bulk?**
 A: Írj egy ciklust, amely felsorolja az összes PNG fájlt egy mappában, meghívja a `RecognizeImage`‑t minden egyes fájlra, és az eredményt CSV‑be vagy adatbázisba menti.
 
-**Q: Can I customize the OCR engine to improve accuracy for a specific font?**  
-A: Igen, finomhangolhatod a felismerést a `Language` és `RecognitionOptions` tulajdonságok beállításával az `AsposeOcr` példányon.
+### Q9: Can I customize the OCR engine to improve accuracy for a specific font?
+
+Igen, finomhangolhatod a felismerést a `Language` és `RecognitionOptions` tulajdonságok beállításával az `AsposeOcr` példányon.
 
 ## Conclusion
 

@@ -167,23 +167,6 @@ System.out.println("Extracted text: " + result);
 | 文字亂碼 | 語言設定錯誤 | 在 `RecognizePage` 前使用 `api.setLanguage(Language.<desired>)` |
 | 大型圖像處理緩慢 | 圖像解析度過高 | 調整圖像大小或傳遞縮放過的 `BufferedImage` 給 API |
 
-## 常見問答（補充）
-
-**Q1：Aspose.OCR 能處理多種語言嗎？**  
-A：可以 – 內建支援超過 70 種語言。使用 `api.setLanguage(Language.English)`（或其他支援的語言）設定目標語言.
-
-**Q2：Aspose.OCR 相容於不同的圖像格式嗎？**  
-A：當然支援。PNG、JPEG、BMP、TIFF 與 GIF 都可使用.
-
-**Q3：Aspose.OCR 更新頻率為何？**  
-A：Aspose 定期發布更新。請於[文件頁面](https://reference.aspose.com/ocr/java/)查看最新發行說明.
-
-**Q4：購買前可以試用 Aspose.OCR 嗎？**  
-A：可以 – 免費試用可於[此處](https://releases.aspose.com/)取得.
-
-**Q5：在哪裡可以取得 Aspose.OCR 的社群支援？**  
-A：請加入[ Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16)的討論.
-
 ## FAQ – Java OCR 教學快速參考
 
 **Q：開始 **java ocr 教學** 最簡單的方式是什麼？**  
@@ -200,6 +183,21 @@ A：引擎輕量；一般圖像（<2 MB）處理時間在一秒以內。高吞
 
 **Q：如何在正式環境處理授權？**  
 A：在建立 `AsposeOCR` 實例前，先載入授權檔案，例如 `License license = new License(); license.setLicense("Aspose.OCR.lic");`.
+
+**Q: Aspose.OCR 能處理多種語言嗎？**  
+可以 – 內建支援超過 70 種語言。使用 `api.setLanguage(Language.English)`（或其他支援的語言）設定目標語言.
+
+**Q: Aspose.OCR 相容於不同的圖像格式嗎？**  
+當然支援。PNG、JPEG、BMP、TIFF 與 GIF 都可使用.
+
+**Q: Aspose.OCR 更新頻率為何？**  
+Aspose 定期發布更新。請於[文件頁面](https://reference.aspose.com/ocr/java/)查看最新發行說明.
+
+**Q: 購買前可以試用 Aspose.OCR 嗎？**  
+可以 – 免費試用可於[此處](https://releases.aspose.com/)取得.
+
+**Q: 在哪裡可以取得 Aspose.OCR 的社群支援？**  
+請加入[ Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16)的討論.
 
 ---
 

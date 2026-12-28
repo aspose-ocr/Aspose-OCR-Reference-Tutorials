@@ -192,8 +192,6 @@ public class GpuOcrDemo {
 
 Sla dit op als `GpuOcrDemo.java`, compileer met `javac -cp "aspose-ocr-23.10.jar;." GpuOcrDemo.java`, en voer uit met `java -cp "aspose-ocr-23.10.jar;." GpuOcrDemo`. Als alles correct is ingesteld, zie je de geëxtraheerde tekst afgedrukt—bewijs dat je succesvol **tekst in afbeelding hebt herkend** met Aspose OCR.
 
-## Frequently Asked Questions
-
 ## Veelgestelde vragen
 
 **V: Kan ik direct vanuit dit voorbeeld een doorzoekbare PDF genereren?**  

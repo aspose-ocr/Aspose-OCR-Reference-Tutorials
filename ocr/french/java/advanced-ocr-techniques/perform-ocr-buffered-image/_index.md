@@ -169,23 +169,6 @@ Chargez l’image dans un `BufferedImage` via `ImageIO.read(File)`. Cette métho
 | Caractères corrompus | Mauvais paramètres de langue | Utilisez `api.setLanguage(Language.<desired>)` avant `RecognizePage` |
 | Performance lente sur les grandes images | Résolution d'image trop élevée | Redimensionnez l'image ou passez un `BufferedImage` mis à l'échelle à l'API |
 
-## FAQ (Supplémentaires)
-
-**Q1 : Aspose.OCR peut‑il gérer plusieurs langues ?**  
-R : Oui – il supporte plus de 70 langues dès le départ. Définissez la langue cible avec `api.setLanguage(Language.English)` (ou toute autre langue supportée).
-
-**Q2 : Aspose.OCR est‑il compatible avec différents formats d’image ?**  
-R : Absolument. PNG, JPEG, BMP, TIFF et GIF sont tous pris en charge.
-
-**Q3 : À quelle fréquence Aspose.OCR est‑il mis à jour ?**  
-R : Aspose publie des mises à jour régulières. Consultez les dernières notes de version sur la [page de documentation](https://reference.aspose.com/ocr/java/).
-
-**Q4 : Puis‑je essayer Aspose.OCR avant d’acheter ?**  
-R : Oui – un essai gratuit est disponible [ici](https://releases.aspose.com/).
-
-**Q5 : Où puis‑je obtenir du support communautaire pour Aspose.OCR ?**  
-R : Rejoignez la discussion sur le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – Référence rapide pour le tutoriel OCR Java
 
 **Q : Quelle est la façon la plus simple de commencer un **tutoriel java ocr** ?**  
@@ -202,6 +185,21 @@ R : Le moteur est léger ; les images typiques (<2 Mo) sont traitées en m
 
 **Q : Comment gérer la licence en production ?**  
 R : Chargez votre fichier de licence avec `License license = new License(); license.setLicense("Aspose.OCR.lic");` avant de créer l’instance `AsposeOCR`.
+
+**Q: Aspose.OCR peut‑il gérer plusieurs langues ?**  
+Oui – il supporte plus de 70 langues dès le départ. Définissez la langue cible avec `api.setLanguage(Language.English)` (ou toute autre langue supportée).
+
+**Q: Aspose.OCR est‑il compatible avec différents formats d’image ?**  
+Absolument. PNG, JPEG, BMP, TIFF et GIF sont tous pris en charge.
+
+**Q: À quelle fréquence Aspose.OCR est‑il mis à jour ?**  
+Aspose publie des mises à jour régulières. Consultez les dernières notes de version sur la [page de documentation](https://reference.aspose.com/ocr/java/).
+
+**Q: Puis‑je essayer Aspose.OCR avant d’acheter ?**  
+Oui – un essai gratuit est disponible [ici](https://releases.aspose.com/).
+
+**Q: Où puis‑je obtenir du support communautaire pour Aspose.OCR ?**  
+Rejoignez la discussion sur le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16).
 
 ---
 

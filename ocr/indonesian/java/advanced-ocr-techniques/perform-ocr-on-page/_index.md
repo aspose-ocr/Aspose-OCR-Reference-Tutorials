@@ -138,8 +138,6 @@ A: Perpustakaan ini bekerja dengan Java 8 dan yang lebih baru, termasuk Java�
 **Q: Ada tips kinerja?**  
 A: Pra‑skalakan gambar besar ke sekitar 300 DPI dan hilangkan saluran warna yang tidak diperlukan; ini dapat mengurangi waktu CPU sekitar 40 % per gambar.
 
-## FAQ (Tambahan)
-
 **Q: Apakah Aspose.OCR mendukung teks tulisan tangan?**  
 A: Ya, mesin mencakup model untuk pengenalan tulisan tangan dalam beberapa bahasa, memberikan akurasi yang sebanding dengan teks cetak.
 

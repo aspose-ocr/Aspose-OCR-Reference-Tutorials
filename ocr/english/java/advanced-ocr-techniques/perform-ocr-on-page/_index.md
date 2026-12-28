@@ -136,8 +136,6 @@ A: The library works with Java 8 and later, including Java 11, 17, and newer
 **Q: Any performance tips?**  
 A: Pre‑scale large images to around 300 DPI and strip unnecessary color channels; this can cut CPU time by roughly 40 % per image.
 
-## FAQ (Additional)
-
 **Q: Does Aspose.OCR support handwritten text?**  
 A: Yes, the engine includes models for handwritten recognition in several languages, delivering comparable accuracy to printed text.
 

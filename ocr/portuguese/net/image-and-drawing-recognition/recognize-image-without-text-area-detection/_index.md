@@ -146,19 +146,24 @@ A4: Visite o [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) para fazer pe
 
 A5: Sim, você pode obter uma licença temporária [here](https://purchase.aspose.com/temporary-license/) para testes ou avaliação de curto prazo.
 
-## Perguntas Frequentes Adicionais
+### Q6: Como posso
 
-**Q: Como posso **how to recognize text** de um PDF de várias páginas?**  
+A6: how to recognize text** de um PDF de várias páginas?**
 A: Converta cada página PDF em uma imagem (por exemplo, PNG) e execute o mesmo método `RecognizeImage` em cada página.
 
-**Q: O Aspose.OCR suporta **text extraction .net** para notas manuscritas?**  
+### Q7: O Aspose.OCR suporta
+
+A7: text extraction .net** para notas manuscritas?**
 A: O motor inclui reconhecimento de escrita à mão, mas os resultados dependem da qualidade da imagem e da clareza da escrita.
 
-**Q: Qual é a melhor maneira de **extract text from png** arquivos em massa?**  
+### Q8: Qual é a melhor maneira de
+
+A8: extract text from png** arquivos em massa?**
 A: Escreva um loop que enumere todos os arquivos PNG em uma pasta, chame `RecognizeImage` para cada um e armazene a saída em um CSV ou banco de dados.
 
-**Q: Posso personalizar o motor OCR para melhorar a precisão para uma fonte específica?**  
-A: Sim, você pode ajustar finamente o reconhecimento definindo as propriedades `Language` e `RecognitionOptions` na instância `AsposeOcr`.
+### Q9: Posso personalizar o motor OCR para melhorar a precisão para uma fonte específica?
+
+A9: Sim, você pode ajustar finamente o reconhecimento definindo as propriedades `Language` e `RecognitionOptions` na instância `AsposeOcr`.
 
 ## Conclusão
 

@@ -175,16 +175,17 @@ A4: Toplulukla bağlantı kurmak ve yardım almak için [Aspose.OCR forumuna](ht
 
 A5: Evet, satın almadan önce özellikleri keşfetmek için ücretsiz deneme sürümüne [buradan](https://releases.aspose.com/) ulaşabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### S6: API .NET Core ile çalışıyor mu?
 
-**S: API .NET Core ile çalışıyor mu?**  
-C: Kesinlikle. Aspose.OCR, .NET Core, .NET 5 ve sonraki sürümlerle tam uyumludur.
+A6: Kesinlikle. Aspose.OCR, .NET Core, .NET 5 ve sonraki sürümlerle tam uyumludur.
 
-**S: Tek bir görüntüde birden fazla tabloyu işleyebilir miyim?**  
-C: Evet. `RecognitionResult` üzerinden döngü kurarak algılanan her tabloyu ayrı ayrı çıkarabilirsiniz.
+### S7: Tek bir görüntüde birden fazla tabloyu işleyebilir miyim?
 
-**S: Tanınan tabloyu CSV’ye dışa aktarmak mümkün mü?**  
-C: `result.RecognitionText` elde edildikten sonra satır ve sütunları ayrıştırıp standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
+A7: Evet. `RecognitionResult` üzerinden döngü kurarak algılanan her tabloyu ayrı ayrı çıkarabilirsiniz.
+
+### S8: Tanınan tabloyu CSV’ye dışa aktarmak mümkün mü?
+
+A8: `result.RecognitionText` elde edildikten sonra satır ve sütunları ayrıştırıp standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
 
 ---
 

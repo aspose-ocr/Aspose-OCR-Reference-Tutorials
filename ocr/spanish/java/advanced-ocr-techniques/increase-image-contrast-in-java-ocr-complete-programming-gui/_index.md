@@ -307,8 +307,10 @@ Si aún ves letras faltantes, prueba:
 
 ## Preguntas frecuentes respondidas
 
-**P: ¿Aumentar el contraste de la imagen alguna vez perjudica la precisión del OCR?**  
-**R: Un exceso de contraste puede crear bordes duros que fusionan caracteres cercanos, especialmente en escrituras densas. Mantén un factor moderado (1.1‑1.3) y prueba con un conjunto de muestra.**
+**¿Aumentar el contraste de la imagen alguna vez perjudica la precisión del OCR?**
 
-**P: ¿En qué se diferencia el denoise del sharpen?**  
-**R: El denoise suaviza picos de píxeles aleatorios, mientras que el sharpen realza los bordes. Ejecutarlos en este orden (den**
+**Un exceso de contraste puede crear bordes duros que fusionan caracteres cercanos, especialmente en escrituras densas. Mantén un factor moderado (1.1‑1.3) y prueba con un conjunto de muestra.**
+
+**¿En qué se diferencia el denoise del sharpen?**
+
+**El denoise suaviza picos de píxeles aleatorios, mientras que el sharpen realza los bordes. Ejecutarlos en este orden (den**

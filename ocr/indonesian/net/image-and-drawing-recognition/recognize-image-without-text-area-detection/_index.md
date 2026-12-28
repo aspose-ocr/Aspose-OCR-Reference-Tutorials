@@ -147,19 +147,24 @@ A4: Kunjungi [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) untuk mengaju
 
 A5: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/) untuk pengujian atau evaluasi jangka pendek.
 
-## Pertanyaan Tambahan yang Sering Diajukan
+### Q6: How can I
 
-**Q: How can I **how to recognize text** from a multi‑page PDF?**  
+A6: how to recognize text** from a multi‑page PDF?**
 A: Konversi setiap halaman PDF menjadi gambar (misalnya PNG) dan jalankan metode `RecognizeImage` yang sama pada setiap halaman.
 
-**Q: Does Aspose.OCR support **text extraction .net** for handwritten notes?**  
+### Q7: Does Aspose.OCR support
+
+A7: text extraction .net** for handwritten notes?**
 A: Mesin mencakup pengenalan tulisan tangan, tetapi hasilnya tergantung pada kualitas gambar dan kejelasan tulisan tangan.
 
-**Q: What is the best way to **extract text from png** files in bulk?**  
+### Q8: What is the best way to
+
+A8: extract text from png** files in bulk?**
 A: Tulis loop yang menelusuri semua file PNG dalam folder, memanggil `RecognizeImage` untuk masing‑masing, dan menyimpan output ke CSV atau basis data.
 
-**Q: Can I customize the OCR engine to improve accuracy for a specific font?**  
-A: Ya, Anda dapat menyempurnakan pengenalan dengan mengatur properti `Language` dan `RecognitionOptions` pada instance `AsposeOcr`.
+### Q9: Can I customize the OCR engine to improve accuracy for a specific font?
+
+A9: Ya, Anda dapat menyempurnakan pengenalan dengan mengatur properti `Language` dan `RecognitionOptions` pada instance `AsposeOcr`.
 
 ## Kesimpulan
 

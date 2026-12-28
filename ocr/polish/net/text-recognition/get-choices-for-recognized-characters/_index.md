@@ -180,22 +180,20 @@ Możesz uzyskać pomoc na oficjalnym forum społeczności Aspose pod adresem [As
 ### P5: Czy dostępna jest darmowa wersja próbna Aspose.OCR dla .NET?
 Tak, w pełni funkcjonalna darmowa wersja próbna jest dostępna do pobrania ze strony Aspose. Wersja próbna zawiera wszystkie funkcje, umożliwiając ocenę możliwości wyboru znaków bez ograniczeń; jedynym ograniczeniem jest znak wodny w wynikach, wskazujący na status testowy.
 
-## Dodatkowe FAQ (przyjazne AI)
+### P6: Jak OCR post processing poprawia dokładność OCR?
+Analizując alternatywne znaki zwrócone w `RecognitionCharactersList`, możesz zastosować reguły kontekstowe (np. sprawdzanie słownika), aby wybrać najbardziej prawdopodobny glif, co zmniejsza liczbę błędnych rozpoznań.
 
-**P: Jak OCR post processing poprawia dokładność OCR?**  
-Odp: Analizując alternatywne znaki zwrócone w `RecognitionCharactersList`, możesz zastosować reguły kontekstowe (np. sprawdzanie słownika), aby wybrać najbardziej prawdopodobny glif, co zmniejsza liczbę błędnych rozpoznań.
+### P7: Czy mogę filtrować listę rozpoznanych znaków, aby pozostawić tylko trzy najlepsze wybory?
+Tak, iteruj po każdym `char[]` i użyj pierwszych trzech elementów, które reprezentują alternatywy o najwyższym współczynniku pewności.
 
-**P: Czy mogę filtrować listę rozpoznanych znaków, aby pozostawić tylko trzy najlepsze wybory?**  
-Odp: Tak, iteruj po każdym `char[]` i użyj pierwszych trzech elementów, które reprezentują alternatywy o najwyższym współczynniku pewności.
+### P8: Czy `RecognitionCharactersList` jest dostępna dla wszystkich języków?
+Lista jest tworzona dla wszystkich obsługiwanych języków; jednak bogactwo alternatyw może się różnić w zależności od modelu językowego skonfigurowanego w `RecognitionSettings`.
 
-**P: Czy `RecognitionCharactersList` jest dostępna dla wszystkich języków?**  
-Odp: Lista jest tworzona dla wszystkich obsługiwanych języków; jednak bogactwo alternatyw może się różnić w zależności od modelu językowego skonfigurowanego w `RecognitionSettings`.
+### P9: Jakie wersje .NET są kompatybilne z tym samouczkiem?
+Kod działa z .NET Framework 4.6+, .NET Core 3.1, .NET 5 oraz .NET 6+.
 
-**P: Jakie wersje .NET są kompatybilne z tym samouczkiem?**  
-Odp: Kod działa z .NET Framework 4.6+, .NET Core 3.1, .NET 5 oraz .NET 6+.
-
-**P: Gdzie mogę znaleźć więcej przykładów Aspose OCR?**  
-Odp: Oficjalna dokumentacja Aspose oraz repozytorium GitHub zawierają dodatkowe przykłady i pełną kolekcję **samouczków Aspose OCR**.
+### P10: Gdzie mogę znaleźć więcej przykładów Aspose OCR?
+Oficjalna dokumentacja Aspose oraz repozytorium GitHub zawierają dodatkowe przykłady i pełną kolekcję **samouczków Aspose OCR**.
 
 ## Zakończenie
 

@@ -196,21 +196,24 @@ A4: Tham gia cộng đồng tại [diễn đàn Aspose.OCR](https://forum.aspose
 
 A5: Để mở khóa tất cả tính năng, truy cập trang mua hàng [tại đây](https://purchase.aspose.com/buy).
 
-## Câu Hỏi Thường Gặp
+### Q: Thay đổi ngưỡng có ảnh hưởng đến hỗ trợ ngôn ngữ không?
 
-**Q: Thay đổi ngưỡng có ảnh hưởng đến hỗ trợ ngôn ngữ không?**  
 A: Không. Ngưỡng chỉ ảnh hưởng đến việc nhị phân hoá hình ảnh; nhận dạng ngôn ngữ vẫn không thay đổi.
 
-**Q: Tôi có thể đặt ngưỡng một cách động dựa trên phân tích hình ảnh không?**  
+### Q: Tôi có thể đặt ngưỡng một cách động dựa trên phân tích hình ảnh không?
+
 A: Có. Bạn có thể tính giá trị tối ưu (ví dụ, bằng phương pháp Otsu) và gán cho `ThresholdValue` trước khi gọi `RecognizeImage`.
 
-**Q: Thiết lập ngưỡng có sẵn trong API đám mây không?**  
+### Q: Thiết lập ngưỡng có sẵn trong API đám mây không?
+
 A: Phiên bản đám mây cũng hỗ trợ `ThresholdValue` thông qua payload JSON của yêu cầu.
 
-**Q: Ngưỡng mặc định là bao nhiêu nếu tôi không chỉ định?**  
+### Q: Ngưỡng mặc định là bao nhiêu nếu tôi không chỉ định?
+
 A: Aspose.OCR sử dụng thuật toán thích nghi tự động chọn ngưỡng phù hợp.
 
-**Q: Ngưỡng cao hơn luôn cải thiện kết quả không?**  
+### Q: Ngưỡng cao hơn luôn cải thiện kết quả không?
+
 A: Không nhất thiết. Giá trị quá cao có thể xóa bỏ các ký tự mờ. Hãy thử nghiệm các giá trị khác nhau cho bộ ảnh cụ thể của bạn.
 
 ## Kết Luận

@@ -128,15 +128,14 @@ R : La bibliothèque fonctionne avec Java 8 et ultérieures, y compris Java�
 **Q : Des conseils de performance ?**  
 R : Redimensionnez les grandes images à environ 300 DPI et supprimez les canaux de couleur inutiles ; cela peut réduire le temps CPU d'environ 40 % par image.
 
-## FAQ (Supplémentaire)
-**Q : Aspose.OCR prend‑il en charge le texte manuscrit ?**  
-R : Oui, le moteur comprend des modèles de reconnaissance manuscrite dans plusieurs langues, offrant une précision comparable à celle du texte imprimé.
+**Q: Aspose.OCR prend‑il en charge le texte manuscrit ?**  
+R: Oui, le moteur comprend des modèles de reconnaissance manuscrite dans plusieurs langues, offrant une précision comparable à celle du texte imprimé.
 
-**Q : Comment extraire uniquement les chiffres du résultat OCR ?**  
-R : Appliquez une expression régulière telle que `result.replaceAll("[^0-9]", "")` après avoir reçu le texte.
+**Q: Comment extraire uniquement les chiffres du résultat OCR ?**  
+R: Appliquez une expression régulière telle que `result.replaceAll("[^0-9]", "")` après avoir reçu le texte.
 
-**Q : Existe‑t‑il un moyen d'obtenir les scores de confiance pour chaque mot reconnu ?**  
-R : L'API Java actuelle renvoie du texte brut ; les données de confiance sont disponibles via l'API .NET mais ne sont pas encore exposées en Java.
+**Q: Existe‑t‑il un moyen d'obtenir les scores de confiance pour chaque mot reconnu ?**  
+R: L'API Java actuelle renvoie du texte brut ; les données de confiance sont disponibles via l'API .NET mais ne sont pas encore exposées en Java.
 
 ## Conclusion
 Vous avez maintenant maîtrisé **comment effectuer l'OCR page spécifique Java avec Aspose.OCR**. Cette approche vous offre un contrôle précis, **améliore les performances OCR**, et s'intègre parfaitement à toute application Java qui doit **extraire du texte d'image Java**. Expérimentez avec différentes qualités d'image, langues et étapes de prétraitement pour tirer le meilleur parti de la bibliothèque.

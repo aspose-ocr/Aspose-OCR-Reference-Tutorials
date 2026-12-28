@@ -146,19 +146,24 @@ A4: 질문을 하고 커뮤니티와 소통하려면 [Aspose.OCR forum](https://
 
 A5: 네, 단기 테스트 또는 평가를 위해 임시 라이선스를 [여기](https://purchase.aspose.com/temporary-license/)에서 얻을 수 있습니다.
 
-## 추가 자주 묻는 질문
+### Q6: How can I
 
-**Q: How can I **how to recognize text** from a multi‑page PDF?**  
+A6: how to recognize text** from a multi‑page PDF?**
 A: 각 PDF 페이지를 이미지(예: PNG)로 변환한 뒤 동일한 `RecognizeImage` 메서드를 각 페이지에 적용하십시오.
 
-**Q: Does Aspose.OCR support **text extraction .net** for handwritten notes?**  
+### Q7: Does Aspose.OCR support
+
+A7: text extraction .net** for handwritten notes?**
 A: 엔진에 손글씨 인식 기능이 포함되어 있지만 결과는 이미지 품질과 손글씨 가독성에 따라 달라집니다.
 
-**Q: What is the best way to **extract text from png** files in bulk?**  
+### Q8: What is the best way to
+
+A8: extract text from png** files in bulk?**
 A: 폴더에 있는 모든 PNG 파일을 열거하는 루프를 작성하고, 각 파일에 `RecognizeImage`를 호출한 뒤 결과를 CSV 또는 데이터베이스에 저장하십시오.
 
-**Q: Can I customize the OCR engine to improve accuracy for a specific font?**  
-A: 네, `AsposeOcr` 인스턴스의 `Language` 및 `RecognitionOptions` 속성을 설정하여 특정 폰트에 맞게 인식을 미세 조정할 수 있습니다.
+### Q9: Can I customize the OCR engine to improve accuracy for a specific font?
+
+A9: 네, `AsposeOcr` 인스턴스의 `Language` 및 `RecognitionOptions` 속성을 설정하여 특정 폰트에 맞게 인식을 미세 조정할 수 있습니다.
 
 ## 결론
 

@@ -173,16 +173,17 @@ A4: Join the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) to connect wi
 
 A5: Yes, you can access the free trial on the [Aspose.OCR free trial page](https://releases.aspose.com/) to explore the features before making a purchase.
 
-## Frequently asked questions
+### Q6: Does the API work with .NET Core?
 
-**Q: Does the API work with .NET Core?**  
-A: Absolutely. Aspose.OCR is fully compatible with .NET Core, .NET 5, and later versions.
+A6: Absolutely. Aspose.OCR is fully compatible with .NET Core, .NET 5, and later versions.
 
-**Q: Can I process multiple tables in a single image?**  
-A: Yes. By iterating over the `RecognitionResult` you can extract each detected table separately.
+### Q7: Can I process multiple tables in a single image?
 
-**Q: Is it possible to export the recognized table to CSV?**  
-A: After obtaining `result.RecognitionText`, you can parse the rows and columns and write them to a CSV file using standard .NET I/O classes.
+A7: Yes. By iterating over the `RecognitionResult` you can extract each detected table separately.
+
+### Q8: Is it possible to export the recognized table to CSV?
+
+A8: After obtaining `result.RecognitionText`, you can parse the rows and columns and write them to a CSV file using standard .NET I/O classes.
 
 ---
 

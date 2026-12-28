@@ -136,7 +136,22 @@ Programı çalıştırdığınızda aşağıdakine benzer bir şey görmelisiniz
 2. Görüntü net—yüksek kontrast ve okunaklı karakterler OCR kalitesini artırır.  
 3. İmla düzeltmesinin gerekli olup olmadığı; bazen kapatmak daha sadık bir transkripsiyon sağlar.
 
-## Sık Sorulan Varyasyonlar
+## Sık Sorulan Sorular
+
+**S: Bunu ticari bir uygulamada kullanabilir miyim?**  
+C: Evet, üretim kullanımı için geçerli bir Aspose lisansı gerekir; değerlendirme için ücretsiz deneme mevcuttur.
+
+**S: Aspose OCR çok‑sayfalı PDF’leri destekliyor mu?**  
+C: Kesinlikle. Motor her sayfayı rasterleştirir ve sırasıyla işler, birleştirilmiş metin döndürür.
+
+**S: Hangi Java sürümleri uyumlu?**  
+C: Kütüphane Java 8, 11, 17 ve sonraki sürümlerle çalışır.
+
+**S: Gürültülü taramalarda doğruluğu nasıl artırırım?**  
+C: İmla düzeltmesini etkinleştirin, DPI’yı artırın ve isteğe bağlı olarak görüntüyü ön‑işleme (ör. ikilileştirme) yapın.
+
+**S: Görüntü boyutu için bir limit var mı?**  
+C: Aspose OCR, akış mimarisi sayesinde tam dosyayı belleğe yüklemeden **100 megapiksel**e kadar görüntüyü işleyebilir.
 
 ### 1. PDF sayfasından metin okuma
 
@@ -167,23 +182,6 @@ Running this will **recognize text from picture** files, **convert image to text
 - **Düşük çözünürlüklü görüntüler** – Daha iyi doğruluk için `EngineOptions` içinde DPI’yı 300–600’e yükseltin.  
 - **İngilizce dışı metin** – `engineOptions.setLanguage(Language.FRENCH)` gibi dil özelliğini `recognize()` çağrısından önce ayarlayın.  
 - **Büyük toplu işlemlerde bellek tüketimi** – Tek bir `OcrEngine` örneği yeniden kullanın ve dosyalar arasında `reset()` çağırarak kaynakları serbest bırakın.
-
-## Sık Sorulan Sorular
-
-**S: Bunu ticari bir uygulamada kullanabilir miyim?**  
-C: Evet, üretim kullanımı için geçerli bir Aspose lisansı gerekir; değerlendirme için ücretsiz deneme mevcuttur.
-
-**S: Aspose OCR çok‑sayfalı PDF’leri destekliyor mu?**  
-C: Kesinlikle. Motor her sayfayı rasterleştirir ve sırasıyla işler, birleştirilmiş metin döndürür.
-
-**S: Hangi Java sürümleri uyumlu?**  
-C: Kütüphane Java 8, 11, 17 ve sonraki sürümlerle çalışır.
-
-**S: Gürültülü taramalarda doğruluğu nasıl artırırım?**  
-C: İmla düzeltmesini etkinleştirin, DPI’yı artırın ve isteğe bağlı olarak görüntüyü ön‑işleme (ör. ikilileştirme) yapın.
-
-**S: Görüntü boyutu için bir limit var mı?**  
-C: Aspose OCR, akış mimarisi sayesinde tam dosyayı belleğe yüklemeden **100 megapiksel**e kadar görüntüyü işleyebilir.
 
 ## Sonuç
 

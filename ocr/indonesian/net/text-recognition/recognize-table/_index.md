@@ -175,16 +175,17 @@ A4: Bergabunglah dengan [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) un
 
 A5: Ya, Anda dapat mengakses percobaan gratis [di sini](https://releases.aspose.com/) untuk menjelajahi fitur sebelum melakukan pembelian.
 
-## Pertanyaan yang Sering Diajukan
+### Q6: Apakah API ini bekerja dengan .NET Core?
 
-**T: Apakah API ini bekerja dengan .NET Core?**  
-J: Tentu saja. Aspose.OCR sepenuhnya kompatibel dengan .NET Core, .NET 5, dan versi selanjutnya.
+A6: Tentu saja. Aspose.OCR sepenuhnya kompatibel dengan .NET Core, .NET 5, dan versi selanjutnya.
 
-**T: Dapatkah saya memproses beberapa tabel dalam satu gambar?**  
-J: Ya. Dengan mengiterasi `RecognitionResult` Anda dapat mengekstrak setiap tabel yang terdeteksi secara terpisah.
+### Q7: Dapatkah saya memproses beberapa tabel dalam satu gambar?
 
-**T: Apakah memungkinkan mengekspor tabel yang dikenali ke CSV?**  
-J: Setelah memperoleh `result.RecognitionText`, Anda dapat mem‑parse baris dan kolom serta menuliskannya ke file CSV menggunakan kelas I/O standar .NET.
+A7: Ya. Dengan mengiterasi `RecognitionResult` Anda dapat mengekstrak setiap tabel yang terdeteksi secara terpisah.
+
+### Q8: Apakah memungkinkan mengekspor tabel yang dikenali ke CSV?
+
+A8: Setelah memperoleh `result.RecognitionText`, Anda dapat mem‑parse baris dan kolom serta menuliskannya ke file CSV menggunakan kelas I/O standar .NET.
 
 ---
 

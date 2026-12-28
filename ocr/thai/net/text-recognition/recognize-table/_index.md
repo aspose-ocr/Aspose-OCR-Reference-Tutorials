@@ -174,16 +174,17 @@ A4: Join the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) to connect wi
 
 A5: Yes, you can access the free trial [here](https://releases.aspose.com/) to explore the features before making a purchase.
 
-## คำถามที่พบบ่อย (เพิ่มเติม)
+### Q6: API ทำงานกับ .NET Core หรือไม่?
 
-**Q: API ทำงานกับ .NET Core หรือไม่?**  
-A: Absolutely. Aspose.OCR is fully compatible with .NET Core, .NET 5, and later versions.
+A6: Absolutely. Aspose.OCR is fully compatible with .NET Core, .NET 5, and later versions.
 
-**Q: ฉันสามารถประมวลผลหลายตารางในภาพเดียวได้หรือไม่?**  
-A: Yes. By iterating over the `RecognitionResult` you can extract each detected table separately.
+### Q7: ฉันสามารถประมวลผลหลายตารางในภาพเดียวได้หรือไม่?
 
-**Q: สามารถส่งออกตารางที่จดจำได้เป็น CSV ได้หรือไม่?**  
-A: After obtaining `result.RecognitionText`, you can parse the rows and columns and write them to a CSV file using standard .NET I/O classes.
+A7: Yes. By iterating over the `RecognitionResult` you can extract each detected table separately.
+
+### Q8: สามารถส่งออกตารางที่จดจำได้เป็น CSV ได้หรือไม่?
+
+A8: After obtaining `result.RecognitionText`, you can parse the rows and columns and write them to a CSV file using standard .NET I/O classes.
 
 ---
 

@@ -136,8 +136,6 @@ A: Die Bibliothek funktioniert mit Java 8 und höher, einschließlich Java 1
 **F: Gibt es Leistungstipps?**  
 A: Skalieren Sie große Bilder vorab auf etwa 300 DPI und entfernen Sie unnötige Farbkanäle; das kann die CPU‑Zeit pro Bild um etwa 40 % reduzieren.
 
-## FAQ (Zusätzlich)
-
 **F: Unterstützt Aspose.OCR handgeschriebenen Text?**  
 A: Ja, die Engine enthält Modelle zur Handschriftenerkennung in mehreren Sprachen und liefert eine vergleichbare Genauigkeit wie bei gedrucktem Text.
 

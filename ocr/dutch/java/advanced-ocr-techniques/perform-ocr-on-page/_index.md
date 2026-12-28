@@ -138,8 +138,6 @@ A: De bibliotheek werkt met Java 8 en later, inclusief Java 11, 17 en nieuwe
 **Q: Enkele prestatietips?**  
 A: Schaal grote afbeeldingen vooraf naar ongeveer 300 DPI en verwijder onnodige kleurkanalen; dit kan de CPU‑tijd per afbeelding met ongeveer 40 % verminderen.
 
-## FAQ (Aanvullend)
-
 **Q: Ondersteunt Aspose.OCR handgeschreven tekst?**  
 A: Ja, de engine bevat modellen voor handschriftherkenning in verschillende talen, met een vergelijkbare nauwkeurigheid als gedrukte tekst.
 

@@ -138,8 +138,6 @@ O: Biblioteka działa z Java 8 i nowszymi, w tym Java 11, 17 oraz nowszymi w
 **P: Czy są wskazówki dotyczące wydajności?**  
 O: Przeskaluj duże obrazy do około 300 DPI i usuń niepotrzebne kanały kolorów; może to skrócić czas CPU o około 40 % na obraz.
 
-## FAQ (Dodatkowe)
-
 **P: Czy Aspose.OCR obsługuje tekst odręczny?**  
 O: Tak, silnik zawiera modele rozpoznawania odręcznego w kilku językach, zapewniając porównywalną dokładność do tekstu drukowanego.
 
