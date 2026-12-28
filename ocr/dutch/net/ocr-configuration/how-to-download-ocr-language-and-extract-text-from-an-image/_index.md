@@ -61,10 +61,8 @@ schemas:
       for that exact phrase.
     question: How does this differ from “recognize text from PNG” vs. “recognize text
       from image”?
-  - answer: 'Each `OcrEngine` instance is not thread‑safe. Create a separate instance
-      per thread or use a pool pattern if you need high‑throughput processing. ##
-      Edge cases and variations 1. **Multiple languages** – you can load several language
-      modules at once, e.g., `engine.LoadLanguage("cyrillic,english");`. '
+  - answer: Each `OcrEngine` instance is not thread‑safe. Create a separate instance
+      per thread or use a pool pattern if you need high‑throughput processing.
     question: Is the OCR engine thread‑safe?
   type: FAQPage
 tags:

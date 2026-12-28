@@ -29,10 +29,8 @@ schemas:
       you’d need a specialized model—Aspose currently offers a separate Handwriting
       OCR package.
     question: Does Aspose.OCR support handwritten text?
-  - answer: 'Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
-      feed that image to the OCR engine. --- ## Conclusion We’ve just **recognize
-      text from image** using a concise **c# OCR example** that shows how to **set
-      OCR language**, trigger automatic resource download, and **extract text fr'
+  - answer: Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
+      feed that image to the OCR engine.
     question: What if I need to extract text from a PDF page instead of a JPG?
   type: FAQPage
 tags:

@@ -47,8 +47,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:

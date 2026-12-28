@@ -58,10 +58,9 @@ schemas:
   - answer: Try increasing the image resolution, or add a `SharpenFilter` before recognition.
       Also verify that the correct language pack is loaded.
     question: What if the OCR still misses characters?
-  - answer: 'Absolutely. Wrap the pipeline creation in a method and call it for each
+  - answer: Absolutely. Wrap the pipeline creation in a method and call it for each
       file path. Remember to dispose of `OcrEngine` objects or reuse a single instance
-      for performance. --- ## Next Steps & Related Topics - **Explore Aspose OCR’s
-      `CharacterWhitelist`** to restrict recognition to digits or specific a'
+      for performance.
     question: Can I process multiple images in a loop?
   type: FAQPage
 tags:

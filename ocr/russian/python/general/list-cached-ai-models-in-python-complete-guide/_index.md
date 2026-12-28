@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:

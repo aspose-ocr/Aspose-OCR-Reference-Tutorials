@@ -15,7 +15,8 @@ og_title: recognize text image in C# – Complete OCR Tutorial
 schemas:
 - author: Aspose
   dateModified: '2026-06-06'
-  description: recognize text image using C# OCR – a step‑by‑step c# ocr example that extracts text from scans and convert scan to text in minutes.
+  description: recognize text image using C# OCR – a step‑by‑step c# ocr example that
+    extracts text from scans and convert scan to text in minutes.
   headline: recognize text image in C# – Full OCR Guide
   type: TechArticle
 - questions:
@@ -27,10 +28,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:

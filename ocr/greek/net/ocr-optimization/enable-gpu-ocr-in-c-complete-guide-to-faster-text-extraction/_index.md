@@ -49,10 +49,9 @@ schemas:
   - answer: Absolutely—any CUDA‑compatible GPU, even the integrated RTX 3050, will
       accelerate the pixel‑processing stage.
     question: Can I use a laptop GPU?
-  - answer: 'Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
+  - answer: Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
       (if you have multiple GPUs) or use a thread‑pool that re‑uses a single engine
-      to avoid GPU context thrashing. --- ## Conclusion We’ve covered **how to enable
-      GPU OCR** in a C# application using Aspose.OCR, and we’ve show'
+      to avoid GPU context thrashing.
     question: What if I need to process dozens of images in parallel?
   type: FAQPage
 tags:

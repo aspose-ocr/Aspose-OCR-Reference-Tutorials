@@ -44,10 +44,9 @@ schemas:
   - answer: You could, but remember other services may need CPU cycles. A good rule
       of thumb is “total cores – 1” for dedicated OCR workers.
     question: My server has 8 cores—should I set `setMaxThreads(8)`?
-  - answer: 'Check that the image isn’t completely white, that you set the correct
+  - answer: Check that the image isn’t completely white, that you set the correct
       language, and that the resolution is at least 200 DPI. Low‑quality scans often
       need pre‑processing (deskew, contrast boost) before feeding them to Aspose OCR.
-      --- ## Wrap‑Up We’ve just **extracted text from scanned image** files u'
     question: What if the OCR result is empty?
   type: FAQPage
 tags:

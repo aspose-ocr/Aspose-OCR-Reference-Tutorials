@@ -58,10 +58,8 @@ schemas:
   - answer: You can, as long as the Java process has read/write access to the UNC
       path. Keep in mind network latency and potential path length issues.
     question: Can I store OCR resources on a network drive?
-  - answer: 'Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
+  - answer: Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
       for methods with the same naming pattern; the underlying logic is identical.
-      ## Pro tip Always log the resolved **absolute path Java** value at application
-      startup. This single line of output becomes invaluable when troubleshootin'
     question: What if I need the path for a different SDK component?
   type: FAQPage
 tags:

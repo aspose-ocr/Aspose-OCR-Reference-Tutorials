@@ -45,10 +45,8 @@ schemas:
       the OCR engine itself works on raster images. Convert PDFs to images first,
       then **load image for ocr**.
     question: Does the engine support PDF input?
-  - answer: 'Set `ocrEngine.Language = OcrLanguage.Arabic`. The JSON includes the
-      correct text direction, which you can render in UI frameworks that support RTL.
-      ## Conclusion You now have a complete solution for **ocr image to json** in
-      C#. By loading an image, configuring the language, running the OCR engine, '
+  - answer: Set `ocrEngine.Language = OcrLanguage.Arabic`. The JSON includes the correct
+      text direction, which you can render in UI frameworks that support RTL.
     question: How do I handle right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
