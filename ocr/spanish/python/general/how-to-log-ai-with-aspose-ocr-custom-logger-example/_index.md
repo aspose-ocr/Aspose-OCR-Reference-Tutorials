@@ -113,7 +113,9 @@ engine_with_custom_logger = ai.AsposeAI(logging=custom_logger)
 
 ### Salida esperada
 
-Ejecutar una llamada OCR trivial (p.ej., `engine_with_custom_logger.recognize("sample.png")`) producirá una salida similar a```
+Ejecutar una llamada OCR trivial (p.ej., `engine_with_custom_logger.recognize("sample.png")`) producirá una salida similar a:
+
+```
 [AI LOG] AsposeAI initialized – version 23.10
 [AI LOG] Loading language model...
 [AI LOG] Model loaded successfully.
