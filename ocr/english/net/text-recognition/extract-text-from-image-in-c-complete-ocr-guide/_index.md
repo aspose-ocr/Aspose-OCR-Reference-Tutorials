@@ -41,8 +41,6 @@ In this guide we’ll walk through a hands‑on solution that does exactly that 
 
 That’s it. Let’s dive in.
 
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
-
 ## Step 1: Extract Text from Image – Initialise the OCR Engine
 
 Before any image can be processed, you need an `OcrEngine` instance. The engine holds all the settings that control how the recognition runs.

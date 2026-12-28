@@ -220,5 +220,3 @@ namespace OcrDemo
 ลองใช้กับ language pack อื่น, ทดลองภาพความละเอียดสูงขึ้น, หรือห่อโลจิกในเว็บเซอร์วิส. ไม่มีขีดจำกัด, และคุณมีพื้นฐานที่มั่นคงและน่าอ้างอิงเพื่อสร้างต่อ.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

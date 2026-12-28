@@ -129,8 +129,6 @@ Terms and Conditions
 
 Вот и всё — **how to use Aspose** превращает стопку отсканированных PDF‑ов или JPEG‑ов в поисковый, редактируемый текст.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Текст alt изображения: “Пример вывода Aspose OCR, показывающий распознанный текст со сканов.”*
 
 ## Необязательно: Тонкая настройка точности – когда **Extract Text from Images** требует ускорения

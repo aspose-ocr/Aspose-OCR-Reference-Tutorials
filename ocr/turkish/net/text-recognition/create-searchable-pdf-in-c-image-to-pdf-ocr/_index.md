@@ -178,8 +178,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 `output.pdf` dosyasını açın ve orijinal TIFF'ten herhangi bir kelimeyi görüntüleyicinin arama kutusuna yazarak eşleşmelerin vurgulandığını görmelisiniz.
 
-![Aranabilir PDF Örneği](placeholder-image.png){: .align-center alt="aranabilir pdf örneği oluşturma"}
-
 *Yukarıdaki ekran görüntüsü, gizli metin katmanı etkin bir şekilde bir görüntüleyicide açılmış aranabilir PDF'i göstermektedir.*
 
 ---

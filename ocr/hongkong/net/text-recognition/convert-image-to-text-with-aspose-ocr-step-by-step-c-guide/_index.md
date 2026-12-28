@@ -225,6 +225,4 @@ A: 有。`OcrResult` 包含 `Regions` 集合，每個區域都保存 `Location` 
 
 準備好下一步了嗎？可嘗試多頁 PDF 轉換、將 OCR 輸出整合至搜尋索引，或與 Azure Cognitive Services 結合進行語言偵測。掌握圖像轉文字的基礎後，想像空間無限。
 
-![將圖像轉換為文字範例](image-placeholder.png "將圖像轉換為文字")
-
 *祝編程愉快！如果遇到任何問題，請在下方留言，我們會一起排除故障。*

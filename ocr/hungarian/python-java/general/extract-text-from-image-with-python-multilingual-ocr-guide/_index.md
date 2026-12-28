@@ -204,5 +204,3 @@ Mostantól:
 Boldog kódolást, és legyen az OCR csővezetéked mindig pontos!
 
 ---
-
-![Képernyőkép a kinyert többnyelvű szövegről – szöveg kinyerése képből példa](image-placeholder.png "szöveg kinyerése képből példa")

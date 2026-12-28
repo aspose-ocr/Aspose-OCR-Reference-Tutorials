@@ -38,8 +38,6 @@ Dalam beberapa menit ke depan kita akan membuat program Java kecil yang memuat P
 
 Itu saja. Jika Anda sudah memiliki semua itu, kita bisa langsung masuk ke solusi.
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "contoh Java mengenali teks dari png"){alt="Kode Java untuk mengenali teks dari png menggunakan Aspose OCR"}
-
 ## Langkah‑per‑Langkah: mengenali teks dari png
 
 Di bawah ini kami membagi implementasi menjadi bagian‑bagian yang jelas dan dapat dikelola. Setiap bagian adalah heading H2, sehingga Anda dapat langsung melompat ke bagian yang Anda butuhkan.

@@ -37,8 +37,6 @@ A végére egyetlen, újrahasználható kódrészletet kapsz, amelyet bármely .
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Kereshető PDF létrehozása PNG-ből C# használatával"}
-
 ## 1. lépés – Aspose OCR telepítése és hivatkozása C#‑hoz
 
 Először is szükséged van az Aspose OCR NuGet csomagra. Nyisd meg a terminált (vagy a Package Manager Console‑t) és futtasd:

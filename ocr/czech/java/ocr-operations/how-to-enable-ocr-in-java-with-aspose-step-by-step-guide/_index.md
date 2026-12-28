@@ -190,8 +190,6 @@ System.out.println(fullText);
 
 ## Vizualizace
 
-![ukázka jak povolit OCR](image-placeholder.png "ukázka jak povolit OCR")
-
 *Obrázek výše ilustruje tok: načíst obrázek → povolit korektor pravopisu → rozpoznat → výstup.*
 
 ## Shrnutí: Co jsme probrali

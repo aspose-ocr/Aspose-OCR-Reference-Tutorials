@@ -127,7 +127,6 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 > **Mẹo:** Nếu bạn đang thử nghiệm trên laptop không có GPU rời, vẫn có thể chạy code; engine sẽ tự động chuyển lại CPU.
 
-![how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 [how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 
 ## Bước 2 – Tạo engine OCR và tải hình ảnh (trích xuất văn bản từ hình ảnh)

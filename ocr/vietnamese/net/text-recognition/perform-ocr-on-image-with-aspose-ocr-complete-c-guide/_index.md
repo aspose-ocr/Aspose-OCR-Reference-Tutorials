@@ -40,8 +40,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế kh�
 
 ---
 
-![luồng công việc thực hiện OCR trên hình ảnh](image-placeholder.png "luồng công việc thực hiện OCR trên hình ảnh")
-
 ## Thực hiện OCR trên hình ảnh – Triển khai từng bước
 
 Dưới đây là toàn bộ mã có thể chạy được. Bạn có thể sao chép‑dán nó vào một dự án console mới, nhấn F5, và xem phép màu diễn ra.

@@ -215,5 +215,3 @@ Desde aquí podrías:
 ¡Feliz codificación, y que tus pipelines de OCR sean siempre precisos!  
 
 ---  
-
-![Captura de pantalla del texto multilingüe extraído – ejemplo de extraer texto de una imagen](image-placeholder.png "ejemplo de extraer texto de una imagen")

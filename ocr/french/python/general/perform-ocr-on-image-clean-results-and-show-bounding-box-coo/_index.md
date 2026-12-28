@@ -43,8 +43,6 @@ Dans ce guide, nous allons parcourir **comment extraire l'OCR**, exécuter un **
 
 ---
 
-![perform OCR on image example](image-placeholder.png "exemple d'exécution d'OCR sur une image")
-
 *Texte alternatif : diagramme montrant comment effectuer une OCR sur une image et visualiser les coordonnées des boîtes englobantes*
 
 ## Étape 1 – Effectuer une OCR sur l'image et obtenir les régions structurées

@@ -48,8 +48,6 @@ Tin tốt? Với Aspose.OCR, bạn có thể **trích xuất bảng**, chuyển 
 
 Nếu bất kỳ mục nào trong số này bạn chưa quen, chỉ cần tải SDK .NET mới nhất từ Microsoft và cài đặt gói NuGet bằng `dotnet add package Aspose.OCR`. Không cần thư viện bên ngoài nào khác.
 
-![Sơ đồ cho thấy cách lưu bảng dưới dạng csv bằng Aspose OCR](image-placeholder.png "sơ đồ lưu bảng dưới dạng csv")
-
 ## Bước 1: Tải Hình Ảnh Chứa Bảng
 
 Đầu tiên, chúng ta cần một `Bitmap` trỏ tới tệp trên đĩa. Lớp `Bitmap` nằm trong `System.Drawing`, là một phần của runtime .NET.

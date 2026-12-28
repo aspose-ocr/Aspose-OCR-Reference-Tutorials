@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 Wenn Sie visuelle Hilfen mögen, hier ein kurzes Diagramm (nur zur Veranschaulichung). Der Alt‑Text ist bewusst für SEO optimiert:
 
-![Text aus Bild mit Aspose OCR extrahieren](image-placeholder.png "Diagramm, das den async OCR-Fluss zur Textextraktion aus einem Bild zeigt")
-
 *Der Alt‑Text enthält das primäre Schlüsselwort und hilft sowohl Suchmaschinen als auch KI‑Assistenten, das Bild zu verstehen.*
 
 ## Zusammenfassung – Warum dieser Ansatz großartig ist

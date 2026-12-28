@@ -201,5 +201,3 @@ Teraz wiesz, jak **rozpoznawać tekst z png** plików efektywnie, włączając p
 Co dalej? Spróbuj zamienić wywołanie `Recognize` na `ocrEngine.RecognizeAsync`, jeśli potrzebujesz przetwarzania asynchronicznego, lub poeksperymentuj z różnymi opcjami wstępnego przetwarzania obrazu (np. binaryzacja), które oferuje Aspose. Możesz także skierować wyniki OCR do bazy danych lub indeksu wyszukiwania, aby uzyskać rozwiązanie pełnotekstowego przeszukiwania.
 
 Masz pytania dotyczące obsługi wielostronicowych PDF‑ów lub chcesz porównać Aspose OCR z Tesseract? Dodaj komentarz lub zapoznaj się z innymi naszymi samouczkami o **batch OCR C#**, **OCR performance tips** i **GPU‑driven image processing**. Szczęśliwego kodowania!  
-
-![Wyjście konsoli pokazujące rozpoznane liczby znaków dla plików PNG – rozpoznawanie tekstu z png przy użyciu przyspieszenia GPU](image-placeholder.png "przykład wyjścia rozpoznawania tekstu z png")

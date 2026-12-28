@@ -40,8 +40,6 @@ Neste guia, percorreremos todo o processo, desde o carregamento de um arquivo PN
 
 > **Pré-requisitos** – Você precisa de .NET 6+ (ou .NET Framework 4.7+), Visual Studio 2022 (ou qualquer editor), e uma licença Aspose OCR (ou um teste gratuito). Nenhuma outra biblioteca de terceiros é necessária.
 
-![exemplo de PDF pesquisável gerado](image-placeholder.png "Exemplo de um PDF pesquisável gerado")
-
 ## Etapa 1: Instalar Aspose OCR e criar o Engine
 
 Primeiro de tudo—adicione o pacote NuGet ao seu projeto:

@@ -38,8 +38,6 @@ In questo tutorial vedremo come convertire un'immagine in PDF, estrarre testo da
 
 È tutto. Nessun SDK aggiuntivo, nessun servizio esterno e nessuna configurazione nascosta.
 
-![Esempio di PDF ricercabile](image-placeholder.png "Anteprima PDF ricercabile")
-
 ## Passo 1 – Inizializzare il motore OCR e caricare il modello inglese
 
 Prima di poter trasformare un'immagine in testo ricercabile, il motore OCR deve sapere quale lingua cercare. Aspose OCR fornisce pacchetti linguistici che puoi caricare su richiesta.

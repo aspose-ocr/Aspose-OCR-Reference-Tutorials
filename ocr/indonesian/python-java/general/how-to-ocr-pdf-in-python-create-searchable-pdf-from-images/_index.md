@@ -273,8 +273,6 @@ Singkatnya, Anda kini tahu **cara OCR PDF** dengan mengubah gambar sederhana men
 
 Cobalah dengan faktur, kwitansi, atau kontrak pindai Anda sendiri. Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi SDK—biasanya penuh dengan contoh tambahan. Selamat coding, dan nikmati kemampuan baru untuk membuat gambar apa pun langsung dapat dicari! 
 
-![Contoh Cara OCR PDF yang menampilkan gambar asli dan lapisan PDF yang dapat dicari](placeholder.png "Contoh Cara OCR PDF")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

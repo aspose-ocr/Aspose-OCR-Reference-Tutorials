@@ -41,8 +41,6 @@ Bez dodatkowych usług, bez kluczy do chmury — tylko czysty kod C#, który dzi
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="diagram przepływu OCR wsadowego"}
-
 ## Krok 1: Skonfiguruj projekt i zainstaluj Aspose.OCR
 
 Na początek, uruchom aplikację konsolową (lub użyj istniejącej) i dodaj pakiet Aspose.OCR:

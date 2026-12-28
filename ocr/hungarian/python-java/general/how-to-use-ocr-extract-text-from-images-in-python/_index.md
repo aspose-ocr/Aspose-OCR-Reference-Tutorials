@@ -43,8 +43,6 @@ Ha már ismered az alap Python‑t, készen állsz. Nem szükséges előzetes OC
 
 ---
 
-![Hogyan használjunk OCR-t PNG képen](placeholder.png "Hogyan használjunk OCR-t PNG képen – lépésről‑lépésre útmutató")
-
 ## Hogyan használjunk OCR‑t – Kép betöltése és szöveg felismerése {#how-to-use-ocr}
 
 ### 1. Lépés: Telepítsd az OCR könyvtárat

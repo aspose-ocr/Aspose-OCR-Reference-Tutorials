@@ -42,8 +42,6 @@ Nei prossimi minuti passeremo in rassegna tutto ciò di cui hai bisogno: install
 
 È tutto—nessuna dipendenza aggiuntiva, nessun servizio esterno. Pronto? Immergiamoci.
 
-![come utilizzare il motore OCR di aspose](image-placeholder.png "come utilizzare il motore OCR di aspose")
-
 ## Come utilizzare Aspose OCR – Configurare l'output JSON
 
 La prima cosa da fare quando **come utilizzare aspose** per OCR è creare un'istanza `OcrEngine` e indicarle di emettere JSON. Questo piccolo switch di configurazione ti salva dal dover serializzare manualmente il risultato in seguito.

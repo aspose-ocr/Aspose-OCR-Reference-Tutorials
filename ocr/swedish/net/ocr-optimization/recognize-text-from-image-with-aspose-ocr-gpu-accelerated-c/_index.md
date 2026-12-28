@@ -172,5 +172,3 @@ Du har nu ett **complete, runnable example** som visar hur man **recognize text 
 Redo för nästa utmaning? Prova att mata in en live‑videoström i `GpuOcrEngine` för real‑time kvittoskanning, eller integrera resultatet i ett bokförings‑API. Himlen är gränsen när du kombinerar snabb GPU‑OCR med ren C#‑design.
 
 *Lycklig kodning, och må din OCR alltid vara snabb!* 
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

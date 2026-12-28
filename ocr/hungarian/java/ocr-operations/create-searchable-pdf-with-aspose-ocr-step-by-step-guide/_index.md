@@ -230,8 +230,6 @@ Nyisd meg a `searchable.pdf`‑et bármely PDF‑nézőben, próbáld ki a szöv
 
 ---
 
-![kereshető pdf példa](image-placeholder.png "kereshető pdf példa")
-
 [kereshető pdf példa](image-placeholder.png "kereshető pdf példa")
 
 *A fenti képernyőkép (helyőrző) általában egy PDF‑nézőt mutat, ahol a szöveg kijelölhető egy beolvasott oldalon.*

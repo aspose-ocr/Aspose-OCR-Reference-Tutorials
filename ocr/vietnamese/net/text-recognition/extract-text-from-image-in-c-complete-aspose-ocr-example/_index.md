@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 Nếu bạn thích hình ảnh minh họa, đây là một sơ đồ nhanh (chỉ để minh họa). Văn bản thay thế được tối ưu cho SEO:
 
-![trích xuất văn bản từ hình ảnh bằng Aspose OCR](image-placeholder.png "Sơ đồ hiển thị luồng OCR async để trích xuất văn bản từ hình ảnh")
-
 *Văn bản thay thế bao gồm từ khóa chính, giúp cả công cụ tìm kiếm và trợ lý AI hiểu hình ảnh.*
 
 ## Tóm tắt – Tại sao cách tiếp cận này tuyệt vời

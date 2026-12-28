@@ -47,8 +47,6 @@ In diesem Tutorial führen wir Sie durch eine komplette, sofort einsatzbereite L
 
 Wenn Sie das bereits haben, großartig – lassen Sie uns eintauchen.
 
-![Ablauf der Batch-OCR](image-placeholder.png){alt="Ablauf der Batch-OCR"}
-
 ## Schritt 1 – OCR‑Engine initialisieren (Batch-OCR)
 
 Bevor wir irgendetwas verarbeiten können, benötigen wir eine Instanz der OCR‑Engine. Denken Sie an sie als das „Gehirn“, das jedes Bild liest und Text ausgibt. Sie einmal zu initialisieren und über den gesamten Batch hinweg wiederzuverwenden, ist das effizienteste Muster.

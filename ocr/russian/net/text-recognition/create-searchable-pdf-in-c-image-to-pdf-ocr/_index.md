@@ -182,8 +182,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="пример создания поискового pdf"}
-
 *Скриншот выше показывает открытый в просмотрщике поисковый PDF с активным скрытым текстовым слоем.*
 
 ---

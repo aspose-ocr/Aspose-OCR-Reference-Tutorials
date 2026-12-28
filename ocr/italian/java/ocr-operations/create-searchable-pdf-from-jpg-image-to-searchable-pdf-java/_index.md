@@ -172,5 +172,3 @@ Tutte queste operazioni si basano sulla stessa fondazione che hai appena imposta
 * Ora disponi di un modello riutilizzabile per **immagine a PDF ricercabile**, **riconoscere testo dall'immagine**, **estrarre testo da jpg** e **convertire jpg in pdf**.
 
 Provalo con i tuoi documenti, regola le impostazioni della lingua se necessario e lascia che l'OCR faccia il lavoro pesante per te. Buon coding!  
-
-![Create searchable PDF example](placeholder.png){alt="Esempio di PDF ricercabile"}

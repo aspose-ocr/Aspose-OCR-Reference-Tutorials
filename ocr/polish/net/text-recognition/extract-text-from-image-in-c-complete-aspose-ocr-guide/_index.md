@@ -149,8 +149,6 @@ Masz teraz **wyodrębniony tekst z obrazu** i skutecznie **przekonwertowany teks
 Poniżej prosty diagram przepływu ilustrujący proces.  
 *Alt text:* “Diagram pokazujący jak wyodrębnić tekst z obrazu przy użyciu przetwarzania wsadowego Aspose OCR w C#”.
 
-![Diagram pokazujący jak wyodrębnić tekst z obrazu przy użyciu przetwarzania wsadowego Aspose OCR w C#](placeholder-image-url.png)
-
 *(Jeśli publikujesz ten tutorial na statycznej stronie, zamień placeholder na rzeczywisty plik SVG lub PNG.)*
 
 ## Najczęściej zadawane pytania

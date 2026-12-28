@@ -224,8 +224,6 @@ Från detta kan du utforska:
 
 Lycka till med kodandet, och njut av förbättrad pålitlighet i fakturabehandlingen!  
 
-![Diagram över OCR‑fakturabildbehandlingspipeline med AI‑postprocessor](placeholder.png){: .center-image alt="Diagram som visar OCR‑fakturabildbehandlingspipeline med AI‑postprocessor"}
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

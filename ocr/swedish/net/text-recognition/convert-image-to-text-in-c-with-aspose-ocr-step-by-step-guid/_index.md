@@ -190,5 +190,3 @@ Om du är nyfiken på nästa steg, prova:
 * **Integrera med Azure Search** – indexera de extraherade strängarna för snabb dokumenthämtning.
 
 Ge det ett försök, justera inställningarna, och låt OCR‑motorn göra det tunga arbetet åt dig. Lycka till med kodningen!  
-
-![convert image to text example](placeholder-image.png){alt="exempel på konvertera bild till text"}

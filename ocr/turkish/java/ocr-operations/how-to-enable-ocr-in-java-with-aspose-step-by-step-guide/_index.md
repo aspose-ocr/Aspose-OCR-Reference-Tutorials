@@ -195,8 +195,6 @@ Bu desen, aynı motoru canlı tutar, daha önce ayarladığınız yapılandırma
 
 ## Görsel Genel Bakış
 
-![how to enable OCR example screenshot](image-placeholder.png "how to enable OCR example")
-
 *Yukarıdaki görsel akışı gösterir: görüntüyü yükle → imla‑düzelticiyi etkinleştir → tanı → çıktı.*
 
 ## Özet: Neler Kaptık

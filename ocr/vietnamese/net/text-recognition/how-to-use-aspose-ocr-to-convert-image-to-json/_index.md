@@ -42,8 +42,6 @@ Trong vài phút tới, chúng ta sẽ đi qua mọi thứ bạn cần: cài đ�
 
 Chỉ vậy—không phụ thuộc thêm, không dịch vụ bên ngoài. Sẵn sàng? Hãy bắt đầu.
 
-![cách sử dụng engine Aspose OCR](image-placeholder.png "cách sử dụng engine Aspose OCR")
-
 ## Cách Sử Dụng Aspose OCR – Cấu Hình Đầu Ra JSON
 
 Điều đầu tiên bạn cần làm khi **how to use aspose** cho OCR là tạo một thể hiện `OcrEngine` và chỉ định nó xuất ra JSON. Công tắc cấu hình nhỏ này giúp bạn tránh việc phải tự serialize kết quả sau này.

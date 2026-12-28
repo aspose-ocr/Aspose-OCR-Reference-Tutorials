@@ -220,7 +220,6 @@ Innen tovább felfedezheti a kapcsolódó témákat, például a **szöveg felis
 --- 
 
 *OCR végrehajtása képen Java példával*  
-![OCR végrehajtása képen Java példával](image-placeholder.png){alt="OCR végrehajtása képen Aspose OCR Java használatával"}
 
 ## Mi legyen a következő tanulnivaló?
 

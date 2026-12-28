@@ -41,8 +41,6 @@ V tomto průvodci si projdeme praktické řešení, které přesně to dělá po
 
 To je vše. Pojďme na to.
 
-![Extrahování textu z obrázku pomocí Aspose OCR v C#](image-placeholder.png "Extrahování textu z obrázku pomocí Aspose OCR v C#")
-
 ## Krok 1: Extrahování textu z obrázku – Inicializace OCR enginu
 
 Než může být jakýkoli obrázek zpracován, potřebujete instanci `OcrEngine`. Engine obsahuje všechna nastavení, která řídí, jak probíhá rozpoznávání.

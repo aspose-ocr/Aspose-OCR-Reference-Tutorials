@@ -45,8 +45,6 @@ dotnet add package Aspose.OCR
 
 कोई अतिरिक्त नेटिव लाइब्रेरी आवश्यक नहीं है; Aspose आपके लिए CUDA रनटाइम बंडल करता है।
 
-![इमेज OCR कैसे करें डायग्राम](image-placeholder.png "GPU‑Accelerated OCR पाइपलाइन का चित्र – इमेज OCR कैसे करें")
-
 ## Step 1: Create the OCR Engine and Set GPU Device ID  
 
 पहला काम यह है कि Aspose को GPU पर चलाने के लिए बताया जाए। यही वह जगह है जहाँ **GPU डिवाइस ID सेट करना** काम आता है—यदि आपके पास कई GPU हैं तो आप वह चुन सकते हैं जो आपके वर्कलोड के अनुकूल हो।

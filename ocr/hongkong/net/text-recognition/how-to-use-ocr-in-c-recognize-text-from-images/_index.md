@@ -226,5 +226,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 我們已說明了在 C# 中 **how to use OCR** 的全過程，從載入授權到擷取乾淨、可搜尋的文字。依照上述步驟，你即可 **recognize text from image**、**extract text from image**，並輕鬆 **convert image to text**，同時掌握 **load image stream** 模式，讓程式碼未來能靈活應對各種資料來源。
 
 準備好接受下一個挑戰了嗎？試著加入感興趣區域裁切、整合 Azure Blob Storage，或將 OCR 輸出餵入自然語言處理管線。沒有極限，而你現在已具備堅實的基礎可供構築。
-
-![顯示 OCR 流程圖：載入授權 → 建立引擎 → 載入影像串流 → 辨識 → 輸出文字](image-placeholder.png "如何使用 OCR 從圖像辨識文字")

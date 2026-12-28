@@ -70,8 +70,6 @@ Dans ce **java ocr tutorial**, nous parcourrons un exemple complet et exécutabl
 
 Tout ce dont vous avez besoin est un runtime Java 17 (ou ultérieur) et un GPU compatible CUDA ; si vous n'en avez pas, le code reviendra doucement en mode CPU, de sorte que vous puissiez toujours voir le **extract text example** en action.
 
-![reconnaître le texte d'une image avec Aspose OCR Java](image-placeholder.png "exemple de reconnaissance de texte d'image")
-
 *Texte alternatif : reconnaître le texte d'une image avec Aspose OCR Java*
 
 ## Prérequis – Ce qu'il faut préparer

@@ -49,8 +49,6 @@ Nie wymagana jest wcześniejsza znajomość OCR — wystarczy działające środ
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Przykład definiowania regionu zainteresowania pokazujący podświetlony prostokąt na obrazie dowodu tożsamości"}
-
 ## Krok 1: Zainstaluj i zaimportuj bibliotekę OCR
 
 Najpierw potrzebujesz biblioteki, która udostępnia klasę `OcrEngine` podobną do tej w pokazanym fragmencie. W tym przewodniku użyjemy fikcyjnego pakietu `ocr`, ale te same koncepcje mają zastosowanie do `pytesseract`, `easyocr` lub dowolnego wrappera, który pozwala ustawić język i ROI.

@@ -41,8 +41,6 @@ Dalam panduan ini kami akan menjelaskan **cara mengekstrak OCR**, menjalankan po
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Teks alternatif: diagram yang menunjukkan cara melakukan OCR pada gambar dan memvisualisasikan koordinat bounding box*
 
 ## Langkah 1 – Lakukan OCR pada Gambar dan Dapatkan Wilayah Terstruktur

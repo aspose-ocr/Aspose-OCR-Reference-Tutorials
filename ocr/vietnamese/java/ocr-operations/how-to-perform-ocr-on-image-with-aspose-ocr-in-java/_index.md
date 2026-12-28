@@ -220,7 +220,6 @@ Từ đây bạn có thể khám phá các chủ đề liên quan như **recogni
 --- 
 
 *Hình ảnh minh họa kết quả mã*  
-![ví dụ thực hiện OCR trên hình ảnh Java](image-placeholder.png){alt="thực hiện OCR trên hình ảnh bằng Aspose OCR Java"}
 
 ## Bạn nên học gì tiếp theo?
 

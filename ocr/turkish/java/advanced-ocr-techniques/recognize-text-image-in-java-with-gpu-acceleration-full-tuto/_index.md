@@ -71,8 +71,6 @@ Tek ihtiyacınız Java 17 (veya daha yeni) çalışma zamanı ve CUDA‑uyumlu
 
 ---
 
-![Aspose OCR Java ile metin görüntüsü tanıma](image-placeholder.png "metin görüntüsü tanıma örneği")
-
 *Alt metin: Aspose OCR Java ile metin görüntüsü tanıma*
 
 ## Ön Koşullar – Hazır Bulunması Gerekenler

@@ -170,5 +170,3 @@ public class SearchablePdfExample {
 * これで **image to searchable PDF**、**recognize text from image**、**extract text from jpg**、**convert jpg to pdf** の再利用可能なパターンが手に入りました。
 
 自分のドキュメントで試してみて、必要に応じて言語設定を調整し、OCR に重い処理を任せましょう。コーディングを楽しんでください！  
-
-![Create searchable PDF example](placeholder.png){alt="検索可能な PDF の例"}

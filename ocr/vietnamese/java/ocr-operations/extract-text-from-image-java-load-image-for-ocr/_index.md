@@ -215,6 +215,4 @@ Hãy thử, tinh chỉnh các cài đặt cho tài liệu của bạn, và để
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Hình: Minh hoạ quy trình OCR – từ tệp ảnh đến đầu ra JSON.*

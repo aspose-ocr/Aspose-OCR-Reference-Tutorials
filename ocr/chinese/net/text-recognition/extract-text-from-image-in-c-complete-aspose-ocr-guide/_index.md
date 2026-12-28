@@ -145,8 +145,6 @@ Data tables and figures follow.
 下面是一张简易流程图，展示了整个过程。  
 *替代文字：* “使用 Aspose OCR 批处理在 C# 中从图像提取文本的流程图”。
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *（如果你在静态站点上发布本教程，请将占位图替换为实际的 SVG 或 PNG。）*
 
 ## 常见问题

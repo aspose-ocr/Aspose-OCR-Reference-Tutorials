@@ -76,7 +76,6 @@ Načtěte zdrojový PDF pomocí `PdfOcrProcessor`, nakonfigurujte volitelná nas
 
 ---
 
-![Příklad vytvoření prohledávatelného PDF](image-placeholder.png "příklad vytvoření prohledávatelného PDF")
 [Příklad vytvoření prohledávatelného PDF](image-placeholder.png "příklad vytvoření prohledávatelného PDF")
 
 ## Přehled vytvoření prohledávatelného pdf

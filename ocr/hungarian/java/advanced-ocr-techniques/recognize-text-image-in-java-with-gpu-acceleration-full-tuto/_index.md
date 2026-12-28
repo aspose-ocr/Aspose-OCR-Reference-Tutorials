@@ -71,8 +71,6 @@ Minden, amire szükséged van, egy Java 17 (vagy újabb) futtatókörnyezet é
 
 ---
 
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
-
 *Alt szöveg: szövegkép felismerése Aspose OCR Java használatával*
 
 ## Előfeltételek – Mit kell előkészíteni

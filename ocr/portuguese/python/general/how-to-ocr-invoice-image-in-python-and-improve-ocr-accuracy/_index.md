@@ -224,8 +224,6 @@ A partir daqui, você pode explorar:
 
 Boa codificação, e aproveite o aumento na confiabilidade do processamento de notas fiscais!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagrama mostrando o pipeline de processamento de imagem de nota fiscal com pós‑processador de IA"}
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

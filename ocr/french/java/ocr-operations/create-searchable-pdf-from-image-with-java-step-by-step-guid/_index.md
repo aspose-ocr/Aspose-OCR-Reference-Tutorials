@@ -44,8 +44,6 @@ Nous couvrirons tout : les bibliothèques requises, l'analyse ligne par ligne du
 
 Si vous avez cela, plongeons‑y.
 
-![Exemple de création de PDF consultable](image-placeholder.png "Créer un PDF consultable à partir d'un PNG avec Aspose OCR")
-
 ## Étape 1 : Ajouter Aspose OCR pour Java à votre projet
 
 Tout d'abord, votre projet a besoin du JAR Aspose OCR. Le moyen le plus simple est de le récupérer depuis Maven Central.

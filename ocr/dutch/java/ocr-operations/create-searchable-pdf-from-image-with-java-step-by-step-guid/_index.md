@@ -43,8 +43,6 @@ We behandelen alles: vereiste bibliotheken, stap‑voor‑stap code‑uitleg, op
 
 Als je die hebt, laten we erin duiken.
 
-![Voorbeeld van zoekbare PDF maken](image-placeholder.png "Zoekbare PDF maken van PNG met Aspose OCR")
-
 ## Stap 1: Voeg Aspose OCR voor Java toe aan je project
 
 Allereerst—je project heeft de Aspose OCR JAR nodig. De makkelijkste manier is om deze van Maven Central te halen.

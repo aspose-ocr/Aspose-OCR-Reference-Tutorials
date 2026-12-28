@@ -41,8 +41,6 @@ Sin servicios extra, sin claves de nube—solo código puro de C# que se ejecuta
 
 ---
 
-![cómo hacer OCR por lotes](placeholder.png){alt="diagrama del flujo de OCR por lotes"}
-
 ## Paso 1: Configurar el proyecto e instalar Aspose.OCR
 
 Lo primero, crea una aplicación de consola (o reutiliza una existente) y agrega el paquete Aspose.OCR:

@@ -34,8 +34,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Create searchable PDF from PNG using C#"}
-
 ## 步驟 1 – 安裝並參考 Aspose OCR for C#
 
 首先，你需要取得 Aspose OCR NuGet 套件。開啟終端機（或套件管理員主控台）並執行：

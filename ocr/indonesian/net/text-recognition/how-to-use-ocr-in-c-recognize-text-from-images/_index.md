@@ -232,5 +232,3 @@ Kami telah membahas **cara menggunakan OCR** di C# mulai dari memuat lisensi hin
 Siap untuk tantangan berikutnya? Coba tambahkan pemotongan region‑of‑interest, integrasikan dengan Azure Blob storage, atau alirkan output OCR ke pipeline pemrosesan bahasa alami. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat untuk membangunnya.
 
 ---
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")

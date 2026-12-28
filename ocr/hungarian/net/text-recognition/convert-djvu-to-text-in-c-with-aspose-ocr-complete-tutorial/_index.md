@@ -39,8 +39,6 @@ Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **extr
 
 Ennyi—semmi különös. Ha megvannak ezek az alapok, készen állsz a Djvu szöveggé konvertálásra.
 
-![convert djvu to text example](image-placeholder.png "Screenshot showing Aspose OCR extracting text from a DjVu file")
-
 ## 1. lépés: Az Aspose.OCR NuGet csomag telepítése
 
 Először add hozzá az Aspose OCR könyvtárat a projektedhez. Nyiss egy terminált a megoldásod mappájában, és futtasd:

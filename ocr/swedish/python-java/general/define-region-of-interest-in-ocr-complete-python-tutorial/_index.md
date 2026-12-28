@@ -47,8 +47,6 @@ Ingen tidigare OCR‑kunskap krävs—bara en fungerande Python 3‑miljö och
 
 ---
 
-![Illustration av intresseområde](placeholder.png){alt="Exempel på intresseområde som visar en markerad rektangel på en ID‑kortbild"}
-
 ## Steg 1: Installera och importera OCR‑biblioteket
 
 Först och främst behöver du ett bibliotek som exponerar en `OcrEngine`‑klass liknande kodsnutten du såg. För den här guiden använder vi det fiktiva `ocr`‑paketet, men samma koncept gäller för `pytesseract`, `easyocr` eller någon wrapper som låter dig ange ett språk och en ROI.

@@ -219,8 +219,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## ビジュアル概要
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *画像代替テキスト:* *バッチ OCR 処理のフロー図（ファイルリスト作成、並列 OCR 実行、結果要約を示す）*
 
 ---

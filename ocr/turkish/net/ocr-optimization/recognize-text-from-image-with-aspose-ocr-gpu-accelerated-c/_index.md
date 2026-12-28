@@ -179,5 +179,3 @@ Artık **görüntüden metin tanıma** için Aspose OCR’un GPU hızlandırmas�
 Bir sonraki meydan okumaya hazır mısınız? `GpuOcrEngine` ile canlı video akışı besleyerek gerçek‑zamanlı fiş taraması yapın ya da sonucu bir muhasebe API’sine entegre edin. Hızlı GPU OCR ile temiz C# tasarımını birleştirdiğinizde sınır yoktur.
 
 *İyi kodlamalar, OCR’unuz daima hızlı olsun!*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

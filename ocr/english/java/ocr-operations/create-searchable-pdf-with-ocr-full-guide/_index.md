@@ -60,8 +60,6 @@ In this tutorial we’ll walk through a clean, end‑to‑end example that shows
 
 ---
 
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
-
 ## Step 1: Set the OCR Engine to **Create Searchable PDF**
 
 The first thing you need to tell the OCR engine is what kind of output you expect. By default many SDKs spit out plain text or a raster PDF, which isn’t searchable. Switching the format does the heavy lifting for you.

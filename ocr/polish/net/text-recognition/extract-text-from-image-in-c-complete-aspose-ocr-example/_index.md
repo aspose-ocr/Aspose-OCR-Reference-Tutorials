@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 Jeśli lubisz pomoce wizualne, oto szybki diagram (tylko dla ilustracji). Tekst alternatywny jest celowo zoptymalizowany pod SEO:
 
-![wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR](image-placeholder.png "Diagram przedstawiający asynchroniczny przepływ OCR do wyodrębniania tekstu z obrazu")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, pomagając zarówno wyszukiwarkom, jak i asystentom AI zrozumieć obraz.*
 
 ## Podsumowanie – Dlaczego to podejście jest świetne

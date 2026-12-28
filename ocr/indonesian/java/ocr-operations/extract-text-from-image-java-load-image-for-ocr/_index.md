@@ -215,6 +215,4 @@ Cobalah, sesuaikan pengaturan agar cocok dengan dokumen spesifik Anda, dan biark
 
 ---
 
-![ekstrak teks dari gambar java](placeholder-image.png "ekstrak teks dari gambar java")
-
 *Gambar: Representasi visual dari pipeline OCR – dari file gambar ke output JSON.*

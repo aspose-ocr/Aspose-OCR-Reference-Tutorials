@@ -223,8 +223,6 @@ Führe das Skript mit `python batch_ocr.py` aus und beobachte, wie das Terminal 
 
 ## Visueller Überblick
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Bild‑Alt‑Text:* *Batch‑OCR‑Verarbeitungs‑Flussdiagramm, das die Erstellung der Dateiliste, die parallele OCR‑Ausführung und die Ergebnis‑Zusammenfassung zeigt.*
 
 ---

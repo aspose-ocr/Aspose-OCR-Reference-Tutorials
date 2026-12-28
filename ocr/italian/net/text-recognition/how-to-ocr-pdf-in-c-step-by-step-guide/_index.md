@@ -249,5 +249,3 @@ Ora disponi di una risposta completa, end‑to‑end, a **how to OCR PDF** usand
 Pronto per il passo successivo? Prova a inviare l'output OCR a un motore di ricerca full‑text come Lucene.NET, o genera PDF ricercabili sovrapponendo il testo riconosciuto alle immagini originali. Il cielo è il limite, e ora hai gli strumenti per arrivarci.
 
 ---
-
-![esempio di come fare OCR di PDF](image-placeholder.png "Illustrazione dell'elaborazione OCR su una pagina PDF")

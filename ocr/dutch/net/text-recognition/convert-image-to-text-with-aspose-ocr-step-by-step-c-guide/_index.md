@@ -235,6 +235,4 @@ Klaar voor de volgende stap? Experimenteer met multi‑page PDF‑conversie, int
 
 ---
 
-![convert image to text example](image-placeholder.png "convert image to text")
-
 *Happy coding! Als je ergens vastloopt, laat dan een reactie achter en we lossen het samen op.*

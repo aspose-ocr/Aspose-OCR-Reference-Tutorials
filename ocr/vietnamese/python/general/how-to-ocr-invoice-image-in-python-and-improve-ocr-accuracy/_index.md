@@ -226,8 +226,6 @@ Từ đây bạn có thể khám phá:
 
 Chúc lập trình vui vẻ, và tận hưởng sự cải thiện độ tin cậy trong xử lý hoá đơn!
 
-![Sơ đồ mô tả quy trình xử lý ảnh hoá đơn OCR với bộ xử lý hậu AI](placeholder.png){: .center-image alt="Sơ đồ mô tả quy trình xử lý ảnh hoá đơn OCR với bộ xử lý hậu AI"}
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

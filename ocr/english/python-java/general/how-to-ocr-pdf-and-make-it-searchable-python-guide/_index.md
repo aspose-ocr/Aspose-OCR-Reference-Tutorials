@@ -212,5 +212,3 @@ Give it a try on your own contracts, invoices, or archived research papers. Once
 Got more questions about **ocr scanned pdf python** or need help troubleshooting a tricky scan? Drop a comment below, and happy coding! 
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}

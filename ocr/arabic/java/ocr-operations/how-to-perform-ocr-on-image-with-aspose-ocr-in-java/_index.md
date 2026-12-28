@@ -221,7 +221,6 @@ Hello World
 --- 
 
 *صورة توضح ناتج الكود*  
-![perform OCR on image Java example](image-placeholder.png){alt="أداء OCR على صورة باستخدام Aspose OCR Java"}
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 

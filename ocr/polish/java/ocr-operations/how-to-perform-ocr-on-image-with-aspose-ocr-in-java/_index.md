@@ -220,7 +220,6 @@ From here you can explore related topics such as **recognize text from JPEG** in
 --- 
 
 *Image illustrating the code output*  
-![perform OCR on image Java example](image-placeholder.png){alt="perform OCR on image using Aspose OCR Java"}
 
 ## What Should You Learn Next?
 

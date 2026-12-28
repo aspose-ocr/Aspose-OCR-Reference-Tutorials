@@ -262,5 +262,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 - OCR을 자연어 처리와 결합해 스캔 문서를 색인화합니다.
 
 이제 코드를 실행해 보고, 다양한 이미지 품질을 실험해 보세요. 엔진이 무거운 작업을 처리하도록 하세요. 문제가 발생하면 커뮤니티(및 Aspose 문서)를 검색하면 됩니다. 즐거운 코딩 되세요!
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")

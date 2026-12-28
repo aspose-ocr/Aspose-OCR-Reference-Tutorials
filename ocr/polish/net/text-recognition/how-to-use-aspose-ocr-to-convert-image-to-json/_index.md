@@ -42,8 +42,6 @@ W ciągu kilku minut przeprowadzimy Cię przez wszystko, czego potrzebujesz: ins
 
 To wszystko — bez dodatkowych zależności, bez usług zewnętrznych. Gotowy? Zanurzmy się.
 
-![how to use aspose OCR engine](image-placeholder.png "how to use aspose OCR engine")
-
 ## Jak używać Aspose OCR – Konfiguracja wyjścia JSON
 
 Pierwszą rzeczą, którą musisz zrobić, gdy **how to use aspose** dla OCR, jest stworzenie instancji `OcrEngine` i ustawienie jej na emitowanie JSON. Ten mały przełącznik konfiguracyjny oszczędza Ci ręcznego serializowania wyniku później.

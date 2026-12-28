@@ -39,8 +39,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným příkladem, který
 
 ---
 
-![pracovní postup hromadného OCR](placeholder.png){alt="diagram pracovního postupu hromadného OCR"}
-
 ## Krok 1: Nastavení projektu a instalace Aspose.OCR
 
 Nejprve vytvořte konzolovou aplikaci (nebo použijte existující) a přidejte balíček Aspose.OCR:

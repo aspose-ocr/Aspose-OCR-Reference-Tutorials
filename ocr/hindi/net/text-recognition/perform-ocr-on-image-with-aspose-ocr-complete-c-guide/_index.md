@@ -39,8 +39,6 @@ url: /hi/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![इमेज पर OCR कार्यप्रवाह आरेख](image-placeholder.png "इमेज पर OCR कार्यप्रवाह आरेख")
-
 ## इमेज पर OCR करें – चरण‑दर‑चरण कार्यान्वयन
 
 नीचे पूरा, चलाने योग्य कोड दिया गया है। इसे नई कंसोल प्रोजेक्ट में कॉपी‑पेस्ट करें, F5 दबाएँ, और जादू को होते देखें।

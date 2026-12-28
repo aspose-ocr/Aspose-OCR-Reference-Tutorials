@@ -273,8 +273,6 @@ Tóm lại, bạn giờ đã biết **cách OCR PDF** bằng cách biến một 
 
 Hãy thử với hoá đơn, biên lai hoặc hợp đồng đã quét của bạn. Nếu gặp khó khăn, để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của SDK—thường chứa nhiều ví dụ bổ sung. Chúc bạn lập trình vui vẻ, và tận hưởng khả năng mới giúp bất kỳ hình ảnh nào ngay lập tức có thể tìm kiếm!
 
-![Ví dụ cách OCR PDF hiển thị hình ảnh gốc và lớp PDF có thể tìm kiếm](placeholder.png "Ví dụ cách OCR PDF")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

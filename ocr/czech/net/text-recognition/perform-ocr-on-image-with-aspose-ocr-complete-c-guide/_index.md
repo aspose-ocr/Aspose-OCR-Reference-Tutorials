@@ -38,8 +38,6 @@ V tomto tutoriálu projdeme reálným příkladem, který nejen **convert image 
 
 ---
 
-![pracovní diagram provádění OCR na obrázku](image-placeholder.png "pracovní diagram provádění OCR na obrázku")
-
 ## Provádění OCR na obrázku – Krok za krokem implementace
 
 Níže je kompletní spustitelný kód. Klidně jej zkopírujte a vložte do nového konzolového projektu, stiskněte F5 a sledujte, jak se děje kouzlo.

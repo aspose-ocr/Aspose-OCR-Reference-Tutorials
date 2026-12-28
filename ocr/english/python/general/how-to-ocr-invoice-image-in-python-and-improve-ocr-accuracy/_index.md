@@ -226,8 +226,6 @@ From here you might explore:
 
 Happy coding, and enjoy the boost in invoice‑processing reliability!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagram showing OCR invoice image processing pipeline with AI post‑processor"}
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

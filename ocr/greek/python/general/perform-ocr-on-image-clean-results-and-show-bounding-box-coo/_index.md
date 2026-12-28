@@ -42,8 +42,6 @@ url: /el/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![παράδειγμα εκτέλεσης OCR σε εικόνα](image-placeholder.png "παράδειγμα εκτέλεσης OCR σε εικόνα")
-
 *Alt text: diagram showing how to perform OCR on image and visualize bounding box coordinates*
 
 ## Βήμα 1 – Εκτέλεση OCR σε Εικόνα και Λήψη Δομημένων Περιοχών

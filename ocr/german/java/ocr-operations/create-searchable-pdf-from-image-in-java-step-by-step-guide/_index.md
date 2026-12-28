@@ -237,6 +237,4 @@ Mache den nächsten Schritt, indem du mit verschiedenen Bildformaten experimenti
 
 Wenn dir dieser Leitfaden geholfen hat, gib ihm einen Stern auf GitHub oder hinterlasse einen Kommentar unten. Viel Spaß beim Coden und beim Verwandeln dieser langweiligen Scans in voll durchsuchbare Dokumente!  
 
-![Beispielbild für erstelltes durchsuchbares PDF](placeholder-image.png "Beispiel für erstelltes durchsuchbares PDF")
-
 ---

@@ -60,8 +60,6 @@ url: /ar/python/general/load-gguf-model-python-configure-hugging-face-model/
 
 في هذا الدرس سنستعرض الخطوات الدقيقة لتحميل نموذج GGUF في بايثون باستخدام Aspose AI SDK، **increase model context size**، ونوضح لك **how to configure hugging face model** بحيث تستخرج كل توكن ممكن من وحدة معالجة الرسومات الخاصة بك. لا إطالة، مجرد مثال كامل قابل للتنفيذ يمكنك نسخه‑ولصقه اليوم.
 
-![Load GGUF model python diagram](placeholder.png "Load GGUF model python diagram")
-
 ## ما ستبنيه
 
 بنهاية هذا الدليل ستحصل على سكريبت بايثون صغير يقوم بـ:

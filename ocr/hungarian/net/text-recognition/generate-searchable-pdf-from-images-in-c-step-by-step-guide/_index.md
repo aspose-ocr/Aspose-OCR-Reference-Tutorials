@@ -41,8 +41,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton, a PNG‑fájl betöl
 
 > **Prerequisites** – Szükséged van .NET 6+ (vagy .NET Framework 4.7+), Visual Studio 2022 (vagy bármely szerkesztő), valamint egy Aspose OCR licencre (vagy ingyenes próbaidőszakra). Más harmadik féltől származó könyvtárra nincs szükség.
 
-![kereshető pdf generálásának példája](image-placeholder.png "Példa egy generált kereshető PDF‑re")
-
 ## 1. lépés: Aspose OCR telepítése és a motor létrehozása
 
 Először is—add the NuGet package to your project:

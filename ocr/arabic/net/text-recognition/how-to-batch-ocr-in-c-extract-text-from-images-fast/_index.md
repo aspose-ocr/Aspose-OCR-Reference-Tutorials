@@ -39,8 +39,6 @@ url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![تدفق عمل OCR دفعي](placeholder.png){alt="مخطط تدفق عمل OCR دفعي"}
-
 ## الخطوة 1: إعداد المشروع وتثبيت Aspose.OCR
 
 أولًا، أنشئ تطبيقًا من نوع console (أو استخدم تطبيقًا موجودًا) وأضف حزمة Aspose.OCR:

@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a képek OCR-hez tö
 
 További könyvtárak nem szükségesek; az Aspose a nehéz munkát a háttérben végzi.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## 1. lépés – Aspose OCR telepítése és hivatkozása
 
 Mielőtt **load image for OCR**-t végrehajtanád, szükséged van arra a könyvtárra, amely ténylegesen a OCR motorral kommunikál.

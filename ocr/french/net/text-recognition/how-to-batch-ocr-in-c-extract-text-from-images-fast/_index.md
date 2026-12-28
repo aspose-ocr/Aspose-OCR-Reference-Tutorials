@@ -42,8 +42,6 @@ Pas de services supplémentaires, pas de clés cloud—juste du code C# pur qui 
 
 ---
 
-![flux de OCR par lots](placeholder.png){alt="diagramme du flux de OCR par lots"}
-
 ## Étape 1 : Configurer le projet et installer Aspose.OCR
 
 Tout d’abord, créez une application console (ou réutilisez-en une existante) et ajoutez le package Aspose.OCR :

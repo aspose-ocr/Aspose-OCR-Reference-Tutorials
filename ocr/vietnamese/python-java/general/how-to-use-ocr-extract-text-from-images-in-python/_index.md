@@ -39,8 +39,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ cài đặt thư viện phù hợp �
 
 Nếu bạn đã quen với Python cơ bản, bạn đã sẵn sàng. Không cần kinh nghiệm OCR trước, mặc dù việc xem nhanh tài liệu của thư viện cũng không hại gì.
 
-![Cách sử dụng OCR trên hình ảnh PNG](placeholder.png "Cách sử dụng OCR trên hình ảnh PNG – hướng dẫn từng bước")
-
 ## Cách Sử Dụng OCR – Tải Hình Ảnh và Nhận Dạng Văn Bản {#how-to-use-ocr}
 
 ### Bước 1: Cài đặt thư viện OCR

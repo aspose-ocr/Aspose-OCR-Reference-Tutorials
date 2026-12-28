@@ -212,5 +212,3 @@ Hãy thử trên các hợp đồng, hoá đơn hoặc tài liệu nghiên cứu
 Có thêm câu hỏi về **ocr scanned pdf python** hoặc cần trợ giúp khắc phục một bản quét khó? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="cách OCR pdf ví dụ"}

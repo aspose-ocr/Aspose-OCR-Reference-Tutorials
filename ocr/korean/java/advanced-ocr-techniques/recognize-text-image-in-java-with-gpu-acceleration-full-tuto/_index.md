@@ -68,8 +68,6 @@ url: /ko/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 
 필요한 것은 Java 17(또는 그 이후) 런타임과 CUDA 호환 GPU뿐입니다; GPU가 없으면 코드는 자동으로 CPU 모드로 전환되므로 **extract text example**가 작동하는 모습을 여전히 확인할 수 있습니다.
 
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
-
 *Alt text: Aspose OCR Java를 사용한 텍스트 이미지 인식*
 
 ## 사전 준비 – 준비물

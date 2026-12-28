@@ -41,8 +41,6 @@ Nessun servizio aggiuntivo, nessuna chiave cloud—solo puro codice C# che gira 
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="diagramma del flusso di lavoro per batch OCR"}
-
 ## Passo 1: Configura il progetto e installa Aspose.OCR
 
 Per prima cosa, crea un'app console (o riutilizza una esistente) e aggiungi il pacchetto Aspose.OCR:

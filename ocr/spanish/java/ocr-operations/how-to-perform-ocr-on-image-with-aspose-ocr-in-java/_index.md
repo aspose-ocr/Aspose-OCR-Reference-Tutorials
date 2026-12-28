@@ -222,7 +222,6 @@ Desde aquí puedes explorar temas relacionados como **reconocer texto de JPEG** 
 --- 
 
 *Imagen que ilustra la salida del código*  
-![perform OCR on image Java example](image-placeholder.png){alt="realizar OCR en imagen usando Aspose OCR Java"}
 
 ## ¿Qué deberías aprender a continuación?
 

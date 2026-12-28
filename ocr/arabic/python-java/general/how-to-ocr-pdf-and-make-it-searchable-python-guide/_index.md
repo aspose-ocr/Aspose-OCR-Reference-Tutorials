@@ -214,5 +214,3 @@ for src in glob.glob("scans/*.pdf"):
 هل لديك المزيد من الأسئلة حول **ocr scanned pdf python** أو تحتاج مساعدة في حل مشكلة مسح صعبة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="مثال على كيفية OCR PDF"}

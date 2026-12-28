@@ -38,8 +38,6 @@ url: /ko/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 
 이것만 있으면 됩니다. Maven, Gradle, 추가 의존성은 필요 없으며, 클래스패스에 Aspose.OCR JAR만 있으면 됩니다.
 
-![OCR 사용 예시](image-placeholder.png "OCR 사용 예시")
-
 ## Step 1 – Aspose.OCR 라이선스 로드 (왜 중요한가)
 
 엔진이 최대 성능으로 동작하려면 라이선스 파일 위치를 알려줘야 합니다. 이 단계를 건너뛰면 라이브러리가 평가 모드로 전환되어 출력에 워터마크가 삽입되고 정확도가 제한될 수 있습니다.

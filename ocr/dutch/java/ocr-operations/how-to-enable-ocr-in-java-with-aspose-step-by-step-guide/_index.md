@@ -192,8 +192,6 @@ System.out.println(fullText);
 
 ## Visueel overzicht
 
-![voorbeeldscreenshot hoe OCR in te schakelen](image-placeholder.png "voorbeeld hoe OCR in te schakelen")
-
 *De bovenstaande afbeelding illustreert de stroom: afbeelding laden → spell‑corrector inschakelen → herkennen → output.*
 
 ## Samenvatting: wat we hebben behandeld

@@ -40,8 +40,6 @@ Nenhum serviço extra, nenhuma chave de nuvem—apenas código C# puro que roda 
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="diagrama do fluxo de OCR em lote"}
-
 ## Etapa 1: Configurar o Projeto e Instalar o Aspose.OCR
 
 Primeiro de tudo, crie um aplicativo de console (ou reutilize um existente) e adicione o pacote Aspose.OCR:

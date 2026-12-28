@@ -42,8 +42,6 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn một giải ph
 
 Chỉ vậy thôi. Hãy bắt đầu.
 
-![Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong C#](image-placeholder.png "Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong C#")
-
 ## Bước 1: Trích xuất văn bản từ hình ảnh – Khởi tạo Engine OCR
 
 Trước khi bất kỳ hình ảnh nào có thể được xử lý, bạn cần một thể hiện `OcrEngine`. Engine này chứa tất cả các cài đặt kiểm soát cách nhận dạng diễn ra.

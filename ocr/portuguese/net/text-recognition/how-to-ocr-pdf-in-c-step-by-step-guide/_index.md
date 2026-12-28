@@ -244,5 +244,3 @@ Agora você tem uma resposta completa, de ponta a ponta, para **como fazer OCR d
 Pronto para o próximo passo? Experimente alimentar a saída OCR em um motor de busca full‑text como Lucene.NET, ou gerar PDFs pesquisáveis sobrepondo o texto reconhecido às imagens originais. O céu é o limite, e você acabou de ganhar as ferramentas para chegar lá.
 
 ---
-
-![exemplo de como fazer ocr pdf](image-placeholder.png "Ilustração do processamento OCR em uma página de PDF")

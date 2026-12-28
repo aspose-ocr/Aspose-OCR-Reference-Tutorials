@@ -223,8 +223,6 @@ Ejecuta el script con `python batch_ocr.py` y observa cómo la terminal se llena
 
 ## Visión general visual
 
-![Diagrama de flujo del procesamiento por lotes de OCR](image-placeholder.png "Diagrama que ilustra los pasos del procesamiento por lotes de OCR")
-
 *Texto alternativo de la imagen:* *Diagrama de flujo del procesamiento por lotes de OCR que muestra la creación de la lista de archivos, la ejecución paralela de OCR y la summarización de resultados.*
 
 ---

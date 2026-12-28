@@ -77,7 +77,6 @@ Carga el PDF de origen con `PdfOcrProcessor`, configura opcionalmente DPI y ajus
 
 ---
 
-![Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 [Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 
 ## Crear PDF buscable – visión general

@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Cette sortie prouve que vous avez bien **extrait du texte d'un PDF** et **reconnu du texte à partir d'un PDF** avec Aspose OCR. Vous pouvez maintenant acheminer les chaînes vers une base de données, un index de recherche, ou tout pipeline NLP en aval.
 
-![exemple de OCR de PDF](placeholder-image.png "exemple de OCR de PDF")
-
 *Texte alternatif de l'image :* **exemple de OCR de PDF** – montre la sortie console du texte reconnu page par page.
 
 ## Convertir un PDF numérisé en texte – Enregistrement du résultat

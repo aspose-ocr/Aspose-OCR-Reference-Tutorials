@@ -212,5 +212,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 祝编码愉快，愿你的 OCR 流程始终精准！
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")

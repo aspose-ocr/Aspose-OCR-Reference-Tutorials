@@ -220,7 +220,6 @@ Bundan sonra **recognize text from JPEG** toplu olarak işleme, çıktıyı bir 
 --- 
 
 *Kod çıktısını gösteren görsel*  
-![perform OCR on image Java example](image-placeholder.png){alt="Aspose OCR Java kullanarak görüntü üzerinde OCR yapma"}
 
 ## Sonra Ne Öğrenmelisiniz?
 

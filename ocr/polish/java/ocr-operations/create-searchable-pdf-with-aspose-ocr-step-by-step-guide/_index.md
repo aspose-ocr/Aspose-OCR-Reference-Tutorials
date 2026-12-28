@@ -210,8 +210,6 @@ Searchable PDF created.
 
 Otwórz `searchable.pdf` w dowolnej przeglądarce PDF, spróbuj zaznaczyć tekst i zobaczysz działanie niewidzialnej warstwy. Pomyślnie **utworzyłeś przeszukiwalny PDF** ze zeskanowanego obrazu.
 
-![przykład tworzenia przeszukiwalnego pdf](image-placeholder.png "przykład tworzenia przeszukiwalnego pdf")
-
 [przykład tworzenia przeszukiwalnego pdf](image-placeholder.png "przykład tworzenia przeszukiwalnego pdf")
 
 *Powyższy zrzut ekranu (zastępczy) zazwyczaj pokazuje przeglądarkę PDF z możliwością zaznaczania tekstu nad zeskanowaną stroną.*

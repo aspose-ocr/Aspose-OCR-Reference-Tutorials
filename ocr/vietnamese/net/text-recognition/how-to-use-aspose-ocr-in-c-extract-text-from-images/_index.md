@@ -129,8 +129,6 @@ Terms and Conditions
 
 Đó là điểm mạnh—**cách sử dụng Aspose** để biến một đống PDF hoặc JPEG đã quét thành văn bản có thể tìm kiếm, có thể chỉnh sửa.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Tùy Chọn: Tinh Chỉnh Độ Chính Xác – Khi **Trích Xuất Văn Bản Từ Hình Ảnh** Cần Được Tăng Cường

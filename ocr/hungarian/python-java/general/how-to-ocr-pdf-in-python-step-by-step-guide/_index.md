@@ -104,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Ez a kimenet bizonyítja, hogy sikeresen **extract text from PDF** és **recognize text from PDF** hajtottál végre az Aspose OCR segítségével. Most már a sztringeket adatbázisba, keresőindexbe vagy bármilyen downstream NLP folyamatba irányíthatod.
 
-![hogyan OCR PDF példája](placeholder-image.png "hogyan OCR PDF példája")
-
 *Kép alternatív szövege:* **hogyan OCR PDF példája** – a felismert szöveg oldalankénti konzolkimenetét mutatja.
 
 ## Beolvasott PDF Átalakítása Szöveggé – Kimenet Mentése

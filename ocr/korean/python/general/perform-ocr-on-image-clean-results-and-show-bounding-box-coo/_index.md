@@ -39,8 +39,6 @@ url: /ko/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![이미지에서 OCR 수행 예시](image-placeholder.png "이미지에서 OCR 수행 예시")
-
 *Alt text: 이미지에서 OCR을 수행하고 경계 상자 좌표를 시각화하는 흐름을 보여주는 다이어그램*
 
 ## 1단계 – 이미지에서 OCR 수행 및 구조화된 영역 가져오기

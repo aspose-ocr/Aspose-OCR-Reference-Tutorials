@@ -131,7 +131,6 @@ Placera en högupplöst fil (t.ex. `sample-highres.png`) i en mapp som du kan re
 
 > **Pro tip:** Om du testar på en bärbar utan en dedikerad GPU kan du fortfarande köra koden; motorn faller automatiskt tillbaka till CPU.
 
-![illustration för att aktivera GPU](placeholder.png "Diagram som visar Java OCR-pipelinen med GPU‑acceleration – hur man aktiverar GPU")
 [illustration för att aktivera GPU](placeholder.png "Diagram som visar Java OCR-pipelinen med GPU‑acceleration – hur man aktiverar GPU")
 
 ## Steg 2 – Skapa OCR‑motorn och ladda bilden (extrahera text från bild)

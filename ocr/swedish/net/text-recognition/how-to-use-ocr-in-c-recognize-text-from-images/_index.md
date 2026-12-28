@@ -212,5 +212,3 @@ Packa in igenkänningslogiken i en loop och återanvänd samma `OcrEngine`‑ins
 Vi har gått igenom **how to use OCR** i C# från att ladda en licens till att extrahera ren, sökbar text. Genom att följa stegen ovan kan du **recognize text from image**, **extract text from image**, och utan ansträngning **convert image to text** samtidigt som du behärskar **load image stream**‑mönstret som gör din kod flexibel för framtida datakällor.
 
 Redo för nästa utmaning? Prova att lägga till beskärning av intresseområde, integrera med Azure Blob‑lagring, eller mata OCR‑utdata i en naturlig språkbehandlings‑pipeline. Himlen är gränsen, och nu har du en solid grund att bygga vidare på.
-
-![Diagram som visar OCR‑flödet: load license → create engine → load image stream → recognize → output text](image-placeholder.png "hur man använder OCR för att känna igen text från bild")

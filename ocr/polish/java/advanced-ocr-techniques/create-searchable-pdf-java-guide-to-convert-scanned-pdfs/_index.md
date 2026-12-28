@@ -111,8 +111,6 @@ Aspose OCR obsługuje **ponad 50 języków**, może przetwarzać **do 500 st
 
 Bez ciężkich frameworków, bez zewnętrznych usług — tylko czysta Java i pojedynczy zewnętrzny JAR.
 
-![przykład tworzenia przeszukiwalnego pdf](placeholder-image.png "Ilustracja przeszukiwalnego PDF utworzonego ze zeskanowanego dokumentu")
-
 [przykład tworzenia przeszukiwalnego pdf](placeholder-image.png "Ilustracja przeszukiwalnego PDF utworzonego ze zeskanowanego dokumentu")
 
 *Tekst alternatywny obrazu:* **create searchable pdf** ilustracja pokazująca przed‑ i po‑ skanowany PDF przekształcony w przeszukiwalny tekst.

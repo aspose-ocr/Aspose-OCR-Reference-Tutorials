@@ -223,8 +223,6 @@ Spusťte skript pomocí `python batch_ocr.py` a sledujte, jak se terminál zapln
 
 ## Vizualizace
 
-![Diagram dávkového zpracování OCR](image-placeholder.png "Diagram ilustrující kroky dávkového zpracování OCR")
-
 *Text obrázku:* *Diagram dávkového zpracování OCR zobrazující vytvoření seznamu souborů, paralelní spuštění OCR a sumarizaci výsledků.*
 
 ---

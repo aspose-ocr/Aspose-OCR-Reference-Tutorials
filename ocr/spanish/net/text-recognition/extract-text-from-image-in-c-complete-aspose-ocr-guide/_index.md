@@ -147,8 +147,6 @@ Ahora has **extract text from image** y, de manera eficaz, **convert scanned doc
 A continuación se muestra un diagrama de flujo sencillo que ilustra el proceso.  
 *Texto alternativo:* “Diagrama que muestra cómo extraer texto de una imagen usando procesamiento por lotes de Aspose OCR en C#”.
 
-![Diagrama de flujo OCR](placeholder-image-url.png)
-
 *(Si publicas este tutorial en un sitio estático, reemplaza el marcador de posición con un SVG o PNG real.)*
 
 ## Preguntas frecuentes

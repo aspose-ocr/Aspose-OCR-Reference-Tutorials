@@ -232,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Der obige Screenshot (Platzhalter) würde typischerweise den PDF‑Viewer mit auswählbarem Text über einer gescannten Seite zeigen.*

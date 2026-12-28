@@ -214,5 +214,3 @@ Prova själv på dina egna kontrakt, fakturor eller arkiverade forskningsartikla
 Har du fler frågor om **ocr scanned pdf python** eller behöver hjälp med att felsöka en knepig skanning? Lämna en kommentar nedan, och lycka till med kodandet! 
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="exempel på hur man OCR‑ar PDF"}

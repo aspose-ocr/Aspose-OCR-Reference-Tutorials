@@ -37,8 +37,6 @@ No extra services, no cloud keys—just pure C# code that runs locally.
 
 ---
 
-![批次 OCR 工作流程](placeholder.png){alt="批次 OCR 工作流程圖"}
-
 ## 步驟 1：設定專案並安裝 Aspose.OCR
 
 First things first, spin up a console app (or reuse an existing one) and add the Aspose.OCR package:

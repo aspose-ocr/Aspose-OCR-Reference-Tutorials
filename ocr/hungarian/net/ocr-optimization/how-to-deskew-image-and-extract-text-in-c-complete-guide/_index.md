@@ -39,8 +39,6 @@ A végére egy kész, futtatható C# programod lesz, amely egy ferde, foltos PNG
 
 Ennyi. Nincs extra natív könyvtár, nincs külső szolgáltatás.
 
-![hogyan korrigáljuk a kép dőlését példa](image-placeholder.png)
-
 *(Kép alternatív szöveg: hogyan korrigáljuk a kép dőlését példa – feldolgozás előtti és utáni állapot)*
 
 ## Hogyan korrigáljuk a kép dőlését – Áttekintés

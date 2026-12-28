@@ -187,5 +187,3 @@ We hebben zojuist alles behandeld wat je nodig hebt om **create searchable PDF**
 Klaar voor de volgende stap? Probeer batch‑processing van een map met gescande bonnetjes, of combineer deze workflow met een cloud‑opslagtrigger (AWS Lambda, Azure Functions) om document‑ingestiepijplijnen te automatiseren. De mogelijkheden zijn eindeloos—ga ervoor en experimenteer!
 
 Als je ergens vastloopt of ideeën hebt voor verbeteringen, laat dan een reactie achter. Happy coding!  
-
-![Diagram dat de stroom toont: afbeelding → OCR-engine → doorzoekbare PDF](image-placeholder.png "doorzoekbare pdf stroomdiagram")

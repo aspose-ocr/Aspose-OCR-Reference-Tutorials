@@ -240,5 +240,3 @@ Chcesz pójść dalej? Spróbuj eksperymentować z:
 - Integracja wyniku z indeksem wyszukiwania takim jak Elasticsearch w celu szybkiego wyszukiwania dokumentów  
 
 Jeśli napotkasz jakiekolwiek problemy lub masz pomysły na rozszerzenia, zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się przekształcaniem obrazów w przeszukiwalny tekst! 
-
-![przykład konwersji obrazu na tekst](image-placeholder.png "przykład konwersji obrazu na tekst")

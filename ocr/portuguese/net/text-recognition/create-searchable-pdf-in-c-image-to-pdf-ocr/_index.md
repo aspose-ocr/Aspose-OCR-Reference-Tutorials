@@ -181,8 +181,6 @@ Abra `output.pdf` e você deverá conseguir digitar qualquer palavra do TIFF ori
 
 ---
 
-![Exemplo de PDF pesquisável](placeholder-image.png){: .align-center alt="exemplo de pdf pesquisável"}
-
 *A captura de tela acima mostra um PDF pesquisável aberto em um visualizador com a camada de texto oculto ativa.*
 
 ---

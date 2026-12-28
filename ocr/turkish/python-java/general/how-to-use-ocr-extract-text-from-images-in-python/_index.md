@@ -43,8 +43,6 @@ Temel Python bilgisine sahipseniz yeterli. Önceden OCR deneyimi şart değil, k
 
 ---
 
-![PNG görselinde OCR kullanımı](placeholder.png "PNG görselinde OCR kullanımı – adım adım kılavuz")
-
 ## OCR Nasıl Kullanılır – Görsel Yükleme ve Metin Tanıma {#how-to-use-ocr}
 
 ### Adım 1: OCR kütüphanesini kurun

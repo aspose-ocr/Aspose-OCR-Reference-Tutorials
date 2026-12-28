@@ -184,5 +184,3 @@ Searchable PDF created.
 準備好進一步挑戰了嗎？試著批次處理一整個掃描收據資料夾，或將此工作流程與雲端儲存觸發器（AWS Lambda、Azure Functions）結合，打造自動化文件匯入管線。可能性無限，盡情實驗吧！
 
 如果在實作過程中遇到問題或有改進建議，歡迎在下方留言。祝開發愉快！  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

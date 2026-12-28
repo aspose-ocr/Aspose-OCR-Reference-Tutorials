@@ -76,7 +76,6 @@ url: /ja/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![検索可能な PDF の作成例](image-placeholder.png "検索可能な PDF の作成例")
 [検索可能な PDF の作成例](image-placeholder.png "検索可能な PDF の作成例")
 
 ## 検索可能な PDF の作成 – 概要

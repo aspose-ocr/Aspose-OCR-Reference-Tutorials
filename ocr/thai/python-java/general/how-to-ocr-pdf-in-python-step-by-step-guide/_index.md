@@ -104,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 ผลลัพธ์นี้พิสูจน์ว่าคุณได้ **extract text from PDF** และ **recognize text from PDF** ด้วย Aspose OCR สำเร็จแล้ว คุณสามารถส่งสตริงเหล่านี้ต่อไปยังฐานข้อมูล, ดัชนีการค้นหา, หรือ pipeline NLP ใด ๆ ก็ได้
 
-![ตัวอย่างการทำ ocr pdf](placeholder-image.png "ตัวอย่างการทำ ocr pdf")
-
 *ข้อความแทนรูป:* **ตัวอย่างการทำ ocr pdf** – แสดงผลลัพธ์บนคอนโซลของข้อความที่จดจำได้ต่อหน้า
 
 ## แปลง PDF ที่สแกนเป็นข้อความ – การบันทึกผลลัพธ์

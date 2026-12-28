@@ -67,8 +67,6 @@ Mengubah bahasa pada dasarnya adalah tarian tiga langkah:
 
 Di bawah ini adalah skrip minimal yang sepenuhnya dapat dijalankan dan mendemonstrasikan langkah‑langkah tersebut.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## Langkah 1: Buat atau Dapatkan Instance Mesin OCR
 
 Pertama kita membutuhkan sebuah mesin. Pada proyek nyata mesin mungkin dibuat di tempat lain dan diteruskan; untuk kejelasan kami akan menginstansiasinya di sini.

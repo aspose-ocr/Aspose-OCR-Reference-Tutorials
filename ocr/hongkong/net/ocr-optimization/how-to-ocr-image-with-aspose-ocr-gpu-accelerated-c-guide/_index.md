@@ -43,8 +43,6 @@ dotnet add package Aspose.OCR
 
 不需要額外的原生函式庫；Aspose 已為你捆綁 CUDA 執行時。
 
-![如何 OCR 圖像示意圖](image-placeholder.png "說明 GPU 加速 OCR 流程的圖示 – 如何 OCR 圖像")
-
 ## 步驟 1：建立 OCR 引擎並設定 GPU 裝置 ID  
 
 首先必須告訴 Aspose 在 GPU 上執行。這就是 **設定 GPU 裝置 ID** 的用處——若你有多顆 GPU，可選擇最適合工作負載的那一顆。

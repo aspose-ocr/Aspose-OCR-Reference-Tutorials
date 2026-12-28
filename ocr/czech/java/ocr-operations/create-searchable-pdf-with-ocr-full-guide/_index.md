@@ -60,8 +60,6 @@ V tomto tutoriálu projdeme čistým, end‑to‑end příkladem, který vám p�
 
 ---
 
-![Create searchable PDF workflow](image-placeholder.png "Diagram ukazující proces vytvoření prohledávatelného pdf z naskenovaných obrázků až po finální PDF")
-
 ## Krok 1: Nastavte OCR engine na **Create Searchable PDF**
 
 První věc, kterou musíte OCR engine sdělit, je, jaký typ výstupu očekáváte. Ve výchozím nastavení mnoho SDK vrací prostý text nebo rastrové PDF, které není prohledávatelné. Přepnutí formátu udělá těžkou práci za vás.

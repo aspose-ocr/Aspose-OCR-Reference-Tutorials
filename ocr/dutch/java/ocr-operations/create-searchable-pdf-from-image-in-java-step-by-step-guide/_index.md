@@ -237,6 +237,4 @@ Maak de volgende stap door te experimenteren met verschillende afbeeldingsformat
 
 Als je deze gids nuttig vond, geef hem dan een ster op GitHub of laat een reactie achter hieronder. Veel programmeerplezier, en geniet van het omzetten van saaie scans naar volledig doorzoekbare documenten!  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

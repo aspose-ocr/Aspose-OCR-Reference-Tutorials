@@ -45,8 +45,6 @@ OCR の事前知識は不要です――Python 3 環境とテストしたい I
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="関心領域の例：IDカード画像上にハイライトされた矩形を示す"}
-
 ## ステップ 1: OCR ライブラリのインストールとインポート
 
 まず最初に、先ほどのスニペットと同様に `OcrEngine` クラスを提供するライブラリが必要です。このガイドでは架空の `ocr` パッケージを使用しますが、同じ概念は `pytesseract`、`easyocr`、または言語と ROI を設定できる任意のラッパーにも当てはまります。

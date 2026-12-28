@@ -177,5 +177,3 @@ catch (GpuDeviceNotFoundException)
 다음 도전 과제는? `GpuOcrEngine`에 실시간 비디오 스트림을 연결해 영수증을 실시간으로 스캔하거나, 결과를 회계 API와 연동해 보세요. 빠른 GPU OCR과 깔끔한 C# 설계가 결합되면 가능성은 무한합니다.
 
 *코딩 즐겁게, OCR도 빠르게!*
-
-![이미지에서 텍스트 인식 데모 스크린샷](placeholder-image.png "이미지에서 텍스트 인식 예시")

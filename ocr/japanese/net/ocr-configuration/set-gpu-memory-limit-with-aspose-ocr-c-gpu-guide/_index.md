@@ -210,5 +210,3 @@ class GpuDemo
 次のステップは？ より大きな画像や別言語で実験したり、複数の `OcrEngine` インスタンスを並列化したりしてみてください。その際は各インスタンスの `MaxMemory` が総 VRAM 予算内に収まるように調整することを忘れずに。この記事が役立ったら、チームと共有するか、問題があればコメントで教えてください。
 
 Happy coding, and may your GPU stay cool! 
-
-![GPUメモリ上限設定例](placeholder-image.png "GPUメモリ上限設定例")

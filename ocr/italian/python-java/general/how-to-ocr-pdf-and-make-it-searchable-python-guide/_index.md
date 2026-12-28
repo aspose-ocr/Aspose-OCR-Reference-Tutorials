@@ -200,5 +200,3 @@ Provalo sui tuoi contratti, fatture o documenti di ricerca archiviati. Una volta
 Hai altre domande su **ocr scanned pdf python** o hai bisogno di aiuto per risolvere una scansione difficile? Lascia un commento qui sotto, e buona programmazione! 
 
 --- 
-
-![esempio di come fare OCR su PDF](image-placeholder.png){alt="esempio di come fare OCR su PDF"}

@@ -230,5 +230,3 @@ C#'ta **OCR'yi nasıl kullanacağınızı** lisans yüklemeden metin çıkarım�
 Bir sonraki meydan okumaya hazır mısınız? Bölge‑odaklı kırpma ekleyin, Azure Blob depolama ile bütünleştirin veya OCR çıktısını doğal dil işleme (NLP) boru hattına besleyin. Ufkunuz geniş ve şimdi sağlam bir temele sahipsiniz.
 
 ---
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")

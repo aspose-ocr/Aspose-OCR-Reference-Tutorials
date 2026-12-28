@@ -233,8 +233,6 @@ Open `searchable.pdf` in any PDF viewer, try selecting text, and you’ll see th
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *The screenshot above (placeholder) would typically show the PDF viewer with selectable text over a scanned page.*

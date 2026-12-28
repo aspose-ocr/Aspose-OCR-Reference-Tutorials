@@ -214,5 +214,3 @@ Essayez-le sur vos propres contrats, factures ou archives de recherches. Une foi
 Vous avez d’autres questions sur **ocr scanned pdf python** ou besoin d’aide pour dépanner une numérisation difficile ? Laissez un commentaire ci‑dessous, et bon codage !
 
 --- 
-
-![exemple de comment faire de l'ocr pdf](image-placeholder.png){alt="exemple de comment faire de l'ocr pdf"}

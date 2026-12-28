@@ -46,8 +46,6 @@ url: /ko/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="관심 영역 예시: ID 카드 이미지에 강조된 사각형을 보여줍니다"}
-
 ## 단계 1: OCR 라이브러리 설치 및 임포트
 
 먼저, 앞서 본 `OcrEngine` 클래스를 제공하는 라이브러리가 필요합니다. 이 가이드에서는 가상의 `ocr` 패키지를 사용하지만, `pytesseract`, `easyocr` 혹은 언어와 ROI를 설정할 수 있는 어떤 래퍼에도 동일한 개념이 적용됩니다.

@@ -280,5 +280,3 @@ Odtud můžete:
 Takže do toho – vyzkoušejte kód, experimentujte s různou kvalitou obrázků a nechte engine udělat těžkou práci. Pokud narazíte na problém, komunita (a dokumentace Aspose) jsou jen vyhledávání daleko. Šťastné programování! 
 
 ---
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")

@@ -29,8 +29,6 @@ Já precisou **criar PDF pesquisável** a partir de uma fatura apenas em papel, 
 
 Neste guia vamos percorrer tudo o que você precisa para **converter pdf escaneado** em PDFs totalmente pesquisáveis, explicar por que cada passo é importante e até mostrar como **extrair texto de pdf** caso prefira strings brutas ao invés de um PDF de saída. Ao final, você terá um trecho reutilizável que resolve o problema comum de “PDF somente imagem” e algumas dicas para casos de borda.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## O que você vai precisar
 
 - .NET 6.0 ou superior (a API funciona em .NET Core, .NET Framework e .NET 5+)

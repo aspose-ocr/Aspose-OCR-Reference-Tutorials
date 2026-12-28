@@ -215,5 +215,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 コーディングを楽しんでください、そして OCR パイプラインが常に正確でありますように！  
 
 ---  
-
-![抽出された多言語テキストのスクリーンショット – 画像からテキストを抽出する例](image-placeholder.png "画像からテキストを抽出する例")

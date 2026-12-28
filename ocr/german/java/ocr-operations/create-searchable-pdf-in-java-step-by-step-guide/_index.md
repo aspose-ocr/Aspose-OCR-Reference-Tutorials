@@ -77,7 +77,6 @@ Laden Sie das Quell‑PDF mit `PdfOcrProcessor`, konfigurieren Sie optionale DPI
 
 ---
 
-![Beispiel für erstelltes durchsuchbares PDF](image-placeholder.png "Beispiel für erstelltes durchsuchbares PDF")
 [Beispiel für erstelltes durchsuchbares PDF](image-placeholder.png "Beispiel für erstelltes durchsuchbares PDF")
 
 ## Durchsuchbares PDF erstellen – Übersicht

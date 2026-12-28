@@ -212,5 +212,3 @@ Zabalte logiku rozpoznání do smyčky a znovu použijte stejnou instanci `OcrEn
 Probrali jsme **jak používat OCR** v C# od načtení licence po extrahování čistého, prohledávatelného textu. Dodržením výše uvedených kroků můžete **rozpoznat text z obrázku**, **extrahovat text z obrázku** a snadno **převést obrázek na text**, přičemž ovládáte vzor **load image stream**, který činí váš kód flexibilním pro budoucí zdroje dat.
 
 Jste připraveni na další výzvu? Zkuste přidat ořezání oblasti zájmu, integraci s Azure Blob storage, nebo předat výstup OCR do pipeline pro zpracování přirozeného jazyka. Obloha je limit a nyní máte pevný základ, na kterém můžete stavět.
-
-![Diagram ukazující tok OCR: load license → create engine → load image stream → recognize → output text](image-placeholder.png "jak používat OCR k rozpoznání textu z obrázku")

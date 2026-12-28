@@ -38,8 +38,6 @@ In deze tutorial lopen we stap voor stap door het converteren van een afbeelding
 
 Dat is alles. Geen extra SDK's, geen externe services, en geen verborgen configuratiestappen.
 
-![Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "Voorbeeld van doorzoekbare PDF")
-
 ## Stap 1 – Initialiseer de OCR‑engine en laad het Engelse model
 
 Voordat we een afbeelding kunnen omzetten naar doorzoekbare tekst, moet de OCR‑engine weten welke taal gezocht moet worden. Aspose OCR wordt geleverd met taalpakketten die je on-demand kunt laden.

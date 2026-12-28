@@ -222,8 +222,6 @@ Total Amount: $1,250.00
 
 祝程式開發順利，並享受發票處理可靠性的提升！
 
-![OCR 發票圖像處理流程圖（含 AI 後處理器）](placeholder.png){: .center-image alt="Diagram showing OCR invoice image processing pipeline with AI post‑processor"}
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。

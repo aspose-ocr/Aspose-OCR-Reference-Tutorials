@@ -60,8 +60,6 @@ url: /th/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 
 ---
 
-![ขั้นตอนการสร้าง PDF ที่ค้นหาได้](image-placeholder.png "แผนภาพแสดงกระบวนการสร้าง PDF ที่ค้นหาได้จากภาพสแกนจนถึง PDF สุดท้าย")
-
 ## ขั้นตอนที่ 1: ตั้งค่า OCR Engine ให้ **Create Searchable PDF**
 
 สิ่งแรกที่คุณต้องบอก OCR engine คือรูปแบบผลลัพธ์ที่คุณต้องการ โดยค่าเริ่มต้นหลาย SDK จะส่งออกเป็นข้อความธรรมดาหรือ raster PDF ซึ่งไม่สามารถค้นหาได้ การเปลี่ยนรูปแบบจะทำงานหนักให้คุณ

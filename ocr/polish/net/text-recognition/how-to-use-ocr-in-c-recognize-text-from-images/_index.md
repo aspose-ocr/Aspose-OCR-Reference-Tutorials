@@ -214,5 +214,3 @@ Umieść logikę rozpoznawania w pętli i ponownie używaj tej samej instancji `
 Omówiliśmy **jak używać OCR** w C# od wczytania licencji po wyodrębnienie czystego, przeszukiwalnego tekstu. Postępując zgodnie z powyższymi krokami, możesz **rozpoznawać tekst z obrazu**, **wyodrębniać tekst z obrazu** i bez wysiłku **konwertować obraz w tekst**, jednocześnie opanowując wzorzec **load image stream**, który sprawia, że Twój kod jest elastyczny względem przyszłych źródeł danych.
 
 Gotowy na kolejne wyzwanie? Spróbuj dodać przycinanie regionu zainteresowania, zintegrować z Azure Blob Storage lub przekazać wynik OCR do potoku przetwarzania języka naturalnego. Nie ma ograniczeń, a teraz masz solidną bazę do dalszego rozwoju.
-
-![Diagram przedstawiający przepływ OCR: wczytaj licencję → utwórz silnik → wczytaj strumień obrazu → rozpoznaj → wyjściowy tekst](image-placeholder.png "jak używać OCR do rozpoznawania tekstu z obrazu")

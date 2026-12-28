@@ -232,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![exempel på skapa sökbar pdf](image-placeholder.png "exempel på skapa sökbar pdf")
-
 [exempel på skapa sökbar pdf](image-placeholder.png "exempel på skapa sökbar pdf")
 
 *Skärmbilden ovan (platshållare) skulle vanligtvis visa PDF‑visaren med markerbar text över en skannad sida.*

@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Vizuális összefoglaló
 
-![szöveg felismerése képről példa](image-placeholder.png "szöveg felismerése képről")
-
 *Alt text:* “Diagram, amely a szöveg felismerésének folyamatát mutatja képről Java OCR-rel párhuzamos feldolgozás mellett”
 
 ---

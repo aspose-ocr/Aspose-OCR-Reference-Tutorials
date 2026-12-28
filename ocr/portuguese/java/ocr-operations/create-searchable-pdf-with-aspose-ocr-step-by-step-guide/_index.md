@@ -232,8 +232,6 @@ Abra `searchable.pdf` em qualquer visualizador de PDF, tente selecionar texto e 
 
 ---
 
-![exemplo de pdf pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
-
 [exemplo de pdf pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
 
 *A captura de tela acima (placeholder) normalmente mostraria o visualizador de PDF com texto selecionável sobre uma página digitalizada.*

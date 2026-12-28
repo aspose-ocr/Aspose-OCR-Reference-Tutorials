@@ -221,7 +221,6 @@ Odtud můžete zkoumat související témata, jako je **rozpoznání textu z JPE
 --- 
 
 *Obrázek ilustrující výstup kódu*  
-![perform OCR on image Java example](image-placeholder.png){alt="provést OCR na obrázku pomocí Aspose OCR Java"}
 
 ## Co byste se měli naučit dál?
 

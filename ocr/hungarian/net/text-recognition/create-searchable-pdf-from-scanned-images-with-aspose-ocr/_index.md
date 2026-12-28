@@ -31,8 +31,6 @@ Valaha is szükséged volt **kereshető PDF** létrehozására egy csak papíron
 
 Ebben az útmutatóban végigvezetünk mindenen, ami szükséges a **convert scanned pdf** fájlok teljesen kereshető PDF‑évé alakításához, elmagyarázzuk, miért fontos minden lépés, és még azt is megmutatjuk, hogyan **extract text from pdf**, ha a nyers szövegre van szükséged a PDF kimenet helyett. A végére egy újrahasználható kódrészletet kapsz, amely kezeli a gyakori „csak kép PDF” problémát, valamint néhány tippet a szélsőséges esetekhez.
 
-![kereshető pdf létrehozása Aspose OCR használatával](image-placeholder.png "kereshető pdf létrehozása Aspose OCR használatával")
-
 ## Amire szükséged lesz
 
 - .NET 6.0 vagy újabb (az API működik .NET Core, .NET Framework és .NET 5+ környezetben)

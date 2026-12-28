@@ -127,8 +127,6 @@ Terms and Conditions
 
 這就是 **how to use Aspose** 把一堆掃描的 PDF 或 JPEG 轉成可搜尋、可編輯文字的最佳範例。
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## 可選：微調準確度 – 當 **Extract Text from Images** 需要加強時

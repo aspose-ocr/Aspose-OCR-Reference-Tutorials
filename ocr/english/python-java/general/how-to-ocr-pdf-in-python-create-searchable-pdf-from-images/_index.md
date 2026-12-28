@@ -272,8 +272,6 @@ In a nutshell, you now know **how to OCR PDF** files by turning a simple image i
 
 Give it a spin with your own invoices, receipts, or scanned contracts. If you hit any snags, drop a comment below or check the SDK’s official docs—they’re usually packed with extra examples. Happy coding, and enjoy the newfound ability to make any image instantly searchable! 
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

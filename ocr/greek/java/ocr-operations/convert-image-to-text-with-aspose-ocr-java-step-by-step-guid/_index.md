@@ -240,5 +240,3 @@ public class ConvertImageToText {
 - Ενσωμάτωση της εξόδου σε ευρετήριο αναζήτησης όπως το Elasticsearch για γρήγορη ανάκτηση εγγράφων  
 
 Αν αντιμετωπίσετε δυσκολίες ή έχετε ιδέες για επεκτάσεις, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

@@ -260,5 +260,3 @@ En quelques étapes, nous avons montré **comment utiliser l'OCR** en C# pour **
 - Combiner l'OCR avec le traitement du langage naturel pour indexer les documents numérisés.
 
 Alors, lancez‑vous—essayez le code, expérimentez avec différentes qualités d'image, et laissez le moteur faire le travail lourd. Si vous rencontrez un problème, la communauté (et la documentation d'Aspose) sont à une recherche près. Bon codage !
-
-![exemple d'utilisation d'OCR](placeholder-image.png "exemple d'utilisation d'OCR en C#")

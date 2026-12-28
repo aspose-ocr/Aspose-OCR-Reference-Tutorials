@@ -223,8 +223,6 @@ Uruchom skrypt poleceniem `python batch_ocr.py` i obserwuj, jak terminal wypełn
 
 ## Przegląd wizualny
 
-![Diagram przepływu przetwarzania wsadowego OCR](image-placeholder.png "Diagram ilustrujący kroki przetwarzania wsadowego OCR")
-
 *Tekst alternatywny obrazu:* *Diagram przepływu przetwarzania wsadowego OCR pokazujący tworzenie listy plików, równoległe wykonywanie OCR i podsumowanie wyników.*
 
 ---

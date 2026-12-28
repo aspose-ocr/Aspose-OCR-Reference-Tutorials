@@ -222,5 +222,3 @@ Hemos cubierto **cómo usar OCR** en C# desde la instalación de la biblioteca h
 Pruébalo con un paquete de idioma diferente, intenta una foto de mayor resolución o envuelve la lógica en un servicio web. El cielo es el límite, y tienes una base sólida y digna de citar para construir.
 
 ---
-
-![cómo usar OCR en una imagen JPG de ejemplo](image-placeholder.png)

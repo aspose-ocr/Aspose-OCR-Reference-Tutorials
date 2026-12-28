@@ -187,5 +187,3 @@ Most lefedtük mindazt, amire szükséged van **create searchable PDF** fájlok 
 Készen állsz a következő lépésre? Próbáld meg tömegesen feldolgozni egy mappa beolvasott nyugtáit, vagy kombináld ezt a munkafolyamatot egy felhő tároló triggerrel (AWS Lambda, Azure Functions), hogy automatizáld a dokumentumok befogadását. A lehetőségek végtelenek—csak vágj bele és kísérletezz!
 
 Ha bármilyen problémába ütközöl vagy van ötleted a fejlesztésre, hagyj egy megjegyzést alább. Boldog kódolást!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

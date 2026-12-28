@@ -218,6 +218,4 @@ Ukázali jsme vám, jak **convert image to text** pomocí Aspose OCR, pokrývaj�
 
 Jste připraveni na další krok? Vyzkoušejte experimentovat s konverzí vícestránkových PDF, integrujte výstup OCR do vyhledávacího indexu nebo jej kombinujte s Azure Cognitive Services pro detekci jazyka. Možnosti jsou neomezené, jakmile ovládnete základy převodu obrázku na text.
 
-![příklad převodu obrázku na text](image-placeholder.png "příklad převodu obrázku na text")
-
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže a společně je vyřešíme.*

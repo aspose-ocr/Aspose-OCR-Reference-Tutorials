@@ -244,5 +244,3 @@ Anda kini memiliki jawaban lengkap‑end‑to‑end tentang **cara OCR PDF** men
 Siap untuk langkah berikutnya? Cobalah mengalirkan output OCR ke mesin pencari teks penuh seperti Lucene.NET, atau hasilkan PDF yang dapat dicari dengan menimpa teks yang dikenali di atas gambar asli. Langit adalah batasnya, dan Anda kini memiliki alat untuk mencapainya.
 
 ---
-
-![contoh cara ocr pdf](image-placeholder.png "Ilustrasi proses OCR pada halaman PDF")

@@ -48,8 +48,6 @@ url: /ru/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 
 Если что‑то из этого вам незнакомо, просто скачайте последнюю .NET SDK с сайта Microsoft и установите NuGet‑пакет командой `dotnet add package Aspose.OCR`. Других внешних библиотек не требуется.
 
-![Диаграмма, показывающая процесс сохранения таблицы как csv с помощью Aspose OCR](image-placeholder.png "save table as csv diagram")
-
 ## Шаг 1: Загрузить изображение, содержащее таблицу
 
 Первым делом нам нужен `Bitmap`, указывающий на файл на диске. Класс `Bitmap` находится в `System.Drawing`, который входит в .NET‑runtime.

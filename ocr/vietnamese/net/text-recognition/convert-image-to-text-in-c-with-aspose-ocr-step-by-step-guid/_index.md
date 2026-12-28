@@ -191,5 +191,3 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy thử:
 * **Tích hợp với Azure Search** – lập chỉ mục các chuỗi đã trích xuất để truy xuất tài liệu nhanh chóng.
 
 Hãy thử nghiệm, điều chỉnh các cài đặt, và để OCR thực hiện công việc nặng cho bạn. Chúc lập trình vui vẻ!  
-
-![convert image to text example](placeholder-image.png){alt="ví dụ chuyển ảnh thành văn bản"}

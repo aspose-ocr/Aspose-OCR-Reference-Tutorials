@@ -42,8 +42,6 @@ En esta guía recorreremos **cómo extraer OCR**, ejecutar un **cómo limpiar OC
 
 ---
 
-![perform OCR on image example](image-placeholder.png "ejemplo de realizar OCR en imagen")
-
 *Texto alternativo: diagrama que muestra cómo realizar OCR en una imagen y visualizar las coordenadas del cuadro delimitador*
 
 ## Paso 1 – Realizar OCR en Imagen y Obtener Regiones Estructuradas

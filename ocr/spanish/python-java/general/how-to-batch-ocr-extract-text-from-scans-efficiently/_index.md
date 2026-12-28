@@ -47,8 +47,6 @@ En este tutorial recorreremos una solución completa, lista‑para‑ejecutar qu
 
 Si ya tienes esto, genial—¡vamos al grano!
 
-![how to batch OCR workflow](image-placeholder.png){alt="how to batch OCR workflow"}
-
 ## Paso 1 – Inicializar el motor OCR (cómo hacer OCR por lotes)
 
 Antes de poder procesar cualquier cosa, necesitamos una instancia del motor OCR. Piensa en ella como el “cerebro” que leerá cada imagen y producirá texto. Inicializarla una sola vez y reutilizarla a lo largo de todo el lote es el patrón más eficiente.

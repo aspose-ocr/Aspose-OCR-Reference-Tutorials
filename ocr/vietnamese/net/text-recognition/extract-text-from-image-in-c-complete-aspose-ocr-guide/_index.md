@@ -147,8 +147,6 @@ Bạn đã **trích xuất văn bản từ hình ảnh** và hiệu quả **chuy
 Dưới đây là một sơ đồ luồng đơn giản minh họa quy trình.  
 *Alt text:* “Sơ đồ cho thấy cách trích xuất văn bản từ hình ảnh bằng xử lý batch Aspose OCR trong C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Nếu bạn đang xuất bản tutorial này trên một trang tĩnh, hãy thay thế placeholder bằng một file SVG hoặc PNG thực tế.)*
 
 ## Frequently Asked Questions

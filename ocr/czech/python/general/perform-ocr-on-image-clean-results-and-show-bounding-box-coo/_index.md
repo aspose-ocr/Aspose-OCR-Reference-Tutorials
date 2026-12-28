@@ -42,8 +42,6 @@ V tomto průvodci si ukážeme **jak extrahovat OCR**, spustíme **post‑proces
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: diagram ukazující, jak provést OCR na obrázku a vizualizovat souřadnice ohraničujících rámečků*
 
 ## Krok 1 – Proveďte OCR na obrázku a získejte strukturované regiony

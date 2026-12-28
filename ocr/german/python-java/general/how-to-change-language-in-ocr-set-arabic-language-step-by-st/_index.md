@@ -67,8 +67,6 @@ Die Sprachänderung ist im Wesentlichen ein dreistufiger Ablauf:
 
 Unten finden Sie ein minimales, vollständig ausführbares Skript, das diese Schritte demonstriert.
 
-![Wie man die Sprache in OCR ändert Screenshot](image-placeholder.png "Wie man die Sprache in OCR ändert Beispiel")
-
 ## Schritt 1: Die OCR‑Engine‑Instanz erstellen oder erhalten
 
 Zuerst benötigen wir eine Engine. In realen Projekten wird die Engine möglicherweise an anderer Stelle erstellt und weitergereicht; zur Übersichtlichkeit instanziieren wir sie hier direkt.

@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Denna utskrift bevisar att du framgångsrikt har **extract text from PDF** och **recognize text from PDF** med Aspose OCR. Du kan nu skicka strängarna till en databas, ett sökindex eller någon annan NLP‑pipeline.
 
-![exempel på hur man OCR:ar PDF](placeholder-image.png "exempel på hur man OCR:ar PDF")
-
 *Bildtext:* **exempel på hur man OCR:ar PDF** – visar konsolutdata av igenkänd text per sida.
 
 ## Konvertera skannad PDF till text – Spara resultatet

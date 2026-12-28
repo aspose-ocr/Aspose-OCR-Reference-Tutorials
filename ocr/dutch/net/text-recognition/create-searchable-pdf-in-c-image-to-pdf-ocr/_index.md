@@ -181,8 +181,6 @@ Open `output.pdf` en je zou elk woord uit de oorspronkelijke TIFF in het zoekvak
 
 ---
 
-![Voorbeeld van doorzoekbare PDF](placeholder-image.png){: .align-center alt="voorbeeld van doorzoekbare pdf"}
-
 *De bovenstaande screenshot toont een doorzoekbare PDF geopend in een viewer met de verborgen tekstlaag actief.*
 
 ---

@@ -30,8 +30,6 @@ Už jste někdy potřebovali **vytvořit prohledávatelné PDF** z faktury, kter
 
 V tomto průvodci projdeme vše, co potřebujete k **převodu naskenovaných pdf** souborů na plně prohledávatelná PDF, vysvětlíme, proč je každý krok důležitý, a dokonce ukážeme, jak **extrahovat text z pdf**, pokud dáváte přednost surovým řetězcům před výstupem PDF. Na konci budete mít znovupoužitelný úryvek, který řeší běžný problém „PDF jen s obrázky“ a několik tipů pro okrajové případy.
 
-![vytvořit prohledávatelné pdf pomocí Aspose OCR](image-placeholder.png "vytvořit prohledávatelné pdf pomocí Aspose OCR")
-
 ## Co budete potřebovat
 
 - .NET 6.0 nebo novější (API funguje na .NET Core, .NET Framework a .NET 5+)

@@ -42,8 +42,6 @@ W tym przewodniku przeprowadzimy Cię krok po kroku przez praktyczne rozwiązani
 
 To wszystko. Zanurzmy się.
 
-![Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#](image-placeholder.png "Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#")
-
 ## Krok 1: Wyodrębnianie tekstu z obrazu – Inicjalizacja silnika OCR
 
 Zanim jakikolwiek obraz zostanie przetworzony, potrzebujesz instancji `OcrEngine`. Silnik przechowuje wszystkie ustawienia kontrolujące przebieg rozpoznawania.

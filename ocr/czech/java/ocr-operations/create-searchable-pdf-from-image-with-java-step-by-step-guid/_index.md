@@ -43,8 +43,6 @@ Probereme vše: potřebné knihovny, rozbor kódu řádek po řádku, volitelné
 
 Pokud máte vše připravené, pojďme na to.
 
-![Příklad vytvoření prohledávatelného PDF](image-placeholder.png "Vytvoření prohledávatelného PDF z PNG pomocí Aspose OCR")
-
 ## Krok 1: Přidejte Aspose OCR pro Javu do svého projektu
 
 Nejprve – váš projekt potřebuje JAR soubor Aspose OCR. Nejjednodušší způsob je stáhnout jej z Maven Central.

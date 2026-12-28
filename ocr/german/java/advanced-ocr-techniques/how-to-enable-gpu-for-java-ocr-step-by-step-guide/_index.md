@@ -131,7 +131,6 @@ Legen Sie eine hochauflösende Datei (z. B. `sample-highres.png`) in einen Ord
 
 > **Pro‑Tipp:** Wenn Sie auf einem Laptop ohne dedizierte GPU testen, können Sie den Code dennoch ausführen; die Engine fällt automatisch auf die CPU zurück.
 
-![Illustration zur Aktivierung von GPU](placeholder.png "Diagramm, das die Java OCR‑Pipeline mit GPU‑Beschleunigung zeigt – GPU aktivieren")
 [Illustration zur Aktivierung von GPU](placeholder.png "Diagramm, das die Java OCR‑Pipeline mit GPU‑Beschleunigung zeigt – GPU aktivieren")
 
 ## Schritt 2 – OCR‑Engine erstellen und das Bild laden (Text aus Bild extrahieren)

@@ -214,5 +214,3 @@ Abbiamo appena dimostrato come **impostare il limite di memoria GPU** usando il 
 Qual è il prossimo passo? Prova a sperimentare con immagini più grandi, lingue diverse o addirittura parallelizzare più istanze di `OcrEngine`—ricorda solo di mantenere il `MaxMemory` di ciascuna istanza entro il budget totale di VRAM. Se questa guida ti è stata utile, condividila con i colleghi o lascia un commento se incontri difficoltà.
 
 Buon coding, e che la tua GPU rimanga fresca!
-
-![esempio di limite di memoria GPU](placeholder-image.png "esempio di limite di memoria GPU")

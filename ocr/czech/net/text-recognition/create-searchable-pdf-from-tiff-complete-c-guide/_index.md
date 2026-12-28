@@ -37,8 +37,6 @@ V tomto tutoriálu projdeme převodem obrázku na PDF, extrakcí textu z obrázk
 
 To je vše. Žádné extra SDK, žádné externí služby a žádné skryté konfigurační kroky.
 
-![Příklad vytvoření prohledávatelného PDF](image-placeholder.png "Náhled prohledávatelného PDF")
-
 ## Krok 1 – Inicializace OCR enginu a načtení anglického modelu
 
 Než můžeme obrázek převést na prohledávatelný text, OCR engine potřebuje vědět, jaký jazyk má rozpoznávat. Aspose OCR dodává jazykové balíčky, které můžete načíst podle potřeby.

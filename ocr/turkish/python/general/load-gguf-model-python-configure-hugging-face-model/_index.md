@@ -62,8 +62,6 @@ GGUF model python'ı belirsiz CLI araçlarıyla uğraşmadan nasıl **load GGUF 
 
 Bu öğreticide, Aspose AI SDK kullanarak Python’da bir GGUF modelini nasıl **load GGUF model python** yükleyeceğinizi, **increase model context size** nasıl artıracağınızı ve **how to configure Hugging Face model** parametrelerini nasıl yapılandıracağınızı adım adım göstereceğiz, böylece GPU’nuzdan her tokenı çıkarabilirsiniz. Gereksiz ayrıntı yok, sadece bugün kopyalayıp yapıştırabileceğiniz tam, çalıştırılabilir bir örnek.
 
-![Load GGUF model python diagram](placeholder.png "Load GGUF model python diagram")
-
 ## Oluşturacağınız Şey
 
 Bu kılavuzun sonunda aşağıdaki özelliklere sahip küçük bir Python betiğiniz olacak:

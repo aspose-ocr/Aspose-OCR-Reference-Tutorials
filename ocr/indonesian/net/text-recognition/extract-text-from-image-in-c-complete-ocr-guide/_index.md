@@ -42,8 +42,6 @@ Dalam panduan ini kami akan menunjukkan solusi praktis yang melakukan hal terseb
 
 Itu saja. Mari kita mulai.
 
-![Ekstrak teks dari gambar menggunakan Aspose OCR di C#](image-placeholder.png "Ekstrak teks dari gambar menggunakan Aspose OCR di C#")
-
 ## Langkah 1: Ekstrak Teks dari Gambar – Inisialisasi Mesin OCR
 
 Sebelum gambar apa pun dapat diproses, Anda memerlukan instance `OcrEngine`. Mesin ini menyimpan semua pengaturan yang mengontrol cara pengenalan berjalan.

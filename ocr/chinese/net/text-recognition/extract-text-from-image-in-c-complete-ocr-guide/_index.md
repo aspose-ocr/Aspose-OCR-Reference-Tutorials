@@ -39,8 +39,6 @@ url: /zh/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 
 就这些。让我们开始吧。
 
-![使用 Aspose OCR 在 C# 中从图像中提取文本](image-placeholder.png "使用 Aspose OCR 在 C# 中从图像中提取文本")
-
 ## 第一步：从图像中提取文本 – 初始化 OCR 引擎
 
 在处理任何图像之前，需要先创建一个 `OcrEngine` 实例。该引擎保存所有控制识别过程的设置。

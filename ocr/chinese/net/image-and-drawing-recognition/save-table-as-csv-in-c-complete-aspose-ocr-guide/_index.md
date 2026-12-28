@@ -45,8 +45,6 @@ url: /zh/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 
 如果上述任意项您不熟悉，只需从 Microsoft 下载最新的 .NET SDK，并使用 `dotnet add package Aspose.OCR` 安装 NuGet 包。无需其他外部库。
 
-![Diagram showing how to save table as csv using Aspose OCR](image-placeholder.png "save table as csv diagram")
-
 ## Step 1: Load the Image that Holds the Table
 
 首先，我们需要一个指向磁盘文件的 `Bitmap`。`Bitmap` 类位于 `System.Drawing` 命名空间，是 .NET 运行时的一部分。

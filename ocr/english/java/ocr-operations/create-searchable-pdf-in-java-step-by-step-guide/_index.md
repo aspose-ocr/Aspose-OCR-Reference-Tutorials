@@ -77,7 +77,6 @@ Load the source PDF with `PdfOcrProcessor`, configure optional DPI and language 
 
 ---
 
-![Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 [Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 
 ## Create searchable pdf – overview

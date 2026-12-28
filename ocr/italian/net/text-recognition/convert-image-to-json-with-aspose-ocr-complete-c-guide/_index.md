@@ -39,8 +39,6 @@ In questo tutorial percorreremo l'intero processo: dal caricamento di un'immagin
 
 Non sono richieste librerie aggiuntive; Aspose gestisce il lavoro pesante dietro le quinte.
 
-![esempio di conversione immagine in JSON](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "esempio di conversione immagine in JSON")
-
 ## Passo 1 – Installa e Referenzia Aspose OCR
 
 Prima di poter **caricare un'immagine per OCR**, hai bisogno della libreria che comunica effettivamente con il motore OCR.

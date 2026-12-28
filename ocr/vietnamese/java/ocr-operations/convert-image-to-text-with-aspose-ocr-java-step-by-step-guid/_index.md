@@ -240,5 +240,3 @@ Muốn khám phá sâu hơn? Hãy thử:
 - Tích hợp đầu ra với công cụ tìm kiếm như Elasticsearch để truy xuất tài liệu nhanh chóng  
 
 Nếu gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến hình ảnh thành văn bản có thể tìm kiếm!
-
-![convert image to text example](image-placeholder.png "convert image to text example")

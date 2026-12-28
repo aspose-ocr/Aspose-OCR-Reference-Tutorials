@@ -220,7 +220,6 @@ Vanaf hier kun je gerelateerde onderwerpen verkennen, zoals **tekst uit JPEG** i
 --- 
 
 *Afbeelding die de code‑output illustreert*  
-![perform OCR on image Java example](image-placeholder.png){alt="OCR op afbeelding uitvoeren met Aspose OCR Java"}
 
 ## Wat moet je hierna leren?
 

@@ -40,8 +40,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua **cách trích xuất OCR**, c
 
 ---
 
-![diagram showing how to perform OCR on image and visualize bounding box coordinates](image-placeholder.png "diagram showing how to perform OCR on image and visualize bounding box coordinates")
-
 *Alt text: sơ đồ minh họa cách thực hiện OCR trên hình ảnh và hiển thị tọa độ bounding box*
 
 ## Bước 1 – Thực hiện OCR trên hình ảnh và lấy các vùng có cấu trúc

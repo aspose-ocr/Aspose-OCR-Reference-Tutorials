@@ -236,6 +236,4 @@ Ta nästa steg genom att experimentera med olika bildformat, justera DPI eller l
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub eller lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla tråkiga skanningar till fullt sökbara dokument!  
 
-![Skapa sökbar PDF exempelskärmbild](placeholder-image.png "skapa sökbar pdf exempel")
-
 ---

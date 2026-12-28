@@ -213,6 +213,4 @@ public class JsonExportExample {
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *图示：OCR 流程的可视化表示——从图像文件到 JSON 输出。*

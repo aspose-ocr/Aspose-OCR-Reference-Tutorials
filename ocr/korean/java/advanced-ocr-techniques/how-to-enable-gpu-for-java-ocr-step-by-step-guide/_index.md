@@ -129,7 +129,6 @@ Place a high‑resolution file (e.g., `sample-highres.png`) in a folder you can 
 
 > **팁:** If you’re testing on a laptop without a discrete GPU, you can still run the code; the engine will fall back to CPU automatically.
 
-![GPU 활성화 일러스트](placeholder.png "GPU 가속이 적용된 Java OCR 파이프라인을 보여주는 다이어그램 – GPU 활성화")
 [GPU 활성화 일러스트](placeholder.png "GPU 가속이 적용된 Java OCR 파이프라인을 보여주는 다이어그램 – GPU 활성화")
 
 ## 2단계 – OCR 엔진 생성 및 이미지 로드 (이미지에서 텍스트 추출)

@@ -244,5 +244,3 @@ Most már teljes, vég‑től‑végig megoldásod van arra, **hogyan OCR‑olju
 Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy teljes‑szöveges keresőmotorba, például Lucene.NET‑be betáplálni, vagy generálj kereshető PDF-eket az eredeti képek fölé helyezett szöveggel. A lehetőségek végtelenek, és most már megvannak az eszközök, hogy elérd őket.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

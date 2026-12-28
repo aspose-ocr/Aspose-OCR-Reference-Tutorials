@@ -220,7 +220,6 @@ Hello World
 --- 
 
 *Изображение, иллюстрирующее вывод кода*  
-![perform OCR on image Java example](image-placeholder.png){alt="perform OCR on image using Aspose OCR Java"}
 
 ## Что вам стоит изучить дальше?
 

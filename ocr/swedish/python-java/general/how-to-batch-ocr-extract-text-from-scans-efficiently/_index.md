@@ -46,8 +46,6 @@ I den här handledningen går vi igenom en komplett, färdig‑att‑köra lösn
 
 Om du redan har detta, toppen—låt oss dyka in.
 
-![hur man batch OCR arbetsflöde](image-placeholder.png){alt="hur man batch OCR arbetsflöde"}
-
 ## Steg 1 – Initiera OCR‑motorn (hur man batch OCR)
 
 Innan vi kan bearbeta något behöver vi en OCR‑motorsinstans. Tänk på den som “hjärnan” som läser varje bild och spottar ut text. Att initiera den en gång och återanvända den genom hela batchen är det mest effektiva mönstret.

@@ -220,7 +220,6 @@ Da qui puoi esplorare argomenti correlati come **recognize text from JPEG** in m
 --- 
 
 *Immagine che illustra l'output del codice*  
-![eseguire OCR su immagine usando Aspose OCR Java](image-placeholder.png){alt="eseguire OCR su immagine usando Aspose OCR Java"}
 
 ## Cosa dovresti imparare dopo?
 

@@ -47,8 +47,6 @@ W tym tutorialu przejdziemy krok po kroku przez kompletną, gotową do uruchomie
 
 Jeśli już masz to wszystko, świetnie — zanurzmy się.
 
-![how to batch OCR workflow](image-placeholder.png){alt="jak wykonać batch OCR"}
-
 ## Krok 1 – Inicjalizacja silnika OCR (how to batch OCR)
 
 Zanim będziemy mogli coś przetworzyć, potrzebujemy instancji silnika OCR. To „mózg”, który odczyta każdy obraz i zwróci tekst. Inicjalizacja go raz i ponowne użycie w całej partii to najefektywniejszy wzorzec.

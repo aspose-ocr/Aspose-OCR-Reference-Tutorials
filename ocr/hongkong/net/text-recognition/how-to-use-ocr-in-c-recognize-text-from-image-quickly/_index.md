@@ -258,5 +258,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 - 結合 OCR 與自然語言處理，為掃描文件建立索引。
 
 現在就試試看吧——執行程式碼、測試不同的影像品質，讓引擎幫你完成繁重的工作。若遇到問題，社群（以及 Aspose 的文件）隨時可供查詢。祝開發愉快！
-
-![如何使用 OCR 範例截圖](placeholder-image.png "C# 中如何使用 OCR 範例")

@@ -72,8 +72,6 @@ Semua yang Anda butuhkan hanyalah runtime Java 17 (atau lebih baru) dan GPU ya
 
 ---
 
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
-
 *Alt text: mengenali gambar teks menggunakan Aspose OCR Java*
 
 ## Prasyarat – Apa yang Harus Disiapkan

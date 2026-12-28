@@ -195,8 +195,6 @@ Pola ini menjaga mesin tetap hidup, menggunakan kembali konfigurasi yang telah A
 
 ## Gambaran Visual
 
-![contoh cara mengaktifkan OCR screenshot](image-placeholder.png "contoh cara mengaktifkan OCR screenshot")
-
 *Gambar di atas menggambarkan alur: muat gambar → aktifkan korektor ejaan → kenali → output.*
 
 ## Ringkasan: Apa yang Telah Kita Bahas

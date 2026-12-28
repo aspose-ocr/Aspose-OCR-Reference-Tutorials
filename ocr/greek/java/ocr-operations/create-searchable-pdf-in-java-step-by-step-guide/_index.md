@@ -78,7 +78,6 @@ url: /el/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![Δημιουργία αναζητήσιμου PDF παράδειγμα](image-placeholder.png "δημιουργία αναζητήσιμου pdf παράδειγμα")
 [Δημιουργία αναζητήσιμου PDF παράδειγμα](image-placeholder.png "δημιουργία αναζητήσιμου pdf παράδειγμα")
 
 ## Δημιουργία αναζητήσιμου pdf – επισκόπηση

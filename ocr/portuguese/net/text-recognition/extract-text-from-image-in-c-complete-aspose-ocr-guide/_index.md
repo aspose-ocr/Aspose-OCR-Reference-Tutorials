@@ -147,8 +147,6 @@ Agora você tem **texto extraído de imagem** e efetivamente **converteu texto d
 Abaixo está um diagrama de fluxo simples ilustrando o processo.  
 *Texto alternativo:* “Diagrama que mostra como extrair texto de imagem usando o processamento em lote do Aspose OCR em C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Se você estiver publicando este tutorial em um site estático, substitua o placeholder por um SVG ou PNG real.)*
 
 ## Perguntas Frequentes

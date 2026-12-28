@@ -40,8 +40,6 @@ In deze tutorial lopen we een praktijkvoorbeeld door dat niet alleen **afbeeldin
 
 ---
 
-![OCR op afbeelding workflow diagram](image-placeholder.png "OCR op afbeelding workflow diagram")
-
 ## OCR op afbeelding uitvoeren – Stapsgewijze implementatie
 
 Hieronder staat de volledige, uitvoerbare code. Voel je vrij om deze te kopiëren en plakken in een nieuw console‑project, druk op F5, en zie de magie gebeuren.

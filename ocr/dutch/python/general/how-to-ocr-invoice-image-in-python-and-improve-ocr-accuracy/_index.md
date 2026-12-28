@@ -227,8 +227,6 @@ Vanaf hier kun je verder gaan met:
 
 Veel programmeerplezier, en geniet van de boost in factuur‑verwerkingsbetrouwbaarheid!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagram dat de OCR‑factuurafbeelding‑verwerkingspipeline met AI‑post‑processor toont"}
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

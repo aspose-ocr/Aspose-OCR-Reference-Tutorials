@@ -68,8 +68,6 @@ A nyelv megváltoztatása lényegében egy háromlépéses tánc:
 
 Az alábbi minimális, teljesen futtatható szkript bemutatja ezeket a lépéseket.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## 1. lépés: Az OCR‑motor példányának létrehozása vagy megszerzése
 
 Először szükségünk van egy motorra. Valós projektekben a motor máshol lehet létrehozva és átadva; a tisztaság kedvéért itt példányosítjuk.

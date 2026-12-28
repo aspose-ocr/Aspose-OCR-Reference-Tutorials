@@ -43,8 +43,6 @@ dotnet add package Aspose.OCR
 
 追加のネイティブライブラリは不要です；Aspose が CUDA ランタイムを同梱しています。
 
-![画像を OCR する方法の図](image-placeholder.png "GPU 加速 OCR パイプラインの図 – 画像を OCR する方法")
-
 ## ステップ 1: OCR エンジンの作成と GPU デバイス ID の設定  
 
 最初に行うべきことは、Aspose に GPU で実行させるよう指示することです。ここで **GPU デバイス ID を設定する** が重要になります—複数の GPU がある場合、ワークロードに合ったものを選択できます。

@@ -174,5 +174,3 @@ Alla dessa bygger på samma grund du just har satt upp.
 * Du har nu ett återanvändbart mönster för **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, och **convert jpg to pdf**.
 
 Ge det ett försök med dina egna dokument, justera språk‑inställningarna om det behövs, och låt OCR‑en göra det tunga arbetet åt dig. Happy coding!  
-
-![Exempel på skapad sökbar PDF](placeholder.png){alt="Exempel på skapad sökbar PDF"}

@@ -40,8 +40,6 @@ url: /ja/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 
 以上です。さっそく始めましょう。
 
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
-
 ## Step 1: Extract Text from Image – Initialise the OCR Engine
 
 画像を処理する前に、`OcrEngine` インスタンスを作成する必要があります。エンジンは認識の動作を制御するすべての設定を保持します。

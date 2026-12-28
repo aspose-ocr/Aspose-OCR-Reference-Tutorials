@@ -36,8 +36,6 @@ Na konci budete mít jediný, znovupoužitelný úryvek kódu, který můžete v
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Vytvořit prohledávatelný PDF z PNG pomocí C#"}
-
 ## Krok 1 – Instalace a reference Aspose OCR pro C#
 
 Nejprve potřebujete NuGet balíček Aspose OCR. Otevřete terminál (nebo Package Manager Console) a spusťte:

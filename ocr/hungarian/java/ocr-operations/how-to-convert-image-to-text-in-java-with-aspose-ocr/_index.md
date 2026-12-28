@@ -227,8 +227,6 @@ public class SimpleOcrExample {
 
 A program futtatása kiírja a kinyert karakterláncot a konzolra, befejezve a **képet szöveggé konvertálás** munkafolyamatát.
 
-![convert image to text workflow in Java](image-placeholder.png){: .align-center alt="képből szöveg konvertálási munkafolyamat Java-ban"}
-
 ## Következtetés
 
 Most már tudod, hogyan **képet szöveggé konvertálni** Java-ban az Aspose OCR segítségével, a kép beállításától (`set image OCR`) a `recognize()` meghívásáig, majd végül a **szöveg olvasása a képről**. A példa bemutatja a fő lépéseket – a motor létrehozását, a kép betöltését, a felismerési paraméterek finomhangolását és az eredmény kezelését – miközben lefedi a leggyakoribb szélsőséges eseteket is.

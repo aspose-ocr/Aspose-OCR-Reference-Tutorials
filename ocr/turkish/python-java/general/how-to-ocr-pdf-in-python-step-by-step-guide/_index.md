@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Bu çıktı, **extract text from PDF** ve **recognize text from PDF** işlemlerini Aspose OCR ile başarıyla gerçekleştirdiğinizi kanıtlar. Artık bu metinleri bir veritabanına, arama indeksine ya da herhangi bir sonraki NLP işlem hattına yönlendirebilirsiniz.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *Görsel alt metni:* **how to ocr pdf example** – sayfa başına tanınan metnin konsol çıktısını gösterir.
 
 ## Taranmış PDF’yi Metne Dönüştürme – Çıktıyı Kaydetme

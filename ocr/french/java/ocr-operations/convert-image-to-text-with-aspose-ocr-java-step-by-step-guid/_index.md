@@ -240,5 +240,3 @@ Vous voulez aller plus loin ? Essayez d'expérimenter avec :
 - Intégrer la sortie à un index de recherche comme Elasticsearch pour une récupération rapide des documents  
 
 Si vous rencontrez des problèmes ou avez des idées d'extensions, laissez un commentaire ci‑dessous. Bon codage, et profitez de la transformation des images en texte interrogeable ! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

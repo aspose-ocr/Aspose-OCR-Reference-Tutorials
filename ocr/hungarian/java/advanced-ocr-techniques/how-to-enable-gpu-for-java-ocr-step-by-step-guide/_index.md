@@ -147,7 +147,6 @@ Helyezz el egy nagy felbontású fájlt (pl. `sample-highres.png`) egy olyan map
 
 > **Pro tipp:** Ha egy dedikált GPU nélküli laptopon tesztelsz, a kód továbbra is futtatható; a motor automatikusan visszatér a CPU-ra.
 
-![hogyan engedélyezzük a GPU-t illusztráció](placeholder.png "Diagram, amely a Java OCR csővezeték GPU gyorsítással történő működését mutatja – hogyan engedélyezzük a GPU-t")
 [hogyan engedélyezzük a GPU-t illusztráció](placeholder.png "Diagram, amely a Java OCR csővezeték GPU gyorsítással történő működését mutatja – hogyan engedélyezzük a GPU-t")
 
 ## 2. lépés – Az OCR motor létrehozása és a kép betöltése (szöveg kinyerése a képből)

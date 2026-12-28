@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Esa salida demuestra que has **extract text from PDF** y **recognize text from PDF** con éxito usando Aspose OCR. Ahora puedes canalizar esas cadenas a una base de datos, un índice de búsqueda o cualquier pipeline de NLP posterior.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *Texto alternativo de la imagen:* **ejemplo de cómo OCR PDF** – muestra la salida de consola del texto reconocido por página.
 
 ## Convertir PDF escaneado a texto – Guardando la salida

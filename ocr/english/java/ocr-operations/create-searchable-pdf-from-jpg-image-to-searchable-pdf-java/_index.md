@@ -174,5 +174,3 @@ All of these build on the same foundation you just set up.
 * You now have a reusable pattern for **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, and **convert jpg to pdf**.
 
 Give it a spin with your own documents, tweak the language settings if needed, and let the OCR do the heavy lifting for you. Happy coding!  
-
-![Create searchable PDF example](placeholder.png){alt="Create searchable PDF"}

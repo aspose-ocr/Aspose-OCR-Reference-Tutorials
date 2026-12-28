@@ -48,8 +48,6 @@ url: /ar/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="مثال على تعريف منطقة الاهتمام يظهر مستطيلًا مميزًا على صورة بطاقة هوية"}
-
 ## الخطوة 1: تثبيت واستيراد مكتبة OCR
 
 أولاً، تحتاج إلى مكتبة تُظهر فئة `OcrEngine` مشابهة للمقتطف الذي رأيته. في هذا الدليل سنستخدم الحزمة الخيالية `ocr`، لكن نفس المفاهيم تنطبق على `pytesseract`، `easyocr`، أو أي غلاف يتيح لك ضبط اللغة و ROI.

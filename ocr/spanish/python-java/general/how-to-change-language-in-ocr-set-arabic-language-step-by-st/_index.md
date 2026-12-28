@@ -67,8 +67,6 @@ Cambiar el idioma es esencialmente un proceso de tres pasos:
 
 A continuación se muestra un script mínimo y completamente ejecutable que demuestra estos pasos.
 
-![Captura de pantalla de cómo cambiar el idioma en OCR](image-placeholder.png "Ejemplo de cómo cambiar el idioma en OCR")
-
 ## Paso 1: Crear u obtener la instancia del motor OCR
 
 Primero necesitamos un motor. En proyectos reales el motor podría crearse en otro lugar y pasarse como parámetro; para mayor claridad lo instanciamos aquí mismo.

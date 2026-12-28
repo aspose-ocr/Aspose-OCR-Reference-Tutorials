@@ -180,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Exempel på sökbar PDF](placeholder-image.png){: .align-center alt="exempel på sökbar pdf"}
-
 *Skärmdumpen ovan visar en sökbar PDF öppnad i en visare med det dolda textlagret aktivt.*
 
 ---

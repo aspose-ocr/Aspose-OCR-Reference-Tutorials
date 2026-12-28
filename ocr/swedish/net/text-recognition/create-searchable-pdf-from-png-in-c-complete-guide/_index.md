@@ -35,8 +35,6 @@ När du är klar har du ett enda, återanvändbart kodsnutt som du kan klistra i
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Skapa sökbar PDF från PNG med C#"}
-
 ## Steg 1 – Installera och referera Aspose OCR för C#
 
 Först och främst: du behöver Aspose OCR‑NuGet‑paketet. Öppna din terminal (eller Package Manager Console) och kör:

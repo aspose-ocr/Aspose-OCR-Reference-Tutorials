@@ -181,8 +181,6 @@ Apri `output.pdf` e dovresti poter digitare qualsiasi parola del TIFF originale 
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="esempio di pdf ricercabile"}
-
 *Lo screenshot sopra mostra un PDF ricercabile aperto in un visualizzatore con lo strato di testo nascosto attivo.*
 
 ---

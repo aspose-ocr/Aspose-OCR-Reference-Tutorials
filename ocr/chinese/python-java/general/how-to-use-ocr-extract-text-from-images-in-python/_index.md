@@ -40,8 +40,6 @@ url: /zh/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 
 ---
 
-![在 PNG 图像上使用 OCR 的方法](placeholder.png "在 PNG 图像上使用 OCR 的方法 – 分步指南")
-
 ## 如何使用 OCR – 加载图像并识别文本 {#how-to-use-ocr}
 
 ### 步骤 1：安装 OCR 库

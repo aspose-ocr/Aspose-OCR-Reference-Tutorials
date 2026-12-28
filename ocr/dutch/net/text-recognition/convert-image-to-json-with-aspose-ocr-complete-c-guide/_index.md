@@ -39,8 +39,6 @@ In deze tutorial lopen we het volledige proces door: van het laden van een afbee
 
 Er zijn geen extra bibliotheken nodig; Aspose doet het zware werk op de achtergrond.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## Stap 1 – Installeer en referentieer Aspose  OCR
 
 Voordat je **afbeelding laden voor OCR** kunt doen, heb je de bibliotheek nodig die daadwerkelijk met de OCR‑engine communiceert.

@@ -41,8 +41,6 @@ Nos próximos minutos vamos percorrer tudo que você precisa: instalar a bibliot
 
 É só isso — sem dependências extras, sem serviços externos. Pronto? Vamos começar.
 
-![how to use aspose OCR engine](image-placeholder.png "how to use aspose OCR engine")
-
 ## Como Usar Aspose OCR – Configurar Saída JSON
 
 A primeira coisa que você tem que fazer ao **how to use aspose** para OCR é criar uma instância de `OcrEngine` e dizer a ela para gerar JSON. Essa pequena troca de configuração salva você de ter que serializar o resultado manualmente depois.

@@ -236,5 +236,3 @@ public class ConvertImageToText {
 - 将输出集成到 Elasticsearch 等搜索索引，实现快速文档检索  
 
 如果在使用过程中遇到问题或有扩展想法，欢迎在下方留言。祝编码愉快，享受将图片转化为可搜索文本的乐趣！
-
-![convert image to text example](image-placeholder.png "convert image to text example")

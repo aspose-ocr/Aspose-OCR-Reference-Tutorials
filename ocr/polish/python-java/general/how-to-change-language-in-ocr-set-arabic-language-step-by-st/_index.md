@@ -67,8 +67,6 @@ Zmiana języka to zasadniczo trzy‑etapowy proces:
 
 Poniżej znajduje się minimalny, w pełni działający skrypt demonstrujący te kroki.
 
-![Zrzut ekranu pokazujący zmianę języka w OCR](image-placeholder.png "Przykład zmiany języka w OCR")
-
 ## Krok 1: Utwórz lub uzyskaj instancję silnika OCR
 
 Najpierw potrzebujemy silnika. W rzeczywistych projektach silnik może być tworzony w innym miejscu i przekazywany dalej; dla przejrzystości zainicjujemy go tutaj.

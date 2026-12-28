@@ -44,8 +44,6 @@ url: /ja/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 
 これらがすでに揃っているなら、素晴らしい—さっそく始めましょう。
 
-![how to batch OCR workflow](image-placeholder.png){alt="バッチ OCR ワークフロー"}
-
 ## ステップ 1 – OCR エンジンの初期化（バッチ OCR）
 
 何かを処理する前に、OCR エンジンのインスタンスが必要です。各画像を読み取りテキストを出力する「脳」と考えてください。エンジンを一度初期化し、バッチ全体で再利用することが最も効率的なパターンです。

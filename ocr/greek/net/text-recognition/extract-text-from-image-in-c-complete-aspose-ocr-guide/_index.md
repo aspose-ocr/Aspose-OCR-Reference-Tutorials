@@ -141,8 +141,6 @@ Data tables and figures follow.
 Παρακάτω υπάρχει ένα απλό διάγραμμα ροής που απεικονίζει τη διαδικασία.  
 *Alt text:* “Διάγραμμα που δείχνει πώς να εξαγάγετε κείμενο από εικόνα χρησιμοποιώντας batch processing του Aspose OCR σε C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Αν δημοσιεύεις αυτό το tutorial σε στατικό site, αντικατέστησε το placeholder με ένα πραγματικό SVG ή PNG.)*
 
 ## Συχνές ερωτήσεις

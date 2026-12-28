@@ -104,8 +104,6 @@ Aspose OCR podporuje **více než 50 jazyků**, dokáže zpracovat **až 500�
 
 Žádné těžké frameworky, žádné externí služby—pouze čistá Java a jediný třetí‑stranný JAR.
 
-![příklad vytvoření prohledávatelného PDF](placeholder-image.png "Ilustrace prohledávatelného PDF vytvořeného ze skenovaného dokumentu")
-
 [příklad vytvoření prohledávatelného PDF](placeholder-image.png "Ilustrace prohledávatelného PDF vytvořeného ze skenovaného dokumentu")
 
 *Popisek obrázku:* **create searchable pdf** ilustrace ukazující před‑a‑po naskenovaného PDF převedeného na prohledávatelný text.

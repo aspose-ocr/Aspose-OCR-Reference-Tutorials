@@ -190,8 +190,6 @@ System.out.println(fullText);
 
 ## Visuell översikt
 
-![exempel på hur man aktiverar OCR skärmbild](image-placeholder.png "exempel på hur man aktiverar OCR")
-
 *Bilden ovan illustrerar flödet: ladda bild → aktivera stavningskorrigerare → identifiera → output.*
 
 ## Sammanfattning: Vad vi gick igenom

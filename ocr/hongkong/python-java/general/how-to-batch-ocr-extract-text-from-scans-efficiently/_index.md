@@ -44,8 +44,6 @@ url: /zh-hant/python-java/general/how-to-batch-ocr-extract-text-from-scans-effic
 
 如果你已經具備上述條件，太好了——讓我們直接開始吧。
 
-![how to batch OCR workflow](image-placeholder.png){alt="批量 OCR 工作流程"}
-
 ## 步驟 1 – 初始化 OCR 引擎（how to batch OCR）
 
 在處理任何檔案之前，我們需要先建立一個 OCR 引擎實例。把它想成會閱讀每張圖片並輸出文字的「大腦」。只初始化一次並在整個批次中重複使用，是最有效率的做法。

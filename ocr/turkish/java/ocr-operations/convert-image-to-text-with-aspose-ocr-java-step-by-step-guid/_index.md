@@ -241,5 +241,3 @@ Daha derine inmek ister misiniz? Şunları deneyin:
 - Çıktıyı Elasticsearch gibi bir arama indeksine entegre ederek hızlı belge getirme  
 
 Herhangi bir sorunla karşılaşırsanız veya genişletme fikirleriniz varsa, aşağıya yorum bırakın. Kodlamaktan keyif alın ve resimleri aranabilir metne dönüştürmenin tadını çıkarın! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

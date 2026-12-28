@@ -180,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 Öffnen Sie `output.pdf` und Sie sollten jedes Wort aus dem ursprünglichen TIFF in das Suchfeld des Viewers eingeben können, wobei die Treffer hervorgehoben werden.
 
-![Beispiel für durchsuchbares PDF](placeholder-image.png){: .align-center alt="Beispiel für durchsuchbares PDF"}
-
 *Der obige Screenshot zeigt ein durchsuchbares PDF, das in einem Viewer geöffnet ist, wobei die versteckte Textebene aktiv ist.*
 
 ---

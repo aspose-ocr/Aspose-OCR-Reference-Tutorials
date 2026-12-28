@@ -49,8 +49,6 @@ A jó hír? Az Aspose.OCR‑rel **kivonhatod a táblázatot**, átalakíthatod e
 
 Ha bármelyik ismeretlennek tűnik, csak töltsd le a legújabb .NET SDK‑t a Microsofttól, és telepítsd a NuGet csomagot a `dotnet add package Aspose.OCR` paranccsal. Más külső könyvtárra nincs szükség.
 
-![Diagram showing how to save table as csv using Aspose OCR](image-placeholder.png "save table as csv diagram")
-
 ## 1. lépés: A táblázatot tartalmazó kép betöltése
 
 Először is szükségünk van egy `Bitmap`‑re, amely a lemezen lévő fájlra mutat. A `Bitmap` osztály a `System.Drawing`‑ban található, ami a .NET futtatókörnyezet része.

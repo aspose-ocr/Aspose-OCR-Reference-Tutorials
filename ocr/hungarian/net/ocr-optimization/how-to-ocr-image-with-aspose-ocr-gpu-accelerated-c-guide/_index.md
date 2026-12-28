@@ -45,8 +45,6 @@ dotnet add package Aspose.OCR
 
 Nem szükséges extra natív könyvtár; az Aspose a CUDA futtatókörnyezetet magával szállítja.
 
-![hogyan OCR-eljünk képet diagram](image-placeholder.png "Diagram, amely bemutatja a GPU‑gyorsított OCR csővezetékét – hogyan OCR-eljünk képet")
-
 ## 1. lépés: Az OCR motor létrehozása és a GPU eszközazonosító beállítása  
 
 Az első dolog, amit meg kell tenned, hogy az Aspose‑t a GPU-n futtasd. Itt jön képbe a **set GPU device ID**, amely lehetővé teszi, hogy több GPU esetén kiválaszd azt, amelyik a legjobban megfelel a feladatnak.

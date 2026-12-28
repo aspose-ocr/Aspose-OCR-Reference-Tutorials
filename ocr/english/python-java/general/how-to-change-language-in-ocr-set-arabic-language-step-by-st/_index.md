@@ -67,8 +67,6 @@ Changing the language is essentially a three‑step dance:
 
 Below is a minimal, fully runnable script that demonstrates these steps.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## Step 1: Create or Obtain the OCR Engine Instance
 
 First we need an engine. In real projects the engine might be created elsewhere and passed around; for clarity we’ll instantiate it right here.

@@ -60,8 +60,6 @@ I den här handledningen går vi igenom ett rent, end‑to‑end‑exempel som v
 
 ---
 
-![Skapa sökbar PDF arbetsflöde](image-placeholder.png "Diagram som visar processen för att skapa sökbar PDF från skannade bilder till slutlig PDF")
-
 ## Steg 1: Ställ in OCR‑motorn på **Skapa sökbar PDF**
 
 Det första du måste tala om för OCR‑motorn är vilken typ av output du förväntar dig. Som standard levererar många SDK:er ren text eller en raster‑PDF, vilket inte är sökbart. Att byta format gör det tunga arbetet åt dig.

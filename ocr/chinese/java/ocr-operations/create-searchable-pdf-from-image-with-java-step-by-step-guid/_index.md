@@ -41,8 +41,6 @@ url: /zh/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-
 
 如果你已具备上述条件，让我们开始吧。
 
-![创建可搜索 PDF 示例](image-placeholder.png "使用 Aspose OCR 从 PNG 创建可搜索 PDF")
-
 ## 步骤 1：将 Aspose OCR for Java 添加到项目中
 
 首先——你的项目需要 Aspose OCR JAR。最简单的方式是从 Maven Central 获取。

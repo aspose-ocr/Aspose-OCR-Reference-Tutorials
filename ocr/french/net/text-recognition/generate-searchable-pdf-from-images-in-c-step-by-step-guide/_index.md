@@ -41,8 +41,6 @@ Dans ce guide, nous parcourrons l’ensemble du processus, du chargement d’un 
 
 > **Prérequis** – Vous avez besoin de .NET 6+ (ou .NET Framework 4.7+), Visual Studio 2022 (ou tout autre éditeur), et d’une licence Aspose OCR (ou d’un essai gratuit). Aucune autre bibliothèque tierce n’est requise.
 
-![exemple de PDF consultable généré](image-placeholder.png "Exemple d'un PDF consultable généré")
-
 ## Étape 1 : Installer Aspose OCR et créer le moteur
 
 Tout d’abord, ajoutez le package NuGet à votre projet :

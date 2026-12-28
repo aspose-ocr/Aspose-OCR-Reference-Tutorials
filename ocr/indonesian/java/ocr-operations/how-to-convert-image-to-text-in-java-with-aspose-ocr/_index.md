@@ -225,8 +225,6 @@ public class SimpleOcrExample {
 
 Menjalankan program mencetak string yang diekstrak ke konsol, menyelesaikan alur kerja **convert image to text**.
 
-![alur kerja mengonversi gambar menjadi teks di Java](image-placeholder.png){: .align-center alt="alur kerja mengonversi gambar menjadi teks di Java"}
-
 ## Kesimpulan
 
 Anda sekarang tahu cara **convert image to text** di Java menggunakan Aspose OCR, mulai dari mengatur gambar (`set image OCR`) hingga memanggil `recognize()` dan akhirnya **read text from image**. Contoh ini menunjukkan langkah inti—membuat engine, memuat gambar, menyesuaikan parameter pengenalan, dan menangani hasil—serta mencakup kasus tepi yang paling umum.

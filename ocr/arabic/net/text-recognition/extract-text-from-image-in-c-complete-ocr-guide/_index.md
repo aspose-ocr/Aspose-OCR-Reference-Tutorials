@@ -42,8 +42,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 
 هذا كل شيء. هيا نبدأ.
 
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
-
 ## الخطوة 1: استخراج النص من الصورة – تهيئة محرك OCR
 
 قبل أن يتم معالجة أي صورة، تحتاج إلى نسخة من `OcrEngine`. يحتفظ المحرك بجميع الإعدادات التي تتحكم في كيفية تشغيل التعرف.

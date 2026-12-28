@@ -40,8 +40,6 @@ url: /el/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 
 Αυτό είναι όλο. Χωρίς επιπλέον SDK, χωρίς εξωτερικές υπηρεσίες και χωρίς κρυφά βήματα ρύθμισης.
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
-
 ## Βήμα 1 – Αρχικοποίηση του OCR Engine και Φόρτωση του Αγγλικού Μοντέλου
 
 Πριν μπορέσουμε να μετατρέψουμε μια εικόνα σε αναζητήσιμο κείμενο, η μηχανή OCR πρέπει να γνωρίζει ποια γλώσσα θα ψάξει. Το Aspose OCR παρέχει πακέτα γλωσσών που μπορείτε να φορτώσετε κατά απαίτηση.

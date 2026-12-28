@@ -38,8 +38,6 @@ V tomto tutoriálu projdeme vše, co potřebujete vědět – od licencován
 
 To je vše. Žádný Maven, žádný Gradle, žádné další závislosti – pouze Aspose.OCR JAR ve vašem classpathu.
 
-![how to use OCR example](image-placeholder.png "how to use OCR example")
-
 ## Krok 1 – Načtěte svou licenci Aspose.OCR (Proč je to důležité)
 
 Než engine může běžet na plnou rychlost, musíte mu říct, kde se nachází vaše licence. Přeskočení tohoto kroku přinutí knihovnu do režimu hodnocení, který přidává vodoznaky do výstupu a může omezit přesnost.

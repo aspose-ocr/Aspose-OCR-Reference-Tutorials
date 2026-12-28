@@ -216,5 +216,3 @@ Abbiamo appena completato un **c# ocr tutorial** che ti guida attraverso **l'est
 Prossimi passi? Prova a inviare l'output OCR a un indice di ricerca, a un servizio di traduzione, o combinato con Azure Cognitive Services per pipeline di dati ancora più ricche. Il cielo è il limite una volta che avrai padroneggiato le basi della conversione immagine‑testo in C#.
 
 Buon coding, e non dimenticare di sperimentare con diverse qualità di immagine — il tuo motore OCR ti ringrazierà! 
-
-![c# ocr tutorial – esempio di output OCR su un PNG a script misto](placeholder-image.png "c# ocr tutorial – screenshot del risultato OCR")

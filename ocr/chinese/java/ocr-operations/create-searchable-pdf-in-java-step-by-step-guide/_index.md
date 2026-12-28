@@ -72,7 +72,6 @@ url: /zh/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![创建可搜索 PDF 示例](image-placeholder.png "create searchable pdf example")
 [创建可搜索 PDF 示例](image-placeholder.png "create searchable pdf example")
 
 ## Create searchable pdf – overview

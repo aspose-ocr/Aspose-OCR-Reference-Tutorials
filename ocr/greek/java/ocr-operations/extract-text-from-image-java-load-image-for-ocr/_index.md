@@ -215,6 +215,4 @@ public class JsonExportExample {
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Σχήμα: Οπτική αναπαράσταση της διαδικασίας OCR – από το αρχείο εικόνας στο JSON output.*

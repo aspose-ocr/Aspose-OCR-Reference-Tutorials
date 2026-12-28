@@ -70,8 +70,6 @@ url: /th/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 
 ---
 
-![จดจำข้อความในรูปภาพโดยใช้ Aspose OCR Java](image-placeholder.png "ตัวอย่างการจดจำข้อความในรูปภาพ")
-
 *ข้อความแทน: จดจำข้อความในรูปภาพโดยใช้ Aspose OCR Java*
 
 ## ข้อกำหนดเบื้องต้น – สิ่งที่ต้องเตรียมพร้อม

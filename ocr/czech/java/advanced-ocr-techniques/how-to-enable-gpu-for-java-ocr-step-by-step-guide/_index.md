@@ -129,7 +129,6 @@ Umístěte soubor s vysokým rozlišením (např. `sample-highres.png`) do slož
 
 > **Tip:** Pokud testujete na notebooku bez dedikovaného GPU, můžete kód stále spustit; engine automaticky přejde na CPU.
 
-![jak povolit gpu ilustrace](placeholder.png "Diagram ukazující Java OCR pipeline s akcelerací GPU – jak povolit GPU")
 [jak povolit gpu ilustrace](placeholder.png "Diagram ukazující Java OCR pipeline s akcelerací GPU – jak povolit GPU")
 
 ## Krok 2 – Vytvoření OCR enginu a načtení obrázku (extrahovat text z obrázku)

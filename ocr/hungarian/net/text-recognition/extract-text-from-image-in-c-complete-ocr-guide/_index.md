@@ -43,8 +43,6 @@ Ebben az útmutatóban lépésről lépésre bemutatunk egy gyakorlati megoldás
 
 Ennyi. Merüljünk bele.
 
-![Kép szövegének kinyerése Aspose OCR-rel C#-ban](image-placeholder.png "Kép szövegének kinyerése Aspose OCR-rel C#-ban")
-
 ## 1. lépés: Kép szövegének kinyerése – OCR motor inicializálása
 
 Mielőtt bármely képet feldolgoznánk, szükség van egy `OcrEngine` példányra. A motor tartalmazza az összes beállítást, amely szabályozza a felismerés működését.

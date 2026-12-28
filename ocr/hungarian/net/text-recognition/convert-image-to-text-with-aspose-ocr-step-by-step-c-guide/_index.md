@@ -236,6 +236,4 @@ Készen állsz a következő lépésre? Kísérletezz többoldalas PDF konvertá
 
 ---
 
-![convert image to text example](image-placeholder.png "kép szöveggé konvertálása példa")
-
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alul, és együtt megoldjuk a problémát.*

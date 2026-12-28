@@ -213,5 +213,3 @@ Acabamos de demostrar cómo **establecer límite de memoria GPU** al usar el mot
 ¿Qué sigue? Prueba con imágenes más grandes, diferentes idiomas o incluso paralelizando múltiples instancias de `OcrEngine`; solo recuerda mantener el `MaxMemory` de cada instancia dentro del presupuesto total de VRAM. Si encontraste útil esta guía, compártela con tus compañeros o deja un comentario si te encuentras con algún obstáculo.
 
 ¡Feliz codificación y que tu GPU se mantenga fresca!
-
-![ejemplo de límite de memoria GPU](placeholder-image.png "ejemplo de límite de memoria GPU")

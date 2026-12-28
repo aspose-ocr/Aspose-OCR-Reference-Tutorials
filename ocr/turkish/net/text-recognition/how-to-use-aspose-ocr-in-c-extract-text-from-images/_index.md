@@ -129,8 +129,6 @@ Terms and Conditions
 
 İşte bu, **Aspose'ı nasıl kullanılır** sorusunun cevabı – bir yığın taranmış PDF ya da JPEG'i aranabilir, düzenlenebilir metne dönüştürmek.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “Aspose OCR örnek çıktısı, taramalardan tanınan metni gösteriyor.”*
 
 ## Opsiyonel: Doğruluğu Artırma – **Görüntülerden Metin Çıkarma** İçin Bir İtme

@@ -170,5 +170,3 @@ public class SearchablePdfExample {
 * 你現在擁有可重複使用的模式，適用於 **image to searchable PDF**、**recognize text from image**、**extract text from jpg** 與 **convert jpg to pdf**。
 
 使用自己的文件試試看，必要時調整語言設定，讓 OCR 為你完成繁重工作。祝開發愉快！  
-
-![建立可搜尋 PDF 範例](placeholder.png){alt="建立可搜尋 PDF"}

@@ -131,8 +131,6 @@ Terms and Conditions
 
 Ez a „sweet spot” – **hogyan használjuk az Aspose‑t**, hogy egy halom beolvasott PDF‑et vagy JPEG‑et kereshető, szerkeszthető szöveggé alakítsunk.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Kép alternatív szövege: „Aspose OCR példakimenet, amely a szkenekből felismert szöveget mutatja.”*
 
 ## Opcionális: Pontosság finomhangolása – Amikor a **Extract Text from Images** egy kis lökésre van szüksége

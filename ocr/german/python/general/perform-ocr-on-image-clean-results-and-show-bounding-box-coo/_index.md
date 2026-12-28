@@ -42,8 +42,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch **how to extract OCR**,
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: Diagramm, das zeigt, wie OCR auf Bild ausgeführt wird und Begrenzungsbox‑Koordinaten visualisiert werden*
 
 ## Schritt 1 – OCR auf Bild ausführen und strukturierte Regionen erhalten

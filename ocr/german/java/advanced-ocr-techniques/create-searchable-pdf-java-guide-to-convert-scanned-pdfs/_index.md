@@ -104,8 +104,6 @@ Aspose OCR unterstützt **über 50 Sprachen**, kann **bis zu 500 Seiten pro 
 
 Keine schweren Frameworks, keine externen Dienste – nur reines Java und ein einzelnes Drittanbieter‑JAR.
 
-![Beispiel für durchsuchbare PDF](placeholder-image.png "Illustration einer durchsuchbaren PDF, erstellt aus einem gescannten Dokument")
-
 [Beispiel für durchsuchbare PDF](placeholder-image.png "Illustration einer durchsuchbaren PDF, erstellt aus einem gescannten Dokument")
 
 *Bild‑Alt‑Text:* **create searchable pdf** Illustration, die Vorher‑Nachher eines gescannten PDFs zeigt, das in durchsuchbaren Text umgewandelt wurde.

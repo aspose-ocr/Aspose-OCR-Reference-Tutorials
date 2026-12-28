@@ -216,8 +216,6 @@ class AsyncOcrExample
 
 如果你喜欢可视化辅助，这里有一个快速示意图（仅作说明）。alt 文本已专门优化以提升 SEO 效果：
 
-![使用 Aspose OCR 从图像中提取文本](image-placeholder.png "展示异步 OCR 流程以从图像中提取文本的示意图")
-
 *Alt 文本包含主要关键词，帮助搜索引擎和 AI 助手理解图片内容。*
 
 ## 小结 – 为什么这种方式很棒

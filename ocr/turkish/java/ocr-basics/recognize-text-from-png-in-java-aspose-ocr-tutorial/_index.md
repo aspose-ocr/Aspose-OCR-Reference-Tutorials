@@ -38,8 +38,6 @@ Hiç **png'den metin tanıma** ihtiyacı duydunuz ama hangi kütüphaneyi seçec
 
 Hepsi bu. Bunlara sahipseniz, doğrudan çözüme dalabiliriz.
 
-![Aspose OCR kullanarak png'den metin tanıyan Java kodu](image-placeholder.png "png'den metin tanıma Java örneği"){alt="Aspose OCR kullanarak png'den metin tanıyan Java kodu"}
-
 ## Adım‑Adım: png'den metin tanıma
 
 Aşağıda uygulamayı net, yönetilebilir parçalara ayırıyoruz. Her parça bir H2 başlığıdır, böylece ilgilendiğiniz bölüme doğrudan atlayabilirsiniz.

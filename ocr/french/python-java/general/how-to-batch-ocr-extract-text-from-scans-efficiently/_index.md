@@ -48,8 +48,6 @@ Dans ce tutoriel, nous parcourrons une solution complète, prête à l’emploi,
 
 Si vous avez déjà tout cela, super — plongeons‑y.
 
-![how to batch OCR workflow](image-placeholder.png){alt="flux de travail du OCR par lots"}
-
 ## Étape 1 – Initialiser le moteur OCR (how to batch OCR)
 
 Avant de pouvoir traiter quoi que ce soit, nous avons besoin d’une instance du moteur OCR. Pensez‑y comme le « cerveau » qui lira chaque image et produira du texte. L’initialiser une fois et le réutiliser sur tout le lot est le schéma le plus efficace.

@@ -43,8 +43,6 @@ Jika Anda nyaman dengan Python dasar, Anda siap. Tidak diperlukan pengalaman OCR
 
 ---
 
-![Cara menggunakan OCR pada gambar PNG](placeholder.png "Cara menggunakan OCR pada gambar PNG – panduan langkah demi langkah")
-
 ## Cara Menggunakan OCR – Memuat Gambar dan Mengenali Teks {#how-to-use-ocr}
 
 ### Langkah 1: Instal pustaka OCR

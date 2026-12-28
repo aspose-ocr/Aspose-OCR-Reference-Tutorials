@@ -236,8 +236,6 @@ Python'da **recognize text image** için kompakt, üretime hazır bir yol göste
 
 Kendi ekran görüntülerinizle deneyin, görüntü ön işleme ile oynayın ve yakında ona attığınız herhangi bir PNG'den metin çıkarabileceksiniz. Sorularınız mı var? Bir yorum bırakın—mutlu OCRlamalar!  
 
-![recognize text image example](placeholder.png)
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.

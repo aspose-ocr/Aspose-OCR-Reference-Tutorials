@@ -226,5 +226,3 @@ Från detta kan du:
 Prova det, experimentera med olika bildkvaliteter, och låt OCR‑motorn göra det tunga arbetet. Lycka till med kodningen!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

@@ -227,5 +227,3 @@ Vous disposez maintenant d'une méthode solide, de bout en bout, pour **reconna�
 Essayez, expérimentez avec différentes qualités d'image, et laissez le moteur OCR faire le travail lourd. Bon codage !
 
 ---
-
-![capture d'écran de la reconnaissance de texte dans jpg](placeholder-image.png "exemple de reconnaissance de texte dans jpg")

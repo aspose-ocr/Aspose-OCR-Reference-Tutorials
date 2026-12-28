@@ -105,7 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Die output bewijst dat je succesvol **extract text from PDF** en **recognize text from PDF** hebt uitgevoerd met Aspose OCR. Je kunt de strings nu doorsturen naar een database, een zoekindex, of een downstream NLP‑pipeline.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 *Afbeeldings‑alt‑tekst:* **voorbeeld van hoe pdf te OCR'en** – toont console‑output van herkende tekst per pagina.
 
 ## Gescande PDF naar tekst converteren – Output opslaan

@@ -39,8 +39,6 @@ In this tutorial we’ll walk through the entire process: from loading an image 
 
 No additional libraries are required; Aspose handles the heavy lifting behind the scenes.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## Step 1 – Install and Reference Aspose OCR
 
 Before you can **load image for OCR**, you need the library that actually talks to the OCR engine.

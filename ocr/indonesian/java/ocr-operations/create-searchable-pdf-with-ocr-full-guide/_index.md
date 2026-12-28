@@ -62,8 +62,6 @@ Dalam tutorial ini kami akan memandu Anda melalui contoh bersih, end‑to‑end 
 
 ---
 
-![Buat alur kerja PDF yang dapat dicari](image-placeholder.png "Diagram yang menunjukkan proses membuat PDF yang dapat dicari dari gambar yang dipindai hingga PDF akhir")
-
 ## Langkah 1: Atur Mesin OCR ke **Create Searchable PDF**
 
 Hal pertama yang harus Anda beri tahu mesin OCR adalah jenis output apa yang Anda harapkan. Secara default banyak SDK menghasilkan teks biasa atau PDF raster, yang tidak dapat dicari. Mengubah format melakukan pekerjaan berat untuk Anda.

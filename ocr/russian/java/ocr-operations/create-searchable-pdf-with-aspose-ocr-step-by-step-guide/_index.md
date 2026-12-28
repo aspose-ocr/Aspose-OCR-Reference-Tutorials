@@ -232,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Скриншот выше (заполнитель) обычно показывает PDF‑просмотрщик с выделяемым текстом поверх отсканированной страницы.*

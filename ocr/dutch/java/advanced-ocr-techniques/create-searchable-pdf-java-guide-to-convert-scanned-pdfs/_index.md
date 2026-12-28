@@ -110,8 +110,6 @@ Aspose OCR ondersteunt **50+ languages**, kan **tot 500 pages per minute** v
 
 Geen zware frameworks, geen externe services—alleen pure Java en één derde‑partij JAR.
 
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
-
 [voorbeeld van doorzoekbare pdf](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 *Afbeeldings‑alt‑tekst:* **create searchable pdf** illustratie die vóór‑en‑na van een gescande PDF toont die is omgezet in doorzoekbare tekst.

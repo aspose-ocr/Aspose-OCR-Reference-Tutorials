@@ -38,8 +38,6 @@ Neste tutorial vamos percorrer a conversão de imagem para PDF, a extração de 
 
 É só isso. Sem SDKs extras, sem serviços externos e sem etapas de configuração ocultas.
 
-![Exemplo de criação de PDF pesquisável](image-placeholder.png "Pré‑visualização de PDF pesquisável")
-
 ## Etapa 1 – Inicialize o OCR Engine e carregue o modelo de inglês
 
 Antes de transformar uma imagem em texto pesquisável, o motor OCR precisa saber qual idioma procurar. O Aspose OCR vem com pacotes de idioma que podem ser carregados sob demanda.

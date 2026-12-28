@@ -40,8 +40,6 @@ url: /ar/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![مخطط سير عمل perform OCR on image](image-placeholder.png "مخطط سير عمل perform OCR on image")
-
 ## إجراء OCR على الصورة – تنفيذ خطوة بخطوة
 
 فيما يلي الكود الكامل القابل للتنفيذ. يمكنك نسخه ولصقه في مشروع console جديد، الضغط على F5، ومشاهدة السحر يحدث.

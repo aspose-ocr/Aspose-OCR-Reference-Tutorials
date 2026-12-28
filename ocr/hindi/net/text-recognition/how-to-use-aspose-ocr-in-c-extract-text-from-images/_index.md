@@ -129,7 +129,6 @@ Terms and Conditions
 
 यही वह “sweet spot” है—**Aspose का उपयोग कैसे करें** ताकि स्कैन किए हुए PDF या JPEG को सर्चेबल, एडिटेबल टेक्स्ट में बदला जा सके।
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
 *Image alt text: “Aspose OCR उदाहरण आउटपुट जिसमें स्कैन से पहचाना गया टेक्स्ट दिखाया गया है।”*
 
 ## वैकल्पिक: सटीकता बढ़ाएँ – जब **छवियों से टेक्स्ट निकालना** ज़रूरत से कम हो

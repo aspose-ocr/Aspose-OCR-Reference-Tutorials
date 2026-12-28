@@ -75,7 +75,6 @@ Ever wondered how to **create searchable pdf** files from a stack of scanned ima
 
 ---
 
-![Aranabilir PDF oluşturma örneği](image-placeholder.png "aranabilir pdf oluşturma örneği")
 [Aranabilir PDF oluşturma örneği](image-placeholder.png "aranabilir pdf oluşturma örneği")
 
 ## searchable pdf – genel bakış

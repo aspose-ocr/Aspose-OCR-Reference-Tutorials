@@ -219,7 +219,6 @@ Hello World
 --- 
 
 *कोड आउटपुट को दर्शाता हुआ इमेज*  
-![perform OCR on image Java example](image-placeholder.png){alt="Aspose OCR Java का उपयोग करके इमेज पर OCR करना"}
 
 ## अगला आप क्या सीखें?
 

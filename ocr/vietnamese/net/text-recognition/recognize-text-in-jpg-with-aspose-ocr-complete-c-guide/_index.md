@@ -227,5 +227,3 @@ Từ đây bạn có thể:
 Hãy thử nghiệm, khám phá các chất lượng ảnh khác nhau, và để engine OCR thực hiện công việc nặng. Chúc lập trình vui vẻ!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

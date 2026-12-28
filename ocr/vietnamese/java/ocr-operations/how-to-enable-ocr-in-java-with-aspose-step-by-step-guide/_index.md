@@ -190,8 +190,6 @@ System.out.println(fullText);
 
 ## Tổng quan trực quan
 
-![screenshot ví dụ cách bật OCR](image-placeholder.png "ví dụ cách bật OCR")
-
 *Hình ảnh trên minh họa quy trình: tải hình ảnh → bật bộ sửa chính tả → nhận dạng → xuất kết quả.*
 
 ## Tóm tắt: Những gì chúng ta đã đề cập

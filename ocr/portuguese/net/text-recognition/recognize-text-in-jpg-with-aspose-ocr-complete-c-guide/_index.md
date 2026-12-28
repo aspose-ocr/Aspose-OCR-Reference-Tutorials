@@ -226,5 +226,3 @@ A partir daqui você pode:
 Experimente, teste diferentes qualidades de imagem, e deixe o motor OCR fazer o trabalho pesado. Feliz codificação!
 
 ---
-
-![captura de tela de reconhecimento de texto em jpg](placeholder-image.png "exemplo de reconhecimento de texto em jpg")

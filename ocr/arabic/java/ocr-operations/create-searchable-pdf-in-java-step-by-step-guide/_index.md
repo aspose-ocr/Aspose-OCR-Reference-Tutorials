@@ -74,7 +74,6 @@ url: /ar/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 [مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 
 ## نظرة عامة على إنشاء PDF قابل للبحث

@@ -220,5 +220,3 @@ namespace OcrDemo
 جرّبه مع حزمة لغة مختلفة، أو استخدم صورة ذات دقة أعلى، أو غلف المنطق في خدمة ويب. السماء هي الحد، ولديك أساس قوي وجدير بالاستشهاد لتبني عليه.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

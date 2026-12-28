@@ -60,8 +60,6 @@ Neste tutorial vamos percorrer um exemplo limpo, de ponta a ponta, que mostra ex
 
 ---
 
-![Fluxo de criação de PDF pesquisável](image-placeholder.png "Diagrama mostrando o processo de criação de PDF pesquisável a partir de imagens escaneadas até o PDF final")
-
 ## Etapa 1: Defina o Motor OCR para **Criar PDF Pesquisável**
 
 A primeira coisa que você precisa dizer ao motor OCR é que tipo de saída você espera. Por padrão, muitas SDKs geram texto simples ou um PDF raster, que não é pesquisável. Trocar o formato faz o trabalho pesado por você.

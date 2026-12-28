@@ -215,5 +215,3 @@ Da qui potresti:
 Buon coding, e che le tue pipeline OCR siano sempre accurate!  
 
 ---  
-
-![Screenshot del testo multilingue estratto – esempio di estrazione testo da immagine](image-placeholder.png "esempio di estrazione testo da immagine")

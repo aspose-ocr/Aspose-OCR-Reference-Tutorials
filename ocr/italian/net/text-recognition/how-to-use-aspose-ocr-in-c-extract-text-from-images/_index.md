@@ -129,8 +129,6 @@ Terms and Conditions
 
 Questo è il punto ideale—**come usare Aspose** per trasformare una pila di PDF o JPEG scansionati in testo ricercabile e modificabile.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Testo alternativo immagine: “Esempio di output di Aspose OCR che mostra il testo riconosciuto dalle scansioni.”*
 
 ## Opzionale: Ottimizzare la precisione – Quando **estrarre testo dalle immagini** richiede una spinta

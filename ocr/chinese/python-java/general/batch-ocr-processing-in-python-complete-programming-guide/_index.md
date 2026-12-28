@@ -219,8 +219,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## 可视化概览
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *图片替代文字：* *批量 OCR 处理流程图，展示文件列表创建、并行 OCR 执行以及结果汇总三个步骤。*
 
 ---

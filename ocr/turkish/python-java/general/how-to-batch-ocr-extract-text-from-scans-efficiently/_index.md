@@ -47,8 +47,6 @@ Bu öğreticide, **taramalardan metin çıkaran**, sonuçları JSON olarak kayde
 
 Eğer bunlara sahipseniz, harika—hadi başlayalım.
 
-![toplu OCR iş akışı](image-placeholder.png){alt="toplu OCR iş akışı"}
-
 ## Adım 1 – OCR Motorunu Başlatma (toplu OCR nasıl yapılır)
 
 Herhangi bir şeyi işlemeye başlamadan önce bir OCR motoru örneğine ihtiyacımız var. Bunu, her görüntüyü okuyup metin üretecek “beyin” olarak düşünün. Motoru bir kez başlatıp tüm parti boyunca yeniden kullanmak en verimli yaklaşımdır.

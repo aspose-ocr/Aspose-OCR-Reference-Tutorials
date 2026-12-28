@@ -38,8 +38,6 @@ I den här handledningen går vi igenom ett verkligt exempel som inte bara **con
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## Utför OCR på bild – Steg‑för‑steg‑implementation
 
 Nedan är den kompletta, körbara koden. Känn dig fri att kopiera‑klistra in den i ett nytt konsolprojekt, trycka F5 och se magin ske.

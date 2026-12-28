@@ -181,5 +181,3 @@ Vous disposez maintenant d’un **exemple complet et exécutable** montrant comm
 Prêt pour le prochain défi ? Essayez d’alimenter un flux vidéo en direct dans `GpuOcrEngine` pour une numérisation de reçus en temps réel, ou intégrez le résultat à une API de comptabilité. Le ciel est la limite lorsqu’on combine un OCR GPU rapide avec un design C# propre.
 
 *Bon codage, et que votre OCR soit toujours rapide !*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

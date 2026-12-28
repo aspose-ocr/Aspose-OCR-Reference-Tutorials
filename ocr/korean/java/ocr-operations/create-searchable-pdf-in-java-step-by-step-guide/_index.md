@@ -72,7 +72,6 @@ url: /ko/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 > **Prerequisites:** Java 17 이상, Maven 또는 Gradle, 그리고 Aspose OCR for Java 라이선스(무료 체험판으로 테스트 가능). 다른 서드파티 라이브러리는 필요하지 않습니다.
 
-![검색 가능한 PDF 예제 만들기](image-placeholder.png "검색 가능한 PDF 예제 만들기")
 [검색 가능한 PDF 예제 만들기](image-placeholder.png "검색 가능한 PDF 예제 만들기")
 
 ## 검색 가능한 PDF 만들기 – 개요

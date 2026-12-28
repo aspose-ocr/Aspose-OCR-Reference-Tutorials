@@ -211,5 +211,3 @@ We hebben zojuist laten zien hoe je **GPU‑geheugenlimiet instelt** bij het geb
 Wat nu? Probeer te experimenteren met grotere afbeeldingen, verschillende talen, of zelfs het paralleliseren van meerdere `OcrEngine`‑instanties—onthoud alleen om de `MaxMemory` van elke instantie binnen het totale VRAM‑budget te houden. Als je deze gids nuttig vond, deel hem dan met teamgenoten of laat een reactie achter als je ergens tegenaan loopt.
 
 Veel plezier met coderen, en moge je GPU koel blijven! 
-
-![voorbeeld van gpu geheugenlimiet instellen](placeholder-image.png "voorbeeld van gpu geheugenlimiet instellen")

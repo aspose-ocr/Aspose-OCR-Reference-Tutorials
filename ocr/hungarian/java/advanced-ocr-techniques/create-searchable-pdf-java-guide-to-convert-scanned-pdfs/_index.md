@@ -103,8 +103,6 @@ Az Aspose OCR **50+ nyelvet** támogat, képes **akár 500 oldal per perc** 
 
 Nincs nehéz keretrendszer, nincs külső szolgáltatás—csak tiszta Java és egyetlen harmadik fél JAR.
 
-![kereshető pdf példa](placeholder-image.png "Illusztráció egy beolvasott dokumentumból létrehozott kereshető PDF-ről")
-
 [kereshető pdf példa](placeholder-image.png "Illusztráció egy beolvasott dokumentumból létrehozott kereshető PDF-ről")
 
 *Kép alternatív szöveg:* **kereshető pdf** illusztráció, amely a beolvasott PDF átalakítását mutatja kereshető szöveggé előtte‑utána.

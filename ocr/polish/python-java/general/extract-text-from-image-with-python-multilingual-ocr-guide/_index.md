@@ -216,5 +216,3 @@ Od tego momentu możesz:
 Miłego kodowania i niech Twoje potoki OCR będą zawsze precyzyjne!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "przykład wyodrębniania tekstu z obrazu")

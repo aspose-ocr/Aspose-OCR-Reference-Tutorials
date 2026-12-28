@@ -235,6 +235,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi PDF đa trang, t
 
 ---
 
-![ví dụ chuyển đổi hình ảnh thành văn bản](image-placeholder.png "ví dụ chuyển đổi hình ảnh thành văn bản")
-
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*

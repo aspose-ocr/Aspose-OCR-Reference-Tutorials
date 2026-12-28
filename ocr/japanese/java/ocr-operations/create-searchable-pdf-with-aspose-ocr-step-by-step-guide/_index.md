@@ -226,8 +226,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *上記のスクリーンショット（プレースホルダー）は、通常、スキャンページ上でテキストが選択可能なPDFビューアを示しています。*

@@ -30,8 +30,6 @@ Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'une fact
 
 Dans ce guide, nous passerons en revue tout ce dont vous avez besoin pour **convertir des PDF numérisés** en PDF entièrement consultables, expliquerons pourquoi chaque étape est importante, et montrerons même comment **extraire du texte d'un PDF** si vous préférez des chaînes brutes plutôt qu'une sortie PDF. À la fin, vous disposerez d'un extrait réutilisable qui gère le problème courant du « PDF uniquement image » et d'une poignée de conseils pour les cas particuliers.
 
-![créer un PDF consultable avec Aspose OCR](image-placeholder.png "créer un PDF consultable avec Aspose OCR")
-
 ## Ce dont vous avez besoin
 
 - .NET 6.0 ou supérieur (l'API fonctionne sur .NET Core, .NET Framework et .NET 5+)

@@ -44,8 +44,6 @@ Als je vertrouwd bent met basis‑Python, ben je klaar. Geen eerdere OCR‑ervar
 
 ---
 
-![Hoe OCR te gebruiken op een PNG‑afbeelding](placeholder.png "Hoe OCR te gebruiken op een PNG‑afbeelding – stapsgewijze gids")
-
 ## Hoe OCR te gebruiken – Afbeelding laden en tekst herkennen {#how-to-use-ocr}
 
 ### Stap 1: Installeer de OCR‑bibliotheek

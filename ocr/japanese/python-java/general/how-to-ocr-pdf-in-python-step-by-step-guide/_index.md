@@ -101,8 +101,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 この出力は、Aspose OCR を使用して **PDFからテキストを抽出** し、**PDFからテキストを認識** に成功したことを示しています。これで文字列をデータベースや検索インデックス、あるいは downstream の NLP パイプラインに流し込むことができます。
 
-![OCR PDF の例](placeholder-image.png "OCR PDF の例")
-
 *画像の代替テキスト:* **OCR PDF の例** – ページごとの認識テキストのコンソール出力を示しています。
 
 ## スキャンされたPDFをテキストに変換する – 出力の保存

@@ -229,8 +229,6 @@ Vous disposez maintenant d’un flux de travail complet, de bout en bout, pour *
 
 Bon codage, et profitez de l’amélioration de la fiabilité du traitement des factures !  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagramme montrant le pipeline de traitement d'image de facture OCR avec post‑processeur IA"}
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

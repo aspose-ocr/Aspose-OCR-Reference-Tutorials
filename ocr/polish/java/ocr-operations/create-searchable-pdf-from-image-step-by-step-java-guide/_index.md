@@ -187,5 +187,3 @@ Omówiliśmy wszystko, co potrzebne, aby **tworzyć przeszukiwalne PDF‑y** z o
 Gotowy na kolejny krok? Spróbuj przetwarzać wsadowo folder ze zeskanowanymi paragonami lub połącz ten przepływ z wyzwalaczem w chmurze (AWS Lambda, Azure Functions), aby zautomatyzować pipeline ingestingu dokumentów. Możliwości są nieograniczone — eksperymentuj!
 
 Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania!  
-
-![Diagram pokazujący przepływ: obraz → silnik OCR → przeszukiwalny PDF](image-placeholder.png "diagram przepływu tworzenia przeszukiwalnego pdf")

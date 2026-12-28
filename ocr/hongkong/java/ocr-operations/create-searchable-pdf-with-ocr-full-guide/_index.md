@@ -58,8 +58,6 @@ url: /zh-hant/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 
 ---
 
-![建立可搜尋 PDF 工作流程](image-placeholder.png "示意圖顯示從掃描圖像到最終 PDF 的建立可搜尋 PDF 流程")
-
 ## 步驟 1：將 OCR 引擎設定為 **建立可搜尋 PDF**
 
 首先，你必須告訴 OCR 引擎你期望的輸出類型。預設情況下許多 SDK 只會輸出純文字或光柵 PDF，這些檔案無法搜尋。切換格式即可為你完成繁重的工作。

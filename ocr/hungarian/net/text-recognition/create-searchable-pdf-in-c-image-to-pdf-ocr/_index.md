@@ -180,8 +180,6 @@ Nyisd meg az `output.pdf`‑t, és képesnek kell lenned bármely szó beírás�
 
 ---
 
-![Kereshető PDF példa](placeholder-image.png){: .align-center alt="kereshető pdf példa"}
-
 *A fenti képernyőkép egy kereshető PDF‑et mutat egy nézőben, ahol a rejtett szövegréteg aktív.*
 
 ---

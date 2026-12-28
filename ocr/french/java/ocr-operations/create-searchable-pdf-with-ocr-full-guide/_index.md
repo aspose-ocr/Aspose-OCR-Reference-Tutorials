@@ -60,8 +60,6 @@ Dans ce tutoriel, nous parcourrons un exemple propre, de bout en bout, qui vous 
 
 **Pré-requis** – Java 8+ installé, un SDK OCR compatible (le code utilise l'API ABBYY FineReader Engine, mais les concepts s'appliquent à toute bibliothèque offrant `setOutputFormat` et `setPdfCompression`). Un IDE tel qu'IntelliJ IDEA ou Eclipse facilitera la tâche, mais un simple éditeur de texte suffit également.
 
-![Créer un flux de travail PDF consultable](image-placeholder.png "Diagramme montrant le processus de création d'un PDF consultable à partir d'images numérisées jusqu'au PDF final")
-
 ## Étape 1 : Configurer le moteur OCR pour **Create Searchable PDF**
 
 La première chose à indiquer au moteur OCR est le type de sortie attendu. Par défaut, de nombreux SDK génèrent du texte brut ou un PDF raster, qui n’est pas consultable. Changer le format fait le gros du travail pour vous.

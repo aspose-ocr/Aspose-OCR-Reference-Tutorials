@@ -210,5 +210,3 @@ Vi har just demonstrerat hur man **set GPU memory limit** när man använder Asp
 Vad blir nästa steg? Prova att experimentera med större bilder, olika språk eller till och med parallellisera flera `OcrEngine`‑instanser—kom bara ihåg att hålla varje instans `MaxMemory` inom den totala VRAM‑budgeten. Om du fann den här guiden hjälpsam, dela den med kollegor eller lämna en kommentar om du stöter på problem.
 
 Lycka till med kodandet, och må din GPU hålla sig sval! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

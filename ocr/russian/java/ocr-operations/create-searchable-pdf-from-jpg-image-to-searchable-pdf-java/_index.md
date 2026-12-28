@@ -173,5 +173,3 @@ public class SearchablePdfExample {
 * Теперь у вас есть переиспользуемый шаблон для **image to searchable PDF**, **recognize text from image**, **extract text from jpg** и **convert jpg to pdf**.
 
 Попробуйте на своих документах, при необходимости настройте параметры языка, и позвольте OCR выполнить всю тяжёлую работу за вас. Happy coding!  
-
-![Пример создания поискового PDF](placeholder.png){alt="Пример создания поискового PDF"}

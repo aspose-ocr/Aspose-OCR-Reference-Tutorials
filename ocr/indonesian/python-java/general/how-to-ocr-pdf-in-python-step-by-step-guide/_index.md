@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Output tersebut membuktikan bahwa Anda telah berhasil **extract text from PDF** dan **recognize text from PDF** menggunakan Aspose OCR. Sekarang Anda dapat menyalurkan string tersebut ke basis data, indeks pencarian, atau pipeline NLP apa pun.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *Teks alt gambar:* **how to ocr pdf example** – menampilkan output konsol teks yang dikenali per halaman.
 
 ## Mengonversi PDF yang Dipindai menjadi Teks – Menyimpan Output

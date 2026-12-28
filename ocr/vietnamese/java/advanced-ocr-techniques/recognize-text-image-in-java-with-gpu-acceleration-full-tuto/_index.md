@@ -71,8 +71,6 @@ Bạn chỉ cần một môi trường chạy Java 17 (hoặc mới hơn) và 
 
 ---
 
-![nhận dạng ảnh văn bản bằng Aspose OCR Java](image-placeholder.png "ví dụ nhận dạng ảnh văn bản")
-
 *Văn bản thay thế: nhận dạng ảnh văn bản bằng Aspose OCR Java*
 
 ## Yêu cầu trước – Những gì cần chuẩn bị

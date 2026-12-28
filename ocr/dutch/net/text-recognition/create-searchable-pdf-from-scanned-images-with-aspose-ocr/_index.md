@@ -30,8 +30,6 @@ Heb je ooit een **doorzoekbare PDF** moeten maken van een factuur die alleen op 
 
 In deze gids lopen we alles door wat je nodig hebt om **gescande pdf**‑bestanden om te zetten naar volledig doorzoekbare PDF’s, leggen we uit waarom elke stap belangrijk is, en laten we zelfs zien hoe je **tekst uit pdf** kunt extraheren als je ruwe strings verkiest boven een PDF‑output. Aan het einde heb je een herbruikbare snippet die het veelvoorkomende “alleen‑afbeelding PDF”‑probleem oplost en een reeks tips voor randgevallen.
 
-![doorzoekbare pdf maken met Aspose OCR](image-placeholder.png "doorzoekbare pdf maken met Aspose OCR")
-
 ## Wat je nodig hebt
 
 - .NET 6.0 of later (de API werkt op .NET Core, .NET Framework en .NET 5+)

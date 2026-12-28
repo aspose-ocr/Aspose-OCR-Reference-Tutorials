@@ -182,8 +182,6 @@ Buka `output.pdf` dan Anda seharusnya dapat mengetik kata apa pun dari TIFF asli
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="contoh pdf yang dapat dicari"}
-
 *Tangkapan layar di atas menunjukkan PDF yang dapat dicari dibuka di penampil dengan lapisan teks tersembunyi yang aktif.*
 
 ---

@@ -219,7 +219,6 @@ A partir daqui, você pode explorar tópicos relacionados, como **recognize text
 --- 
 
 *Imagem ilustrando a saída do código*  
-![exemplo de OCR em imagem Java](image-placeholder.png){alt="realizar OCR em imagem usando Aspose OCR Java"}
 
 ## O que você deve aprender a seguir?
 

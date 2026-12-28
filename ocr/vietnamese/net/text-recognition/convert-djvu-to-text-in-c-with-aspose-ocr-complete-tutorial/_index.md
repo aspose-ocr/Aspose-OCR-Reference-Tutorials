@@ -41,8 +41,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng máy của bạn đã có:
 
 Đó là tất cả—không có gì phức tạp. Nếu bạn đã có những yếu tố cơ bản này, bạn đã sẵn sàng để bắt đầu chuyển đổi Djvu sang văn bản.
 
-![ví dụ chuyển đổi djvu sang văn bản](image-placeholder.png "Ảnh chụp màn hình cho thấy Aspose OCR trích xuất văn bản từ tệp DjVu")
-
 ## Bước 1: Cài Đặt Gói NuGet Aspose.OCR
 
 Đầu tiên, thêm thư viện Aspose OCR vào dự án của bạn. Mở terminal trong thư mục solution và chạy:

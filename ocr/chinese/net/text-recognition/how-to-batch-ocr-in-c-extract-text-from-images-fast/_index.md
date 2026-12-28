@@ -37,8 +37,6 @@ url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="批量 OCR 工作流图"}
-
 ## 步骤 1：设置项目并安装 Aspose.OCR
 
 首先，创建一个控制台应用（或复用已有项目），并添加 Aspose.OCR 包：

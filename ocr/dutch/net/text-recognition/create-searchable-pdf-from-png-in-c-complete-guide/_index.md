@@ -37,8 +37,6 @@ Aan het einde heb je een enkele, herbruikbare code‑snippet die je in elk .NET�
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Doorzoekbare PDF maken van PNG met C#"}
-
 ## Stap 1 – Installeer en verwijs naar Aspose OCR voor C#
 
 Allereerst: je hebt het Aspose OCR NuGet‑pakket nodig. Open je terminal (of Package Manager Console) en voer uit:

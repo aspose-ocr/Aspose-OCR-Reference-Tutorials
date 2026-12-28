@@ -198,5 +198,3 @@ You now know how to **recognize text from png** files efficiently by enabling GP
 Next steps? Try swapping the `Recognize` call for `ocrEngine.RecognizeAsync` if you need non‑blocking processing, or experiment with different image preprocessing options (e.g., binarization) that Aspose provides. You could also pipe the OCR results into a database or a search index for a full‑text search solution.
 
 Got questions about handling multi‑page PDFs, or want to compare Aspose OCR with Tesseract? Drop a comment or explore our other tutorials on **batch OCR C#**, **OCR performance tips**, and **GPU‑driven image processing**. Happy coding!  
-
-![Console output showing recognised character counts for PNG files – recognize text from png using GPU acceleration](image-placeholder.png "recognize text from png output example")

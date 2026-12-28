@@ -210,5 +210,3 @@ class GpuDemo
 다음 단계는 무엇일까요? 더 큰 이미지, 다른 언어, 혹은 여러 `OcrEngine` 인스턴스를 병렬로 실행해 보세요—단, 각 인스턴스의 `MaxMemory`가 전체 VRAM 예산 내에 있도록 기억하세요. 이 가이드가 도움이 되었다면 팀원과 공유하거나 문제가 발생했을 때 댓글을 남겨 주세요.
 
 행복한 코딩 되시고, GPU가 시원하게 유지되길 바랍니다! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

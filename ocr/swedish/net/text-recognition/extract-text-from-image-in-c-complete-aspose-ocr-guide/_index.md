@@ -147,8 +147,6 @@ Du har nu **extraherat text från bild** och effektivt **konverterat skannad dok
 Nedan är ett enkelt flödesdiagram som illustrerar processen.  
 *Alt‑text:* “Diagram som visar hur man extraherar text från bild med Aspose OCR batch‑behandling i C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Om du publicerar den här handledningen på en statisk webbplats, ersätt platshållaren med en faktisk SVG‑ eller PNG‑fil.)*
 
 ## Vanliga frågor

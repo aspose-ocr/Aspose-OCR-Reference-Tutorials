@@ -169,5 +169,3 @@ Je hebt nu een **volledig, uitvoerbaar voorbeeld** dat laat zien hoe je **tekst 
 Klaar voor de volgende uitdaging? Probeer een live videostream aan `GpuOcrEngine` te voeren voor realtime bon‑scanning, of integreer het resultaat in een boekhoud‑API. De mogelijkheden zijn eindeloos wanneer je snelle GPU‑OCR combineert met een nette C#‑architectuur.
 
 *Happy coding, en moge je OCR altijd snel zijn!*
-
-![herken tekst uit afbeelding demo screenshot](placeholder-image.png "herken tekst uit afbeelding voorbeeld")

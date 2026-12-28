@@ -130,8 +130,6 @@ Terms and Conditions
 
 Itulah titik manis—**cara menggunakan Aspose** untuk mengubah tumpukan PDF atau JPEG yang dipindai menjadi teks yang dapat dicari dan diedit.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Teks alt gambar: “Contoh output Aspose OCR yang menunjukkan teks yang dikenali dari pemindaian.”*
 
 ## Opsional: Menyetel Akurasi – Ketika **Extract Text from Images** Membutuhkan Dorongan

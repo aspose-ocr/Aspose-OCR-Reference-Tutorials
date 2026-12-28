@@ -49,8 +49,6 @@ Het goede nieuws? Met Aspose.OCR kun je **de tabel extraheren**, deze omzetten n
 
 Als een van deze je onbekend voorkomt, haal dan gewoon de nieuwste .NET SDK van Microsoft en installeer het NuGet‑pakket met `dotnet add package Aspose.OCR`. Er zijn geen andere externe bibliotheken nodig.
 
-![Diagram dat laat zien hoe je een tabel opslaat als csv met Aspose OCR](image-placeholder.png "diagram tabel opslaan als csv")
-
 ## Stap 1: Laad de afbeelding die de tabel bevat
 
 Allereerst hebben we een `Bitmap` nodig die naar het bestand op schijf verwijst. De `Bitmap`‑klasse bevindt zich in `System.Drawing`, wat deel uitmaakt van de .NET‑runtime.

@@ -237,6 +237,4 @@ Ambil langkah selanjutnya dengan bereksperimen pada format gambar berbeda, menye
 
 Jika Anda merasa panduan ini membantu, beri bintang di GitHub atau tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah pemindaian membosankan menjadi dokumen yang sepenuhnya dapat dicari!  
 
-![Contoh screenshot membuat pdf yang dapat dicari](placeholder-image.png "contoh pdf yang dapat dicari")
-
 ---

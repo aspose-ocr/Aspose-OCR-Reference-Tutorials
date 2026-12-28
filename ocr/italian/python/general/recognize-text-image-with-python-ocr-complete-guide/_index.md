@@ -235,8 +235,6 @@ Abbiamo appena illustrato un modo compatto e pronto per la produzione per **reco
 
 Provalo con i tuoi screenshot, sperimenta con la pre‑elaborazione delle immagini, e presto estrarrai testo da qualsiasi PNG tu inserisca. Hai domande? Lascia un commento—buon OCR!
 
-![recognize text image example](placeholder.png)
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

@@ -40,8 +40,6 @@ I den här guiden går vi igenom hela processen, från att läsa in en PNG‑fil
 
 > **Förutsättningar** – Du behöver .NET 6+ (eller .NET Framework 4.7+), Visual Studio 2022 (eller någon editor), och en Aspose OCR‑licens (eller en gratis provversion). Inga andra tredjepartsbibliotek krävs.
 
-![exempel på genererad sökbar PDF](image-placeholder.png "Exempel på en genererad sökbar PDF")
-
 ## Steg 1: Installera Aspose OCR och skapa motorn
 
 Först och främst—lägg till NuGet‑paketet i ditt projekt:

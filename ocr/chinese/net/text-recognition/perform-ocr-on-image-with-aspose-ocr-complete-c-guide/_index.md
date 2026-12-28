@@ -36,8 +36,6 @@ url: /zh/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## 对图像执行 OCR – 步骤实现
 
 下面是完整、可运行的代码。随意复制粘贴到新的控制台项目中，按 F5 运行，即可看到魔法效果。

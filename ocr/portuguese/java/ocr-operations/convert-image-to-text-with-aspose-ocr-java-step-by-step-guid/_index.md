@@ -239,5 +239,3 @@ Quer aprofundar? Experimente:
 - Integrar a saída com um índice de busca como Elasticsearch para recuperação rápida de documentos  
 
 Se encontrar algum obstáculo ou tiver ideias para extensões, deixe um comentário abaixo. Boa codificação, e aproveite para transformar imagens em texto pesquisável! 
-
-![exemplo de converter imagem em texto](image-placeholder.png "exemplo de converter imagem em texto")

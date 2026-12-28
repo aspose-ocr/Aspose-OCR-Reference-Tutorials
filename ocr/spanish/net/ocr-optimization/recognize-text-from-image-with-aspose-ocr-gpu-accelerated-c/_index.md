@@ -180,5 +180,3 @@ Ahora dispones de un **ejemplo completo y ejecutable** que muestra cómo **recon
 ¿Listo para el siguiente desafío? Prueba a alimentar un flujo de video en vivo a `GpuOcrEngine` para escaneo de recibos en tiempo real, o integra el resultado en una API de contabilidad. El cielo es el límite cuando combinas OCR rápido en GPU con un diseño limpio en C#.
 
 *¡Feliz codificación, y que tu OCR sea siempre veloz!*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

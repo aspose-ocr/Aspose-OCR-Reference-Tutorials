@@ -45,8 +45,6 @@ dotnet add package Aspose.OCR
 
 Ek native kütüphanelere gerek yok; Aspose, CUDA çalışma zamanını sizin için paketler.
 
-![görüntüyü OCR'lama diyagramı](image-placeholder.png "GPU hızlandırmalı OCR hattını gösteren diyagram – görüntüyü OCR'lama")
-
 ## Adım 1: OCR Motorunu Oluştur ve GPU Cihaz Kimliğini Ayarla  
 
 İlk yapmanız gereken, Aspose'a GPU üzerinde çalışmasını söylemektir. İşte **GPU cihaz kimliğini ayarla** devreye girer—birden fazla GPU'nuz varsa iş yükünüze uygun olanı seçebilirsiniz.

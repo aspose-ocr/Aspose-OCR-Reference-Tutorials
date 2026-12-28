@@ -40,8 +40,6 @@ I den här guiden går vi igenom **how to extract OCR**, kör en **how to clean 
 
 ---
 
-![utför OCR på bild exempel](image-placeholder.png "utför OCR på bild exempel")
-
 *Alt text: diagram som visar hur man utför OCR på bild och visualiserar avgränsningsrutekoordinater*
 
 ## Steg 1 – Utför OCR på bild och hämta strukturerade regioner

@@ -129,8 +129,6 @@ Terms and Conditions
 
 To je ten pravý moment – **jak používat Aspose** k převodu hromady skenovaných PDF nebo JPEG do prohledávatelného, editovatelného textu.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Alt text obrázku: „Ukázka výstupu Aspose OCR ukazující rozpoznaný text ze skenů.“*
 
 ## Volitelné: Ladění přesnosti – Když **Extract Text from Images** potřebuje posílení

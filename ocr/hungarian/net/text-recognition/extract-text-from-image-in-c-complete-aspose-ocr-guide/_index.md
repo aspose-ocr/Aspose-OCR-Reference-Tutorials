@@ -148,8 +148,6 @@ Most már **kép szövegét kinyerted**, és hatékonyan **beolvasott dokumentum
 Alább egy egyszerű folyamatábra látható, amely szemlélteti a lépéseket.  
 *Alt text:* “Diagram showing how to extract text from image using Aspose OCR batch processing in C#”.
 
-![OCR folyamatábra](placeholder-image-url.png)
-
 *(Ha ezt az útmutatót statikus oldalon publikálod, cseréld le a helyőrzőt egy valódi SVG‑re vagy PNG‑re.)*
 
 ## Gyakran Ismételt Kérdések

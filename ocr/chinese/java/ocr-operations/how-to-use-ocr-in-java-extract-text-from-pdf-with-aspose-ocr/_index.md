@@ -38,8 +38,6 @@ url: /zh/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 
 就这些。无需 Maven、Gradle 或其他额外依赖——只需把 Aspose.OCR JAR 放入类路径即可。
 
-![how to use OCR example](image-placeholder.png "how to use OCR example")
-
 ## 第一步 – 加载 Aspose.OCR 授权（为何重要）
 
 在引擎能够全速运行之前，你必须告诉它授权文件所在位置。跳过此步骤会使库进入评估模式，输出会带有水印并可能限制精度。

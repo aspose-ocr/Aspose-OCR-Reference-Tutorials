@@ -43,8 +43,6 @@ Bu rehberde, Aspose OCR for .NET kullanarak tam olarak bunu yapan uygulamalı 
 
 Hepsi bu. Hadi başlayalım.
 
-![C#'ta Aspose OCR kullanarak görüntüden metin çıkarma](image-placeholder.png "C#'ta Aspose OCR kullanarak görüntüden metin çıkarma")
-
 ## Adım 1: Görüntüden Metin Çıkarma – OCR Motorunu Başlatma
 
 Herhangi bir görüntü işlenmeden önce bir `OcrEngine` örneğine ihtiyacınız var. Motor, tanımanın nasıl çalışacağını kontrol eden tüm ayarları tutar.

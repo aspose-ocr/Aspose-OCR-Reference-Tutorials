@@ -39,8 +39,6 @@ In deze gids lopen we door een praktijkvoorbeeld dat je precies laat zien hoe je
 
 Dat is alles—niets exotisch. Als je deze basis hebt, ben je klaar om Djvu naar tekst te converteren.
 
-![convert djvu to text example](image-placeholder.png "Screenshot showing Aspose OCR extracting text from a DjVu file")
-
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 
 Eerst voeg je de Aspose OCR‑bibliotheek toe aan je project. Open een terminal in je solution‑map en voer uit:

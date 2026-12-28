@@ -48,8 +48,6 @@ Er is geen eerdere OCR‑ervaring vereist — alleen een werkende Python 3‑o
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Define region of interest example showing a highlighted rectangle on an ID card image"}
-
 ## Stap 1: Installeer en importeer de OCR‑bibliotheek
 
 Allereerst heb je een bibliotheek nodig die een `OcrEngine`‑klasse exposeert, vergelijkbaar met de snippet die je eerder zag. Voor deze gids gebruiken we het fictieve `ocr`‑pakket, maar dezelfde concepten gelden voor `pytesseract`, `easyocr`, of elke wrapper die je een taal en een ROI laat instellen.

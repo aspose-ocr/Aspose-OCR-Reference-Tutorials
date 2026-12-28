@@ -270,8 +270,6 @@ Kort sagt, du vet nu **hur man OCR:ar PDF**‑filer genom att omvandla en enkel 
 
 Prova det med dina egna fakturor, kvitton eller skannade kontrakt. Om du stöter på problem, lämna en kommentar nedan eller kolla SDK:ens officiella dokumentation—de är ofta fulla med extra exempel. Lycka till med kodandet, och njut av den nya förmågan att göra vilken bild som helst omedelbart sökbar! 
 
-![Exempel på hur man OCR:ar PDF som visar originalbild och sökbar PDF‑överlappning](placeholder.png "Exempel på hur man OCR:ar PDF")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

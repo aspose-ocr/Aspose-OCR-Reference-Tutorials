@@ -209,8 +209,6 @@ Searchable PDF created.
 
 Otevřete `searchable.pdf` v libovolném PDF prohlížeči, zkuste vybrat text a uvidíte skrytou vrstvu v akci. Úspěšně jste **vytvořili prohledávatelné PDF** ze skenovaného obrázku.
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Výše uvedený snímek (zástupný) by typicky ukazoval PDF prohlížeč s výběrem textu nad skenovanou stránkou.*

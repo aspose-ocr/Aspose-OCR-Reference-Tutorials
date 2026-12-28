@@ -147,8 +147,6 @@ Je hebt nu **tekst uit afbeelding geëxtraheerd** en effectief **gescande docume
 Hieronder staat een eenvoudige stroomdiagram die het proces illustreert.  
 *Alt‑tekst:* “Diagram dat laat zien hoe tekst uit afbeelding te extraheren met Aspose OCR batch processing in C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Als je deze tutorial op een statische site publiceert, vervang dan de placeholder door een echte SVG of PNG.)*
 
 ## Veelgestelde vragen

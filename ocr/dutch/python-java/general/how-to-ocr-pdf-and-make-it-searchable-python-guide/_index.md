@@ -213,5 +213,3 @@ Probeer het op je eigen contracten, facturen of gearchiveerde onderzoeksdocument
 Heb je meer vragen over **ocr scanned pdf python** of heb je hulp nodig bij een lastige scan? Laat een reactie achter, en happy coding! 
 
 --- 
-
-![voorbeeld van hoe pdf OCR](image-placeholder.png){alt="voorbeeld van hoe pdf OCR"}

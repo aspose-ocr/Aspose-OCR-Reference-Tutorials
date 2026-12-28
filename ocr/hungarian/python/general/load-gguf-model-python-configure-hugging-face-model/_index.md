@@ -62,8 +62,6 @@ Gondolkodtál már azon, hogyan **load GGUF model python** anélkül, hogy bonyo
 
 Ebben a tutorialban lépésről‑lépésre bemutatjuk, hogyan töltsd be a GGUF modellt Pythonban az Aspose AI SDK segítségével, **növeld meg a modell kontextusméretét**, és megmutatjuk, **hogyan konfiguráld a Hugging Face modell** paramétereit, hogy a GPU‑dat a lehető legtöbbet hozd ki. Nincs felesleges szó, csak egy teljes, futtatható példa, amit ma másolhatsz‑beilleszthetsz.
 
-![Load GGUF model python diagram](placeholder.png "Load GGUF model python diagram")
-
 ## Mit fogsz építeni
 
 A végére egy kis Python szkriptet kapsz, amely:

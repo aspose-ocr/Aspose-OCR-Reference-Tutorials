@@ -129,8 +129,6 @@ Terms and Conditions
 
 That’s the sweet spot—**how to use Aspose** to turn a stack of scanned PDFs or JPEGs into searchable, editable text.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Optional: Tweaking Accuracy – When **Extract Text from Images** Needs a Boost

@@ -240,5 +240,3 @@ Ingin menggali lebih dalam? Cobalah bereksperimen dengan:
 - Mengintegrasikan output dengan indeks pencarian seperti Elasticsearch untuk pengambilan dokumen cepat  
 
 Jika Anda mengalami kendala atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

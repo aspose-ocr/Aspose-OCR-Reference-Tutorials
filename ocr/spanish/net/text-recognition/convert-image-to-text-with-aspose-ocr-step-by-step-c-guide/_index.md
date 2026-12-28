@@ -235,6 +235,4 @@ Te hemos mostrado cómo **convertir imagen a texto** con Aspose OCR, cubriendo t
 
 ---
 
-![ejemplo de conversión de imagen a texto](image-placeholder.png "convertir imagen a texto")
-
 *¡Feliz codificación! Si encuentras algún inconveniente, deja un comentario abajo y lo solucionaremos juntos.*

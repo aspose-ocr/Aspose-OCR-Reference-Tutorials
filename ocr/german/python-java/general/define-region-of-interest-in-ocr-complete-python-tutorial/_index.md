@@ -47,8 +47,6 @@ Wenn Sie schon einmal auf einen verrauschten Scan gestarrt haben und dachten: �
 
 Keine vorherige OCR‑Meisterschaft ist erforderlich – nur eine funktionierende Python 3‑Umgebung und ein JPEG eines Ausweises, den Sie testen möchten.
 
-![Define region of interest illustration](placeholder.png){alt="Beispiel für das Definieren des Interessengebiets, das ein hervorgehobenes Rechteck auf einem Ausweisbild zeigt"}
-
 ## Schritt 1: Installieren und Importieren der OCR‑Bibliothek
 
 Zuerst benötigen Sie eine Bibliothek, die eine `OcrEngine`‑Klasse bereitstellt, ähnlich dem Snippet, das Sie gesehen haben. Für diese Anleitung verwenden wir das fiktive `ocr`‑Paket, aber dieselben Konzepte gelten für `pytesseract`, `easyocr` oder jeden Wrapper, der Ihnen erlaubt, eine Sprache und eine ROI festzulegen.

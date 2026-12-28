@@ -216,5 +216,3 @@ namespace OcrDemo
 我们已经从安装库到完成一次干净的 **image to text conversion**，完整覆盖了 **how to use OCR** 在 C# 中的使用方法。现在，你已经掌握了 **extract text from image**、**read text from JPG** 以及 **convert image to string** 的技巧，且全部在离线模式下完成，无需触碰网络。
 
 尝试使用不同的语言包、使用更高分辨率的照片，或将逻辑封装为 Web 服务。可能性无限，而你已经拥有了一个可靠、可引用的基础。
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

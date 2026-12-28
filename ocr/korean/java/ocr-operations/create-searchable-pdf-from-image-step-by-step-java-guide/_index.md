@@ -185,5 +185,3 @@ Searchable PDF created.
 다음 단계가 궁금하신가요? 스캔된 영수증 폴더를 일괄 처리하거나, 클라우드 스토리지 트리거(AWS Lambda, Azure Functions)와 결합해 문서 수집 파이프라인을 자동화해 보세요. 가능성은 무한합니다—맘껏 실험해 보시기 바랍니다!
 
 문제가 발생하거나 개선 아이디어가 있으면 아래 댓글에 남겨 주세요. Happy coding!  
-
-![이미지 → OCR 엔진 → 검색 가능한 PDF 흐름을 보여주는 다이어그램](image-placeholder.png "검색 가능한 PDF 흐름도")

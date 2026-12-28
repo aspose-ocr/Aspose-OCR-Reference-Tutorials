@@ -174,5 +174,3 @@ public class SearchablePdfExample {
 * 이제 **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, **convert jpg to pdf**에 대한 재사용 가능한 패턴을 갖추었습니다.
 
 직접 문서로 테스트해 보고, 필요에 따라 언어 설정을 조정해 보세요. OCR이 무거운 작업을 대신해 줄 것입니다. 즐거운 코딩 되세요!  
-
-![Create searchable PDF example](placeholder.png){alt="검색 가능한 PDF 예시"}

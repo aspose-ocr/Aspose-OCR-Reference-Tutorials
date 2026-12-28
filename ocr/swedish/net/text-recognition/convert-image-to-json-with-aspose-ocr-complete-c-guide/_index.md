@@ -39,8 +39,6 @@ I den här handledningen går vi igenom hela processen: från att ladda en bild 
 
 Inga ytterligare bibliotek krävs; Aspose sköter det tunga arbetet bakom kulisserna.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## Steg 1 – Installera och referera Aspose OCR
 
 Innan du kan **load image for OCR** behöver du biblioteket som faktiskt kommunicerar med OCR‑motorn.

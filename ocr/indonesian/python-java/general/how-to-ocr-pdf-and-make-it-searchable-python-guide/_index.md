@@ -214,5 +214,3 @@ Cobalah pada kontrak, faktur, atau makalah riset arsip Anda sendiri. Setelah And
 Punya pertanyaan lebih lanjut tentang **ocr scanned pdf python** atau membutuhkan bantuan memecahkan masalah pemindaian yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}

@@ -239,5 +239,3 @@ Chcete jít dál? Vyzkoušejte experimentovat s:
 - Integrace výstupu s vyhledávacím indexem jako Elasticsearch pro rychlé vyhledávání dokumentů  
 
 Pokud narazíte na problémy nebo máte nápady na rozšíření, zanechte komentář níže. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

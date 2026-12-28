@@ -37,8 +37,6 @@ In this tutorial we’ll walk through converting an image to PDF, extracting tex
 
 That’s it. No extra SDKs, no external services, and no hidden configuration steps.
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
-
 ## Step 1 – Initialize the OCR Engine and Load the English Model
 
 Before we can turn an image into searchable text, the OCR engine needs to know which language to look for. Aspose OCR ships with language packs you can load on demand.

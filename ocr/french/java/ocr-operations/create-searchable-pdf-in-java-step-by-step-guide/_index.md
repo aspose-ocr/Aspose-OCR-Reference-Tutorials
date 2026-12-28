@@ -76,7 +76,6 @@ Chargez le PDF source avec `PdfOcrProcessor`, configurez les paramètres optionn
 
 ---
 
-![Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 [Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 
 ## Vue d’ensemble de la création d’un PDF consultable

@@ -162,8 +162,6 @@ OcrResult part1 = engine.recognize();
 
 ## ビジュアルサマリー
 
-![画像からテキストを認識する例](image-placeholder.png "画像からテキストを認識")
-
 *Alt text:* “Java OCR の並列処理を用いた画像からテキストを認識するフローを示す図”
 
 ## 結論

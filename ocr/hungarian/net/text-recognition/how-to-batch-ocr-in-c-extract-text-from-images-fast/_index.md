@@ -40,8 +40,6 @@ Nincs szükség extra szolgáltatásokra, felhőkulcsokra – csak tiszta C# kó
 
 ---
 
-![kötegelt OCR munkafolyamat](placeholder.png){alt="kötegelt OCR munkafolyamat diagram"}
-
 ## 1. lépés: A projekt beállítása és az Aspose.OCR telepítése
 
 Először is, hozz létre egy konzolos alkalmazást (vagy használd egy meglévőt), és add hozzá az Aspose.OCR csomagot:

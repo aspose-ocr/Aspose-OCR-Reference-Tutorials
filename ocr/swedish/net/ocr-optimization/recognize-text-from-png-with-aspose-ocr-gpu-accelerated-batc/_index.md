@@ -198,5 +198,3 @@ Du vet nu hur du **känner igen text från png**‑filer effektivt genom att akt
 Nästa steg? Prova att byta ut `Recognize`‑anropet mot `ocrEngine.RecognizeAsync` om du behöver icke‑blockerande bearbetning, eller experimentera med olika bild‑förbehandlingsalternativ (t.ex. binarisering) som Aspose erbjuder. Du kan också skicka OCR‑resultaten till en databas eller ett sökindex för en fulltextsökning.
 
 Har du frågor om hantering av flersidiga PDF‑filer, eller vill du jämföra Aspose OCR med Tesseract? Lämna en kommentar eller utforska våra andra handledningar om **batch OCR C#**, **OCR‑prestandatips** och **GPU‑driven bildbehandling**. Lycka till med kodningen!  
-
-![Konsolutdata som visar igenkända teckenantal för PNG‑filer – känna igen text från png med GPU‑acceleration](image-placeholder.png "recognize text from png output example")

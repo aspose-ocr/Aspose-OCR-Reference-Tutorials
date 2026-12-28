@@ -36,8 +36,6 @@ url: /zh/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-g
 
 无需额外的库；Aspose 在幕后完成繁重的工作。
 
-![将图像转换为 JSON 示例](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "将图像转换为 JSON 示例")
-
 ## 第一步 – 安装并引用 Aspose OCR
 
 在 **加载图像进行 OCR** 之前，需要先引入实际与 OCR 引擎交互的库。

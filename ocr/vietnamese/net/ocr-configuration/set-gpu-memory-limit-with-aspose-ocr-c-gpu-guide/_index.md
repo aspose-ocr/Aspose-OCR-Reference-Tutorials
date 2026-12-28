@@ -210,5 +210,3 @@ Chúng tôi vừa trình diễn cách **đặt giới hạn bộ nhớ GPU** khi
 Tiếp theo? Hãy thử nghiệm với các ảnh lớn hơn, ngôn ngữ khác, hoặc thậm chí song song hoá nhiều instance `OcrEngine`—chỉ cần nhớ giữ `MaxMemory` của mỗi instance trong giới hạn tổng VRAM. Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp hoặc để lại bình luận nếu gặp bất kỳ vấn đề nào.
 
 Chúc lập trình vui vẻ, và hy vọng GPU của bạn luôn mát!
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

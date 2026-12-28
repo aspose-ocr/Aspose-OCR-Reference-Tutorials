@@ -41,8 +41,6 @@ url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 
 그게 전부입니다. 시작해봅시다.
 
-![Aspose OCR을 사용한 C# 이미지 텍스트 추출](image-placeholder.png "Aspose OCR을 사용한 C# 이미지 텍스트 추출")
-
 ## 단계 1: 이미지에서 텍스트 추출 – OCR 엔진 초기화
 
 이미지를 처리하기 전에 `OcrEngine` 인스턴스가 필요합니다. 엔진은 인식이 어떻게 수행되는지를 제어하는 모든 설정을 보유합니다.

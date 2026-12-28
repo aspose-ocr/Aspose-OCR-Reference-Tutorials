@@ -238,5 +238,3 @@ public class ConvertImageToText {
 - Elasticsearch와 같은 검색 인덱스와 통합해 빠른 문서 검색 구현  
 
 문제가 발생하거나 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 사진을 검색 가능한 텍스트로 변환하는 재미를 만끽하세요! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

@@ -244,5 +244,3 @@ foreach (var region in ocrResult.Regions)
 Готовы к следующему шагу? Попробуйте передать результат OCR в полнотекстовый поисковый движок, например Lucene.NET, или сгенерировать поисковые PDF, накладывая распознанный текст на оригинальные изображения. Возможности безграничны, а теперь у вас есть инструменты, чтобы их реализовать.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

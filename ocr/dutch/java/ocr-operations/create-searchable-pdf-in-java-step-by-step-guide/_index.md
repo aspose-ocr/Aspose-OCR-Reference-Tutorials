@@ -76,7 +76,6 @@ Laad de bron‑PDF met `PdfOcrProcessor`, configureer optionele DPI en taalinste
 
 ---
 
-![Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "voorbeeld van doorzoekbare pdf maken")
 [Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "voorbeeld van doorzoekbare pdf maken")
 
 ## Maak doorzoekbare pdf – overzicht

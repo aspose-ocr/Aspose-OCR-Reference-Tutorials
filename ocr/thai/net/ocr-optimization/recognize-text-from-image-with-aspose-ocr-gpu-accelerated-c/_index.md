@@ -171,5 +171,3 @@ catch (GpuDeviceNotFoundException)
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองส่งสตรีมวิดีโอสดเข้า `GpuOcrEngine` เพื่อสแกนใบเสร็จแบบเรียลไทม์, หรือผสานผลลัพธ์เข้ากับ API การทำบัญชี. ไม่มีขีดจำกัดเมื่อคุณรวม OCR GPU ที่เร็วกับการออกแบบ C# ที่สะอาด.
 
 *ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ OCR ของคุณเร็วเสมอ!*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

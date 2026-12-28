@@ -131,7 +131,6 @@ Plaats een hoge‑resolutie bestand (bijv. `sample-highres.png`) in een map die 
 
 > **Pro tip:** Als je test op een laptop zonder een discrete GPU, kun je de code nog steeds uitvoeren; de engine zal automatisch terugschakelen naar CPU.
 
-![how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 [how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 
 ## Stap 2 – Maak de OCR‑engine en laad de afbeelding (tekst uit afbeelding extraheren)

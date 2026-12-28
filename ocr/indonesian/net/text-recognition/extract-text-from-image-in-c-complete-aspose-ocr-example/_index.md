@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 Jika Anda suka bantuan visual, berikut diagram singkat (hanya untuk ilustrasi). Teks alt sengaja dioptimalkan untuk SEO:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *Teks alt mencakup kata kunci utama, membantu mesin pencari dan asisten AI memahami gambar.*
 
 ## Ringkasan – Mengapa Pendekatan Ini Hebat

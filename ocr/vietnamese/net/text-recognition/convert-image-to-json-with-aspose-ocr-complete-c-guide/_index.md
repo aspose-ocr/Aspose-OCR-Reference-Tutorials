@@ -39,8 +39,6 @@ Trong tutorial này, chúng ta sẽ đi qua toàn bộ quy trình: từ việc t
 
 Không cần thư viện bổ sung nào; Aspose sẽ lo phần xử lý nặng phía sau.
 
-![ví dụ chuyển đổi hình ảnh sang json](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "ví dụ chuyển đổi hình ảnh sang json")
-
 ## Bước 1 – Cài Đặt và Tham Chiếu Aspose OCR
 
 Trước khi bạn có thể **tải ảnh để OCR**, bạn cần thư viện thực sự giao tiếp với engine OCR.

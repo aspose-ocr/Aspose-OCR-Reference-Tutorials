@@ -224,5 +224,3 @@ namespace ImageToEpubDemo
 試試看，調整不同的影像品質，讓 OCR 引擎為你完成繁重的文字辨識工作。祝開發順利！
 
 ---
-
-![在 jpg 中識別文字的輸出螢幕截圖](placeholder-image.png "在 jpg 中識別文字範例")

@@ -222,5 +222,3 @@ Omówiliśmy **how to use OCR** w C# od instalacji biblioteki po wykonanie czyst
 Wypróbuj to z innym pakietem językowym, użyj zdjęcia o wyższej rozdzielczości lub otocz logikę w usługę webową. Nie ma granic, a Ty masz solidną, godną cytowania podstawę do dalszego rozwoju.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

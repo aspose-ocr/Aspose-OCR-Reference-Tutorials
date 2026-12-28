@@ -129,8 +129,6 @@ Terms and Conditions
 
 Det är den perfekta balansen—**hur man använder Aspose** för att omvandla en hög med skannade PDF‑ eller JPEG‑filer till sökbar, redigerbar text.
 
-![Exempel på hur man använder Aspose OCR](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Bildtext: “Exempel på hur man använder Aspose OCR som visar igenkänd text från skanningar.”*
 
 ## Valfritt: Finjustera noggrannheten – När **extrahera text från bilder** behöver en boost

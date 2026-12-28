@@ -239,5 +239,3 @@ Vill du gå djupare? Prova att experimentera med:
 - Integrera resultatet med ett sökindex som Elasticsearch för snabb dokumenthämtning  
 
 Om du stöter på problem eller har idéer för utökningar, lämna en kommentar nedanför. Lycka till med kodandet, och njut av att förvandla bilder till sökbar text! 
-
-![exempel på konvertera bild till text](image-placeholder.png "exempel på konvertera bild till text")

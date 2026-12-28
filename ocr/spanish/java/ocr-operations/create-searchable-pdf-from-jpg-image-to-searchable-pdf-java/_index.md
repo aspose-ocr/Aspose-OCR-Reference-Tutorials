@@ -174,5 +174,3 @@ Todas estas se basan en la misma base que acabas de configurar.
 * Ahora dispones de un patrón reutilizable para **imagen a PDF buscable**, **reconocer texto de imagen**, **extraer texto de jpg** y **convertir jpg a pdf**.
 
 Pruébalo con tus propios documentos, ajusta la configuración de idioma si es necesario y deja que el OCR haga el trabajo pesado por ti. ¡Feliz codificación!  
-
-![Create searchable PDF example](placeholder.png){alt="Crear PDF buscable"}

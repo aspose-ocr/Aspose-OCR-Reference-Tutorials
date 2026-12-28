@@ -175,8 +175,6 @@ OcrResult part1 = engine.recognize();
 
 ## 視覺摘要
 
-![辨識影像文字範例](image-placeholder.png "辨識影像文字")
-
 *替代文字：*「示意圖說明使用 Java OCR 進行平行處理的辨識影像文字流程」
 
 ---

@@ -129,8 +129,6 @@ Terms and Conditions
 
 To właśnie ten moment – **jak używać Aspose**, aby zamienić stos zeskanowanych PDF‑ów lub JPEG‑ów w przeszukiwalny, edytowalny tekst.
 
-![Przykładowy wynik użycia Aspose OCR](image-placeholder.png "Przykładowy wynik użycia Aspose OCR")
-
 *Tekst alternatywny obrazu: „Przykładowy wynik użycia Aspose OCR pokazujący rozpoznany tekst ze skanów.”*
 
 ## Opcjonalnie: Poprawa dokładności – kiedy **wyodrębnić tekst z obrazów** wymaga wzmocnienia

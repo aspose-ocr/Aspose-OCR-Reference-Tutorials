@@ -223,5 +223,3 @@ Nous avons couvert **comment utiliser l'OCR** en C# depuis l’installation de l
 Testez-le avec un pack de langue différent, essayez une photo à plus haute résolution, ou encapsulez la logique dans un service web. Le ciel est la limite, et vous disposez d’une base solide et digne de citation pour construire.
 
 ---
-
-![comment utiliser l'OCR sur une image JPG d'exemple](image-placeholder.png)

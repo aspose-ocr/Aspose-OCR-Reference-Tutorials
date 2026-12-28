@@ -198,5 +198,3 @@ class GpuBatchDemo
 अगला कदम? यदि आपको नॉन‑ब्लॉकिंग प्रोसेसिंग चाहिए तो `Recognize` कॉल को `ocrEngine.RecognizeAsync` से बदलें, या Aspose द्वारा प्रदान किए गए विभिन्न इमेज प्री‑प्रोसेसिंग विकल्पों (जैसे बाइनराइज़ेशन) के साथ प्रयोग करें। आप OCR परिणामों को डेटाबेस या सर्च इंडेक्स में पाइप करके पूर्ण‑टेक्स्ट सर्च समाधान भी बना सकते हैं।
 
 मल्टी‑पेज PDFs को हैंडल करने के बारे में सवाल हैं, या Aspose OCR को Tesseract से तुलना करना चाहते हैं? टिप्पणी छोड़ें या हमारे अन्य ट्यूटोरियल्स देखें **batch OCR C#**, **OCR performance tips**, और **GPU‑ड्रिवेन इमेज प्रोसेसिंग** पर। Happy coding!  
-
-![Console output showing recognised character counts for PNG files – recognize text from png using GPU acceleration](image-placeholder.png "recognize text from png output example")

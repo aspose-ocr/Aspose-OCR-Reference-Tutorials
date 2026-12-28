@@ -49,8 +49,6 @@ Tidak diperlukan keahlian OCR sebelumnya—hanya lingkungan Python 3 yang berf
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Contoh definisi wilayah minat yang menunjukkan persegi panjang yang disorot pada gambar kartu identitas"}
-
 ## Langkah 1: Instal dan Impor Pustaka OCR
 
 Pertama-tama, Anda memerlukan pustaka yang menyediakan kelas `OcrEngine` serupa dengan cuplikan yang Anda lihat. Untuk panduan ini kami akan menggunakan paket fiktif `ocr`, tetapi konsep yang sama berlaku untuk `pytesseract`, `easyocr`, atau pembungkus apa pun yang memungkinkan Anda mengatur bahasa dan ROI.

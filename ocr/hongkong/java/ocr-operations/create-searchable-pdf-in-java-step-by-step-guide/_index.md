@@ -73,7 +73,6 @@ url: /zh-hant/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-gui
 
 ---
 
-![建立可搜尋 PDF 範例](image-placeholder.png "建立可搜尋 PDF 範例")
 [建立可搜尋 PDF 範例](image-placeholder.png "建立可搜尋 PDF 範例")
 
 ## 建立可搜尋 PDF – 概觀

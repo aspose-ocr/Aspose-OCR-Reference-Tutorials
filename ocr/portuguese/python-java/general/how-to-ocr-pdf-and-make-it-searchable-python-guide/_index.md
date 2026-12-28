@@ -200,5 +200,3 @@ Experimente em seus próprios contratos, faturas ou artigos de pesquisa arquivad
 Tem mais perguntas sobre **ocr scanned pdf python** ou precisa de ajuda para solucionar uma digitalização complicada? Deixe um comentário abaixo e feliz codificação! 
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="exemplo de como fazer ocr pdf"}

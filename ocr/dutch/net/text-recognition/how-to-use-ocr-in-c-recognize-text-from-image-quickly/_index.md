@@ -282,5 +282,3 @@ Vanaf hier kun je:
 Dus ga je gang—probeer de code, experimenteer met verschillende afbeeldingskwaliteit, en laat de engine het zware werk doen. Als je ergens vastloopt, staan de community (en de documentatie van Aspose) klaar met een zoekopdracht. Veel programmeerplezier! 
 
 ---
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")

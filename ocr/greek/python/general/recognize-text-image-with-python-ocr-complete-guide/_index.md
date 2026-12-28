@@ -237,8 +237,6 @@ We just walked through a compact, production‑ready way to **recognize text ima
 
 Give it a spin with your own screenshots, tinker with image preprocessing, and you’ll soon be extracting text from any PNG you throw at it. Got questions? Drop a comment—happy OCRing!  
 
-![παράδειγμα αναγνώρισης κειμένου σε εικόνα](placeholder.png)
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

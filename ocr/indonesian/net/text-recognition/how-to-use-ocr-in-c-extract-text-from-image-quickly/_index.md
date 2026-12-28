@@ -222,5 +222,3 @@ Kami telah membahas **bagaimana cara menggunakan OCR** di C# mulai dari menginst
 Cobalah dengan paket bahasa yang berbeda, gunakan foto beresolusi lebih tinggi, atau bungkus logika dalam layanan web. Langit adalah batasnya, dan Anda memiliki fondasi yang solid serta layak untuk dijadikan referensi.
 
 ---
-
-![cara menggunakan OCR pada gambar JPG contoh](image-placeholder.png)

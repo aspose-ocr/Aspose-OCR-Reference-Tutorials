@@ -106,8 +106,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 هذا الإخراج يثبت أنك نجحت في **extract text from PDF** و**recognize text from PDF** باستخدام Aspose OCR. الآن يمكنك تمرير السلاسل إلى قاعدة بيانات، فهرس بحث، أو أي خط أنابيب NLP لاحق.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *نص بديل للصورة:* **how to ocr pdf example** – يُظهر مخرجات وحدة التحكم للنص المعترف به لكل صفحة.
 
 ## تحويل PDF الممسوح إلى نص – حفظ الناتج

@@ -225,8 +225,6 @@ public class SimpleOcrExample {
 
 Chạy chương trình sẽ in chuỗi đã trích xuất ra console, hoàn thành quy trình **convert image to text**.
 
-![convert image to text workflow in Java](image-placeholder.png){: .align-center alt="quy trình chuyển đổi hình ảnh thành văn bản trong Java"}
-
 ## Kết luận
 
 Bây giờ bạn đã biết cách **chuyển đổi hình ảnh thành văn bản** trong Java bằng Aspose OCR, từ việc thiết lập hình ảnh (`set image OCR`) đến gọi `recognize()` và cuối cùng **đọc văn bản từ hình ảnh**. Ví dụ minh họa các bước cốt lõi — tạo engine, tải hình ảnh, tinh chỉnh các tham số nhận dạng và xử lý kết quả — đồng thời bao phủ các trường hợp đặc biệt phổ biến nhất.

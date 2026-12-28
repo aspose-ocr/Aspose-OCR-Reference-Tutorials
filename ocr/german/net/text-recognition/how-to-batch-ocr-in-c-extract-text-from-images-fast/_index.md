@@ -40,8 +40,6 @@ Keine zusätzlichen Services, keine Cloud‑Keys – nur reiner C#‑Code, der l
 
 ---
 
-![Batch-OCR-Workflow](placeholder.png){alt="Diagramm zum Batch-OCR-Workflow"}
-
 ## Schritt 1: Projekt einrichten und Aspose.OCR installieren
 
 Zuerst erstellen Sie eine Konsolen‑App (oder verwenden eine vorhandene) und fügen das Aspose.OCR‑Paket hinzu:

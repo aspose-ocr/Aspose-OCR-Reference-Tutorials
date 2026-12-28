@@ -46,8 +46,6 @@ url: /th/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 
 หากคุณมีทั้งหมดนี้แล้ว เยี่ยม—มาเริ่มกันเลย
 
-![วิธีทำ batch OCR workflow](image-placeholder.png){alt="วิธีทำ batch OCR workflow"}
-
 ## ขั้นตอนที่ 1 – เริ่มต้น OCR Engine (how to batch OCR)
 
 ก่อนที่เราจะประมวลผลอะไรได้ เราต้องมีอินสแตนซ์ของ OCR engine คิดว่าเป็น “สมอง” ที่จะอ่านแต่ละภาพและแปลงเป็นข้อความ การสร้างครั้งเดียวแล้วใช้ซ้ำตลอดแบชเป็นรูปแบบที่มีประสิทธิภาพที่สุด

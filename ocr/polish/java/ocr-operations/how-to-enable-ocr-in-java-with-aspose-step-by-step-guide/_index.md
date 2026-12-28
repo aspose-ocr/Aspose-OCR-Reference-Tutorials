@@ -194,8 +194,6 @@ Ten wzorzec utrzymuje ten sam silnik przy życiu, ponownie używając konfigurac
 
 ## Przegląd wizualny
 
-![przykład jak włączyć OCR](image-placeholder.png "przykład jak włączyć OCR")
-
 *Powyższy obraz ilustruje przepływ: załaduj obraz → włącz korektor pisowni → rozpoznaj → wyjście.*
 
 ## Podsumowanie: Co omówiliśmy

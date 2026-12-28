@@ -201,5 +201,3 @@ Most már tudod, hogyan **szöveget felismerj png** fájlokból hatékonyan a GP
 Következő lépések? Próbáld megcserélni a `Recognize` hívást `ocrEngine.RecognizeAsync`-ra, ha nem blokkoló feldolgozásra van szükséged, vagy kísérletezz az Aspose által biztosított különböző kép előfeldolgozási lehetőségekkel (pl. binarizálás). Az OCR eredményeket át is irányíthatod egy adatbázisba vagy kereső indexbe egy teljes szöveges keresési megoldáshoz.
 
 Van kérdésed a többoldalas PDF‑ek kezelésével kapcsolatban, vagy szeretnéd összehasonlítani az Aspose OCR‑t a Tesseract‑tal? Hagyj egy megjegyzést, vagy nézd meg a többi útmutatónkat a **batch OCR C#**, **OCR teljesítmény tippek**, és **GPU‑vezérelt képfeldolgozás** témakörökben. Boldog kódolást!  
-
-![Konzol kimenet, amely a PNG fájlok felismert karakter számlálóját mutatja – szöveg felismerése png‑ből GPU gyorsítással](image-placeholder.png "szöveg felismerése png kimeneti példa")

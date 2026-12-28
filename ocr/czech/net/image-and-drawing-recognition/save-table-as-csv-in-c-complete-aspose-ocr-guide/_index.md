@@ -48,8 +48,6 @@ Dobrá zpráva? S Aspose.OCR můžete **extrahovat tabulku**, převést ji na `D
 
 Pokud některý z těchto bodů neznáte, jednoduše si stáhněte nejnovější .NET SDK od Microsoftu a nainstalujte NuGet balíček pomocí `dotnet add package Aspose.OCR`. Žádné další externí knihovny nejsou potřeba.
 
-![Diagram ukazující, jak uložit tabulku jako csv pomocí Aspose OCR](image-placeholder.png "diagram ukládání tabulky jako csv")
-
 ## Krok 1: Načtení obrázku, který obsahuje tabulku
 
 Nejprve potřebujeme `Bitmap`, která ukazuje na soubor na disku. Třída `Bitmap` sídlí v `System.Drawing`, což je součást .NET runtime.

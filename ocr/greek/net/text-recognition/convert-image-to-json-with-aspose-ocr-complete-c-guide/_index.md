@@ -39,8 +39,6 @@ url: /el/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-g
 
 Δεν απαιτούνται πρόσθετες βιβλιοθήκες· το Aspose αναλαμβάνει το βαρέως φορτίου έργο στο παρασκήνιο.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## Βήμα 1 – Εγκατάσταση και Αναφορά Aspose OCR
 
 Πριν μπορέσετε να **load image for OCR**, χρειάζεστε τη βιβλιοθήκη που πραγματικά επικοινωνεί με τη μηχανή OCR.

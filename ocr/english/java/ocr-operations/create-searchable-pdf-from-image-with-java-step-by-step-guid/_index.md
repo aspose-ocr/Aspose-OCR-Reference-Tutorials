@@ -43,8 +43,6 @@ We'll cover everything: required libraries, code‑by‑code breakdown, optional
 
 If you have those, let’s dive in.
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF from PNG using Aspose OCR")
-
 ## Step 1: Add Aspose OCR for Java to Your Project
 
 First things first—your project needs the Aspose OCR JAR. The easiest way is to pull it from Maven Central.

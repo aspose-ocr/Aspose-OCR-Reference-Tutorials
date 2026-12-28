@@ -44,8 +44,6 @@ Heb je je ooit afgevraagd **hoe je batch-OCR** kunt toepassen op een berg gescan
 
 Als je deze al hebt, geweldig—laten we erin duiken.
 
-![how to batch OCR workflow](image-placeholder.png){alt="workflow voor batch OCR"}
-
 ## Stap 1 – Initialiseer de OCR‑engine (hoe batch-OCR)
 
 Voordat we iets kunnen verwerken, hebben we een OCR‑engine‑instance nodig. Beschouw het als het “brein” dat elke afbeelding leest en tekst genereert. Het één keer initialiseren en hergebruiken gedurende de hele batch is het meest efficiënte patroon.

@@ -191,8 +191,6 @@ System.out.println(fullText);
 
 ## Vizuális áttekintés
 
-![hogyan engedélyezzük az OCR példakép](image-placeholder.png "hogyan engedélyezzük az OCR példakép")
-
 *A fenti kép szemlélteti a folyamatot: kép betöltése → helyesírás‑javító engedélyezése → felismerés → kimenet.*
 
 ## Összefoglalás: Mit tárgyaltunk

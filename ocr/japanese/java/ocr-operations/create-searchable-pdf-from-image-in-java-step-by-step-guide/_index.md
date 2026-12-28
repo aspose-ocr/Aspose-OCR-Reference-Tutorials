@@ -233,6 +233,4 @@ Aspose OCR を使って Java で画像から **create searchable pdf** を作成
 
 本ガイドが役立ったら、GitHub でスターを付けるか、下のコメント欄に感想を書いてください。楽しいコーディングを！そして、退屈なスキャンを完全に検索可能なドキュメントに変換しましょう！
 
-![検索可能なPDF作成例のスクリーンショット](placeholder-image.png "create searchable pdf example")
-
 ---

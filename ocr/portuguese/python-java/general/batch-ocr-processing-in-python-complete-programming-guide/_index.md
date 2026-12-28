@@ -223,8 +223,6 @@ Execute o script com `python batch_ocr.py` e observe o terminal se encher de est
 
 ## Visão geral visual
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Texto alternativo da imagem:* *Diagrama de fluxo de processamento em lote de OCR mostrando a criação da lista de arquivos, execução paralela do OCR e a sumarização dos resultados.*
 
 ---

@@ -110,8 +110,6 @@ No heavy frameworks, no external services—just pure Java and a single third‑
 
 ---
 
-![建立可搜尋的 PDF 範例](placeholder-image.png "掃描文件建立可搜尋 PDF 的示意圖")
-
 [建立可搜尋的 PDF 範例](placeholder-image.png "掃描文件建立可搜尋 PDF 的示意圖")
 
 *Image alt text:* **create searchable pdf** illustration showing before‑and‑after of a scanned PDF turned into searchable text.

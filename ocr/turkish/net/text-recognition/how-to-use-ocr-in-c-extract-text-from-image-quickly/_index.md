@@ -220,5 +220,3 @@ Programı çalıştırın (`dotnet run` projenizin klasöründen) ve hem ham hem
 .NET C#'ta **OCR nasıl kullanılır** konusunu, kütüphaneyi kurmaktan temiz bir **görüntüden metne dönüşüm** gerçekleştirmeye kadar ele aldık. Artık **görüntüden metin çıkarma**, **JPG'den metin okuma** ve **görüntüyü dizeye dönüştürme** konularını, çevrim dışı mod sayesinde internete dokunmadan nasıl yapacağınızı biliyorsunuz.
 
 Farklı bir dil paketiyle deneyin, daha yüksek çözünürlüklü bir fotoğraf deneyin veya mantığı bir web servisine sarın. Gökyüzü sınırdır ve üzerine inşa edebileceğiniz sağlam, kaynak gösterilebilir bir temele sahipsiniz.
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

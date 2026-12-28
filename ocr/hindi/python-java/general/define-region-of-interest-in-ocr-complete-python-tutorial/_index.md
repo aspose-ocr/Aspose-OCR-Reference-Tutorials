@@ -48,8 +48,6 @@ url: /hi/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="रुचि के क्षेत्र का उदाहरण, जिसमें ID कार्ड छवि पर हाइलाइटेड आयत दिखाया गया है"}
-
 ## चरण 1: OCR लाइब्रेरी स्थापित करें और इम्पोर्ट करें
 
 सबसे पहले, आपको एक ऐसी लाइब्रेरी चाहिए जो आपके द्वारा देखे गए स्निपेट जैसा `OcrEngine` क्लास प्रदान करे। इस गाइड में हम काल्पनिक `ocr` पैकेज का उपयोग करेंगे, लेकिन वही अवधारणाएँ `pytesseract`, `easyocr`, या किसी भी रैपर पर लागू होती हैं जो आपको भाषा और ROI सेट करने देती हैं।

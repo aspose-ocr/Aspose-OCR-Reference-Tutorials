@@ -235,6 +235,4 @@ Bir sonraki adıma hazır mısınız? Çok sayfalı PDF dönüşümüyle denemel
 
 ---
 
-![görüntüyü metne dönüştürme örneği](image-placeholder.png "görüntüyü metne dönüştür")
-
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın, birlikte çözüm bulalım.*

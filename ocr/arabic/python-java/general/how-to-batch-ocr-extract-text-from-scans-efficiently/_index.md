@@ -46,8 +46,6 @@ url: /ar/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 
 إذا كان لديك هذه المتطلبات، رائع—لنبدأ.
 
-![how to batch OCR workflow](image-placeholder.png){alt="مخطط سير عمل OCR دفعة واحدة"}
-
 ## الخطوة 1 – تهيئة محرك OCR (كيف تقوم بعملية OCR دفعة واحدة)
 
 قبل أن نتمكن من معالجة أي شيء، نحتاج إلى مثال (instance) من محرك OCR. فكر فيه كـ “العقل” الذي سيقرأ كل صورة ويُخرج النص. تهيئته مرة واحدة وإعادة استخدامها عبر الدفعة كلها هو النمط الأكثر كفاءة.

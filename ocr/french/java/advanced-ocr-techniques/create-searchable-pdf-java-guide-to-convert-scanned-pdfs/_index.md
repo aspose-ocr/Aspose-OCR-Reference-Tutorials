@@ -110,8 +110,6 @@ Aspose OCR prend en charge **plus de 50 langues**, peut traiter **jusqu’à
 
 Pas de frameworks lourds, pas de services externes—juste du Java pur et un seul JAR tiers.
 
-![exemple de pdf consultable](placeholder-image.png "Illustration d'un PDF consultable créé à partir d'un document numérisé")
-
 [exemple de pdf consultable](placeholder-image.png "Illustration d'un PDF consultable créé à partir d'un document numérisé")
 
 *Texte alternatif de l’image :* **exemple de pdf consultable** illustration montrant avant‑et‑après d’un PDF numérisé transformé en texte consultable.

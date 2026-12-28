@@ -223,8 +223,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## विज़ुअल ओवरव्यू
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *इमेज अल्ट टेक्स्ट:* *बैच OCR प्रोसेसिंग फ्लो डायग्राम जिसमें फ़ाइल लिस्ट निर्माण, समानांतर OCR निष्पादन, और परिणाम सारांशण दिखाया गया है।*
 
 ---

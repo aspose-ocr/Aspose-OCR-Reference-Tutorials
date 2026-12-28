@@ -202,8 +202,6 @@ Searchable PDF created.
 
 `searchable.pdf`를 어떤 PDF 뷰어에서 열고 텍스트 선택을 시도하면 보이지 않는 레이어가 작동하는 것을 확인할 수 있습니다. 스캔 이미지에서 **검색 가능한 PDF를 성공적으로 생성**했습니다.
 
-![검색 가능한 PDF 예시](image-placeholder.png "검색 가능한 PDF 예시")
-
 [검색 가능한 PDF 예시](image-placeholder.png "검색 가능한 PDF 예시")
 
 *위 스크린샷(자리표시자)은 일반적으로 스캔 페이지 위에 선택 가능한 텍스트가 표시된 PDF 뷰어를 보여줍니다.*

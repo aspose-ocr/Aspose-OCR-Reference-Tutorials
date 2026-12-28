@@ -227,8 +227,6 @@ Da qui potresti esplorare:
 
 Buon coding e goditi il miglioramento nella affidabilità dell'elaborazione delle fatture!  
 
-![Diagramma del flusso di elaborazione dell'immagine OCR della fattura con post‑processore AI](placeholder.png){: .center-image alt="Diagramma che mostra il flusso di elaborazione dell'immagine OCR della fattura con post‑processore AI"}
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

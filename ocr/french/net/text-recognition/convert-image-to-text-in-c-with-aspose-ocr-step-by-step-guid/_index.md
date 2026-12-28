@@ -191,5 +191,3 @@ Si vous êtes curieux des étapes suivantes, essayez :
 * **Intégration avec Azure Search** — indexez les chaînes extraites pour une récupération rapide de documents.
 
 Testez, ajustez les paramètres, et laissez l'OCR faire le gros du travail pour vous. Bon codage !  
-
-![convert image to text example](placeholder-image.png){alt="convert image to text example"}

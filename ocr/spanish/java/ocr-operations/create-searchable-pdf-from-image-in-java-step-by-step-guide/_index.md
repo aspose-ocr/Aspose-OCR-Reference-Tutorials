@@ -237,6 +237,4 @@ Da el siguiente paso experimentando con diferentes formatos de imagen, ajustando
 
 Si te resultó útil esta guía, ponle una estrella en GitHub o deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo esos escaneos aburridos en documentos totalmente buscables!  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

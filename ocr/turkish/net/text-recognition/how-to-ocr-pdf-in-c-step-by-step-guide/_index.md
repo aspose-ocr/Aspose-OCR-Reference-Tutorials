@@ -244,5 +244,3 @@ Artık C# kullanarak **how to OCR PDF** sorusuna tam bir uçtan uca yanıtınız
 Bir sonraki adıma hazır mısınız? OCR çıktısını Lucene.NET gibi tam metin arama motoruna besleyin ya da tanınan metni orijinal görüntüler üzerine bindirerek aranabilir PDF’ler oluşturun. Ufkunuz geniş, ve bu araçlarla artık oraya ulaşabilirsiniz.
 
 ---
-
-![ocr pdf örneği](image-placeholder.png "PDF sayfasında OCR işleme illüstrasyonu")

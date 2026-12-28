@@ -234,8 +234,6 @@ Python で **recognize text image** を行う、コンパクトかつ本番環�
 
 自分のスクリーンショットで試し、画像前処理をいじってみれば、どんな PNG からでもテキストを抽出できるようになります。質問があればコメントでどうぞ—Happy OCRing!  
 
-![recognize text image example](placeholder.png)
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能習得や別実装アプローチの探求に役立ちます。

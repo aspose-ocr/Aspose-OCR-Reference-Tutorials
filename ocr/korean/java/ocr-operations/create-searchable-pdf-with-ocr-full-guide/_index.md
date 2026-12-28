@@ -60,8 +60,6 @@ url: /ko/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 
 ---
 
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
-
 ## Step 1: Set the OCR Engine to **Create Searchable PDF**
 
 OCR 엔진에 어떤 종류의 출력을 기대하는지 알려줘야 합니다. 기본적으로 많은 SDK는 일반 텍스트나 래스터 PDF를 내보내는데, 이는 검색이 불가능합니다. 포맷을 전환하면 무거운 작업을 엔진이 대신 수행합니다.

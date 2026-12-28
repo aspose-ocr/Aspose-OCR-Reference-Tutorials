@@ -149,8 +149,6 @@ Vous avez maintenant **extrait du texte à partir d'une image** et efficacement 
 Ci-dessous se trouve un diagramme de flux simple illustrant le processus.  
 *Texte alternatif :* « Diagramme montrant comment extraire du texte à partir d'une image en utilisant le traitement par lots Aspose OCR en C# ».
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Si vous publiez ce tutoriel sur un site statique, remplacez le placeholder par un SVG ou PNG réel.)*
 
 ## Questions fréquentes

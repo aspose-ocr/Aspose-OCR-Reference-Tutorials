@@ -38,8 +38,6 @@ Trong tutorial này chúng ta sẽ đi qua quá trình chuyển đổi ảnh san
 
 Đó là tất cả. Không cần SDK bổ sung, không cần dịch vụ bên ngoài, và không có bước cấu hình ẩn.
 
-![Ví dụ tạo PDF có thể tìm kiếm](image-placeholder.png "Xem trước PDF có thể tìm kiếm")
-
 ## Bước 1 – Khởi tạo Engine OCR và tải mô hình tiếng Anh
 
 Trước khi chúng ta có thể biến ảnh thành văn bản có thể tìm kiếm, engine OCR cần biết ngôn ngữ nào sẽ được nhận dạng. Aspose OCR đi kèm các gói ngôn ngữ mà bạn có thể tải khi cần.

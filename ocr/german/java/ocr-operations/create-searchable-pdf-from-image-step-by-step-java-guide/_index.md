@@ -187,5 +187,3 @@ Wir haben gerade alles behandelt, was Sie benötigen, um **create searchable PDF
 Bereit für den nächsten Schritt? Versuchen Sie, einen Ordner mit gescannten Belegen stapelweise zu verarbeiten, oder kombinieren Sie diesen Workflow mit einem Cloud‑Speicher‑Trigger (AWS Lambda, Azure Functions), um Dokumenten‑Ingest‑Pipelines zu automatisieren. Die Möglichkeiten sind endlos – probieren Sie es aus!
 
 Wenn Sie auf Probleme stoßen oder Ideen für Verbesserungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Programmieren!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

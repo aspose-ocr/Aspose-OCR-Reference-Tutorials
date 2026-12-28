@@ -198,5 +198,3 @@ Python で **PDF を OCR** する方法、スキャンを **検索可能な PDF*
 **ocr scanned pdf python** に関する追加質問や、難しいスキャンのトラブルシューティングが必要な場合は、下のコメント欄に書き込んでください。ハッピーコーディング！
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="PDF OCR の例"}

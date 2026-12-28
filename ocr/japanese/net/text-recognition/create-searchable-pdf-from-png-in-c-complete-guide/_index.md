@@ -35,8 +35,6 @@ PNG ファイルから **検索可能な PDF** を作成したいですか？同
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="C# を使用して PNG から検索可能な PDF を作成"}
-
 ## 手順 1 – Aspose OCR for C# をインストールして参照設定
 
 まずは Aspose OCR の NuGet パッケージが必要です。ターミナル（またはパッケージ マネージャ コンソール）で次を実行します：

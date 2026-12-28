@@ -39,8 +39,6 @@ Al final de esta guía tendrás un programa C# listo para ejecutar que toma un P
 
 Eso es todo. Sin bibliotecas nativas adicionales, sin servicios externos.
 
-![ejemplo de cómo enderezar imagen](image-placeholder.png)
-
 *(Texto alternativo de la imagen: ejemplo de cómo enderezar imagen – antes y después del procesamiento)*
 
 ## Cómo enderezar una imagen – Visión general

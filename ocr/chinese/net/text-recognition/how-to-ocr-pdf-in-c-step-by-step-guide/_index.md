@@ -241,5 +241,3 @@ foreach (var region in ocrResult.Regions)
 准备好下一步了吗？尝试将 OCR 输出导入全文搜索引擎如 Lucene.NET，或通过在原始图像上叠加识别文本生成可搜索的 PDF。天地无限，而你已经拥有了实现它的工具。
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

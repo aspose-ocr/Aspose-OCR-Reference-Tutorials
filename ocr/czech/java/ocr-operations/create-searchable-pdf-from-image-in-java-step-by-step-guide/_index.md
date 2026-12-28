@@ -237,6 +237,4 @@ Udělte další krok experimentováním s různými formáty obrázků, úpravou
 
 Pokud vám tento průvodce přišel užitečný, dejte hvězdičku na GitHubu nebo zanechte komentář níže. Šťastné programování a užívejte si převod nudných skenů na plně prohledávatelné dokumenty!  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

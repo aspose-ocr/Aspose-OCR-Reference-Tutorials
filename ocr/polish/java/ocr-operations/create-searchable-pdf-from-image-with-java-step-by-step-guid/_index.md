@@ -44,8 +44,6 @@ Omówimy wszystko: wymagane biblioteki, szczegółowy podział kodu, opcjonalne 
 
 Jeśli masz to wszystko, zanurzmy się.
 
-![Przykład tworzenia przeszukiwalnego PDF](image-placeholder.png "Tworzenie przeszukiwalnego PDF z PNG przy użyciu Aspose OCR")
-
 ## Krok 1: Dodaj Aspose OCR for Java do swojego projektu
 
 Najpierw — Twój projekt potrzebuje pliku JAR Aspose OCR. Najłatwiej pobrać go z Maven Central.

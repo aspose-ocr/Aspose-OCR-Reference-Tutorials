@@ -176,5 +176,3 @@ catch (GpuDeviceNotFoundException)
 次のチャレンジに挑みますか？`GpuOcrEngine` にライブビデオストリームを流し込みリアルタイムレシートスキャンを実装したり、結果を会計 API に統合したりしてみてください。高速 GPU OCR と洗練された C# 設計を組み合わせれば、可能性は無限です。
 
 *Happy coding, and may your OCR be ever swift!*
-
-![画像からテキストを認識するデモスクリーンショット](placeholder-image.png "画像からテキストを認識する例")

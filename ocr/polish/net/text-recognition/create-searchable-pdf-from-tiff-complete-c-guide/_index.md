@@ -38,8 +38,6 @@ W tym tutorialu przejdziemy krok po kroku przez konwersję obrazu do PDF, wyodr�
 
 To wszystko. Bez dodatkowych SDK‑ów, usług zewnętrznych i ukrytych kroków konfiguracyjnych.
 
-![Przykład tworzenia przeszukiwalnego PDF](image-placeholder.png "Podgląd tworzenia przeszukiwalnego PDF")
-
 ## Krok 1 – Inicjalizacja silnika OCR i załadowanie modelu języka angielskiego
 
 Zanim zamienimy obraz w przeszukiwalny tekst, silnik OCR musi wiedzieć, jakiego języka szukać. Aspose OCR dostarcza pakiety językowe, które można ładować w razie potrzeby.

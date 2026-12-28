@@ -110,8 +110,6 @@ Aspose OCR suporta **mais de 50 idiomas**, pode processar **até 500 página
 
 Sem frameworks pesados, sem serviços externos—apenas Java puro e um único JAR de terceiros.
 
-![exemplo de pdf pesquisável](placeholder-image.png "Ilustração de um PDF pesquisável criado a partir de um documento digitalizado")
-
 [exemplo de pdf pesquisável](placeholder-image.png "Ilustração de um PDF pesquisável criado a partir de um documento digitalizado")
 
 *Texto alternativo da imagem:* **pdf pesquisável** ilustração mostrando antes‑e‑depois de um PDF digitalizado transformado em texto pesquisável.

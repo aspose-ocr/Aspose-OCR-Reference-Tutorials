@@ -172,5 +172,3 @@ public class SearchablePdfExample {
 * ตอนนี้คุณมีแพทเทิร์นที่ใช้ซ้ำได้สำหรับ **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, และ **convert jpg to pdf**
 
 ลองใช้กับเอกสารของคุณเอง ปรับการตั้งค่าภาษา หากจำเป็น แล้วให้ OCR ทำงานหนักให้คุณ Happy coding!  
-
-![ตัวอย่างการสร้าง PDF ที่ค้นหาได้](placeholder.png){alt="ตัวอย่างการสร้าง PDF ที่ค้นหาได้"}

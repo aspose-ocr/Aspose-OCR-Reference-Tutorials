@@ -179,8 +179,6 @@ OcrResult part1 = engine.recognize();
 
 ## Riepilogo visivo
 
-![Diagramma che mostra il flusso di riconoscere testo da immagine usando Java OCR con elaborazione parallela](image-placeholder.png "riconoscere testo da immagine")
-
 *Testo alternativo:* “Diagramma che mostra il flusso di riconoscere testo da immagine usando Java OCR con elaborazione parallela”
 
 ---

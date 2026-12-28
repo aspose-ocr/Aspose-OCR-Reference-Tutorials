@@ -174,5 +174,3 @@ Ezek mind ugyanazon az alapon nyugszanak, amelyet most felállítottál.
 * Most már van egy újrahasználható minta a **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, és **convert jpg to pdf** feladatokra.
 
 Próbáld ki a saját dokumentumaiddal, ha szükséges, finomítsd a nyelvi beállításokat, és hagyd, hogy az OCR elvégezze a nehéz munkát. Jó kódolást!  
-
-![Create searchable PDF example](placeholder.png){alt="Kereshető PDF példa"}

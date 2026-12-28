@@ -37,8 +37,6 @@ By the end of this guide you’ll have a ready‑to‑run C# program that takes 
 
 That’s it. No extra native libraries, no external services.
 
-![how to deskew image example](image-placeholder.png)
-
 *(Image alt text: how to deskew image example – before and after processing)*
 
 ## How to Deskew Image – Overview

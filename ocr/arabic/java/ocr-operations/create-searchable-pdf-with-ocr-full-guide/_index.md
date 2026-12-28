@@ -60,8 +60,6 @@ url: /ar/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 
 ---
 
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
-
 ## الخطوة 1: ضبط محرك OCR لإنشاء **PDF قابل للبحث**
 
 أول شيء تحتاج إبلاغه لمحرك OCR هو نوع المخرجات التي تتوقعها. بشكل افتراضي، العديد من SDKs تُنتج نصًا عاديًا أو PDF رستر، وهو غير قابل للبحث. تغيير الصيغة يقوم بالعمل الشاق نيابةً عنك.

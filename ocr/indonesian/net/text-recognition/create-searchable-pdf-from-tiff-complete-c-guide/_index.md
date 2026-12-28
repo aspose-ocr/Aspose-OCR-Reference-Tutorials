@@ -38,8 +38,6 @@ Dalam tutorial ini kami akan membahas cara mengonversi gambar ke PDF, mengekstra
 
 Itu saja. Tidak ada SDK tambahan, tidak ada layanan eksternal, dan tidak ada langkah konfigurasi tersembunyi.
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
-
 ## Langkah 1 – Inisialisasi Mesin OCR dan Muat Model Bahasa Inggris
 
 Sebelum kita dapat mengubah gambar menjadi teks yang dapat dicari, mesin OCR harus mengetahui bahasa apa yang harus dikenali. Aspose OCR dilengkapi dengan paket bahasa yang dapat Anda muat sesuai kebutuhan.

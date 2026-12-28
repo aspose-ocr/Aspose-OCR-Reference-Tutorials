@@ -66,8 +66,6 @@ url: /zh-hant/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu
 
 你只需要 Java 17（或更新版）執行環境以及相容 CUDA 的 GPU；如果沒有 GPU，程式碼會自動回退至 CPU 模式，仍然可以看到 **extract text example** 的執行效果。
 
-![使用 Aspose OCR Java 辨識文字影像](image-placeholder.png "文字影像辨識範例")
-
 *Alt text: 使用 Aspose OCR Java 辨識文字影像*
 
 ## 前置條件 – 需要準備的項目

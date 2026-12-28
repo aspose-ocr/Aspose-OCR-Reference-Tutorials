@@ -132,7 +132,6 @@ Place a high‑resolution file (e.g., `sample-highres.png`) in a folder you can 
 
 > **Pro tip:** If you’re testing on a laptop without a discrete GPU, you can still run the code; the engine will fall back to CPU automatically.
 
-![how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 [how to enable gpu illustration](placeholder.png "Diagram showing Java OCR pipeline with GPU acceleration – how to enable gpu")
 
 ## Step 2 – Create the OCR engine and load the image (extract text from image)

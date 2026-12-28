@@ -224,5 +224,3 @@ namespace ImageToEpubDemo
 动手尝试吧，实验不同的图像质量，让 OCR 引擎为你完成繁重的工作。祝编码愉快！
 
 ---
-
-![在 jpg 中识别文本的输出截图](placeholder-image.png "在 jpg 中识别文本示例")

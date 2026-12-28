@@ -75,7 +75,6 @@ Carregue o PDF de origem com `PdfOcrProcessor`, configure as opções de DPI e i
 
 ---
 
-![Criar exemplo de PDF pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
 [Criar exemplo de PDF pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
 
 ## Visão geral da criação de PDF pesquisável

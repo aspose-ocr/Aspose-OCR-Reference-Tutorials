@@ -230,5 +230,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 هل أنت مستعد للتحدي التالي؟ جرّب إضافة قصّ مناطق الاهتمام، دمج مع Azure Blob storage، أو تغذية مخرجات OCR في خط أنابيب معالجة اللغة الطبيعية. السماء هي الحد، والآن لديك أساس قوي للبناء عليه.
 
 ---
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")

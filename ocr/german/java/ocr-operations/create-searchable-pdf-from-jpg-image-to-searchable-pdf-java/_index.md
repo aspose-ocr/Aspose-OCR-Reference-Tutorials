@@ -175,5 +175,3 @@ All das baut auf derselben Grundlage auf, die Sie gerade eingerichtet haben.
 * Sie haben nun ein wiederverwendbares Muster für **image to searchable PDF**, **recognize text from image**, **extract text from jpg** und **convert jpg to pdf**.
 
 Probieren Sie es mit Ihren eigenen Dokumenten aus, passen Sie bei Bedarf die Spracheinstellungen an und lassen Sie die OCR die schwere Arbeit für Sie erledigen. Viel Spaß beim Coden!  
-
-![Beispiel für durchsuchbares PDF erstellen](placeholder.png){alt="Durchsuchbares PDF erstellen"}

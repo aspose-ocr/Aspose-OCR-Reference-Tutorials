@@ -199,5 +199,3 @@ Je weet nu hoe je **tekst van png** bestanden efficiënt kunt **herkennen** door
 Volgende stappen? Probeer de `Recognize`‑aanroep te vervangen door `ocrEngine.RecognizeAsync` als je niet‑blokerende verwerking nodig hebt, of experimenteer met verschillende beeld‑pre‑processingopties (bijv. binarisatie) die Aspose biedt. Je kunt de OCR‑resultaten ook doorsturen naar een database of een zoekindex voor een full‑text‑search‑oplossing.
 
 Heb je vragen over het verwerken van multi‑page PDF’s, of wil je Aspose OCR vergelijken met Tesseract? Laat een reactie achter of verken onze andere tutorials over **batch OCR C#**, **OCR performance tips**, en **GPU‑gedreven beeldverwerking**. Veel programmeerplezier!  
-
-![Console-uitvoer die herkende tekenaantallen voor PNG‑bestanden toont – tekst van png herkennen met GPU‑versnelling](image-placeholder.png "voorbeeld van console‑output voor herkenning van tekst van png")

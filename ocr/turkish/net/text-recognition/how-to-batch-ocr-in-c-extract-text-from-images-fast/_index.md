@@ -41,8 +41,6 @@ Ekstra hizmet yok, bulut anahtarı yok—sadece yerel olarak çalışan saf C# k
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="toplu OCR iş akışı diyagramı"}
-
 ## Adım 1: Projeyi Kurun ve Aspose.OCR'yi Yükleyin
 
 İlk olarak bir console uygulaması oluşturun (ya da mevcut birini kullanın) ve Aspose.OCR paketini ekleyin:

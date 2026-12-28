@@ -216,5 +216,3 @@ Právě jste dokončili **c# ocr tutorial**, který vás provede **extrahování
 Další kroky? Zkuste výstup OCR předat do vyhledávacího indexu, použít překladatelskou službu nebo jej zkombinovat s Azure Cognitive Services pro ještě bohatší datové toky. Možnosti jsou neomezené, jakmile zvládnete základy konverze obrazu na text v C#.
 
 Šťastné programování a nezapomeňte experimentovat s různou kvalitou obrázků – váš OCR engine vám poděkuje!
-
-![c# ocr tutorial – příklad výstupu OCR na smíšeném skriptu PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")

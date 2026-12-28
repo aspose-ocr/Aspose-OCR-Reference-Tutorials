@@ -174,5 +174,3 @@ public class SearchablePdfExample {
 * अब आपके पास **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, और **convert jpg to pdf** के लिए पुन: उपयोग योग्य पैटर्न है।
 
 इसे अपने दस्तावेज़ों के साथ आज़माएँ, यदि आवश्यक हो तो भाषा सेटिंग्स को समायोजित करें, और OCR को आपके लिए भारी काम करने दें। कोडिंग का आनंद लें!  
-
-![खोज योग्य PDF उदाहरण बनाएं](placeholder.png){alt="खोज योग्य PDF"}

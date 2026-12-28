@@ -48,8 +48,6 @@ Gürültülü bir taramaya bakıp “İsim alanını daha temiz bir şekilde yak
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="İlgi alanı örneği, bir kimlik kartı görüntüsü üzerinde vurgulanmış bir dikdörtgen gösteriyor"}
-
 ## Adım 1: OCR Kütüphanesini Kurun ve İçe Aktarın
 
 İlk olarak, gördüğünüz snippet'e benzer bir `OcrEngine` sınıfı sunan bir kütüphane gerekir. Bu rehberde hayali `ocr` paketini kullanacağız, ancak aynı kavramlar `pytesseract`, `easyocr` ya da dil ve ROI ayarlamanıza izin veren herhangi bir sarmalayıcı için geçerlidir.

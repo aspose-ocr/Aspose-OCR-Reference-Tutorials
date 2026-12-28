@@ -237,6 +237,4 @@ Tedd meg a következő lépést: kísérletezz különböző képformátumokkal,
 
 Ha hasznosnak találtad ezt az útmutatót, csillagozd a GitHub‑on vagy hagyj megjegyzést alul. Boldog kódolást, és élvezd, ahogy a unalmas beolvasások teljesen kereshető dokumentumokká válnak!  
 
-![Kereshető PDF példakép képernyőképe](placeholder-image.png "kereshető pdf példa")
-
 ---

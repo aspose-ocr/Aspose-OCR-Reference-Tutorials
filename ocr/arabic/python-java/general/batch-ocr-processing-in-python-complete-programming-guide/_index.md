@@ -221,8 +221,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## نظرة بصرية عامة
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *نص بديل للصورة:* *مخطط تدفق معالجة دفعة OCR يوضح إنشاء قائمة الملفات، تنفيذ OCR المتوازي، وتلخيص النتائج.*
 
 ---

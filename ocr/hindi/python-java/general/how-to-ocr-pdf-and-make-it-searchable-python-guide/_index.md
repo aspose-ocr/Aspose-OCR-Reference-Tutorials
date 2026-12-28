@@ -214,5 +214,3 @@ for src in glob.glob("scans/*.pdf"):
 क्या आपके पास **ocr scanned pdf python** से जुड़ा कोई और सवाल है या ट्रिकी स्कैन को ट्रबलशूट करने में मदद चाहिए? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="ocr pdf का उदाहरण"}

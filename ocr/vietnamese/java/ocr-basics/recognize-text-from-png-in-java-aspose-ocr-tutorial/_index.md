@@ -38,8 +38,6 @@ Trong vài phút tới, chúng ta sẽ tạo một chương trình Java nhỏ, t
 
 Hết rồi. Nếu bạn đã có những thứ trên, chúng ta có thể bắt đầu ngay vào giải pháp.
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Mã Java để nhận dạng văn bản từ png bằng Aspose OCR"}
-
 ## Các bước thực hiện: nhận dạng văn bản từ png
 
 Dưới đây chúng tôi chia việc triển khai thành các phần rõ ràng, dễ quản lý. Mỗi phần là một tiêu đề H2, vì vậy bạn có thể nhảy thẳng tới phần mình quan tâm.

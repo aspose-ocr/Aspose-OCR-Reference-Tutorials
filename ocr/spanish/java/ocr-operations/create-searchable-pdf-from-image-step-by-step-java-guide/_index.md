@@ -176,4 +176,3 @@ Acabamos de cubrir todo lo que necesitas para **create searchable PDF** a partir
 ¿Listo para el siguiente paso? Prueba procesar por lotes una carpeta de recibos escaneados, o combina este flujo de trabajo con un disparador de almacenamiento en la nube (AWS Lambda, Azure Functions) para automatizar canalizaciones de ingestión de documentos. Las posibilidades son infinitas—¡adelante y experimenta!
 
 Si encuentras algún problema o tienes ideas para mejoras, deja un comentario abajo. ¡Feliz codificación!  
-![Diagrama que muestra el flujo: image → OCR engine → searchable PDF](image-placeholder.png "diagrama de flujo crear searchable pdf")

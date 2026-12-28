@@ -216,5 +216,3 @@ Från och med nu kan du:
 Lycka till med kodningen, och må dina OCR‑pipelines alltid vara precisa!  
 
 ---  
-
-![Skärmbild av extraherad flerspråkig text – exempel på extrahera text från bild](image-placeholder.png "exempel på extrahera text från bild")

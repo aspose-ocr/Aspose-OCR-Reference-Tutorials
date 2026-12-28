@@ -69,8 +69,6 @@ I den här **java ocr tutorial** går vi igenom ett komplett, körbart exempel s
 
 Allt du behöver är en Java 17 (eller senare) runtime och ett CUDA‑kompatibelt GPU; om du inte har ett, kommer koden smidigt att falla tillbaka till CPU‑läge, så du fortfarande kan se **extract text example** i aktion.
 
-![känna igen textbild med Aspose OCR Java](image-placeholder.png "exempel på känna igen textbild")
-
 *Alt text: känna igen textbild med Aspose OCR Java*
 
 ## Förutsättningar – Vad du behöver ha redo

@@ -212,5 +212,3 @@ Aspose OCR’ın GPU motorunu C# üzerinden kullanırken **GPU bellek sınırın
 Sırada ne var? Daha büyük görüntüler, farklı diller ya da birden fazla `OcrEngine` örneğini paralel çalıştırmayı deneyin—her örneğin `MaxMemory` değerinin toplam VRAM bütçesi içinde kaldığından emin olun. Bu rehberi faydalı bulduysanız ekip arkadaşlarınızla paylaşın veya bir sorunla karşılaşırsanız yorum bırakın.
 
 Kodlamanın tadını çıkarın, GPU’nuz serin kalsın! 
-
-![GPU bellek sınırı ayarlama örneği](placeholder-image.png "GPU bellek sınırı ayarlama örneği")

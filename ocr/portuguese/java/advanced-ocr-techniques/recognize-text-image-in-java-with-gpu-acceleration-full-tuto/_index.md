@@ -71,8 +71,6 @@ Tudo que você precisa é de um runtime Java 17 (ou superior) e uma GPU compat
 
 ---
 
-![reconhecer imagem de texto usando Aspose OCR Java](image-placeholder.png "exemplo de reconhecer imagem de texto")
-
 *Texto alternativo: reconhecer imagem de texto usando Aspose OCR Java*
 
 ## Pré-requisitos – O que ter pronto

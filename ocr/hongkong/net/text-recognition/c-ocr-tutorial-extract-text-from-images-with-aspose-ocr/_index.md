@@ -212,5 +212,3 @@ A: 先將每頁 PDF 轉成影像（例如使用 `Aspose.PDF`），再將影像�
 接下來的步驟是什麼？試著把 OCR 輸出送入搜尋索引、翻譯服務，或與 Azure Cognitive Services 結合，打造更豐富的資料管線。只要掌握了 C# 圖片轉文字的基礎，未來的可能性無限。
 
 祝開發順利，別忘了嘗試不同品質的影像——你的 OCR 引擎會感謝你的！ 
-
-![c# ocr 教學 – 混合文字 PNG 的 OCR 輸出範例](placeholder-image.png "c# ocr 教學 – OCR 結果截圖")

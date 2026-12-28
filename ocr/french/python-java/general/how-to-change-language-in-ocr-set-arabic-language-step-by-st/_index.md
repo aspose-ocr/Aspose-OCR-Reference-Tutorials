@@ -69,8 +69,6 @@ Changer la langue est essentiellement une danse en trois étapes :
 
 Voici un script minimal, entièrement exécutable, qui illustre ces étapes.
 
-![Capture d'écran du changement de langue dans l'OCR](image-placeholder.png "Exemple de changement de langue dans l'OCR")
-
 ## Étape 1 : créer ou obtenir l’instance du moteur OCR
 
 Tout d’abord, nous avons besoin d’un moteur. Dans les projets réels, le moteur peut être créé ailleurs et transmis ; pour plus de clarté, nous l’instancierons ici même.

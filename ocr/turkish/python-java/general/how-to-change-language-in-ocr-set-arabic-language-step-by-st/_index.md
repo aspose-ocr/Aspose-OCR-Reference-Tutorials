@@ -67,8 +67,6 @@ Dili değiştirmek temelde üç adımlı bir süreçtir:
 
 Aşağıda bu adımları gösteren minimal, tamamen çalıştırılabilir bir betik bulunmaktadır.
 
-![OCR'da dil değiştirme ekran görüntüsü](image-placeholder.png "OCR'da dil değiştirme örneği")
-
 ## Adım 1: OCR Motoru Örneğini Oluşturun veya Edinin
 
 İlk olarak bir motor gerekir. Gerçek projelerde motor başka bir yerde oluşturulup etrafa dağıtılabilir; açıklık olması açısından burada doğrudan örnekleyelim.

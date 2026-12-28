@@ -44,8 +44,6 @@ Wir decken alles ab: benötigte Bibliotheken, Code‑für‑Code‑Erklärung, o
 
 Wenn Sie das haben, legen wir los.
 
-![Beispiel für durchsuchbares PDF](image-placeholder.png "Durchsuchbares PDF aus PNG mit Aspose OCR")
-
 ## Schritt 1: Aspose OCR für Java zu Ihrem Projekt hinzufügen
 
 Zuerst muss Ihr Projekt das Aspose OCR‑JAR enthalten. Am einfachsten holen Sie es aus Maven Central.

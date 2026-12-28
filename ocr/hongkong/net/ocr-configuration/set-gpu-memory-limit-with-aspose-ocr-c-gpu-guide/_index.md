@@ -208,5 +208,3 @@ class GpuDemo
 接下來可以做什麼？試著使用更大的影像、不同的語言，或甚至平行化多個 `OcrEngine` 實例——只要記得將每個實例的 `MaxMemory` 控制在總 VRAM 預算內。若你覺得本指南對你有幫助，請與同事分享，或在遇到問題時留下評論。
 
 祝開發順利，願你的 GPU 保持涼爽！
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

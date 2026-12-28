@@ -187,5 +187,3 @@ Chúng tôi vừa vừa trình bày mọi thứ bạn cần để **tạo PDF c�
 Sẵn sàng cho bước tiếp theo? Hãy thử xử lý hàng loạt một thư mục các biên lai đã quét, hoặc kết hợp quy trình này với một trigger lưu trữ đám mây (AWS Lambda, Azure Functions) để tự động hoá các pipeline nhập tài liệu. Các khả năng là vô hạn—tiến lên và thử nghiệm!
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Happy coding!  
-
-![Sơ đồ mô tả luồng: hình ảnh → engine OCR → PDF có thể tìm kiếm](image-placeholder.png "luồng tạo PDF có thể tìm kiếm")

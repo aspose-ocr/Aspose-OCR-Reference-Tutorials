@@ -43,8 +43,6 @@ Her şeyi ele alacağız: gerekli kütüphaneler, kod satır satır açıklamas�
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![Aranabilir PDF oluşturma örneği](image-placeholder.png "Aspose OCR kullanarak PNG'den aranabilir PDF oluşturma")
-
 ## Adım 1: Projenize Aspose OCR for Java'ı Ekleyin
 
 İlk olarak—projenizin Aspose OCR JAR'ına ihtiyacı var. En kolay yol, Maven Central'dan çekmektir.

@@ -147,8 +147,6 @@ Data tables and figures follow.
 아래는 프로세스를 간단히 나타낸 흐름도입니다.  
 *Alt text:* “Aspose OCR 배치 처리(C#)를 사용해 이미지에서 텍스트를 추출하는 과정을 보여주는 다이어그램”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(정적 사이트에 이 튜토리얼을 게시한다면, placeholder를 실제 SVG 또는 PNG 파일로 교체하세요.)*
 
 ## Frequently Asked Questions

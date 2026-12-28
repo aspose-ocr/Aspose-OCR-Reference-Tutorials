@@ -215,5 +215,3 @@ Dari sini Anda dapat:
 Selamat coding, semoga pipeline OCR Anda selalu akurat!  
 
 ---  
-
-![Tangkapan layar teks multibahasa yang diekstrak – contoh ekstrak teks dari gambar](image-placeholder.png "contoh ekstrak teks dari gambar")

@@ -221,8 +221,6 @@ Run the script with `python batch_ocr.py` and watch the terminal fill with conci
 
 ## Visual Overview
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Image alt text:* *Batch OCR processing flow diagram showing file list creation, parallel OCR execution, and result summarization.*
 
 ---

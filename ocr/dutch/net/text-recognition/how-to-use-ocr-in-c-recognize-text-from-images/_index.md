@@ -232,5 +232,3 @@ We hebben **hoe je OCR kunt gebruiken** in C# behandeld, van het laden van een l
 Klaar voor de volgende uitdaging? Probeer region‑of‑interest bijsnijden toe te voegen, integreren met Azure Blob‑opslag, of de OCR‑output in een natural‑language‑processing‑pipeline te voeren. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om op voort te bouwen.
 
 ---
-
-![Diagram die de OCR‑stroom toont: licentie laden → engine maken → afbeeldingstream laden → herkennen → tekst outputten](image-placeholder.png "hoe OCR te gebruiken om tekst uit afbeelding te herkennen")

@@ -244,5 +244,3 @@ Je hebt nu een volledige, end‑to‑end oplossing voor **hoe je PDF OCR't** met
 Klaar voor de volgende stap? Probeer de OCR‑output te voeden aan een full‑text zoekmachine zoals Lucene.NET, of genereer doorzoekbare PDF’s door de herkende tekst over de originele afbeeldingen te leggen. De mogelijkheden zijn eindeloos, en jij hebt nu de tools om ze te realiseren.
 
 ---
-
-![voorbeeld van hoe pdf te OCR'en](image-placeholder.png "Illustratie van OCR‑verwerking op een PDF‑pagina")

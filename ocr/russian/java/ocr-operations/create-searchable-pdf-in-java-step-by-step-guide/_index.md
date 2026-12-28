@@ -77,7 +77,6 @@ url: /ru/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![Создать пример поискового PDF](image-placeholder.png "пример создания поискового pdf")
 [Создать пример поискового PDF](image-placeholder.png "пример создания поискового pdf")
 
 ## Создание поискового pdf – обзор

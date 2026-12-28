@@ -38,8 +38,6 @@ När du är klar har du ett färdigt C#‑program som tar en sned, prickig PNG, 
 
 Det är allt. Inga extra inhemska bibliotek, inga externa tjänster.
 
-![how to deskew image example](image-placeholder.png)
-
 *(Bildtext: exempel på hur man deskewar bild – före och efter bearbetning)*
 
 ## Så här deskewar du en bild – Översikt

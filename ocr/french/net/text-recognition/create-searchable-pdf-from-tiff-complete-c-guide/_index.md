@@ -39,8 +39,6 @@ Dans ce tutoriel, nous allons parcourir la conversion d’une image en PDF, l’
 
 C’est tout. Aucun SDK supplémentaire, aucun service externe, et aucune étape de configuration cachée.
 
-![Exemple de PDF recherchable](image-placeholder.png "Aperçu du PDF recherchable")
-
 ## Étape 1 – Initialiser le moteur OCR et charger le modèle anglais
 
 Avant de pouvoir transformer une image en texte recherchable, le moteur OCR doit savoir quelle langue rechercher. Aspose OCR est fourni avec des packs de langues que vous pouvez charger à la demande.

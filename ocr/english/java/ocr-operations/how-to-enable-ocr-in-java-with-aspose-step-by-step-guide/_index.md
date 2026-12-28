@@ -194,8 +194,6 @@ This pattern keeps the same engine alive, re‑using the configuration you set e
 
 ## Visual Overview
 
-![how to enable OCR example screenshot](image-placeholder.png "how to enable OCR example")
-
 *The image above illustrates the flow: load image → enable spell‑corrector → recognize → output.*
 
 ## Recap: What We Covered

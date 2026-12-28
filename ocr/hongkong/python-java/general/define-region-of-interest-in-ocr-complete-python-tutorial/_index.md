@@ -45,8 +45,6 @@ url: /zh-hant/python-java/general/define-region-of-interest-in-ocr-complete-pyth
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="定義感興趣區域範例，顯示在身分證圖像上以高亮矩形標示的區域"}
-
 ## 步驟 1：安裝並匯入 OCR 函式庫
 
 首先，你需要一個提供 `OcrEngine` 類別的函式庫，類似前面示範的程式碼。這裡我們使用虛構的 `ocr` 套件，概念同樣適用於 `pytesseract`、`easyocr` 或任何允許設定語言與 ROI 的封裝。

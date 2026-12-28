@@ -41,8 +41,6 @@ url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![διαδικασία batch OCR](placeholder.png){alt="διάγραμμα διαδικασίας batch OCR"}
-
 ## Βήμα 1: Ρυθμίστε το Έργο και Εγκαταστήστε το Aspose.OCR
 
 Πρώτα απ' όλα, δημιουργήστε μια εφαρμογή console (ή χρησιμοποιήστε μια υπάρχουσα) και προσθέστε το πακέτο Aspose.OCR:

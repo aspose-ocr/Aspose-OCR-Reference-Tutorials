@@ -176,5 +176,3 @@ Vi har just gått igenom allt du behöver för att **create searchable PDF**‑f
 Redo för nästa steg? Prova batch‑bearbetning av en mapp med skannade kvitton, eller kombinera detta arbetsflöde med en molnlagringstrigger (AWS Lambda, Azure Functions) för att automatisera dokument‑intags‑pipelines. Möjligheterna är oändliga—kör igång och experimentera!
 
 Om du stöter på problem eller har idéer för förbättringar, lämna en kommentar nedan. Happy coding!  
-
-![Diagram som visar flödet: bild → OCR‑motor → searchable PDF](image-placeholder.png "skapa searchable pdf flödesschema")

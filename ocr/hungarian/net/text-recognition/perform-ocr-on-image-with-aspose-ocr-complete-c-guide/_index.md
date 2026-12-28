@@ -40,8 +40,6 @@ Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **konv
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## OCR végrehajtása képen – Lépésről‑lépésre megvalósítás
 
 Az alábbiakban a teljes, futtatható kód található. Nyugodtan másold be egy új konzolprojektbe, nyomd le az F5‑öt, és nézd meg a varázslatot.

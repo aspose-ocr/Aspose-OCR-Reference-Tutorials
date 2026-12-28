@@ -49,8 +49,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉ
 
 Nếu bạn đã có những thứ này, tuyệt vời—hãy bắt đầu.
 
-![how to batch OCR workflow](image-placeholder.png){alt="luồng công việc batch OCR"}
-
 ## Bước 1 – Khởi Tạo Engine OCR (cách batch OCR)
 
 Trước khi chúng ta có thể xử lý bất kỳ thứ gì, chúng ta cần một thể hiện của engine OCR. Hãy nghĩ nó như “bộ não” sẽ đọc mỗi ảnh và xuất ra văn bản. Khởi tạo một lần và tái sử dụng nó cho toàn bộ batch là mẫu hiệu quả nhất.

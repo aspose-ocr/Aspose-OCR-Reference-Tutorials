@@ -70,8 +70,6 @@ url: /hi/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 
 ---
 
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
-
 *Alt text: Aspose OCR Java का उपयोग करके टेक्स्ट इमेज को पहचानें*
 
 ## पूर्वापेक्षाएँ – क्या तैयार रखें

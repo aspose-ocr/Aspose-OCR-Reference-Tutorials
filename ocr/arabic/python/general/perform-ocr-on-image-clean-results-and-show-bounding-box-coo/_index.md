@@ -42,8 +42,6 @@ url: /ar/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![مثال على إجراء OCR على الصورة](image-placeholder.png "مثال على إجراء OCR على الصورة")
-
 *نص بديل: مخطط يوضح كيفية إجراء OCR على الصورة وتصور إحداثيات الصناديق المحيطة*
 
 ## الخطوة 1 – إجراء OCR على الصورة والحصول على المناطق المهيكلة

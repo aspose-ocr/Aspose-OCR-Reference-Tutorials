@@ -179,8 +179,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![検索可能なPDFの例](placeholder-image.png){: .align-center alt="検索可能なPDFの例"}
-
 *上のスクリーンショットは、隠しテキスト層が有効になった状態でビューアで開かれた検索可能な PDF を示しています。*
 
 ---

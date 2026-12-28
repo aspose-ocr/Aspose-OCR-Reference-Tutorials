@@ -39,8 +39,6 @@ url: /ru/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 
 Вот и всё. Если у вас есть всё перечисленное, мы можем сразу перейти к решению.
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Java code to recognize text from png using Aspose OCR"}
-
 ## Пошагово: распознавание текста из png
 
 Ниже мы разбиваем реализацию на понятные, управляемые части. Каждая часть — это заголовок уровня H2, поэтому вы можете сразу перейти к интересующему вас разделу.

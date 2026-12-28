@@ -40,8 +40,6 @@ En este tutorial recorreremos un ejemplo del mundo real que no solo **convertir 
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## Realizar OCR en Imagen – Implementación Paso a Paso
 
 A continuación tienes el código completo y ejecutable. Siéntete libre de copiar‑pegarlo en un nuevo proyecto de consola, presionar F5 y observar la magia.

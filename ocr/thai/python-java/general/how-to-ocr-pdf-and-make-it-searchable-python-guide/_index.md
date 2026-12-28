@@ -198,5 +198,3 @@ for src in glob.glob("scans/*.pdf"):
 มีคำถามเพิ่มเติมเกี่ยวกับ **ocr scanned pdf python** หรืออยากขอความช่วยเหลือในการแก้ปัญหาการสแกนที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}

@@ -103,8 +103,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 यह आउटपुट साबित करता है कि आपने सफलतापूर्वक **extract text from PDF** और **recognize text from PDF** Aspose OCR का उपयोग करके किया है। अब आप इन स्ट्रिंग्स को डेटाबेस, सर्च इंडेक्स, या किसी भी डाउनस्ट्रीम NLP पाइपलाइन में पाइप कर सकते हैं।
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *Image alt text:* **how to ocr pdf example** – प्रत्येक पेज के पहचाने गए टेक्स्ट का कंसोल आउटपुट दिखाता है।
 
 ## स्कैन किए गए PDF को टेक्स्ट में बदलें – आउटपुट सहेजना

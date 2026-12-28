@@ -131,8 +131,6 @@ Terms and Conditions
 
 Αυτή είναι η ουσία — **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε μια στοίβα σαρωμένων PDF ή JPEG σε αναζητήσιμο, επεξεργάσιμο κείμενο.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Προαιρετικό: Βελτιστοποίηση Ακρίβειας – Όταν **Extract Text from Images** Χρειάζεται Ενίσχυση

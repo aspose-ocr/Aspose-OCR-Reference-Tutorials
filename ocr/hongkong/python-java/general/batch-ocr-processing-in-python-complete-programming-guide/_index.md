@@ -219,8 +219,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## 視覺概覽
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *圖片說明：* *批次 OCR 處理流程圖，展示檔案清單建立、平行 OCR 執行與結果彙總的步驟。*
 
 ---

@@ -176,5 +176,3 @@ Toutes ces actions s’appuient sur la même base que vous venez de mettre en pl
 * Vous disposez désormais d’un modèle réutilisable pour **image vers PDF consultable**, **reconnaître le texte à partir d’une image**, **extraire du texte d’un jpg**, et **convertir jpg en pdf**.
 
 Testez-le avec vos propres documents, ajustez les paramètres de langue si nécessaire, et laissez l’OCR faire le gros du travail. Bon codage !  
-
-![Create searchable PDF example](placeholder.png){alt="Créer un PDF consultable"}

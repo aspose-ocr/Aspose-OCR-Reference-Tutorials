@@ -189,5 +189,3 @@ If you’re curious about the next steps, try:
 * **Integrating with Azure Search** – index the extracted strings for fast document retrieval.
 
 Give it a spin, tweak the settings, and let the OCR do the heavy lifting for you. Happy coding!  
-
-![convert image to text example](placeholder-image.png){alt="convert image to text example"}

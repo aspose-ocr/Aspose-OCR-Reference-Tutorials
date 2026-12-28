@@ -39,8 +39,6 @@ W tym samouczku przeprowadzimy Cię przez cały proces: od wczytania obrazu do O
 
 Nie są wymagane dodatkowe biblioteki; Aspose zajmuje się ciężką pracą w tle.
 
-![przykład konwersji obrazu do JSON](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "przykład konwersji obrazu do JSON")
-
 ## Krok 1 – Zainstaluj i odwołaj się do Aspose OCR
 
 Zanim będziesz mógł **wczytać obraz do OCR**, potrzebujesz biblioteki, która faktycznie komunikuje się z silnikiem OCR.

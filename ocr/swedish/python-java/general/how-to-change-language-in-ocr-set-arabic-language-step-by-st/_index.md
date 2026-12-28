@@ -67,8 +67,6 @@ Att byta språk är i princip en trestegs‑dans:
 
 Nedan är ett minimalt, fullt körbart skript som demonstrerar dessa steg.
 
-![Skärmbild som visar hur man ändrar språk i OCR](image-placeholder.png "Exempel på hur man ändrar språk i OCR")
-
 ## Steg 1: Skapa eller hämta OCR-motorn
 
 Först behöver vi en motor. I riktiga projekt kan motorn skapas någon annanstans och passeras runt; för tydlighetens skull instansierar vi den här.

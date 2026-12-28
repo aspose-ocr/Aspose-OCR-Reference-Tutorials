@@ -131,7 +131,6 @@ Letakkan file resolusi tinggi (misalnya `sample-highres.png`) di folder yang dap
 
 > **Tips Pro:** Jika Anda menguji pada laptop tanpa GPU terpisah, Anda tetap dapat menjalankan kode; mesin akan otomatis beralih ke CPU.
 
-![ilustrasi cara mengaktifkan gpu](placeholder.png "Diagram yang menunjukkan pipeline OCR Java dengan percepatan GPU – cara mengaktifkan gpu")
 [ilustrasi cara mengaktifkan gpu](placeholder.png "Diagram yang menunjukkan pipeline OCR Java dengan percepatan GPU – cara mengaktifkan gpu")
 
 ## Langkah 2 – Buat mesin OCR dan muat gambar (ekstrak teks dari gambar)

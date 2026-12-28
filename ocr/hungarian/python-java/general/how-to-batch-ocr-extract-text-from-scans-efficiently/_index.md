@@ -48,8 +48,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 
 Ha már megvannak ezek, nagyszerű – merüljünk el.
 
-![hogyan kötegelt OCR munkafolyamat](image-placeholder.png){alt="hogyan kötegelt OCR munkafolyamat"}
-
 ## 1. lépés – Az OCR motor inicializálása (hogyan kötegelt OCR)
 
 Mielőtt bármit feldolgoznánk, szükségünk van egy OCR motor példányra. Gondolj rá úgy, mint egy „agyra”, amely minden képet beolvas és szöveget ad vissza. Egyszeri inicializálása és a teljes köteg során újra‑használata a leghatékonyabb mintázat.

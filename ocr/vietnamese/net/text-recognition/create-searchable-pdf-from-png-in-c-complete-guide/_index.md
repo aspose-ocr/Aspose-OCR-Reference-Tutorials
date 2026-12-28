@@ -36,8 +36,6 @@ Kết thúc, bạn sẽ có một đoạn mã duy nhất, có thể tái sử d�
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Tạo PDF có thể tìm kiếm từ PNG bằng C#"}
-
 ## Bước 1 – Cài đặt và Tham chiếu Aspose OCR cho C#
 
 First things first: you need the Aspose OCR NuGet package. Open your terminal (or Package Manager Console) and run:

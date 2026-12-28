@@ -220,7 +220,6 @@ Dari sini Anda dapat menjelajahi topik terkait seperti **mengenali teks dari JPE
 --- 
 
 *Image illustrating the code output*  
-![perform OCR on image Java example](image-placeholder.png){alt="perform OCR on image using Aspose OCR Java"}
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 

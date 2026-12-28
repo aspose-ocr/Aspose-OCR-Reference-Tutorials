@@ -235,6 +235,4 @@ class Program
 
 ---
 
-![convert image to text example](image-placeholder.png "convert image to text")
-
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें और हम साथ में ट्रबलशूट करेंगे।*

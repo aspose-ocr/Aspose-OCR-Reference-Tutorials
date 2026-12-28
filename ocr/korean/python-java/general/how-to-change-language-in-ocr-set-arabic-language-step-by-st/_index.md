@@ -67,8 +67,6 @@ OCR 엔진에서 언어를 변경하는 것은 다국어 문서를 다루기 시
 
 아래는 이러한 단계를 보여주는 최소한의 완전 실행 가능한 스크립트입니다.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## Step 1: Create or Obtain the OCR Engine Instance
 
 먼저 엔진이 필요합니다. 실제 프로젝트에서는 엔진이 다른 곳에서 생성되어 전달될 수 있지만, 명확성을 위해 여기서 바로 인스턴스화합니다.

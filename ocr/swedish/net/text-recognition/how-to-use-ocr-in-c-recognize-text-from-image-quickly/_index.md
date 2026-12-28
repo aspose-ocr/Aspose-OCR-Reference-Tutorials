@@ -280,5 +280,3 @@ Från och med nu kan du:
 Så kör koden, experimentera med olika bildkvaliteter och låt motorn göra det tunga arbetet. Om du stöter på problem finns communityn (och Asposes dokumentation) bara ett sök bort. Lycka till med kodandet!
 
 ---
-
-![exempel på hur man använder OCR‑skärmdump](placeholder-image.png "exempel på hur man använder OCR i C#") 

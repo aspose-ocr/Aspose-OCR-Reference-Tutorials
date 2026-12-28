@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 यदि आपको विज़ुअल एड्स पसंद हैं, तो यहाँ एक त्वरित डायग्राम है (केवल उदाहरण के लिए)। Alt टेक्स्ट SEO के लिए विशेष रूप से ऑप्टिमाइज़ किया गया है:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *Alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जिससे सर्च इंजन और AI असिस्टेंट दोनों इमेज को समझ सकें।*
 
 ## पुनरावलोकन – क्यों यह तरीका शानदार है

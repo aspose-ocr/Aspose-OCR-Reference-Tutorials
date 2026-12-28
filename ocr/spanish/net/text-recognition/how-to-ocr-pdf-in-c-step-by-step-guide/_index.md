@@ -244,5 +244,3 @@ You now have a complete, end‑to‑end answer to **how to OCR PDF** using C#. T
 Ready for the next step? Try feeding the OCR output into a full‑text search engine like Lucene.NET, or generate searchable PDFs by overlaying the recognized text onto the original images. The sky’s the limit, and you’ve just earned the tools to get there.
 
 ---
-
-![ejemplo de cómo ocr pdf](image-placeholder.png "Ilustración del procesamiento OCR en una página PDF")

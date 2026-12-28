@@ -30,8 +30,6 @@ Pernah perlu **create searchable PDF** dari faktur yang hanya berupa kertas teta
 
 Dalam panduan ini kami akan menjelaskan semua yang Anda perlukan untuk **convert scanned pdf** menjadi PDF yang sepenuhnya dapat dicari, menjelaskan mengapa setiap langkah penting, dan bahkan menunjukkan cara **extract text from pdf** jika Anda lebih suka string mentah daripada output PDF. Pada akhir, Anda akan memiliki potongan kode yang dapat digunakan kembali yang menangani masalah umum “PDF hanya gambar” dan beberapa tips untuk kasus tepi.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## Apa yang Anda Butuhkan
 
 - .NET 6.0 atau lebih baru (API berfungsi di .NET Core, .NET Framework, dan .NET 5+)

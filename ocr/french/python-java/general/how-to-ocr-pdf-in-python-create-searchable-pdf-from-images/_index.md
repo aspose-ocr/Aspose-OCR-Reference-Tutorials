@@ -275,8 +275,6 @@ En résumé, vous savez maintenant **comment OCR un PDF** en transformant une si
 
 Testez-le avec vos propres factures, reçus ou contrats numérisés. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou consultez la documentation officielle du SDK — elle regorge généralement d’exemples supplémentaires. Bon codage, et profitez de votre nouvelle capacité à rendre n’importe quelle image instantanément interrogeable ! 
 
-![Exemple de comment OCR un PDF montrant l’image originale et la superposition du PDF recherché](placeholder.png "Exemple de comment OCR un PDF montrant l’image originale et la superposition du PDF recherché")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.

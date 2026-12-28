@@ -130,7 +130,6 @@ Umieść plik wysokiej rozdzielczości (np. `sample-highres.png`) w folderze, do
 
 > **Pro tip:** Jeśli testujesz na laptopie bez dedykowanego GPU, kod nadal się uruchomi; silnik automatycznie przełączy się na CPU.
 
-![ilustracja jak włączyć GPU](placeholder.png "Diagram przedstawiający potok Java OCR z przyspieszeniem GPU – jak włączyć GPU")
 [ilustracja jak włączyć GPU](placeholder.png "Diagram przedstawiający potok Java OCR z przyspieszeniem GPU – jak włączyć GPU")
 
 ## Krok 2 – Utwórz silnik OCR i załaduj obraz (wyodrębnij tekst z obrazu)

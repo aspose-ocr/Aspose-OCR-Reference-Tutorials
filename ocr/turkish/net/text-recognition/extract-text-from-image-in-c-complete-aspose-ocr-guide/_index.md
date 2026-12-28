@@ -147,8 +147,6 @@ Artık **görüntüden metin çıkarma** işlemini gerçekleştirdiniz ve **tara
 Aşağıda süreci gösteren basit bir akış diyagramı bulunmaktadır.  
 *Alt metin:* “Aspose OCR toplu işleme ile C#’ta görüntüden metin çıkarma sürecini gösteren diyagram”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Bu öğreticiyi statik bir siteye yayınlıyorsanız, yer tutucuyu gerçek bir SVG veya PNG ile değiştirin.)*
 
 ## Sıkça Sorulan Sorular

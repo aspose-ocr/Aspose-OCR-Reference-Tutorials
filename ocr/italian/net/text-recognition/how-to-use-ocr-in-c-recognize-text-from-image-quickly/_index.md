@@ -280,5 +280,3 @@ Da qui puoi:
 Quindi avanti—prova il codice, sperimenta con diverse qualità di immagine e lascia che il motore faccia il lavoro pesante. Se incontri problemi, la community (e la documentazione di Aspose) è a un click di distanza. Buon coding!  
 
 ---
-
-![screenshot dell'esempio di come usare OCR](placeholder-image.png "esempio di come usare OCR in C#")

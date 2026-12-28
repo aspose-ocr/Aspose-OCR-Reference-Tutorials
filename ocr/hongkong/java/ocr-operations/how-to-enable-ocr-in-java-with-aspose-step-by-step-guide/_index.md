@@ -188,8 +188,6 @@ System.out.println(fullText);
 
 ## 視覺概覽
 
-![如何啟用 OCR 範例截圖](image-placeholder.png "如何啟用 OCR 範例")
-
 *上圖說明了流程：載入影像 → 啟用拼寫校正器 → 辨識 → 輸出。*
 
 ## 重點回顧：我們涵蓋了什麼

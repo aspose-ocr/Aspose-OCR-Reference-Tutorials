@@ -36,8 +36,6 @@ Sonunda, herhangi bir .NET projesine ekleyebileceğiniz tek bir yeniden kullanı
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="C# kullanarak PNG'den aranabilir PDF oluşturma"}
-
 ## Adım 1 – Aspose OCR'yi C# için Yükleyin ve Referans Verin
 
 İlk olarak, Aspose OCR NuGet paketine ihtiyacınız var. Terminalinizi (veya Package Manager Console) açın ve şu komutu çalıştırın:

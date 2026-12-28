@@ -172,5 +172,3 @@ public class SearchablePdfExample {
 * 现在你拥有了 **image to searchable PDF**、**recognize text from image**、**extract text from jpg** 和 **convert jpg to pdf** 的可复用模式。
 
 尝试使用自己的文档运行一下，必要时调整语言设置，让 OCR 为你完成繁重的文字识别工作。祝编码愉快！  
-
-![Create searchable PDF example](placeholder.png){alt="创建可搜索 PDF 示例"}

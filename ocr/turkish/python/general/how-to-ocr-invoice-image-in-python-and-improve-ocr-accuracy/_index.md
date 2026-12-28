@@ -226,8 +226,6 @@ Artık Python’da **ocr invoice image** dosyalarını OCR‑layıp, açık kayn
 
 Keyifli kodlamalar ve fatura‑işleme güvenilirliğinizdeki artışı deneyimleyin!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="AI post‑processörlü OCR fatura görseli işleme hattını gösteren diyagram"}
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.

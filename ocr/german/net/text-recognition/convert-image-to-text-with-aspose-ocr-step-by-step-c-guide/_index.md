@@ -235,6 +235,4 @@ Bereit für den nächsten Schritt? Experimentieren Sie mit der Konvertierung meh
 
 ---
 
-![Beispiel für Bild zu Text konvertieren](image-placeholder.png "Bild zu Text konvertieren")
-
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar und wir helfen gemeinsam bei der Fehlersuche.*

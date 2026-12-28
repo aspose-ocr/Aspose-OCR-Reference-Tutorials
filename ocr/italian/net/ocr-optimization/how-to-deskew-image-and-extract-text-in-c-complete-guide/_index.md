@@ -39,8 +39,6 @@ Alla fine di questa guida avrai un programma C# pronto all'uso che prende un PNG
 
 Questo è tutto. Nessuna libreria nativa aggiuntiva, nessun servizio esterno.
 
-![esempio di come correggere l'inclinazione dell'immagine – prima e dopo l'elaborazione](image-placeholder.png)
-
 *(Testo alternativo dell'immagine: esempio di come correggere l'inclinazione dell'immagine – prima e dopo l'elaborazione)*
 
 ## Come correggere l'inclinazione di un'immagine – Panoramica

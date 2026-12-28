@@ -240,5 +240,3 @@ Want to go deeper? Try experimenting with:
 - Integrating the output with a search index like Elasticsearch for fast document retrieval  
 
 If you hit any snags or have ideas for extensions, drop a comment below. Happy coding, and enjoy turning pictures into searchable text! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

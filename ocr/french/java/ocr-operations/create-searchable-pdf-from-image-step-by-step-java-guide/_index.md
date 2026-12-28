@@ -175,5 +175,3 @@ Nous venons de couvrir tout ce dont vous avez besoin pour **create searchable PD
 Prêt pour l’étape suivante ? Essayez le traitement par lots d’un dossier de reçus numérisés, ou combinez ce flux de travail avec un déclencheur de stockage cloud (AWS Lambda, Azure Functions) pour automatiser les pipelines d’ingestion de documents. Les possibilités sont infinies—allez‑y et expérimentez !
 
 Si vous rencontrez des problèmes ou avez des idées d’amélioration, laissez un commentaire ci‑dessous. Bon codage !  
-
-![Diagramme montrant le flux : image → moteur OCR → PDF interrogeable](image-placeholder.png "diagramme du flux de création d’un PDF interrogeable")

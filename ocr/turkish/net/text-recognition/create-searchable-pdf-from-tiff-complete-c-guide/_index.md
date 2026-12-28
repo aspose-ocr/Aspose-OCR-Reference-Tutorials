@@ -38,8 +38,6 @@ Bu öğreticide bir görüntüyü PDF'ye dönüştürmeyi, görüntüden metin �
 
 Hepsi bu. Başka SDK, harici hizmet veya gizli yapılandırma adımı yok.
 
-![Aranabilir PDF örneği](image-placeholder.png "Aranabilir PDF önizlemesi")
-
 ## Adım 1 – OCR Motorunu Başlatma ve İngilizce Modelini Yükleme
 
 Bir görüntüyü aranabilir metne dönüştürmeden önce OCR motorunun hangi dili arayacağını bilmesi gerekir. Aspose OCR, ihtiyaca göre yüklenebilen dil paketleriyle birlikte gelir.

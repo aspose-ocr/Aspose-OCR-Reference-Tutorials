@@ -30,8 +30,6 @@ url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-images-with-asp
 
 في هذا الدليل سنستعرض كل ما تحتاجه **لتحويل ملفات pdf الممسوحة** إلى ملفات PDF قابلة للبحث بالكامل، نشرح لماذا كل خطوة مهمة، وحتى نوضح كيف **نستخرج النص من pdf** إذا كنت تفضّل السلاسل النصية الخام على مخرجات PDF. في النهاية ستحصل على مقتطف قابل لإعادة الاستخدام يتعامل مع مشكلة “PDF المكوّن من صور فقط” بالإضافة إلى مجموعة من النصائح للحالات الخاصة.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## ما ستحتاجه
 
 - .NET 6.0 أو أحدث (تعمل الواجهة البرمجية على .NET Core، .NET Framework، و .NET 5+)

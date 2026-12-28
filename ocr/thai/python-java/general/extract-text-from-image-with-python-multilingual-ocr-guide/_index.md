@@ -216,5 +216,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ขอให้เขียนโค้ดสนุกและ OCR pipeline ของคุณแม่นยำเสมอ!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "ตัวอย่างการดึงข้อความจากภาพ")  

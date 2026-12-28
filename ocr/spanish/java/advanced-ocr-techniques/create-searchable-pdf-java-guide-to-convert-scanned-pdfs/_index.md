@@ -110,8 +110,6 @@ Aspose OCR soporta **más de 50 idiomas**, puede procesar **hasta 500 págin
 
 Sin frameworks pesados, sin servicios externos—solo Java puro y un único JAR de terceros.
 
-![crear PDF buscable ejemplo](placeholder-image.png "Ilustración de un PDF buscable creado a partir de un documento escaneado")
-
 [crear PDF buscable ejemplo](placeholder-image.png "Ilustración de un PDF buscable creado a partir de un documento escaneado")
 
 *Texto alternativo de la imagen:* **create searchable pdf** ilustración que muestra antes‑y‑después de un PDF escaneado convertido en texto buscable.

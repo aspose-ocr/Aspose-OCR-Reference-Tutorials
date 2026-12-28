@@ -109,8 +109,6 @@ Aspose OCR stödjer **50+ språk**, kan bearbeta **upp till 500 sidor per mi
 
 Inga tunga ramverk, inga externa tjänster—bara ren Java och en enda tredjeparts‑JAR.
 
-![exempel på sökbar pdf](placeholder-image.png "Illustration av en sökbar PDF skapad från ett skannat dokument")
-
 [exempel på sökbar pdf](placeholder-image.png "Illustration av en sökbar PDF skapad från ett skannat dokument")
 
 *Bild alt‑text:* **create searchable pdf** illustration som visar före‑och‑efter av en skannad PDF som omvandlats till sökbar text.

@@ -42,8 +42,6 @@ På några minuter går vi igenom allt du behöver: installera biblioteket, konf
 
 Det är allt—inga extra beroenden, inga externa tjänster. Är du redo? Låt oss dyka in.
 
-![hur man använder aspose OCR‑motor](image-placeholder.png "hur man använder aspose OCR‑motor")
-
 ## Så här använder du Aspose OCR – Konfigurera JSON‑utmatning
 
 Det första du måste göra när du **hur man använder aspose** för OCR är att skapa en `OcrEngine`‑instans och tala om för den att leverera JSON. Denna lilla konfigurationsväxel sparar dig från att manuellt serialisera resultatet senare.

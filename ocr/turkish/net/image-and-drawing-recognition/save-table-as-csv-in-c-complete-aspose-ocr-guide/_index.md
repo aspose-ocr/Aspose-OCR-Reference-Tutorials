@@ -49,8 +49,6 @@ Hiç **tabloyu CSV olarak kaydet**mek istediğinizde elinizde sadece taranmış 
 
 Eğer bu terimler size yabancı geliyorsa, Microsoft’tan en yeni .NET SDK’sını indirin ve `dotnet add package Aspose.OCR` komutuyla NuGet paketini kurun. Başka bir dış kütüphane gerekmez.
 
-![Aspose OCR kullanarak tabloyu csv olarak kaydetmeyi gösteren diyagram](image-placeholder.png "tabloyu csv olarak kaydet diyagramı")
-
 ## Adım 1: Tabloyu İçeren Görüntüyü Yükleyin
 
 İlk iş, diskteki dosyaya işaret eden bir `Bitmap` oluşturmaktır. `Bitmap` sınıfı `System.Drawing` içinde bulunur ve .NET çalışma zamanının bir parçasıdır.

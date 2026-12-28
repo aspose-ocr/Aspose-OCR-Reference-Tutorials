@@ -174,5 +174,3 @@ public class SearchablePdfExample {
 * Τώρα έχεις ένα επαναχρησιμοποιήσιμο μοτίβο για **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, και **convert jpg to pdf**.
 
 Δοκίμασέ το με τα δικά σου έγγραφα, ρύθμισε τις επιλογές γλώσσας αν χρειάζεται, και άφησε το OCR να κάνει το σκληρό κομμάτι για σένα. Καλή κωδικοποίηση!  
-
-![Create searchable PDF example](placeholder.png){alt="Δημιουργία Αναζητήσιμου PDF"}

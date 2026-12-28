@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetünk a kép PDF‑re konvertálásán, a szöv
 
 Ez minden. Nincs extra SDK, nincs külső szolgáltatás, és nincsenek rejtett konfigurációs lépések.
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
-
 ## 1. lépés – Az OCR motor inicializálása és az angol modell betöltése
 
 Mielőtt képet kereshető szöveggé alakíthatnánk, az OCR motornak tudnia kell, melyik nyelvet kell keresnie. Az Aspose OCR nyelvi csomagokkal érkezik, amelyeket igény szerint betölthetsz.

@@ -39,8 +39,6 @@ V tomto tutoriálu projdeme celý proces: od načtení obrázku pro OCR, přes s
 
 Žádné další knihovny nejsou potřeba; Aspose se postará o těžkou práci na pozadí.
 
-![příklad převodu obrázku na json](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "příklad převodu obrázku na json")
-
 ## Krok 1 – Instalace a reference Aspose OCR
 
 Než budete moci **load image for OCR**, potřebujete knihovnu, která skutečně komunikuje s OCR enginem.

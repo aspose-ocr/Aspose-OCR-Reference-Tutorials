@@ -129,7 +129,6 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 > **專業提示：** 若在沒有獨立 GPU 的筆記型電腦上測試，程式仍會執行；引擎會自動回退至 CPU。
 
-![如何啟用 GPU 插圖](placeholder.png "顯示 Java OCR 流程與 GPU 加速的圖示 – 如何啟用 GPU")
 [如何啟用 GPU 插圖](placeholder.png "顯示 Java OCR 流程與 GPU 加速的圖示 – 如何啟用 GPU")
 
 ## 第二步 – 建立 OCR 引擎並載入圖像（extract text from image）

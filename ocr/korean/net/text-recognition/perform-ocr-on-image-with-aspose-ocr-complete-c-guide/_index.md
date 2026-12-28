@@ -38,8 +38,6 @@ url: /ko/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## 이미지 OCR 수행 – 단계별 구현
 
 아래는 전체 실행 가능한 코드입니다. 새 콘솔 프로젝트에 복사‑붙여넣기하고 F5를 눌러 마법을 확인해 보세요.

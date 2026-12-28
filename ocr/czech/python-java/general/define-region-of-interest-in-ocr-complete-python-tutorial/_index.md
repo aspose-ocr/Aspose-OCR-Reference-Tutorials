@@ -47,8 +47,6 @@ Pokud jste někdy zírali na špinavý sken a pomysleli si: „Musí existovat �
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Příklad definování oblasti zájmu ukazující zvýrazněný obdélník na obrázku občanského průkazu"}
-
 ## Krok 1: Instalace a import OCR knihovny
 
 Nejprve potřebujete knihovnu, která poskytuje třídu `OcrEngine` podobnou ukázce, kterou jste viděli. Pro tento návod použijeme fiktivní balíček `ocr`, ale stejné koncepty platí pro `pytesseract`, `easyocr` nebo jakýkoli wrapper, který umožňuje nastavit jazyk a ROI.

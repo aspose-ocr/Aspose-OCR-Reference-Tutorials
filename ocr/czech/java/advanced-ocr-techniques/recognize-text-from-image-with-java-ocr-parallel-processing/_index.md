@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Vizualizovaný souhrn
 
-![příklad rozpoznání textu z obrázku](image-placeholder.png "rozpoznání textu z obrázku")
-
 *Alt text:* “Diagram zobrazující tok rozpoznání textu z obrázku pomocí Java OCR s paralelním zpracováním”
 
 ---

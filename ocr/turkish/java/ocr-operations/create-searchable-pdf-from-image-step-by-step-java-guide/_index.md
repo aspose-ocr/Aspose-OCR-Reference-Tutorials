@@ -186,5 +186,3 @@ Aspose OCR kullanarak Java'da görüntülerden **create searchable PDF** dosyala
 Bir sonraki adıma hazır mısınız? Tar scanned receipt'lerin bulunduğu bir klasörü toplu işleyin ya da bu iş akışını bir bulut depolama tetikleyicisi (AWS Lambda, Azure Functions) ile birleştirerek belge alım hatlarını otomatikleştirin. Olasılıklar sonsuz—devam edin ve deneyin!
 
 Eğer herhangi bir sorunla karşılaşırsanız veya geliştirme önerileriniz varsa, aşağıya yorum bırakın. Mutlu kodlamalar!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

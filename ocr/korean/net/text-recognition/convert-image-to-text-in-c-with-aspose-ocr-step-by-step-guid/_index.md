@@ -189,5 +189,3 @@ namespace ImageToTextDemo
 * **Azure Search와 통합** – 추출된 문자열을 인덱싱해 빠른 문서 검색을 구현합니다.
 
 한 번 실행해 보고 설정을 조정해 보세요. OCR이 무거운 작업을 대신해 줄 것입니다. 즐거운 코딩 되세요!  
-
-![이미지를 텍스트로 변환 예시](placeholder-image.png){alt="이미지를 텍스트로 변환 예시"}

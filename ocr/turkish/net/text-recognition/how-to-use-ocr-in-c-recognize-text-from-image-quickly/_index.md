@@ -258,5 +258,3 @@ Buradan sonra şunları yapabilirsiniz:
 - OCR'ı doğal dil işleme ile birleştirerek taranmış belgeleri indeksleyin.
 
 O halde devam edin—kodu deneyin, farklı görüntü kaliteleriyle oynayın ve motorun zor işi yapmasına izin verin. Bir sorunla karşılaşırsanız, topluluk (ve Aspose belgeleri) sadece bir arama uzakta. İyi kodlamalar!
-
-![OCR kullanımı örnek ekran görüntüsü](placeholder-image.png "C#'ta OCR kullanımı örneği")

@@ -273,8 +273,6 @@ Em resumo, agora você sabe **como fazer OCR em PDF** ao transformar uma imagem 
 
 Experimente com suas próprias notas fiscais, recibos ou contratos escaneados. Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação oficial do SDK — geralmente repleta de exemplos adicionais. Boa codificação e aproveite a nova capacidade de tornar qualquer imagem instantaneamente pesquisável! 
 
-![Exemplo de como fazer OCR em PDF mostrando a imagem original e a sobreposição do PDF pesquisável](placeholder.png "Exemplo de como fazer OCR em PDF")
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

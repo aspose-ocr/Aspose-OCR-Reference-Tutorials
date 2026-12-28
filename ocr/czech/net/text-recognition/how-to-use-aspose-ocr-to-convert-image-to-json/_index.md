@@ -41,8 +41,6 @@ V následujících několika minutách projdeme vše, co potřebujete: instalaci
 
 To je vše—žádné další závislosti, žádné externí služby. Připravení? Ponořme se.
 
-![how to use aspose OCR engine](image-placeholder.png "how to use aspose OCR engine")
-
 ## Jak používat Aspose OCR – Konfigurace výstupu JSON
 
 První věc, kterou musíte udělat, když **how to use aspose** pro OCR, je vytvořit instanci `OcrEngine` a nastavit ji, aby emitovala JSON. Tento malý konfigurační přepínač vás ušetří ruční serializaci výsledku později.

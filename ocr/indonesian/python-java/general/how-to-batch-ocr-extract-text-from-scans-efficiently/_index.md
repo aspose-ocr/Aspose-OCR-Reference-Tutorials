@@ -48,8 +48,6 @@ Dalam tutorial ini kami akan membahas solusi lengkap yang siap dijalankan yang *
 
 Jika Anda sudah memiliki ini, bagus—mari kita mulai.
 
-![alur kerja batch OCR](image-placeholder.png){alt="alur kerja batch OCR"}
-
 ## Langkah 1 – Inisialisasi Mesin OCR (cara batch OCR)
 
 Sebelum kita dapat memproses apa pun, kita memerlukan instance mesin OCR. Anggaplah itu sebagai “otak” yang akan membaca setiap gambar dan menghasilkan teks. Menginisialisasinya sekali dan menggunakannya kembali di seluruh batch adalah pola paling efisien.

@@ -187,5 +187,3 @@ namespace ImageToTextDemo
 * **与 Azure Search 集成** – 将提取的字符串索引，以实现快速文档检索。
 
 动手试一试，调节设置，让 OCR 为你完成繁重的文字识别工作。祝编码愉快！  
-
-![convert image to text example](placeholder-image.png){alt="将图像转换为文本示例"}

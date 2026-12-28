@@ -147,8 +147,6 @@ Sekarang Anda telah **mengekstrak teks dari gambar** dan secara efektif **mengon
 Berikut adalah diagram alur sederhana yang menggambarkan proses.  
 *Alt text:* “Diagram yang menunjukkan cara mengekstrak teks dari gambar menggunakan pemrosesan batch Aspose OCR di C#”.
 
-![Diagram alur OCR](placeholder-image-url.png)
-
 *(Jika Anda mempublikasikan tutorial ini di situs statis, ganti placeholder dengan SVG atau PNG yang sebenarnya.)*
 
 ## Pertanyaan yang Sering Diajukan

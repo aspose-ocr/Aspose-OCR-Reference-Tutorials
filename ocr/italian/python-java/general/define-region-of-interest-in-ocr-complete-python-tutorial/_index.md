@@ -49,8 +49,6 @@ Non è necessario avere una padronanza pregressa dell’OCR—basta un ambiente 
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Esempio di definizione della regione di interesse che mostra un rettangolo evidenziato su un’immagine di carta d’identità"}
-
 ## Passo 1: Installa e Importa la Libreria OCR
 
 Prima di tutto, ti serve una libreria che esponga una classe `OcrEngine` simile allo snippet che hai visto. Per questa guida useremo il pacchetto fittizio `ocr`, ma gli stessi concetti valgono per `pytesseract`, `easyocr` o qualsiasi wrapper che ti permetta di impostare una lingua e una ROI.

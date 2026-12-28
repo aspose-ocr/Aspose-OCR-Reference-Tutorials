@@ -128,7 +128,6 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 > **プロのコツ:** ディスクリート GPU を搭載していないノートパソコンでテストする場合でも、コードは実行可能です。エンジンは自動的に CPU にフォールバックします。
 
-![GPU 有効化のイラスト](placeholder.png "GPU 加速を使用した Java OCR パイプラインを示す図 – GPU の有効化")
 [GPU 有効化のイラスト](placeholder.png "GPU 加速を使用した Java OCR パイプラインを示す図 – GPU の有効化")
 
 ## 手順 2 – OCR エンジンの作成と画像の読み込み（画像からテキストを抽出）

@@ -217,7 +217,6 @@ Härifrån kan du utforska relaterade ämnen som **recognize text from JPEG** i 
 --- 
 
 *Bild som illustrerar kodoutputen*  
-![perform OCR on image Java example](image-placeholder.png){alt="utföra OCR på bild med Aspose OCR Java"}
 
 ## Vad bör du lära dig härnäst?
 

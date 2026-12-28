@@ -38,8 +38,6 @@ Bu öğreticide, kütüphaneyi lisanslamaktan son sonucu yazdırmaya kadar bilme
 
 Hepsi bu. Maven, Gradle veya ekstra bağımlılıklar yok — sadece Aspose.OCR JAR’ı sınıf yolunuza ekleyin.
 
-![OCR kullanma örneği](image-placeholder.png "OCR kullanma örneği")
-
 ## Adım 1 – Aspose.OCR Lisansınızı Yükleyin (Neden Önemli)
 
 Motor tam hızda çalışabilmesi için lisans dosyanızın nerede olduğunu ona söylemeniz gerekir. Bu adımı atlamak, kütüphaneyi değerlendirme moduna sokar; bu da çıktıya filigran ekler ve doğruluğu sınırlayabilir.

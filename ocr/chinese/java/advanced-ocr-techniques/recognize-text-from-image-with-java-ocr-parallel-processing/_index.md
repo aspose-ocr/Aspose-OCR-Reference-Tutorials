@@ -175,8 +175,6 @@ OcrResult part1 = engine.recognize();
 
 ## 可视化概览
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt text:* “使用 Java OCR 并行处理的 recognize text from image 流程图”
 
 ---

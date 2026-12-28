@@ -30,8 +30,6 @@ url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-images-with-asp
 
 इस गाइड में हम सब कुछ बताएँगे जो आपको **convert scanned pdf** फ़ाइलों को पूरी तरह सर्चेबल PDFs में बदलने के लिए चाहिए, समझाएँगे कि प्रत्येक चरण क्यों महत्वपूर्ण है, और यहाँ तक कि दिखाएँगे कि **extract text from pdf** कैसे करें यदि आप PDF आउटपुट के बजाय कच्ची स्ट्रिंग्स चाहते हैं। अंत तक आपके पास एक पुन: उपयोग योग्य स्निपेट होगा जो सामान्य “image‑only PDF” समस्या को संभालता है और किनारे के मामलों के लिए कुछ टिप्स भी मिलेंगे।
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## आपको क्या चाहिए
 
 - .NET 6.0 या बाद का (API .NET Core, .NET Framework, और .NET 5+ पर काम करता है)

@@ -237,6 +237,4 @@ Passez à l’étape suivante en expérimentant différents formats d’image, e
 
 Si ce guide vous a été utile, laissez une étoile sur GitHub ou commentez ci‑dessous. Bon codage, et profitez de la transformation de vos scans en documents entièrement recherchables !  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

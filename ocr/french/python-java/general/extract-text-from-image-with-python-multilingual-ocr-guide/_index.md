@@ -218,5 +218,3 @@ Vous disposez maintenant d'une méthode solide, de bout en bout, pour **extraire
 Bon codage, et que vos pipelines OCR soient toujours précis !
 
 ---  
-
-![Capture d'écran du texte multilingue extrait – exemple d'extraction de texte d'une image](image-placeholder.png "exemple d'extraction de texte d'une image")

@@ -41,8 +41,6 @@ url: /ru/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: диаграмма, показывающая, как выполнить OCR на изображении и визуализировать координаты ограничивающих рамок*
 
 ## Шаг 1 – Выполнить OCR на изображении и получить структурированные регионы

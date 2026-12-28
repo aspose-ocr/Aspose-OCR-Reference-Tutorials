@@ -227,5 +227,3 @@ Selanjutnya Anda dapat:
 Cobalah, eksperimen dengan kualitas gambar yang berbeda, dan biarkan mesin OCR melakukan pekerjaan berat. Selamat coding!
 
 ---
-
-![tangkapan layar output mengenali teks dalam jpg](placeholder-image.png "contoh output mengenali teks dalam jpg")

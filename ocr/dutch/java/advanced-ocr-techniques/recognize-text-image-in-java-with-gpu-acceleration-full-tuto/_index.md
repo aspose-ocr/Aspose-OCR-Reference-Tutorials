@@ -71,8 +71,6 @@ Alles wat je nodig hebt is een Java 17 (of later) runtime en een CUDA‑compat
 
 ---
 
-![tekstafbeelding herkennen met Aspose OCR Java](image-placeholder.png "voorbeeld van tekstafbeelding herkennen")
-
 *Alt‑tekst: tekstafbeelding herkennen met Aspose OCR Java*
 
 ## Vereisten – Wat je klaar moet hebben

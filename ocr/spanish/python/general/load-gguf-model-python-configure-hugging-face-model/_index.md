@@ -62,8 +62,6 @@ url: /es/python/general/load-gguf-model-python-configure-hugging-face-model/
 
 En este tutorial recorreremos paso a paso los pasos exactos para cargar un modelo GGUF en Python usando el Aspose AI SDK, **aumentar el tamaño del contexto del modelo**, y te mostraremos **cómo configurar los parámetros del modelo Hugging Face** para exprimir cada token de tu GPU. Sin rodeos, solo un ejemplo completo y ejecutable que puedes copiar‑pegar hoy.
 
-![Diagrama de cargar modelo GGUF python](placeholder.png "Diagrama de cargar modelo GGUF python")
-
 ## Qué construirás
 
 Al final de esta guía tendrás un pequeño script Python que:

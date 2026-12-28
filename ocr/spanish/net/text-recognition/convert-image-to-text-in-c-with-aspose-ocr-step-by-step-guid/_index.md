@@ -189,5 +189,3 @@ Si tienes curiosidad por los siguientes pasos, prueba:
 * **Integración con Azure Search** – indexa las cadenas extraídas para una recuperación rápida de documentos.
 
 Pruébalo, ajusta la configuración y deja que el OCR haga el trabajo pesado por ti. ¡Feliz codificación!  
-
-![ejemplo de convertir imagen a texto](placeholder-image.png){alt="ejemplo de convertir imagen a texto"}

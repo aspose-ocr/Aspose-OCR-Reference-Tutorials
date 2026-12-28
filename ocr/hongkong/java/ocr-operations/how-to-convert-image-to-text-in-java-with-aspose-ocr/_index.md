@@ -223,8 +223,6 @@ public class SimpleOcrExample {
 
 執行程式後，會在主控台印出擷取的字串，完成 **convert image to text** 工作流程。
 
-![在 Java 中將圖像轉換為文字的工作流程](image-placeholder.png){: .align-center alt="在 Java 中將圖像轉換為文字的工作流程"}
-
 ## 結論
 
 您現在已了解如何在 Java 中使用 Aspose OCR **convert image to text**，從設定圖像（`set image OCR`）到呼叫 `recognize()`，最後 **read text from image**。此範例示範了核心步驟——建立引擎、載入圖像、調整辨識參數與處理結果，同時說明了最常見的邊緣情況。

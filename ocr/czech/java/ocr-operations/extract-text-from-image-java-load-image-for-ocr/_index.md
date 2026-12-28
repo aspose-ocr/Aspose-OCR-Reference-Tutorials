@@ -215,6 +215,4 @@ Vyzkoušejte to, dolaďte nastavení podle konkrétních dokumentů a nechte str
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Obrázek: Vizualizace OCR pipeline – od souboru s obrázkem po JSON výstup.*

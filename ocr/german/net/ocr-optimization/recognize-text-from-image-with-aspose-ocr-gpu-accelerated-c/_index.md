@@ -179,5 +179,3 @@ Sie haben jetzt ein **complete, runnable example**, das zeigt, wie man **recogni
 Bereit für die nächste Herausforderung? Versuchen Sie, einen Live‑Video‑Stream in `GpuOcrEngine` für Echtzeit‑Quittungserfassung zu speisen, oder integrieren Sie das Ergebnis in eine Buchhaltungs‑API. Der Himmel ist die Grenze, wenn Sie schnelles GPU‑OCR mit sauberem C#‑Design kombinieren.
 
 *Viel Spaß beim Coden, und möge Ihr OCR stets schnell sein!* 
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

@@ -216,6 +216,4 @@ Probeer het, pas de instellingen aan op jouw specifieke documenten, en laat de m
 
 ---
 
-![tekst uit afbeelding extraheren java](placeholder-image.png "tekst uit afbeelding extraheren java")
-
 *Figuur: Visuele weergave van de OCR‑pipeline – van afbeeldingsbestand naar JSON‑output.*

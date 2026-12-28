@@ -223,8 +223,6 @@ Esegui lo script con `python batch_ocr.py` e osserva il terminale riempirsi di s
 
 ## Panoramica Visiva
 
-![Diagramma del flusso di elaborazione OCR batch](image-placeholder.png "Diagramma che illustra i passaggi dell'elaborazione OCR batch")
-
 *Testo alternativo immagine:* *Diagramma del flusso di elaborazione OCR batch che mostra la creazione della lista file, l'esecuzione OCR parallela e la sintesi dei risultati.*
 
 ---

@@ -71,8 +71,6 @@ url: /ar/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 
 ---
 
-![التعرف على نص الصورة باستخدام Aspose OCR Java](image-placeholder.png "مثال على التعرف على نص الصورة")
-
 *نص بديل: التعرف على نص الصورة باستخدام Aspose OCR Java*
 
 ## المتطلبات المسبقة – ما الذي يجب إعداده

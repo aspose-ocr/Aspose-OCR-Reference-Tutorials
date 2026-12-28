@@ -48,8 +48,6 @@ La buona notizia? Con Aspose.OCR puoi **estrarre la tabella**, trasformarla in u
 
 Se qualcuno di questi ti è sconosciuto, scarica semplicemente l'ultimo .NET SDK da Microsoft e installa il pacchetto NuGet con `dotnet add package Aspose.OCR`. Non sono necessarie altre librerie esterne.
 
-![Diagramma che mostra come salvare una tabella come csv usando Aspose OCR](image-placeholder.png "save table as csv diagram")
-
 ## Passo 1: Carica l'Immagine che Contiene la Tabella
 
 Prima di tutto—ci serve un `Bitmap` che punti al file su disco. La classe `Bitmap` si trova in `System.Drawing`, che fa parte del runtime .NET.

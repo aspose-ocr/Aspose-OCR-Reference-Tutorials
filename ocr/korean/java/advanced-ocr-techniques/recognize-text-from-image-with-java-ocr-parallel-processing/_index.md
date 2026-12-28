@@ -176,8 +176,6 @@ OcrResult part1 = engine.recognize();
 
 ## Visual Summary
 
-![이미지에서 텍스트 인식 예시](image-placeholder.png "이미지에서 텍스트 인식")
-
 *Alt text:* “Java OCR을 사용한 이미지에서 텍스트 인식 흐름을 병렬 처리로 보여주는 다이어그램”
 
 ---

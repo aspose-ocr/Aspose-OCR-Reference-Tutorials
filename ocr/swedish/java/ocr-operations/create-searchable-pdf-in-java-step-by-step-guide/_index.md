@@ -75,7 +75,6 @@ Läs in käll‑PDF:en med `PdfOcrProcessor`, konfigurera valfri DPI‑ och spr�
 
 ---
 
-![Skapa sökbar PDF-exempel](image-placeholder.png "skapa sökbar pdf exempel")
 [Skapa sökbar PDF-exempel](image-placeholder.png "skapa sökbar pdf exempel")
 
 ## Skapa sökbar pdf – översikt

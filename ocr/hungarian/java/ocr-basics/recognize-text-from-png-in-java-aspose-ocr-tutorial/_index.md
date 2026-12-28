@@ -39,8 +39,6 @@ A következő néhány percben elkészítünk egy apró Java programot, amely be
 
 Ennyi. Ha ezek megvannak, azonnal belevághatunk a megoldásba.
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Java kód a png szövegfelismeréshez Aspose OCR használatával"}
-
 ## Step‑by‑Step: recognize text from png
 
 Az alábbiakban a megvalósítást világos, kezelhető részekre bontjuk. Minden rész egy H2 címsor, így közvetlenül ahhoz a szakaszhoz ugorhatsz, ami érdekel.

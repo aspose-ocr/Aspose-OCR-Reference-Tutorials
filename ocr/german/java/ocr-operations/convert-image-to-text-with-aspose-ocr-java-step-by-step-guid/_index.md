@@ -240,5 +240,3 @@ Möchten Sie tiefer einsteigen? Experimentieren Sie mit:
 - Integration der Ausgabe in einen Suchindex wie Elasticsearch für schnelles Dokumenten‑Retrieval  
 
 Wenn Sie auf Probleme stoßen oder Ideen für Erweiterungen haben, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden und beim Verwandeln von Bildern in durchsuchbaren Text! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

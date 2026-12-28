@@ -222,5 +222,3 @@ Probrali jsme **jak používat OCR** v C# od instalace knihovny po provedení č
 Vyzkoušejte to s jiným jazykovým balíčkem, použijte fotografii s vyšším rozlišením nebo zabalte logiku do webové služby. Možnosti jsou neomezené a máte solidní, citovatelný základ, na kterém můžete stavět.
 
 ---
-
-![jak používat OCR na ukázkovém JPG obrázku](image-placeholder.png)

@@ -218,7 +218,6 @@ Hello World
 --- 
 
 *Image illustrating the code output*  
-![ตัวอย่างการทำ OCR บนรูปภาพด้วย Aspose OCR Java](image-placeholder.png){alt="ทำ OCR บนรูปภาพด้วย Aspose OCR Java"}
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 

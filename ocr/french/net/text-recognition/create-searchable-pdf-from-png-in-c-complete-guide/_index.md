@@ -37,8 +37,6 @@ Vous devez **créer un PDF consultable** à partir d'un fichier PNG en C# ? Vous
 
 ---
 
-![Create searchable PDF example](image-placeholder.png){alt="Créer un PDF consultable à partir d'un PNG avec C#"}
-
 ## Étape 1 – Installer et référencer Aspose OCR pour C#
 
 Tout d'abord : vous avez besoin du package NuGet Aspose OCR. Ouvrez votre terminal (ou la console du gestionnaire de packages) et exécutez :

@@ -225,5 +225,3 @@ namespace ImageToEpubDemo
 한 번 시도해 보고 다양한 이미지 품질을 실험해 보세요. OCR 엔진이 무거운 작업을 대신해 줄 것입니다. Happy coding!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

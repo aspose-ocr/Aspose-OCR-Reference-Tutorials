@@ -177,8 +177,6 @@ OcrResult part1 = engine.recognize();
 
 ## Tóm tắt Hình ảnh
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt text:* “Sơ đồ mô tả luồng **recognize text from image** bằng Java OCR với xử lý song song”
 
 ---

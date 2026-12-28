@@ -65,8 +65,6 @@ url: /zh-hant/python-java/general/how-to-change-language-in-ocr-set-arabic-langu
 
 以下是一個最小且可完整執行的腳本，示範上述步驟。
 
-![如何在 OCR 中更改語言的螢幕截圖](image-placeholder.png "如何在 OCR 中更改語言的範例")
-
 ## 第一步：建立或取得 OCR 引擎實例
 
 首先我們需要一個引擎。在實際專案中，引擎可能在其他地方建立並傳遞；為了說明清楚，我們就在此處實例化它。

@@ -238,8 +238,6 @@ Most egy kompakt, termelés‑kész módszert mutattunk be a **recognize text im
 
 Próbáld ki a saját képernyőképeiddel, kísérletezz a kép előfeldolgozással, és hamarosan bármely PNG‑ből ki tudsz nyerni szöveget. Van kérdésed? Hagyj egy megjegyzést – jó OCR‑ozást!  
 
-![szövegkép felismerés példája](placeholder.png)
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

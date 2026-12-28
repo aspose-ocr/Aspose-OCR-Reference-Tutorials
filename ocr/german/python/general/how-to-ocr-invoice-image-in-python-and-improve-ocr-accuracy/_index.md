@@ -227,8 +227,6 @@ Ab hier könnten Sie folgendes erkunden:
 
 Viel Spaß beim Coden und genießen Sie die verbesserte Zuverlässigkeit bei der Rechnungsverarbeitung!  
 
-![Diagramm der OCR‑Rechnungsbildverarbeitungspipeline mit KI‑Post‑Processor](placeholder.png){: .center-image alt="Diagramm, das die OCR‑Rechnungsbildverarbeitungspipeline mit KI‑Post‑Processor zeigt"}
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

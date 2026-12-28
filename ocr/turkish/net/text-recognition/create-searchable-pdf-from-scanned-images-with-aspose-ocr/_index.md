@@ -30,8 +30,6 @@ Hiç kağıt‑only bir faturadan **aranabilir PDF** oluşturmanız gerekti, anc
 
 Bu rehberde, **tarayıcı pdf** dosyalarını tamamen aranabilir PDF'lere **dönüştürmek** için ihtiyacınız olan her şeyi adım adım inceleyecek, her adımın neden önemli olduğunu açıklayacak ve PDF çıktısı yerine ham string'leri tercih ederseniz **pdf'den metin çıkarma** nasıl yapılır gösterileceğiz. Sonunda, yaygın “sadece görüntü PDF” sorununu ele alan yeniden kullanılabilir bir kod parçacığı ve kenar durumları için birkaç ipucu elde edeceksiniz.
 
-![Aspose OCR kullanarak aranabilir PDF oluşturma](image-placeholder.png "Aspose OCR kullanarak aranabilir PDF oluşturma")
-
 ## Gereksinimler
 
 - .NET 6.0 veya üzeri (API .NET Core, .NET Framework ve .NET 5+ üzerinde çalışır)

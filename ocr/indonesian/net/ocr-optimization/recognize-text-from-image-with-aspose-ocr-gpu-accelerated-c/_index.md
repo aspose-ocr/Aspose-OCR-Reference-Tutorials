@@ -174,5 +174,3 @@ Anda kini memiliki **contoh lengkap yang dapat dijalankan** yang menunjukkan car
 Siap untuk tantangan berikutnya? Cobalah memasukkan aliran video langsung ke `GpuOcrEngine` untuk pemindaian kwitansi real‑time, atau integrasikan hasilnya ke API pembukuan. Tidak ada batasnya ketika Anda menggabungkan OCR GPU cepat dengan desain C# yang bersih.
 
 *Selamat coding, semoga OCR Anda selalu cepat!*
-
-![mengenali teks dari gambar demo screenshot](placeholder-image.png "contoh mengenali teks dari gambar")

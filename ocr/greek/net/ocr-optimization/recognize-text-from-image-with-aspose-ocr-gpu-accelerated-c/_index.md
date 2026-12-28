@@ -179,5 +179,3 @@ catch (GpuDeviceNotFoundException)
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να τροφοδοτήσετε μια ζωντανή ροή βίντεο στο `GpuOcrEngine` για πραγματικό‑χρόνο σάρωση αποδείξεων, ή ενσωματώστε το αποτέλεσμα σε ένα API λογιστικής. Ο ουρανός είναι το όριο όταν συνδυάζετε γρήγορο GPU OCR με καθαρό σχεδιασμό C#.
 
 *Καλή προγραμματιστική, και ας είναι η OCR σας πάντα γρήγορη!* 
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

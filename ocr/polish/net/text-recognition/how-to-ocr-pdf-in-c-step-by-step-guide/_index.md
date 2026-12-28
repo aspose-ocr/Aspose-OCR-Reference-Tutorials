@@ -244,5 +244,3 @@ Masz teraz kompletną, end‑to‑end odpowiedź na **jak wykonać OCR PDF** prz
 Gotowy na kolejny krok? Spróbuj przekazać wynik OCR do silnika wyszukiwania pełnotekstowego, takiego jak Lucene.NET, lub wygenerować przeszukiwalne PDF‑y, nakładając rozpoznany tekst na oryginalne obrazy. Możliwości są nieograniczone, a Ty właśnie zdobyłeś narzędzia, by je wykorzystać.
 
 ---
-
-![przykład OCR PDF](image-placeholder.png "Ilustracja przetwarzania OCR na stronie PDF")

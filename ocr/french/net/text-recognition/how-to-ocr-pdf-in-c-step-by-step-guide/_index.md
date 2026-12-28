@@ -245,5 +245,3 @@ Vous disposez maintenant d’une réponse complète, de bout en bout, à **comme
 Prêt pour l’étape suivante ? Essayez d’alimenter la sortie OCR dans un moteur de recherche plein texte comme Lucene.NET, ou générez des PDF recherchables en superposant le texte reconnu sur les images originales. Le ciel est la limite, et vous avez maintenant les outils pour y arriver.
 
 ---
-
-![exemple de comment faire de l'ocr pdf](image-placeholder.png "Illustration du traitement OCR sur une page PDF")

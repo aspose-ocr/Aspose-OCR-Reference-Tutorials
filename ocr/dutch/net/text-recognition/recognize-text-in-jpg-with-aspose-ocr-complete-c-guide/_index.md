@@ -227,5 +227,3 @@ Vanaf hier kun je:
 Probeer het, experimenteer met verschillende beeldkwaliteiten, en laat de OCR‑engine het zware werk doen. Veel programmeerplezier!
 
 ---
-
-![tekst herkennen in jpg output screenshot](placeholder-image.png "tekst herkennen in jpg voorbeeld")

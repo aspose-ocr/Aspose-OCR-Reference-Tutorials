@@ -42,8 +42,6 @@ In de komende paar minuten lopen we alles door wat je nodig hebt: de bibliotheek
 
 Dat is alles—geen extra afhankelijkheden, geen externe services. Klaar? Laten we beginnen.
 
-![hoe aspose OCR engine te gebruiken](image-placeholder.png "hoe aspose OCR engine te gebruiken")
-
 ## Hoe Aspose OCR te gebruiken – JSON‑uitvoer configureren
 
 Het eerste wat je moet doen wanneer je **hoe aspose** voor OCR gebruikt, is een `OcrEngine`‑instantie maken en aangeven dat deze JSON moet genereren. Deze kleine configuratie‑schakelaar bespaart je het handmatig serialiseren van het resultaat later.

@@ -191,5 +191,3 @@ Eğer bir sonraki adımlarla ilgili merakınız varsa, şunları deneyin:
 * **Integrating with Azure Search** – çıkarılan dizeleri hızlı belge erişimi için indeksleyin.
 
 Bir deneyin, ayarları değiştirin ve OCR’un sizin için ağır işi yapmasına izin verin. İyi kodlamalar!  
-
-![convert image to text example](placeholder-image.png){alt="görüntüyü metne dönüştürme örneği"}

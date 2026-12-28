@@ -40,8 +40,6 @@ Ebben az útmutatóban végigvezetünk minden szükséges lépésen – a könyv
 
 Ennyi. Nincs Maven, nincs Gradle, nincs extra függőség – csak az Aspose.OCR JAR a classpath-odban.
 
-![how to use OCR example](image-placeholder.png "how to use OCR example")
-
 ## 1. lépés – Töltsd be az Aspose.OCR licencet (Miért fontos)
 
 Mielőtt a motor teljes sebességgel működhet, meg kell adnod, hol található a licenc. Ennek a lépésnek a kihagyása a könyvtárat értékelési módba helyezi, ami vízjelet ad a kimenetre, és korlátozhatja a pontosságot.

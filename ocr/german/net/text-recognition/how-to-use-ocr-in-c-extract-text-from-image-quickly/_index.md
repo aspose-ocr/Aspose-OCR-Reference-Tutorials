@@ -222,5 +222,3 @@ Wir haben **wie man OCR verwendet** in C# von der Installation der Bibliothek bi
 Probieren Sie es mit einem anderen Sprachpaket, einer höher aufgelösten Aufnahme oder verpacken Sie die Logik in einen Webservice. Der Himmel ist die Grenze, und Sie haben eine solide, zitierfähige Basis zum Weiterbauen.
 
 ---
-
-![wie man OCR auf einem Beispiel‑JPG‑Bild verwendet](image-placeholder.png)

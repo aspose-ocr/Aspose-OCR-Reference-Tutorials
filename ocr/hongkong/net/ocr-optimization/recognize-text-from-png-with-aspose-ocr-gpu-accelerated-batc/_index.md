@@ -196,5 +196,3 @@ class GpuBatchDemo
 下一步？若需要非阻塞處理，可將 `Recognize` 呼叫改為 `ocrEngine.RecognizeAsync`，或嘗試 Aspose 提供的不同影像前處理選項（例如二值化）。你也可以將 OCR 結果導入資料庫或搜尋索引，建構全文搜尋解決方案。  
 
 對於處理多頁 PDF 有疑問，或想比較 Aspose OCR 與 Tesseract 的差異嗎？歡迎留言或探索我們其他的教學，如 **batch OCR C#**、**OCR performance tips** 與 **GPU‑driven image processing**。祝開發愉快！  
-
-![顯示 PNG 檔案辨識字元數的主控台輸出 – 使用 GPU 加速辨識文字](image-placeholder.png "recognize text from png 輸出範例")

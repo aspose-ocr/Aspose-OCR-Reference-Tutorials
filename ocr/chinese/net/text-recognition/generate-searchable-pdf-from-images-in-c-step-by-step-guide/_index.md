@@ -37,8 +37,6 @@ url: /zh/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-s
 
 > **先决条件** – 需要 .NET 6+（或 .NET Framework 4.7+）、Visual Studio 2022（或任意编辑器）以及 Aspose OCR 许可证（或免费试用版）。不需要其他第三方库。
 
-![generate searchable pdf example](image-placeholder.png "生成的可搜索 PDF 示例")
-
 ## 步骤 1：安装 Aspose OCR 并创建引擎
 
 首先——将 NuGet 包添加到项目中：

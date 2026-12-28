@@ -255,8 +255,6 @@ In sintesi, ora sai **come fare OCR su PDF** trasformando una semplice immagine 
 
 Provalo con le tue fatture, ricevute o contratti scansionati. Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazione ufficiale dell'SDK—di solito è ricca di esempi aggiuntivi. Buona programmazione e goditi la nuova capacità di rendere qualsiasi immagine immediatamente ricercabile! 
 
-![Esempio di Come fare OCR su PDF che mostra l'immagine originale e la sovrapposizione del PDF ricercabile](placeholder.png "Esempio di Come fare OCR su PDF")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

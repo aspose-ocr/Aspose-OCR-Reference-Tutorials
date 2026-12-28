@@ -41,8 +41,6 @@ I den här guiden går vi igenom en praktisk lösning som gör exakt det med Asp
 
 Det är allt. Låt oss dyka ner.
 
-![Extrahera text från bild med Aspose OCR i C#](image-placeholder.png "Extrahera text från bild med Aspose OCR i C#")
-
 ## Steg 1: Extrahera text från bild – Initiera OCR-motorn
 
 Innan någon bild kan bearbetas behöver du en `OcrEngine`‑instans. Motorn innehåller alla inställningar som styr hur igenkänningen körs.

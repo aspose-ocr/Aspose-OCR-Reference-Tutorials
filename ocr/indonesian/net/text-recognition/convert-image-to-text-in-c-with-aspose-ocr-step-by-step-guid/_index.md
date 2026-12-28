@@ -191,5 +191,3 @@ Jika Anda penasaran dengan langkah selanjutnya, coba:
 * **Integrating with Azure Search** – indeks string yang diekstrak untuk pengambilan dokumen yang cepat.
 
 Cobalah, sesuaikan pengaturannya, dan biarkan OCR melakukan pekerjaan berat untuk Anda. Selamat coding!  
-
-![convert image to text example](placeholder-image.png){alt="convert image to text example"}

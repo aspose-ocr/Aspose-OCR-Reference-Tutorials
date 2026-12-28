@@ -39,8 +39,6 @@ url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="how to batch OCR workflow diagram"}
-
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และติดตั้ง Aspose.OCR
 
 เริ่มแรกให้สร้างแอปคอนโซล (หรือใช้แอปที่มีอยู่แล้ว) แล้วเพิ่มแพคเกจ Aspose.OCR:

@@ -27,8 +27,6 @@ url: /zh/net/text-recognition/create-searchable-pdf-from-scanned-images-with-asp
 
 在本指南中，我们将逐步演示如何 **将扫描的 pdf** 文件转换为完整的可搜索 PDF，解释每一步的意义，并展示如果你更倾向于获取原始字符串而非 PDF 输出，如何 **从 pdf 中提取文本**。完成后，你将拥有一个可复用的代码片段，解决常见的“仅图像 PDF”问题，并提供若干边缘情况的技巧。
 
-![使用 Aspose OCR 创建可搜索 PDF](image-placeholder.png "使用 Aspose OCR 创建可搜索 PDF")
-
 ## 需要的环境
 
 - .NET 6.0 或更高版本（API 支持 .NET Core、.NET Framework 以及 .NET 5+）

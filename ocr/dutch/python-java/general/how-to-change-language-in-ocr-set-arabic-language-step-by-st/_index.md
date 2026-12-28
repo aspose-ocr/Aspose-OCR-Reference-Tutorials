@@ -67,8 +67,6 @@ Het wijzigen van de taal is in wezen een drie‑stappenproces:
 
 Hieronder staat een minimaal, volledig uitvoerbaar script dat deze stappen demonstreert.
 
-![Hoe de taal in OCR te wijzigen screenshot](image-placeholder.png "Hoe de taal in OCR te wijzigen voorbeeld")
-
 ## Stap 1: Maak of verkrijg de OCR‑engine‑instantie
 
 Eerst hebben we een engine nodig. In echte projecten kan de engine elders worden aangemaakt en doorgegeven; voor de duidelijkheid zullen we hem hier direct instantieren.

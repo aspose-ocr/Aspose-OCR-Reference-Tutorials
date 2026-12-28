@@ -200,5 +200,3 @@ Kendi sözleşmeleriniz, faturalarınız veya arşivlenmiş araştırma makalele
 **ocr scanned pdf python** hakkında daha fazla sorunuz mu var ya da zor bir tarama için yardım mı gerekiyor? Aşağıya yorum bırakın, iyi kodlamalar!
 
 --- 
-
-![ocr pdf örneği](image-placeholder.png){alt="ocr pdf örneği"}

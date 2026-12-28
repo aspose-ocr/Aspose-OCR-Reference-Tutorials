@@ -28,8 +28,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-images-wit
 
 在本教學中，我們將一步步說明如何 **將掃描的 pdf** 轉換成完整可搜尋的 PDF，解釋每個步驟的原因，並示範如果你只想要原始字串而非 PDF 輸出，如何 **從 pdf 中擷取文字**。完成後，你將擁有一段可重複使用的程式碼，解決「只有影像的 PDF」問題，並提供一些邊緣情況的處理技巧。
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## 需要的環境
 
 - .NET 6.0 或更新版本（API 同時支援 .NET Core、.NET Framework 與 .NET 5+）

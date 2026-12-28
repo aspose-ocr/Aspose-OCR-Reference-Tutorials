@@ -43,8 +43,6 @@ Mindent lefedünk: a szükséges könyvtárakat, a kódrészletek magyarázatát
 
 Ha ezek megvannak, vágjunk bele.
 
-![Kereshető PDF példa](image-placeholder.png "Kereshető PDF létrehozása PNG‑ből az Aspose OCR segítségével")
-
 ## 1. lépés: Add hozzá az Aspose OCR for Java‑t a projekthez
 
 Először is a projektnek szüksége van az Aspose OCR JAR‑ra. A legegyszerűbb, ha a Maven Central‑ról húzod be.

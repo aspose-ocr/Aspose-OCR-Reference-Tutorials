@@ -38,8 +38,6 @@ In diesem Tutorial führen wir Sie durch die Konvertierung eines Bildes zu PDF, 
 
 Das war's. Keine zusätzlichen SDKs, keine externen Dienste und keine versteckten Konfigurationsschritte.
 
-![Beispiel für durchsuchbare PDF](image-placeholder.png "Vorschau der erstellten durchsuchbaren PDF")
-
 ## Schritt 1 – OCR‑Engine initialisieren und das englische Modell laden
 
 Bevor wir ein Bild in durchsuchbaren Text umwandeln können, muss die OCR‑Engine wissen, welche Sprache sie erkennen soll. Aspose OCR liefert Sprachpakete, die Sie bei Bedarf laden können.

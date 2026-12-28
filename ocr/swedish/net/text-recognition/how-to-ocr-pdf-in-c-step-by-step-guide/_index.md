@@ -246,5 +246,3 @@ foreach (var region in ocrResult.Regions)
 Du har nu ett komplett, end‑to‑end‑svar på **how to OCR PDF** med C#. Handledningen täckte allt från installation av Aspose.OCR, val av en specifik sida, extrahering av text och hantering av vanliga specialfall. Med detta fundament kan du *extract text from PDF*, *convert PDF to text* och *read PDF page C#* för vilken dokument‑bearbetningspipeline du än bygger.
 
 Redo för nästa steg? Prova att mata OCR‑resultatet i en fulltext‑sökmotor som Lucene.NET, eller generera sökbara PDF‑filer genom att överlagra den igenkända texten på de ursprungliga bilderna. Himlen är gränsen, och du har nu verktygen för att nå dit.
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

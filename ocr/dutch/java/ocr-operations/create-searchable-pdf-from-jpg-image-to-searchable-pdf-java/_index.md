@@ -174,5 +174,3 @@ Al deze taken bouwen voort op de basis die je zojuist hebt opgezet.
 * Je beschikt nu over een herbruikbaar patroon voor **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, en **convert jpg to pdf**.
 
 Probeer het met je eigen documenten, pas de taalinstellingen aan indien nodig, en laat de OCR het zware werk doen. Veel programmeerplezier!  
-
-![Create searchable PDF example](placeholder.png){alt="Voorbeeld van doorzoekbare PDF"}

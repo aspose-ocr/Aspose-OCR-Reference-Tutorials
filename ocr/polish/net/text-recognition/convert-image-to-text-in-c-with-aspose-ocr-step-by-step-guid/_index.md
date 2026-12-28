@@ -191,5 +191,3 @@ Jeśli chcesz pójść dalej, wypróbuj:
 * **Integrację z Azure Search** – indeksuj wyodrębnione ciągi znaków, aby uzyskać szybkie wyszukiwanie dokumentów.
 
 Wypróbuj, dostosuj ustawienia i pozwól OCR wykonać ciężką pracę za Ciebie. Powodzenia w kodowaniu!  
-
-![convert image to text example](placeholder-image.png){alt="przykład konwersji obrazu na tekst"}

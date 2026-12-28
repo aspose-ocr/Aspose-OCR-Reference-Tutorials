@@ -129,7 +129,6 @@ Terms and Conditions
 
 นี่คือจุดที่ **วิธีใช้ Aspose** ทำให้กองไฟล์ PDF หรือ JPEG ที่สแกนเป็นข้อความที่ค้นหาและแก้ไขได้.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
 *ข้อความอธิบายภาพ: “ตัวอย่างผลลัพธ์ของ Aspose OCR แสดงข้อความที่จดจำจากการสแกน.”*
 
 ## ตัวเลือก: ปรับความแม่นยำ – เมื่อ **Extract Text from Images** ต้องการการเพิ่มประสิทธิภาพ

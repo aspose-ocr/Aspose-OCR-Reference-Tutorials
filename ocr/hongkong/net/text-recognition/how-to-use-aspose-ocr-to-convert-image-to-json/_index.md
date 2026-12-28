@@ -38,8 +38,6 @@ url: /zh-hant/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-jso
 
 就這樣——無需額外相依套件，亦不需要外部服務。準備好了嗎？讓我們開始吧。
 
-![how to use aspose OCR engine](image-placeholder.png "how to use aspose OCR engine")
-
 ## 如何使用 Aspose OCR – 設定 JSON 輸出
 
 當您 **使用 Aspose** 進行 OCR 時，首先要做的事是建立 `OcrEngine` 實例，並告訴它輸出 JSON。這個小小的設定切換可讓您免於之後手動序列化結果。

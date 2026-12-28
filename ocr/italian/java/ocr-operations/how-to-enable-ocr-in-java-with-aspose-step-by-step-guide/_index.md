@@ -196,8 +196,6 @@ Questo schema mantiene lo stesso motore attivo, riutilizzando la configurazione 
 
 ## Panoramica visiva
 
-![screenshot esempio di come abilitare l'OCR](image-placeholder.png "esempio di come abilitare l'OCR")
-
 *L'immagine sopra illustra il flusso: carica immagine → abilita correttore ortografico → riconosci → output.*
 
 ## Riepilogo: cosa abbiamo coperto

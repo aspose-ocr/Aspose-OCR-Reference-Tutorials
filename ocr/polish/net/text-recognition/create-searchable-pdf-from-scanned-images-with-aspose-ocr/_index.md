@@ -30,8 +30,6 @@ Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z faktury dostępn
 
 W tym przewodniku przejdziemy krok po kroku przez wszystko, co potrzebne, aby **przekształcić zeskanowane pdf** w w pełni przeszukiwalne PDF‑y, wyjaśnimy, dlaczego każdy krok ma znaczenie, a także pokażemy, jak **wyodrębnić tekst z pdf**, jeśli wolisz surowe łańcuchy znaków zamiast pliku PDF. Po zakończeniu będziesz mieć gotowy fragment kodu, który radzi sobie z typowym problemem „PDF‑ów tylko z obrazami”, oraz kilka wskazówek dotyczących przypadków brzegowych.
 
-![utwórz przeszukiwalny pdf przy użyciu Aspose OCR](image-placeholder.png "utwórz przeszukiwalny pdf przy użyciu Aspose OCR")
-
 ## Co będzie potrzebne
 
 - .NET 6.0 lub nowszy (API działa na .NET Core, .NET Framework i .NET 5+)

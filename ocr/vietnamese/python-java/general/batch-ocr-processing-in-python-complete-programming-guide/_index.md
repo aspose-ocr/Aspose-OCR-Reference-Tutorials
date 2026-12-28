@@ -223,8 +223,6 @@ Chạy script bằng `python batch_ocr.py` và quan sát terminal hiện ra các
 
 ## Tổng Quan Hình Ảnh
 
-![Sơ đồ quy trình xử lý OCR hàng loạt](image-placeholder.png "Sơ đồ minh họa các bước xử lý OCR hàng loạt")
-
 *Văn bản thay thế ảnh:* *Sơ đồ quy trình xử lý OCR hàng loạt cho thấy việc tạo danh sách tệp, thực thi OCR song song, và tổng hợp kết quả.*
 
 ---

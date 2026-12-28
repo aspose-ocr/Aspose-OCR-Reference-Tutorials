@@ -40,8 +40,6 @@ In questo tutorial percorreremo un esempio reale che non solo **convert image to
 
 ---
 
-![diagramma del flusso di perform OCR on image](image-placeholder.png "diagramma del flusso di perform OCR on image")
-
 ## Esegui OCR su Immagine – Implementazione Passo‑per‑Passo
 
 Di seguito trovi il codice completo e eseguibile. Sentiti libero di copiarlo‑incollarlo in un nuovo progetto console, premere F5 e vedere la magia accadere.

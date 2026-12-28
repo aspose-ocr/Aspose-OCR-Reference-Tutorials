@@ -222,8 +222,6 @@ Jalankan skrip dengan `python batch_ocr.py` dan saksikan terminal menampilkan st
 
 ## Gambaran Visual
 
-![Diagram alur pemrosesan OCR batch](image-placeholder.png "Diagram yang menggambarkan langkah‑langkah pemrosesan OCR batch")
-
 *Image alt text:* *Diagram alur pemrosesan OCR batch yang menunjukkan pembuatan daftar file, eksekusi OCR paralel, dan rangkuman hasil.*
 
 ---

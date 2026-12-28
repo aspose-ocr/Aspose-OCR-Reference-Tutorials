@@ -37,8 +37,6 @@ url: /ar/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete
 
 هذا كل شيء—لا شيء معقد. إذا كان لديك هذه الأساسيات، فأنت جاهز للبدء في **تحويل Djvu إلى نص**.
 
-![convert djvu to text example](image-placeholder.png "Screenshot showing Aspose OCR extracting text from a DjVu file")
-
 ## الخطوة 1: تثبيت حزمة Aspose.OCR عبر NuGet
 
 أولاً، أضف مكتبة Aspose OCR إلى مشروعك. افتح طرفية في مجلد الحل الخاص بك وشغّل الأمر التالي:

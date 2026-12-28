@@ -103,8 +103,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Tento výstup dokazuje, že jste úspěšně **extract text from PDF** a **recognize text from PDF** pomocí Aspose OCR. Nyní můžete řetězce poslat do databáze, vyhledávacího indexu nebo jakékoliv další NLP pipeline.
 
-![příklad jak OCR PDF](placeholder-image.png "příklad jak OCR PDF")
-
 *Text alternativního obrázku:* **příklad jak OCR PDF** – ukazuje výstup konzole s rozpoznaným textem pro každou stránku.
 
 ## Převod naskenovaného PDF na text – uložení výstupu

@@ -69,8 +69,6 @@ All you need is a Java 17 (or later) runtime and a CUDA‑compatible GPU; if y
 
 ---
 
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
-
 *Alt text: recognize text image using Aspose OCR Java*
 
 ## Prerequisites – what to have ready

@@ -261,5 +261,3 @@ Od tego momentu możesz:
 - Połączyć OCR z przetwarzaniem języka naturalnego, aby indeksować zeskanowane dokumenty.  
 
 Śmiało — wypróbuj kod, eksperymentuj z różną jakością obrazów i pozwól silnikowi wykonać ciężką pracę. Jeśli napotkasz problem, społeczność (oraz dokumentacja Aspose) są tylko kilka kliknięć od Ciebie. Szczęśliwego kodowania!  
-
-![zrzut ekranu przykładu użycia OCR](placeholder-image.png "przykład użycia OCR w C#")

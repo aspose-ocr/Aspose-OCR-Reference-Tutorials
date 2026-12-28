@@ -199,5 +199,3 @@ Von hier aus könnten Sie:
 Viel Spaß beim Coden und möge Ihre OCR‑Pipeline stets genau sein!
 
 ---  
-
-![Screenshot des extrahierten mehrsprachigen Textes – Beispiel für Text aus Bild extrahieren](image-placeholder.png "Beispiel für Text aus Bild extrahieren")

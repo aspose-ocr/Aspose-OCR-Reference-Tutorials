@@ -222,5 +222,3 @@ Chúng ta đã bao quát **cách sử dụng OCR** trong C# từ việc cài đ�
 Hãy thử với một gói ngôn ngữ khác, dùng ảnh độ phân giải cao hơn, hoặc đóng gói logic vào một dịch vụ web. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc, đáng tin cậy để xây dựng.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

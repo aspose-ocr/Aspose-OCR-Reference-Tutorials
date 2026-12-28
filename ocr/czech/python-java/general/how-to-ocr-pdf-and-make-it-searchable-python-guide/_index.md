@@ -200,5 +200,3 @@ Vyzkoušejte to na vlastních smlouvách, fakturách nebo archivovaných výzkum
 Máte další otázky ohledně **ocr scanned pdf python** nebo potřebujete pomoc s řešením obtížného skenu? Zanechte komentář níže a šťastné kódování! 
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="příklad, jak OCR PDF"}

@@ -225,8 +225,6 @@ public class SimpleOcrExample {
 
 Programı çalıştırdığınızda, çıkarılan dize konsola yazdırılır ve **convert image to text** iş akışı tamamlanır.
 
-![Java'da görüntüyü metne dönüştürme iş akışı](image-placeholder.png){: .align-center alt="Java'da görüntüyü metne dönüştürme iş akışı"}
-
 ## Sonuç
 
 Artık Aspose OCR kullanarak Java'da **görüntüyü metne dönüştürme** sürecini, görüntüyü ayarlamadan (`set image OCR`) `recognize()` çağrısına ve nihayet **görüntüden metin okuma** aşamasına kadar biliyorsunuz. Örnek, motor oluşturma, görüntüyü yükleme, tanıma parametrelerini ayarlama ve sonucu işleme gibi temel adımları gösterirken en yaygın kenar durumlarını da kapsar.

@@ -196,8 +196,6 @@ Dieses Muster hält dieselbe Engine am Leben und nutzt die zuvor gesetzte Konfig
 
 ## Visuelle Übersicht
 
-![how to enable OCR example screenshot](image-placeholder.png "how to enable OCR example")
-
 *Das obige Bild veranschaulicht den Ablauf: Bild laden → Rechtschreibkorrektor aktivieren → erkennen → Ausgabe.*
 
 ## Zusammenfassung: Was wir behandelt haben

@@ -183,5 +183,3 @@ Searchable PDF created.
 准备好下一步了吗？尝试批量处理一整文件夹的扫描收据，或将此工作流与云存储触发器（AWS Lambda、Azure Functions）结合，实现文档摄取流水线的自动化。可能性无限——尽情实验吧！
 
 如果遇到任何问题或有改进想法，欢迎在下方留言。祝编码愉快！  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "创建可搜索 PDF 流程图")

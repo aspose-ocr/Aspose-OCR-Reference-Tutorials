@@ -38,8 +38,6 @@ url: /th/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 > **เคล็ดลับ:** หากคุณใช้ Tesseract, ฟังก์ชัน `pytesseract.image_to_data` จะให้ Bounding Box อยู่แล้ว. คุณสามารถห่อผลลัพธ์นั้นด้วยอะแดปเตอร์เล็ก ๆ ที่จำลอง API `engine.recognize` ด้านล่าง
 
-![ตัวอย่างการทำ OCR บนรูปภาพ](image-placeholder.png "ตัวอย่างการทำ OCR บนรูปภาพ")
-
 *ข้อความแทน: แผนภาพแสดงวิธีทำ OCR บนรูปภาพและแสดงพิกัด Bounding Box*
 
 ## ขั้นตอนที่ 1 – ทำ OCR บนรูปภาพและรับโครงสร้างพื้นที่

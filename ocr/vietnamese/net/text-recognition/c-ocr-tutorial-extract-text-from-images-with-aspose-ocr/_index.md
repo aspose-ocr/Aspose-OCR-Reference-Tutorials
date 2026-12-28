@@ -216,5 +216,3 @@ Chúng ta vừa hoàn thành một **c# ocr tutorial** hướng dẫn bạn các
 Bước tiếp theo? Hãy thử đưa đầu ra OCR vào một chỉ mục tìm kiếm, chuyển nó tới dịch vụ dịch thuật, hoặc kết hợp với Azure Cognitive Services để có các pipeline dữ liệu phong phú hơn. Không gì là không thể khi bạn đã nắm vững các kiến thức cơ bản về chuyển đổi hình ảnh sang văn bản trong C#.
 
 Chúc lập trình vui vẻ, và đừng quên thử nghiệm với các chất lượng hình ảnh khác nhau — engine OCR của bạn sẽ cảm ơn bạn! 
-
-![hướng dẫn c# ocr – ví dụ kết quả OCR trên PNG đa script](placeholder-image.png "hướng dẫn c# ocr – ảnh chụp kết quả OCR")

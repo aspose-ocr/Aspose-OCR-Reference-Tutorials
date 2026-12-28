@@ -202,5 +202,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 행복한 코딩 되시고, OCR 파이프라인이 언제나 정확하기를 바랍니다!  
 
 ---  
-
-![다국어 텍스트 추출 스크린샷 – 이미지에서 텍스트 추출 예시](image-placeholder.png "다국어 텍스트 추출 스크린샷 – 이미지에서 텍스트 추출 예시")

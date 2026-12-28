@@ -213,5 +213,3 @@ Acabamos de demonstrar como **definir o limite de memória GPU** ao usar o motor
 Qual o próximo passo? Experimente imagens maiores, idiomas diferentes ou até paralelizar múltiplas instâncias de `OcrEngine` — apenas lembre‑se de manter o `MaxMemory` de cada instância dentro do orçamento total de VRAM. Se este guia foi útil, compartilhe com a equipe ou deixe um comentário caso encontre algum obstáculo.
 
 Boa codificação, e que sua GPU permaneça fresca!
-
-![exemplo de definição de limite de memória GPU](placeholder-image.png "exemplo de definição de limite de memória GPU")

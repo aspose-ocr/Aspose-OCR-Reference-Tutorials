@@ -233,6 +233,4 @@ Bir sonraki adımı, farklı görüntü formatlarıyla denemeler yaparak, DPI ay
 
 Bu rehberi faydalı bulduysanız, GitHub'da yıldız verin ya da aşağıya bir yorum bırakın. Kodlamanız keyifli olsun ve sıkıcı taramaları tam anlamıyla aranabilir belgelere dönüştürmenin tadını çıkarın!  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

@@ -37,8 +37,6 @@ url: /ko/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-g
 
 추가 라이브러리는 필요하지 않습니다; Aspose가 백그라운드에서 무거운 작업을 처리합니다.
 
-![이미지를 JSON으로 변환 예시](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "이미지를 JSON으로 변환 예시")
-
 ## 단계 1 – Aspose OCR 설치 및 참조
 
 **OCR을 위한 이미지 로드**를 하기 전에, OCR 엔진과 실제로 통신하는 라이브러리가 필요합니다.

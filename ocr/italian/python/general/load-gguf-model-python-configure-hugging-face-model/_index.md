@@ -62,8 +62,6 @@ Ti sei mai chiesto come **caricare un modello GGUF con Python** senza impazzire 
 
 In questo tutorial percorreremo passo dopo passo le operazioni necessarie per caricare un modello GGUF in Python usando l'Aspose AI SDK, **aumentare la dimensione del contesto del modello**, e ti mostreremo **come configurare i parametri del modello Hugging Face** così da sfruttare al massimo la tua GPU. Niente fronzoli, solo un esempio completo e funzionante che puoi copiare‑incollare subito.
 
-![Diagramma del caricamento del modello GGUF python](placeholder.png "Diagramma del caricamento del modello GGUF python")
-
 ## Cosa Costruirai
 
 Al termine di questa guida avrai un piccolo script Python che:

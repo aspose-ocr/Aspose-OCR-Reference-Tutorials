@@ -40,8 +40,6 @@ In diesem Tutorial gehen wir ein praxisnahes Beispiel durch, das nicht nur **Bil
 
 ---
 
-![OCR auf Bild Arbeitsablaufdiagramm](image-placeholder.png "OCR auf Bild Arbeitsablaufdiagramm")
-
 ## OCR auf Bild – Schritt‑für‑Schritt‑Implementierung
 
 Unten finden Sie den vollständigen, ausführbaren Code. Kopieren Sie ihn einfach in ein neues Konsolen‑Projekt, drücken Sie F5 und beobachten Sie das Ergebnis.

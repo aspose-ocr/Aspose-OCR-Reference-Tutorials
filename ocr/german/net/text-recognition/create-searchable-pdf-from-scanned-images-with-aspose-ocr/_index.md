@@ -30,8 +30,6 @@ Haben Sie jemals versucht, ein **durchsuchbares PDF** aus einer rein papierbasie
 
 In diesem Leitfaden führen wir Sie durch alles, was Sie benötigen, um **gescannte PDFs** in vollständig durchsuchbare PDFs zu **konvertieren**, erklären, warum jeder Schritt wichtig ist, und zeigen sogar, wie man **Text aus PDF extrahiert**, wenn Sie Rohzeichenketten statt einer PDF‑Ausgabe bevorzugen. Am Ende haben Sie ein wiederverwendbares Snippet, das das häufige „Nur‑Bild‑PDF“-Problem löst, sowie einige Tipps für Randfälle.
 
-![Durchsuchbares PDF mit Aspose OCR erstellen](image-placeholder.png "Durchsuchbares PDF mit Aspose OCR erstellen")
-
 ## Was Sie benötigen
 
 - .NET 6.0 oder höher (die API funktioniert auf .NET Core, .NET Framework und .NET 5+)

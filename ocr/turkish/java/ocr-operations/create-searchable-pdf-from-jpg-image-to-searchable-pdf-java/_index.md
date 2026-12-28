@@ -175,5 +175,3 @@ Bunların hepsi, az önce kurduğunuz aynı temele dayanır.
 * Artık **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, ve **convert jpg to pdf** için yeniden kullanılabilir bir deseniniz var.
 
 Kendi belgelerinizle deneyin, gerekirse dil ayarlarını değiştirin ve OCR'un sizin için ağır işi yapmasına izin verin. İyi kodlamalar!  
-
-![Create searchable PDF example](placeholder.png){alt="Aranabilir PDF oluşturma örneği"}

@@ -131,7 +131,6 @@ Koddan referans verebileceğiniz bir klasöre yüksek çözünürlüklü bir dos
 
 > **İpucu:** Ayrı bir GPU'su olmayan bir dizüstü bilgisayarda test ediyorsanız, kod hâlâ çalışır; motor otomatik olarak CPU'ya geri döner.
 
-![GPU'yu etkinleştirme illüstrasyonu](placeholder.png "GPU hızlandırmalı Java OCR pipeline'ını gösteren diyagram – GPU'yu etkinleştirme")
 [GPU'yu etkinleştirme illüstrasyonu](placeholder.png "GPU hızlandırmalı Java OCR pipeline'ını gösteren diyagram – GPU'yu etkinleştirme")
 
 ## Adım 2 – OCR motorunu oluşturun ve görüntüyü yükleyin (görüntüden metin çıkarma)

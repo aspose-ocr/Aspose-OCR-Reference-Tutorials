@@ -276,5 +276,3 @@ Next steps? Try feeding the OCR output into a search index, feed it to a transla
 Happy coding, and don’t forget to experiment with different image qualities—your OCR engine will thank you! 
 
 코딩을 즐기세요, 그리고 다양한 이미지 품질을 실험하는 것을 잊지 마세요—OCR 엔진이 감사할 것입니다!
-
-![c# ocr 튜토리얼 – 혼합 스크립트 PNG에서 OCR 출력 예시](placeholder-image.png "c# ocr 튜토리얼 – OCR 결과 스크린샷")

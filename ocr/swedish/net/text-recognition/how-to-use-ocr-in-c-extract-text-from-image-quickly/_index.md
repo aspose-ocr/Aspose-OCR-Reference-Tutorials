@@ -222,5 +222,3 @@ Vi har gått igenom **how to use OCR** i C# från att installera biblioteket til
 Prova det med ett annat språkpaket, testa ett högupplöst foto, eller omslut logiken i en webbtjänst. Himlen är gränsen, och du har en solid, citeringsvärd grund att bygga vidare på.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

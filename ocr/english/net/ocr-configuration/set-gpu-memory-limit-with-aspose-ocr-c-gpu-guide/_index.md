@@ -212,5 +212,3 @@ We’ve just demonstrated how to **set GPU memory limit** when using Aspose OCR�
 What’s next? Try experimenting with larger images, different languages, or even parallelizing multiple `OcrEngine` instances—just remember to keep each instance’s `MaxMemory` within the total VRAM budget. If you found this guide helpful, share it with teammates or drop a comment if you hit any snags.
 
 Happy coding, and may your GPU stay cool! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

@@ -236,8 +236,6 @@ Wir haben einen kompakten, produktionsreifen Weg gezeigt, **text image** in Pyth
 
 Probieren Sie es mit Ihren eigenen Screenshots, spielen Sie mit Bildvorverarbeitung, und Sie werden bald Text aus jedem PNG extrahieren, das Sie ihm vorwerfen. Fragen? Hinterlassen Sie einen Kommentar – happy OCRing!  
 
-![Beispiel für Textbild-Erkennung](placeholder.png)
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

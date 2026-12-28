@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan membahas seluruh proses: mulai dari memuat gambar u
 
 Tidak diperlukan pustaka tambahan; Aspose menangani pekerjaan berat di belakang layar.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## Langkah 1 – Instal dan Referensikan Aspose OCR
 
 Sebelum Anda dapat **load image for OCR**, Anda memerlukan pustaka yang benar‑benar berkomunikasi dengan mesin OCR.

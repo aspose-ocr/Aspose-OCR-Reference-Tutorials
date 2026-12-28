@@ -182,8 +182,6 @@ Open `output.pdf` and you should be able to type any word from the original TIFF
 
 ---
 
-![Příklad vytvoření prohledávatelného PDF](placeholder-image.png){: .align-center alt="příklad vytvoření prohledávatelného pdf"}
-
 *Snímek obrazovky výše ukazuje prohledávatelné PDF otevřené v prohlížeči s aktivní skrytou textovou vrstvou.*
 
 ---

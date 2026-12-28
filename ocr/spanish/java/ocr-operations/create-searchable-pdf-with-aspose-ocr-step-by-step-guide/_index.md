@@ -232,8 +232,6 @@ Abre `searchable.pdf` en cualquier visor de PDF, intenta seleccionar texto y ver
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *La captura de pantalla anterior (marcador de posición) típicamente mostraría el visor de PDF con texto seleccionable sobre una página escaneada.*

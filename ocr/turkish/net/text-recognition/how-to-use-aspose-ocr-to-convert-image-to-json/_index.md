@@ -42,8 +42,6 @@ Aspose OCR'yi nasıl kullanılır sorusu, geliştiricilerin resimlerden metin ç
 
 Hepsi bu—ekstra bağımlılık yok, dış hizmet yok. Hazır mısınız? Hadi başlayalım.
 
-![aspose OCR motorunu nasıl kullanılır](image-placeholder.png "aspose OCR motorunu nasıl kullanılır")
-
 ## Aspose OCR'yi Nasıl Kullanılır – JSON Çıktısını Yapılandırma
 
 OCR için **aspose nasıl kullanılır** sorusunun ilk adımı, bir `OcrEngine` örneği oluşturup ona JSON üretmesini söylemektir. Bu küçük yapılandırma anahtarı, sonucu daha sonra manuel olarak serileştirmenizi engeller.

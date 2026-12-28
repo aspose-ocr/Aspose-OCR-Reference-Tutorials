@@ -191,5 +191,3 @@ Als je nieuwsgierig bent naar de volgende stappen, probeer dan:
 * **Integratie met Azure Search** – indexeer de geëxtraheerde strings voor snelle document‑opvraging.
 
 Probeer het, pas de instellingen aan, en laat de OCR het zware werk voor je doen. Veel programmeerplezier!  
-
-![convert image to text example](placeholder-image.png){alt="voorbeeld van afbeelding naar tekst converteren"}

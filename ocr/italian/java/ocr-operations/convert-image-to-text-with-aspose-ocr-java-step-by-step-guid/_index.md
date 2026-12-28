@@ -240,5 +240,3 @@ Vuoi approfondire? Prova a sperimentare con:
 - Integrazione dell'output con un indice di ricerca come Elasticsearch per un recupero rapido dei documenti  
 
 Se incontri problemi o hai idee per estensioni, lascia un commento qui sotto. Buon coding e divertiti a trasformare le immagini in testo ricercabile! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")

@@ -39,8 +39,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-ocr-gui
 
 就這樣。讓我們開始吧。
 
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
-
 ## 步驟 1：提取文字 – 初始化 OCR 引擎
 
 在處理任何影像之前，你需要建立一個 `OcrEngine` 實例。此引擎保存所有控制辨識執行方式的設定。

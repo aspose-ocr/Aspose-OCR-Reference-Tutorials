@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Visual Summary
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt text:* “डायग्राम दिखाता है कि Java OCR के साथ पैरलल प्रोसेसिंग द्वारा इमेज से टेक्स्ट पहचान का फ्लो”
 
 ---

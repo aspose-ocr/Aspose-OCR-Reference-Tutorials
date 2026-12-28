@@ -214,5 +214,3 @@ Wir haben gezeigt, wie man **GPU‑Speicherlimit** beim Einsatz der Aspose OCR�
 Was kommt als Nächstes? Experimentieren Sie mit größeren Bildern, anderen Sprachen oder sogar mit der Parallelisierung mehrerer `OcrEngine`‑Instanzen – denken Sie nur daran, das `MaxMemory` jeder Instanz innerhalb des gesamten VRAM‑Budgets zu halten. Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn mit Kolleg*innen oder hinterlassen Sie einen Kommentar, falls Sie auf Probleme stoßen.
 
 Viel Spaß beim Coden und möge Ihre GPU kühl bleiben! 
-
-![GPU‑Speicherlimit festlegen Beispiel](placeholder-image.png "GPU‑Speicherlimit festlegen Beispiel")

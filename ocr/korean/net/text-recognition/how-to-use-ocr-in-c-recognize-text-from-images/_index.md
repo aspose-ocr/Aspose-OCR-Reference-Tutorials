@@ -228,5 +228,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 우리는 C#에서 **how to use OCR**을 라이선스 로드부터 깨끗하고 검색 가능한 텍스트 추출까지 다루었습니다. 위 단계들을 따르면 **recognize text from image**, **extract text from image**, 그리고 **convert image to text**를 손쉽게 수행하면서 향후 데이터 소스에 유연하게 대응할 수 있는 **load image stream** 패턴을 마스터하게 됩니다.
 
 다음 도전에 준비되셨나요? 관심 영역 자르기를 추가하고, Azure Blob 스토리지와 통합하거나, OCR 출력을 자연어 처리 파이프라인에 연결해 보세요. 가능성은 무한하며, 이제 튼튼한 기반이 마련되었습니다.
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")

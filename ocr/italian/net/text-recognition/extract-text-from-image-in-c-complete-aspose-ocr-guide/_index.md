@@ -148,8 +148,6 @@ Ora hai **estratto testo da immagine** e hai effettivamente **convertito il test
 Di seguito trovi un semplice diagramma di flusso che illustra il processo.  
 *Testo alternativo:* “Diagramma che mostra come estrarre testo da immagine usando il batch processing di Aspose OCR in C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Se pubblichi questo tutorial su un sito statico, sostituisci il segnaposto con un SVG o PNG reale.)*
 
 ## Domande frequenti

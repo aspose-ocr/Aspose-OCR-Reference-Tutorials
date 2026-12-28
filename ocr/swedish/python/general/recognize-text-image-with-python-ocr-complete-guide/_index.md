@@ -236,8 +236,6 @@ Vi har just gått igenom ett kompakt, produktionsklart sätt att **recognize tex
 
 Kör det med dina egna skärmklipp, lek med bildförbehandling, så kommer du snart att extrahera text från vilken PNG du än kastar på det. Har du frågor? Lämna en kommentar—lycklig OCR‑ning!  
 
-![recognize text image example](placeholder.png)
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

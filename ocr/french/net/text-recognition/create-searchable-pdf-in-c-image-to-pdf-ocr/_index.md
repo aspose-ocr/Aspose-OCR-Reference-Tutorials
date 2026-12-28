@@ -181,8 +181,6 @@ Ouvrez `output.pdf` et vous devriez pouvoir taper n’importe quel mot du TIFF o
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="exemple de création de PDF consultable"}
-
 *La capture d’écran ci‑dessus montre un PDF consultable ouvert dans un lecteur avec la couche de texte cachée activée.*
 
 ---

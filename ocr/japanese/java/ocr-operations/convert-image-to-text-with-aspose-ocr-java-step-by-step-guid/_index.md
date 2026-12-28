@@ -237,5 +237,3 @@ Aspose OCR Java を使って **画像をテキストに変換** し、スペル�
 - Elasticsearch などの検索インデックスと統合し、ドキュメント検索を高速化  
 
 質問や拡張アイデアがあればコメントで教えてください。コーディングを楽しみながら、画像を検索可能なテキストに変換しましょう！
-
-![convert image to text example](image-placeholder.png "convert image to text example")

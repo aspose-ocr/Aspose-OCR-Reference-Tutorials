@@ -49,8 +49,6 @@ Kabar baiknya? Dengan Aspose.OCR Anda dapat **mengekstrak tabel**, mengubahnya m
 
 Jika ada yang belum familiar, cukup unduh .NET SDK terbaru dari Microsoft dan instal paket NuGet dengan `dotnet add package Aspose.OCR`. Tidak ada pustaka eksternal lain yang diperlukan.
 
-![Diagram yang menunjukkan cara menyimpan tabel sebagai csv menggunakan Aspose OCR](image-placeholder.png "diagram menyimpan tabel sebagai csv")
-
 ## Langkah 1: Muat Gambar yang Memuat Tabel
 
 Hal pertama yang harus dilakukan—kita memerlukan sebuah `Bitmap` yang menunjuk ke file di disk. Kelas `Bitmap` berada di `System.Drawing`, yang merupakan bagian dari runtime .NET.

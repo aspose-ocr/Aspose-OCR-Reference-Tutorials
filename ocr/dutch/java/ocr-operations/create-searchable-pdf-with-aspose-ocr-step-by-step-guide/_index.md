@@ -232,8 +232,6 @@ Open `searchable.pdf` in een PDF‑viewer, probeer tekst te selecteren, en je zu
 
 ---
 
-![voorbeeld van doorzoekbare pdf](image-placeholder.png "voorbeeld van doorzoekbare pdf")
-
 [voorbeeld van doorzoekbare pdf](image-placeholder.png "voorbeeld van doorzoekbare pdf")
 
 *De bovenstaande schermafbeelding (placeholder) zou normaal een PDF‑viewer tonen met selecteerbare tekst over een gescande pagina.*

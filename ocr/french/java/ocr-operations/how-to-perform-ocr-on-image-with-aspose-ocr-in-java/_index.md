@@ -223,7 +223,6 @@ Vous savez maintenant comment **effectuer une OCR sur des fichiers image** en Ja
 --- 
 
 *Image illustrant la sortie du code*  
-![exemple d'OCR sur image Java](image-placeholder.png){alt="effectuer OCR sur une image avec Aspose OCR Java"}
 
 ## Que devriez‑vous apprendre ensuite ?
 

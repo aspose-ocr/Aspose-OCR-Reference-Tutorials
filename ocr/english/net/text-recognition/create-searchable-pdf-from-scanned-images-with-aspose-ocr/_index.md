@@ -28,8 +28,6 @@ Ever needed to **create searchable PDF** from a paper‑only invoice but didn’
 
 In this guide we’ll walk through everything you need to **convert scanned pdf** files into fully searchable PDFs, explain why each step matters, and even show how to **extract text from pdf** if you prefer raw strings over a PDF output. By the end you’ll have a reusable snippet that handles the common “image‑only PDF” problem and a handful of tips for edge cases.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## What You’ll Need
 
 - .NET 6.0 or later (the API works on .NET Core, .NET Framework, and .NET 5+)

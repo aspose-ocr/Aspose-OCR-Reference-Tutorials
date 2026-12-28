@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Kết quả này chứng minh bạn đã **extract text from PDF** và **recognize text from PDF** thành công bằng Aspose OCR. Bây giờ bạn có thể đưa các chuỗi này vào cơ sở dữ liệu, chỉ mục tìm kiếm, hoặc bất kỳ pipeline NLP nào tiếp theo.
 
-![ví dụ cách OCR PDF](placeholder-image.png "ví dụ cách OCR PDF")
-
 *Image alt text:* **ví dụ cách OCR PDF** – hiển thị đầu ra console của văn bản đã nhận dạng cho mỗi trang.
 
 ## Chuyển đổi PDF đã quét thành Văn bản – Lưu Kết quả

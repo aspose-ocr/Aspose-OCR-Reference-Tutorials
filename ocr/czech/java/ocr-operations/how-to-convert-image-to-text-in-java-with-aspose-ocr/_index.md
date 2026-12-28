@@ -227,8 +227,6 @@ public class SimpleOcrExample {
 
 Spuštěním programu se na konzoli vypíše extrahovaný řetězec, čímž se dokončí workflow **convert image to text**.
 
-![convert image to text workflow in Java](image-placeholder.png){: .align-center alt="workflow převodu obrázku na text v Javě"}
-
 ## Závěr
 
 Nyní víte, jak **převést obrázek na text** v Javě pomocí Aspose OCR, od nastavení obrázku (`set image OCR`) po volání `recognize()` a nakonec **čtení textu z obrázku**. Příklad ukazuje základní kroky – vytvoření engine, načtení obrázku, ladění parametrů rozpoznávání a zpracování výsledku – a zároveň pokrývá nejčastější okrajové případy.

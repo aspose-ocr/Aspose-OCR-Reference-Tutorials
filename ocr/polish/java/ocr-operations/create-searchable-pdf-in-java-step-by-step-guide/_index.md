@@ -76,7 +76,6 @@ Załaduj źródłowy PDF przy użyciu `PdfOcrProcessor`, skonfiguruj opcjonalne 
 
 ---
 
-![Przykład tworzenia przeszukiwalnego PDF](image-placeholder.png "przykład tworzenia przeszukiwalnego pdf")
 [Przykład tworzenia przeszukiwalnego PDF](image-placeholder.png "przykład tworzenia przeszukiwalnego pdf")
 
 ## Przegląd tworzenia przeszukiwalnego pdf

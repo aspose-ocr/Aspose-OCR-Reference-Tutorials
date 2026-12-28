@@ -42,8 +42,6 @@ Không cần dịch vụ bổ sung, không cần khóa cloud—chỉ cần mã C
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="sơ đồ quy trình batch OCR"}
-
 ## Bước 1: Thiết lập dự án và cài đặt Aspose.OCR
 
 Đầu tiên, tạo một ứng dụng console (hoặc sử dụng lại một dự án hiện có) và thêm gói Aspose.OCR:

@@ -210,5 +210,3 @@ Most bemutattuk, hogyan **állítható be a GPU memória korlát** az Aspose OCR
 Mi a következő? Kísérletezz nagyobb képekkel, különböző nyelvekkel, vagy akár több `OcrEngine` példány párhuzamosításával – csak ne feledd, hogy minden példány `MaxMemory` értékét a teljes VRAM költségvetésen belül tartsd. Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést, ha bármilyen problémába ütköztél.
 
 Boldog kódolást, és legyen a GPU-d hűvös! 
-
-![GPU memória korlát beállítása példa](placeholder-image.png "GPU memória korlát beállítása példa")

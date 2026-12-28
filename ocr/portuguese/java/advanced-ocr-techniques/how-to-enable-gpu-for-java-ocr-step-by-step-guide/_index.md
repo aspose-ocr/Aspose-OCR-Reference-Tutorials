@@ -134,7 +134,6 @@ Coloque um arquivo de alta resolução (por exemplo, `sample-highres.png`) em um
 
 > **Dica:** Se você estiver testando em um laptop sem GPU dedicada, ainda pode executar o código; o engine reverterá automaticamente para CPU.
 
-![ilustração de como habilitar gpu](placeholder.png "Diagrama mostrando o pipeline de OCR Java com aceleração por GPU – como habilitar gpu")
 [ilustração de como habilitar gpu](placeholder.png "Diagrama mostrando o pipeline de OCR Java com aceleração por GPU – como habilitar gpu")
 
 ## Etapa 2 – Criar o motor OCR e carregar a imagem (extrair texto da imagem)

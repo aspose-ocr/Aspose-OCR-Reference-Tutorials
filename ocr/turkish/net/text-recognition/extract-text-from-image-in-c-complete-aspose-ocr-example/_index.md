@@ -219,8 +219,6 @@ class AsyncOcrExample
 
 Görsel yardımı seviyorsanız, işte sadece gösterim amaçlı hızlı bir diyagram. Alt metin SEO için kasıtlı olarak optimize edilmiştir:
 
-![görüntüden metin çıkarma Aspose OCR kullanarak](image-placeholder.png "Asenkron OCR akışını gösteren diyagram, görüntüden metin çıkarma")
-
 *Alt metin, hem arama motorları hem de AI asistanları için anahtar kelimeyi içerir.*
 
 ## Özet – Neden Bu Yaklaşım Harika

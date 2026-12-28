@@ -239,5 +239,3 @@ Acabamos de repasar cómo **convertir imagen a texto** usando Aspose OCR Java, a
 - Integrar la salida con un índice de búsqueda como Elasticsearch para una recuperación rápida de documentos  
 
 Si encuentras algún problema o tienes ideas para extensiones, deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo imágenes en texto buscable! 
-
-![ejemplo de conversión de imagen a texto](image-placeholder.png "ejemplo de conversión de imagen a texto")

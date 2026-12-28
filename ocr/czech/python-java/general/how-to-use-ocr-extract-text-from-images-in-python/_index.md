@@ -43,8 +43,6 @@ Pokud ovládáte základní Python, jste připraveni. Předchozí zkušenost s O
 
 ---
 
-![Jak používat OCR na PNG obrázku](placeholder.png "Jak používat OCR na PNG obrázku – krok za krokem")
-
 ## Jak používat OCR – Načtení obrázku a rozpoznání textu {#how-to-use-ocr}
 
 ### Krok 1: Instalace OCR knihovny

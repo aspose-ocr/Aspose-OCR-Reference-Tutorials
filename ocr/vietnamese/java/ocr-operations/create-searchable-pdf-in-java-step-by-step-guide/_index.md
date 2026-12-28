@@ -74,7 +74,6 @@ Tải PDF nguồn bằng `PdfOcrProcessor`, cấu hình tùy chọn DPI và cài
 
 ---
 
-![Ví dụ tạo PDF có thể tìm kiếm](image-placeholder.png "ví dụ tạo pdf có thể tìm kiếm")
 [Ví dụ tạo PDF có thể tìm kiếm](image-placeholder.png "ví dụ tạo pdf có thể tìm kiếm")
 
 ## Tạo PDF có thể tìm kiếm – tổng quan

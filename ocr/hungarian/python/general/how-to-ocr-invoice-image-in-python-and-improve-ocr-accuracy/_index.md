@@ -223,8 +223,6 @@ Innen tovább felfedezhet:
 
 Boldog kódolást, és élvezze a számlafeldolgozás megbízhatóságának növekedését!  
 
-![Az OCR számla kép feldolgozási csővezeték diagramja AI utófeldolgozóval](placeholder.png){: .center-image alt="Diagram, amely bemutatja az OCR számla kép feldolgozási csővezetékét AI utófeldolgozóval"}
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.

@@ -40,8 +40,6 @@ En esta guía recorreremos todo el proceso, desde cargar un archivo PNG hasta gu
 
 > **Prerequisites** – Necesitas .NET 6+ (o .NET Framework 4.7+), Visual Studio 2022 (o cualquier editor) y una licencia de Aspose OCR (o una prueba gratuita). No se requieren otras bibliotecas de terceros.
 
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
-
 ## Paso 1: Instalar Aspose OCR y crear el motor
 
 Lo primero—agrega el paquete NuGet a tu proyecto:

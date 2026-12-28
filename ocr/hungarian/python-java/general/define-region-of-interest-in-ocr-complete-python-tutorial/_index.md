@@ -49,8 +49,6 @@ Előzetes OCR tudás nem szükséges – csak egy működő Python 3 környeze
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Érdeklődési terület példája, amely egy kiemelt téglalapot mutat egy személyi igazolvány képen"}
-
 ## 1. lépés: Az OCR könyvtár telepítése és importálása
 
 Először is szüksége van egy könyvtárra, amely egy `OcrEngine` osztályt biztosít, hasonlóan a korábban látott kódrészlethez. Ebben az útmutatóban a fiktív `ocr` csomagot használjuk, de ugyanazok a koncepciók érvényesek a `pytesseract`, `easyocr` vagy bármely olyan csomag esetén, amely lehetővé teszi a nyelv és az ROI beállítását.

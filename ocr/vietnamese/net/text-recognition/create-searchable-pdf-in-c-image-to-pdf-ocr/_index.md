@@ -181,8 +181,6 @@ Mở `output.pdf` và bạn sẽ có thể gõ bất kỳ từ nào từ TIFF g�
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="ví dụ tạo pdf có thể tìm kiếm"}
-
 *Ảnh chụp màn hình trên cho thấy một PDF có thể tìm kiếm được mở trong trình xem với lớp văn bản ẩn đang hoạt động.*
 
 ---

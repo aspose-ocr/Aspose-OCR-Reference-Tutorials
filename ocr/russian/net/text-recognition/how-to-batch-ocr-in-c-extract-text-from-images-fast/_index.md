@@ -40,8 +40,6 @@ url: /ru/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![диаграмма процесса пакетного OCR](placeholder.png){alt="диаграмма процесса пакетного OCR"}
-
 ## Шаг 1: Настройте проект и установите Aspose.OCR
 
 Для начала создайте консольное приложение (или используйте существующее) и добавьте пакет Aspose.OCR:

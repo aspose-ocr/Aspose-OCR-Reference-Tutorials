@@ -223,8 +223,6 @@ Betik'i `python batch_ocr.py` ile çalıştırın ve terminalin özlü istatisti
 
 ## Görsel Genel Bakış
 
-![Toplu OCR işleme akış diyagramı](image-placeholder.png "Toplu OCR işleme adımlarını gösteren diyagram")
-
 *Görsel alt metni:* *Dosya listesi oluşturma, paralel OCR yürütme ve sonuç özetleme gösteren toplu OCR işleme akış diyagramı.*
 
 ---

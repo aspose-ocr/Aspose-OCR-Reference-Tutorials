@@ -40,8 +40,6 @@ url: /th/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-json/
 
 เท่านี้—ไม่มีการพึ่งพาเพิ่มเติม ไม่มีบริการภายนอก พร้อมหรือยัง? ไปกันเลย.
 
-![วิธีใช้ Aspose OCR engine](image-placeholder.png "วิธีใช้ Aspose OCR engine")
-
 ## วิธีใช้ Aspose OCR – กำหนดค่าให้ส่งออกเป็น JSON
 
 สิ่งแรกที่คุณต้องทำเมื่อ **how to use aspose** สำหรับ OCR คือสร้างอินสแตนซ์ `OcrEngine` แล้วบอกให้ส่งออกเป็น JSON การสลับค่าการกำหนดค่านี้ช่วยให้คุณไม่ต้องทำการแปลงผลลัพธ์เป็น JSON ด้วยตนเองในภายหลัง.

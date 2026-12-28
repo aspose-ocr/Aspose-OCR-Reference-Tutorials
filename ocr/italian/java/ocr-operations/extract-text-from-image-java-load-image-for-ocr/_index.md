@@ -217,6 +217,4 @@ Provalo, modifica le impostazioni per adattarle ai tuoi documenti specifici, e l
 
 ---
 
-![estrarre testo da immagine java](placeholder-image.png "estrarre testo da immagine java")
-
 *Figura: Rappresentazione visiva della pipeline OCR – dal file immagine all'output JSON.*

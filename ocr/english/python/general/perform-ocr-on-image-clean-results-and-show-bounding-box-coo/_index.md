@@ -40,8 +40,6 @@ In this guide we’ll walk through **how to extract OCR**, run a **how to clean 
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: diagram showing how to perform OCR on image and visualize bounding box coordinates*
 
 ## Step 1 – Perform OCR on Image and Get Structured Regions

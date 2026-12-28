@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Οπτική Σύνοψη
 
-![recognize text from image example](image-placeholder.png "αναγνώριση κειμένου από εικόνα")
-
 *Alt text:* “Διάγραμμα που δείχνει τη ροή της αναγνώρισης κειμένου από εικόνα χρησιμοποιώντας Java OCR με παράλληλη επεξεργασία”
 
 ---

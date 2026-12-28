@@ -244,5 +244,3 @@ Sie haben nun eine komplette End‑zu‑End‑Lösung, **wie man PDF OCR‑t** m
 Bereit für den nächsten Schritt? Versuchen Sie, die OCR‑Ausgabe in eine Volltext‑Suchmaschine wie Lucene.NET zu speisen oder erzeugen Sie durchsuchbare PDFs, indem Sie den erkannten Text über die Originalbilder legen. Der Himmel ist die Grenze, und Sie haben gerade die Werkzeuge erhalten, um dorthin zu gelangen.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

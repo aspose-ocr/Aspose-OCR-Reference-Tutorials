@@ -47,8 +47,6 @@ No prior OCR mastery is required—just a working Python 3 environment and a J
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Define region of interest example showing a highlighted rectangle on an ID card image"}
-
 ## Step 1: Install and Import the OCR Library
 
 First things first, you need a library that exposes an `OcrEngine` class similar to the snippet you saw. For this guide we’ll use the fictional `ocr` package, but the same concepts apply to `pytesseract`, `easyocr`, or any wrapper that lets you set a language and a ROI.

@@ -148,8 +148,6 @@ Sie haben nun **Text aus Bild extrahiert** und effektiv **gescannten Dokumenttex
 Unten finden Sie ein einfaches Flussdiagramm, das den Prozess veranschaulicht.  
 *Alt‑Text:* „Diagramm, das zeigt, wie man Text aus Bild mit Aspose OCR Batch‑Processing in C# extrahiert“.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Wenn Sie dieses Tutorial auf einer statischen Website veröffentlichen, ersetzen Sie den Platzhalter durch ein echtes SVG oder PNG.)*
 
 ## Häufig gestellte Fragen

@@ -224,8 +224,6 @@ Acabamos de percorrer uma forma compacta e pronta para produção de **reconhece
 
 Experimente com suas próprias capturas de tela, brinque com o pré‑processamento de imagens, e em breve você estará extraindo texto de qualquer PNG que lhe lançar. Tem dúvidas? Deixe um comentário — feliz OCR!
 
-![recognize text image example](placeholder.png)
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

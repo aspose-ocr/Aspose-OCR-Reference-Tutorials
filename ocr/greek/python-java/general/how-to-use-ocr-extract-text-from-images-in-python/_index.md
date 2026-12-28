@@ -42,8 +42,6 @@ url: /el/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 
 ---
 
-![Πώς να χρησιμοποιήσετε OCR σε εικόνα PNG](placeholder.png "Πώς να χρησιμοποιήσετε OCR σε εικόνα PNG – οδηγός βήμα-βήμα")
-
 ## Πώς να Χρησιμοποιήσετε OCR – Φόρτωση Εικόνας και Αναγνώριση Κειμένου {#how-to-use-ocr}
 
 ### Βήμα 1: Εγκαταστήστε τη βιβλιοθήκη OCR

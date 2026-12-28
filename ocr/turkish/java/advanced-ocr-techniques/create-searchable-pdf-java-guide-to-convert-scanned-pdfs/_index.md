@@ -105,8 +105,6 @@ Aspose OCR **50+ dili** destekler, standart 3.2 GHz sunucuda **dakikada 500�
 
 Ağır çerçeveler, harici hizmetler yok—sadece saf Java ve tek bir üçüncü‑taraf JAR.
 
-![aranabilir pdf örneği](placeholder-image.png "Taranmış bir belgeden oluşturulan aranabilir PDF'nin illüstrasyonu")
-
 [aranabilir pdf örneği](placeholder-image.png "Taranmış bir belgeden oluşturulan aranabilir PDF'nin illüstrasyonu")
 
 *Görsel alt metni:* **aranabilir pdf** illüstrasyonu, taranmış bir PDF'nin aranabilir metne dönüştürülmeden önce ve sonra gösterir.

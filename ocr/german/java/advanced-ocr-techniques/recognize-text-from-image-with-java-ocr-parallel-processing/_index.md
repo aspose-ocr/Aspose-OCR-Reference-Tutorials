@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Visuelle Zusammenfassung
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt‑Text:* „Diagramm, das den Ablauf von **recognize text from image** mit Java OCR und Parallelverarbeitung zeigt“
 
 ---

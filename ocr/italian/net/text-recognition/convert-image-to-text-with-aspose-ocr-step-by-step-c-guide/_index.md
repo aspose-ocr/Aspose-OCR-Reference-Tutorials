@@ -235,6 +235,4 @@ Pronto per il passo successivo? Prova a sperimentare con la conversione di PDF m
 
 ---
 
-![convert image to text example](image-placeholder.png "convert image to text")
-
 *Buon coding! Se incontri difficoltà, lascia un commento qui sotto e ti aiuteremo a risolverle insieme.*

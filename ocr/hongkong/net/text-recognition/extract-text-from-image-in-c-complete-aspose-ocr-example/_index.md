@@ -216,8 +216,6 @@ class AsyncOcrExample
 
 如果你喜歡圖示說明，以下是一張簡易圖（僅供說明）。Alt 文字已特別優化 SEO：
 
-![使用 Aspose OCR 從圖片中擷取文字的流程圖](image-placeholder.png "非同步 OCR 流程圖：從圖片中擷取文字")
-
 *Alt 文字包含主要關鍵字，有助於搜尋引擎與 AI 助手理解圖片內容。*
 
 ## 重點回顧 – 為什麼這個方法很棒

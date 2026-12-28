@@ -180,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="create searchable pdf example"}
-
 *위 스크린샷은 숨겨진 텍스트 레이어가 활성화된 상태로 뷰어에서 열린 검색 가능한 PDF를 보여줍니다.*
 
 ---

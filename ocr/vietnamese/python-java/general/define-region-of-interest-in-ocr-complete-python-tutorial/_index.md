@@ -48,8 +48,6 @@ Không yêu cầu bạn phải là chuyên gia OCR—chỉ cần một môi trư
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Ví dụ vùng quan tâm được đánh dấu hình chữ nhật trên ảnh thẻ ID"}
-
 ## Bước 1: Cài đặt và nhập thư viện OCR
 
 Trước hết, bạn cần một thư viện cung cấp lớp `OcrEngine` tương tự như đoạn mã bạn đã thấy. Trong hướng dẫn này, chúng tôi sẽ dùng gói giả tưởng `ocr`, nhưng các khái niệm tương tự áp dụng cho `pytesseract`, `easyocr`, hoặc bất kỳ wrapper nào cho phép bạn đặt ngôn ngữ và ROI.

@@ -235,5 +235,3 @@ public class ConvertImageToText {
 - 將輸出整合至 Elasticsearch 等搜尋索引，以快速檢索文件  
 
 如果您遇到任何問題或有擴充想法，歡迎在下方留言。祝開發愉快，盡情將圖片轉換為可搜尋的文字！
-
-![將圖像轉換為文字範例](image-placeholder.png "將圖像轉換為文字範例")

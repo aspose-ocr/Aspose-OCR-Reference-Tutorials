@@ -40,8 +40,6 @@ url: /ja/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 
 ---
 
-![PNG 画像で OCR を使用する方法](placeholder.png "PNG 画像で OCR を使用する方法 – ステップバイステップガイド")
-
 ## OCR の使い方 – 画像をロードしてテキストを認識する {#how-to-use-ocr}
 
 ### 手順 1: OCR ライブラリをインストール

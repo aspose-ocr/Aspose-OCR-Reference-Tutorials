@@ -187,5 +187,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **membuat PDF yang dapat 
 Siap untuk langkah berikutnya? Coba proses batch folder berisi kwitansi yang dipindai, atau gabungkan alur kerja ini dengan pemicu penyimpanan cloud (AWS Lambda, Azure Functions) untuk mengotomatiskan pipeline ingest dokumen. Kemungkinannya tak terbatas—silakan bereksperimen!
 
 Jika Anda menemukan kendala atau memiliki ide perbaikan, tinggalkan komentar di bawah. Selamat coding!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

@@ -49,8 +49,6 @@ Dobre wieści? Dzięki Aspose.OCR możesz **wyodrębnić tabelę**, przekształc
 
 Jeśli któreś z nich jest Ci nieznane, po prostu pobierz najnowszy .NET SDK od Microsoft i zainstaluj pakiet NuGet za pomocą `dotnet add package Aspose.OCR`. Nie są wymagane żadne inne zewnętrzne biblioteki.
 
-![Diagram pokazujący, jak zapisać tabelę jako csv przy użyciu Aspose OCR](image-placeholder.png "diagram zapisu tabeli jako csv")
-
 ## Krok 1: Wczytaj obraz zawierający tabelę
 
 Na początek — potrzebujemy `Bitmap`, który wskazuje na plik na dysku. Klasa `Bitmap` znajduje się w `System.Drawing`, który jest częścią środowiska .NET.

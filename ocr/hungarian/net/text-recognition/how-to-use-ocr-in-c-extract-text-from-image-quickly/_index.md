@@ -222,5 +222,3 @@ Futtasd a programot (`dotnet run` a projekt mappádból), és mind a nyers, mind
 Próbáld ki egy másik nyelvi csomaggal, használj nagy felbontású fotót, vagy csomagold be a logikát egy webszolgáltatásba. A lehetőségek határtalanok, és most már egy szilárd, idézhető alapod van a további fejlesztéshez.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)

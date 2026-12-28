@@ -200,5 +200,3 @@ for src in glob.glob("scans/*.pdf"):
 Έχετε περισσότερες ερωτήσεις σχετικά με **ocr scanned pdf python** ή χρειάζεστε βοήθεια για την αντιμετώπιση μιας δύσκολης σάρωσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="πώς να κάνετε OCR PDF παράδειγμα"}

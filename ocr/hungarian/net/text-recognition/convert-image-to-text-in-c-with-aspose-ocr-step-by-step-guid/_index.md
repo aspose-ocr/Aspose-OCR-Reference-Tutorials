@@ -179,5 +179,3 @@ Ha kíváncsi vagy a következő lépésekre, próbáld ki:
 * **Integráció Azure Search‑szel** – indexeld a kinyert karakterláncokat a gyors dokumentumkereséshez.  
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy az OCR végezze a nehéz munkát helyetted. Boldog kódolást!  
-
-![konvertálás képből szöveggé példa](placeholder-image.png){alt="konvertálás képből szöveggé példa"}

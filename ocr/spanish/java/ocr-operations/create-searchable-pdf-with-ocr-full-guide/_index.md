@@ -60,8 +60,6 @@ En este tutorial recorreremos un ejemplo limpio, de extremo a extremo, que te mu
 
 ---
 
-![Crear flujo de trabajo de PDF buscable](image-placeholder.png "Diagrama que muestra el proceso de crear PDF buscable desde imágenes escaneadas hasta el PDF final")
-
 ## Paso 1: Configurar el motor OCR para **Crear PDF buscable**
 
 Lo primero que debes indicarle al motor OCR es qué tipo de salida esperas. Por defecto, muchos SDKs generan texto plano o un PDF rasterizado, que no es buscable. Cambiar el formato hace el trabajo pesado por ti.

@@ -62,8 +62,6 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch ein sauberes End�
 
 ---
 
-![Workflow zur Erstellung durchsuchbarer PDFs](image-placeholder.png "Diagramm, das den Prozess zur Erstellung durchsuchbarer PDFs von gescannten Bildern bis zum finalen PDF zeigt")
-
 ## Schritt 1: OCR‑Engine auf **Durchsuchbares PDF erstellen** einstellen
 
 Das Erste, was Sie der OCR‑Engine mitteilen müssen, ist, welche Art von Ausgabe Sie erwarten. Viele SDKs geben standardmäßig Klartext oder ein Raster‑PDF aus, das nicht durchsuchbar ist. Das Ändern des Formats übernimmt die schwere Arbeit für Sie.

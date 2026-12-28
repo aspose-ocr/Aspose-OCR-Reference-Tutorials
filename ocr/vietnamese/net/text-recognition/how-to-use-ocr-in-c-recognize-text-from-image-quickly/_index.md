@@ -264,5 +264,3 @@ Từ đây, bạn có thể:
 - Kết hợp OCR với xử lý ngôn ngữ tự nhiên để lập chỉ mục cho các tài liệu đã quét.
 
 Vì vậy, hãy thử mã, thử nghiệm với các chất lượng hình ảnh khác nhau, và để engine thực hiện công việc nặng. Nếu gặp khó khăn, cộng đồng (và tài liệu của Aspose) chỉ cách bạn một cú tìm kiếm. Chúc lập trình vui vẻ!
-
-![ví dụ màn hình cách sử dụng OCR](placeholder-image.png "cách sử dụng OCR trong C# ví dụ")

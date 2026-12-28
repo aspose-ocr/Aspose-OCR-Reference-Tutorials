@@ -173,5 +173,3 @@ Tất cả những việc này đều dựa trên nền tảng bạn vừa thi�
 * Bạn hiện có một mẫu có thể tái sử dụng cho **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, và **convert jpg to pdf**.
 
 Hãy thử với tài liệu của riêng bạn, điều chỉnh cài đặt ngôn ngữ nếu cần, và để OCR thực hiện phần việc nặng. Chúc lập trình vui vẻ!  
-
-![Create searchable PDF example](placeholder.png){alt="Tạo PDF có thể tìm kiếm"}

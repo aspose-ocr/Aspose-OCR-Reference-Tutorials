@@ -226,5 +226,3 @@ Odtud můžete:
 Vyzkoušejte to, experimentujte s různými kvalitou obrázků a nechte OCR engine udělat těžkou práci. Šťastné programování!
 
 ---
-
-![snímek výstupu rozpoznání textu v jpg](placeholder-image.png "příklad rozpoznání textu v jpg")

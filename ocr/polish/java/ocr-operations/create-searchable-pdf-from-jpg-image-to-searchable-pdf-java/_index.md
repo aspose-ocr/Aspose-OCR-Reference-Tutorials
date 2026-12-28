@@ -173,5 +173,3 @@ Wszystkie te operacje opierają się na tej samej podstawie, którą właśnie z
 * Masz teraz wzorzec do ponownego użycia dla **image to searchable PDF**, **recognize text from image**, **extract text from jpg** oraz **convert jpg to pdf**.
 
 Wypróbuj to na własnych dokumentach, dostosuj ustawienia języka w razie potrzeby i pozwól OCR wykonać ciężką pracę za Ciebie. Szczęśliwego kodowania!  
-
-![Create searchable PDF example](placeholder.png){alt="Utwórz przeszukiwalny PDF"}

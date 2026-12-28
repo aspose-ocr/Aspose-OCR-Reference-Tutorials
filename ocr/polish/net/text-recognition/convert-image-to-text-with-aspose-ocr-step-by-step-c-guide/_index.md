@@ -236,6 +236,4 @@ Gotowy na kolejny krok? Wypróbuj konwersję wielostronicowych PDF‑ów, zinteg
 
 ---
 
-![przykład konwersji obrazu na tekst](image-placeholder.png "przykład konwersji obrazu na tekst")
-
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej, a pomożemy rozwiązać je razem.*

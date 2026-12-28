@@ -37,8 +37,6 @@ I den här handledningen går vi igenom hur du konverterar en bild till PDF, ext
 
 Det är allt. Inga extra SDK‑ar, inga externa tjänster och inga dolda konfigurationssteg.
 
-![Skapa sökbar PDF‑exempel](image-placeholder.png "Förhandsgranskning av skapad sökbar PDF")
-
 ## Steg 1 – Initiera OCR‑motorn och ladda den engelska modellen
 
 Innan vi kan omvandla en bild till sökbar text måste OCR‑motorn veta vilket språk den ska leta efter. Aspose OCR levereras med språkpaket som du kan ladda på begäran.

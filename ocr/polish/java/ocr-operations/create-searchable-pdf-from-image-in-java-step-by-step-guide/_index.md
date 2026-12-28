@@ -237,6 +237,4 @@ Zrób kolejny krok, eksperymentując z różnymi formatami obrazów, dostosowuj�
 
 Jeśli ten przewodnik okazał się pomocny, wystaw gwiazdkę na GitHubie lub zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się przekształcaniem nudnych skanów w w pełni przeszukiwalne dokumenty!
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

@@ -105,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Diese Ausgabe beweist, dass Sie erfolgreich **extract text from PDF** und **recognize text from PDF** mit Aspose OCR durchgeführt haben. Sie können die Zeichenketten nun in eine Datenbank, einen Suchindex oder jede nachgelagerte NLP‑Pipeline einspeisen.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
-
 *Bild‑Alt‑Text:* **how to ocr pdf example** – zeigt die Konsolenausgabe des erkannten Textes pro Seite.
 
 ## Gescanntes PDF in Text umwandeln – Ausgabe speichern

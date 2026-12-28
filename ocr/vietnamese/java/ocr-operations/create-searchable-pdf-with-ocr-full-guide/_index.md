@@ -60,8 +60,6 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ sạch sẽ, từ đ�
 
 ---
 
-![Tạo quy trình PDF có thể tìm kiếm](image-placeholder.png "Sơ đồ mô tả quy trình tạo PDF có thể tìm kiếm từ ảnh đã quét đến PDF cuối cùng")
-
 ## Bước 1: Đặt Engine OCR thành **Create Searchable PDF**
 
 Điều đầu tiên bạn cần nói với engine OCR là loại đầu ra bạn mong muốn. Mặc định nhiều SDK sẽ xuất ra văn bản thuần hoặc PDF raster, không thể tìm kiếm. Thay đổi định dạng sẽ thực hiện phần việc nặng cho bạn.

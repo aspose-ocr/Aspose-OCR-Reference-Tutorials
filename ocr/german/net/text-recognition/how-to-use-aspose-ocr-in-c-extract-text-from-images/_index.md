@@ -129,8 +129,6 @@ Terms and Conditions
 
 Das ist der Sweet Spot – **wie man Aspose** verwendet, um einen Stapel gescannter PDFs oder JPEGs in durchsuchbaren, editierbaren Text zu verwandeln.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Optional: Genauigkeit anpassen – Wenn **Extract Text from Images** einen Boost braucht

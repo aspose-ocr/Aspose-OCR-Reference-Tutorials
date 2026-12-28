@@ -41,8 +41,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình, từ vi
 
 > **Yêu cầu trước** – Bạn cần .NET 6+ (hoặc .NET Framework 4.7+), Visual Studio 2022 (hoặc bất kỳ trình soạn thảo nào), và giấy phép Aspose OCR (hoặc bản dùng thử miễn phí). Không cần thư viện bên thứ ba nào khác.
 
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
-
 ## Bước 1: Cài đặt Aspose OCR và tạo Engine
 
 Điều đầu tiên cần làm—thêm gói NuGet vào dự án của bạn:

@@ -40,8 +40,6 @@ W tym samouczku przeprowadzimy Cię przez rzeczywisty przykład, który nie tylk
 
 ---
 
-![diagram przepływu wykonania OCR na obrazie](image-placeholder.png "diagram przepływu wykonania OCR na obrazie")
-
 ## Wykonaj OCR na obrazie – Implementacja krok po kroku
 
 Poniżej znajduje się pełny, gotowy do uruchomienia kod. Śmiało skopiuj‑wklej go do nowego projektu konsolowego, naciśnij F5 i obserwuj magię.

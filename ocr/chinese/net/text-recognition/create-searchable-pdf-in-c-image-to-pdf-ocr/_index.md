@@ -179,8 +179,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="创建可搜索 PDF 示例"}
-
 *上图展示了在查看器中打开的可搜索 PDF，隐藏的文本层已激活。*
 
 ---

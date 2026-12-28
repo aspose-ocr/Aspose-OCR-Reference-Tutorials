@@ -232,5 +232,3 @@ Tekerd be a felismerési logikát egy ciklusba, és használd ugyanazt az `OcrEn
 Készen állsz a következő kihívásra? Próbáld ki a érdeklődési terület (region‑of‑interest) vágását, integráld az Azure Blob tárolóval, vagy irányítsd az OCR kimenetet egy természetes nyelvi feldolgozási csővezetékbe. A lehetőségek végtelenek, és most már van egy szilárd alapod a további fejlesztéshez.
 
 ---
-
-![Diagram, amely az OCR folyamatát mutatja: licenc betöltése → motor létrehozása → képfolyam betöltése → felismerés → szöveg kimenet](image-placeholder.png "hogyan használjuk az OCR‑t szöveg felismerésére képből")

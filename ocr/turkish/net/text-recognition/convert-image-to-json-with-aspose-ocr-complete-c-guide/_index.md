@@ -39,8 +39,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz: OCR için bir görünt�
 
 Ek bir kütüphane gerekmez; Aspose arka planda ağır işleri halleder.
 
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
-
 ## 1. Adım – Aspose OCR'yi Yükleyin ve Referans Verin
 
 **load image for OCR** yapabilmeden, OCR motoruyla iletişim kuran kütüphaneye ihtiyacınız var.

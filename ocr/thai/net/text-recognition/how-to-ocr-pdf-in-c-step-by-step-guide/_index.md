@@ -242,5 +242,3 @@ foreach (var region in ocrResult.Regions)
 พร้อมก้าวต่อไปหรือยัง? ลองนำผลลัพธ์ OCR ไปเชื่อมกับเครื่องมือค้นหาแบบเต็มข้อความอย่าง Lucene.NET, หรือสร้าง PDF ที่ค้นหาได้โดยวางข้อความที่จดจำได้บนภาพต้นฉบับ ความเป็นไปได้ไม่มีขีดจำกัด และคุณก็มีเครื่องมือพร้อมใช้งานแล้ว
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

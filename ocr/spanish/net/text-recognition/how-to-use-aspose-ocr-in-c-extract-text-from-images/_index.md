@@ -127,8 +127,6 @@ Terms and Conditions
 
 Ese es el punto dulce—**cómo usar Aspose** para convertir una pila de PDFs o JPEGs escaneados en texto buscable y editable.
 
-![Ejemplo de salida de Aspose OCR](image-placeholder.png "Ejemplo de salida de Aspose OCR")
-
 *Texto alternativo de la imagen: “Ejemplo de salida de Aspose OCR que muestra el texto reconocido de escaneos.”*
 
 ## Opcional: Ajustar la precisión – Cuando **extraer texto de imágenes** necesita un impulso

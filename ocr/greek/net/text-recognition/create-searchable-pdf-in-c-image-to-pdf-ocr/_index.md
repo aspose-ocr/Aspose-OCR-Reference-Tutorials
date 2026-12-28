@@ -182,8 +182,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="παράδειγμα δημιουργίας αναζητήσιμου pdf"}
-
 *Το παραπάνω στιγμιότυπο δείχνει ένα αναζητήσιμο PDF ανοιγμένο σε έναν viewer με ενεργό το κρυφό επίπεδο κειμένου.*
 
 ---

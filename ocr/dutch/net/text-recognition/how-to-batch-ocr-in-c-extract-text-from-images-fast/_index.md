@@ -41,8 +41,6 @@ Geen extra services, geen cloud‑sleutels—alleen pure C#‑code die lokaal dr
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="diagram van workflow voor batch‑OCR"}
-
 ## Stap 1: Het project opzetten en Aspose.OCR installeren
 
 Allereerst, maak een console‑app (of gebruik een bestaande) en voeg het Aspose.OCR‑pakket toe:

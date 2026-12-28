@@ -280,5 +280,3 @@ From here you can:
 So go ahead—try the code, experiment with different image qualities, and let the engine do the heavy lifting. If you hit a snag, the community (and Aspose’s docs) are just a search away. Happy coding! 
 
 ---
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")

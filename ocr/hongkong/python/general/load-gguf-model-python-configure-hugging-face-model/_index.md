@@ -59,8 +59,6 @@ url: /zh-hant/python/general/load-gguf-model-python-configure-hugging-face-model
 
 在本教學中，我們將逐步說明如何使用 Aspose AI SDK 在 Python 中載入 GGUF 模型、**increase model context size**，以及展示 **how to configure Hugging Face model** 參數，讓你將 GPU 的每一個 token 都發揮到極致。內容精簡，直接提供完整可執行的範例，讓你今天就能複製貼上使用。
 
-![載入 GGUF 模型（Python）示意圖](placeholder.png "載入 GGUF 模型（Python）示意圖")
-
 ## 你將建立的內容
 
 完成本指南後，你將擁有一個小型的 Python 腳本，具備以下功能：

@@ -208,8 +208,6 @@ Searchable PDF created.
 
 Mở `searchable.pdf` trong bất kỳ trình xem PDF nào, thử chọn văn bản, và bạn sẽ thấy lớp ẩn hoạt động. Bạn đã thành công **tạo PDF có thể tìm kiếm** từ một hình ảnh đã quét.
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Ảnh chụp màn hình trên (placeholder) thường sẽ hiển thị trình xem PDF với văn bản có thể chọn được trên một trang đã quét.*

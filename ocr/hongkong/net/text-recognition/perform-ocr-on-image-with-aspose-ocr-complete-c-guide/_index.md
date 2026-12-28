@@ -36,8 +36,6 @@ url: /zh-hant/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete
 
 ---
 
-![執行 OCR 圖像工作流程圖](image-placeholder.png "執行 OCR 圖像工作流程圖")
-
 ## 執行 OCR 圖像 – 步驟實作
 
 以下是完整且可執行的程式碼。請隨意將它貼到新的主控台專案中，按下 F5，即可看到魔法發生。

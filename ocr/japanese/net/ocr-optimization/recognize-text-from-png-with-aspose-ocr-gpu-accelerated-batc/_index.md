@@ -196,5 +196,3 @@ class GpuBatchDemo
 次のステップは？`Recognize` 呼び出しを `ocrEngine.RecognizeAsync` に置き換えて非同期処理にしたり、Aspose が提供する画像前処理オプション（例: 二値化）を試したりしてください。また、OCR 結果をデータベースや検索インデックスに流し込めば、全文検索ソリューションが構築できます。
 
 マルチページ PDF の取り扱いや、Tesseract との性能比較に関する質問があればコメントを残すか、**バッチ OCR C#**、**OCR パフォーマンスのコツ**、**GPU 主導の画像処理** といった他のチュートリアルもぜひご覧ください。Happy coding!  
-
-![Console output showing recognised character counts for PNG files – recognize text from png using GPU acceleration](image-placeholder.png "recognize text from png output example")

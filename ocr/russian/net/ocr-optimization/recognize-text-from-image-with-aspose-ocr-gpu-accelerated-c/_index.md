@@ -180,5 +180,3 @@ catch (GpuDeviceNotFoundException)
 Готовы к следующему вызову? Попробуйте передавать поток живого видео в `GpuOcrEngine` для распознавания чеков в реальном времени или интегрировать результат в бухгалтерский API. Возможности безграничны, когда быстрый GPU‑OCR сочетается с чистым C#‑дизайном.
 
 *Счастливого кодинга, и пусть ваш OCR будет всегда быстрым!*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")

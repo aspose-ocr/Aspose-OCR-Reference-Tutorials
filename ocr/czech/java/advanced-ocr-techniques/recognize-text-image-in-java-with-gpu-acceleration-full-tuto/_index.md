@@ -71,8 +71,6 @@ Vše, co potřebujete, je runtime Java 17 (nebo novější) a GPU kompatibiln�
 
 ---
 
-![rozpoznat text na obrázku pomocí Aspose OCR Java](image-placeholder.png "příklad rozpoznání textu na obrázku")
-
 *Alt text: rozpoznat text na obrázku pomocí Aspose OCR Java*
 
 ## Předpoklady – Co potřebujete připravit

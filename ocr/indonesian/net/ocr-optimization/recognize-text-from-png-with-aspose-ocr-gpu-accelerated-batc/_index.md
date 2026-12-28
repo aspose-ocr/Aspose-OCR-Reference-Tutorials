@@ -200,5 +200,3 @@ Anda kini tahu cara **mengenali teks dari png** secara efisien dengan mengaktifk
 Langkah selanjutnya? Coba ganti panggilan `Recognize` dengan `ocrEngine.RecognizeAsync` jika Anda membutuhkan pemrosesan non‑blocking, atau bereksperimen dengan opsi pra‑pemrosesan gambar yang berbeda (mis., binarisasi) yang disediakan Aspose. Anda juga dapat mengalirkan hasil OCR ke basis data atau indeks pencarian untuk solusi pencarian teks penuh.  
 
 Ada pertanyaan tentang penanganan PDF multi‑halaman, atau ingin membandingkan Aspose OCR dengan Tesseract? Tinggalkan komentar atau jelajahi tutorial lain kami tentang **batch OCR C#**, **tips kinerja OCR**, dan **pemrosesan gambar berbasis GPU**. Selamat coding!  
-
-![Output konsol menampilkan jumlah karakter yang dikenali untuk file PNG – mengenali teks dari png menggunakan akselerasi GPU](image-placeholder.png "contoh output mengenali teks dari png")

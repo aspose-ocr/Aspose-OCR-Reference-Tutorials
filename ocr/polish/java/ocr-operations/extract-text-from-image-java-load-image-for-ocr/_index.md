@@ -215,6 +215,4 @@ Wypróbuj, dostosuj ustawienia do swoich dokumentów i pozwól maszynie wykonać
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*

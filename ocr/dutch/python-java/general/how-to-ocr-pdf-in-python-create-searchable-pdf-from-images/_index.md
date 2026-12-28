@@ -255,8 +255,6 @@ Kort samengevat, je weet nu **hoe je PDF's OCR't** door een eenvoudige afbeeldin
 
 Probeer het uit met je eigen facturen, bonnen of gescande contracten. Als je tegen problemen aanloopt, laat dan een reactie achter of bekijk de officiële documentatie van de SDK—die meestal vol staat met extra voorbeelden. Veel programmeerplezier, en geniet van de nieuwe mogelijkheid om elke afbeelding direct doorzoekbaar te maken! 
 
-![Voorbeeld van OCR PDF die originele afbeelding en doorzoekbare PDF-overlay toont](placeholder.png "Voorbeeld van OCR PDF")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

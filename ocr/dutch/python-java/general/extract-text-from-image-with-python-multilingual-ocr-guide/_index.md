@@ -215,5 +215,3 @@ Vanaf hier kun je:
 Veel programmeerplezier, en moge je OCR‑pijplijnen altijd accuraat zijn!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "voorbeeld van tekst uit afbeelding")  

@@ -228,5 +228,3 @@ Packen Sie die Erkennungslogik in eine Schleife und verwenden Sie dieselbe `OcrE
 Wir haben **wie man OCR** in C# verwendet, von der Lizenzladung bis zur Extraktion von sauberem, durchsuchbarem Text, behandelt. Wenn Sie die obigen Schritte befolgen, können Sie **Text aus Bild erkennen**, **Text aus Bild extrahieren** und mühelos **Bild in Text umwandeln**, während Sie das **Bild‑Stream laden**‑Muster beherrschen, das Ihren Code für zukünftige Datenquellen flexibel macht.
 
 Bereit für die nächste Herausforderung? Versuchen Sie, ein Region‑of‑Interest‑Cropping hinzuzufügen, integrieren Sie Azure Blob Storage oder leiten Sie die OCR‑Ausgabe in eine Natural‑Language‑Processing‑Pipeline weiter. Der Himmel ist das Limit, und jetzt haben Sie ein solides Fundament zum Weiterbauen.
-
-![Diagramm, das den OCR‑Ablauf zeigt: Lizenz laden → Engine erstellen → Bild‑Stream laden → erkennen → Text ausgeben](image-placeholder.png "wie man OCR verwendet, um Text aus Bild zu erkennen")

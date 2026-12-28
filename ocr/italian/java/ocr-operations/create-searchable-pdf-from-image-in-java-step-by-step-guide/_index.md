@@ -237,6 +237,4 @@ Fai il passo successivo sperimentando con formati immagine diversi, regolando il
 
 Se questa guida ti è stata utile, lascia una stella su GitHub o un commento qui sotto. Buon coding e divertiti a trasformare quelle noiose scansioni in documenti completamente ricercabili!  
 
-![Esempio di PDF ricercabile creato](placeholder-image.png "esempio di pdf ricercabile")
-
 ---

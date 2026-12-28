@@ -218,5 +218,3 @@ namespace OcrDemo
 試著換個語言包、使用更高解析度的照片，或把邏輯包成 Web 服務。只要有這個堅實、可引用的基礎，未來的 OCR 專案將無所不能。
 
 ---
-
-![如何在範例 JPG 圖片上使用 OCR](image-placeholder.png)

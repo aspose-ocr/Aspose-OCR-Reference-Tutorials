@@ -39,8 +39,6 @@ Bu öğreticide, sadece **convert image to text** yapmakla kalmayıp, aynı zama
 
 ---
 
-![perform OCR on image iş akışı diyagramı](image-placeholder.png "perform OCR on image iş akışı diyagramı")
-
 ## Resim Üzerinde OCR Yapma – Adım‑Adım Uygulama
 
 Aşağıda tam, çalıştırılabilir kod bulunmaktadır. Yeni bir konsol projesine kopyalayıp‑yapıştırabilir, F5 tuşuna basabilir ve sihrin gerçekleşmesini izleyebilirsiniz.

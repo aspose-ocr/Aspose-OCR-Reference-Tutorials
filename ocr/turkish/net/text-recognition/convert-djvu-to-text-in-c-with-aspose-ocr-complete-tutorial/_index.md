@@ -37,8 +37,6 @@ Bu kılavuzda, C# kullanarak **Djvu'dan metin çıkarma** işlemini tam olarak n
 
 Hepsi bu—hiçbir şey egzotik değil. Bu temellere sahipseniz, Djvu'yu metne dönüştürmeye hazırsınız.
 
-![Djvu'yu metne dönüştürme örneği](image-placeholder.png "Aspose OCR'un bir DjVu dosyasından metin çıkardığını gösteren ekran görüntüsü")
-
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 
 İlk olarak, Aspose OCR kütüphanesini projenize ekleyin. Çözüm klasörünüzde bir terminal açın ve şu komutu çalıştırın:

@@ -38,8 +38,6 @@ Dans les quelques minutes qui suivent, nous créerons un petit programme Java qu
 
 C’est tout. Si vous avez ces éléments, nous pouvons plonger directement dans la solution.
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "exemple de reconnaissance de texte à partir d'un png en Java"){alt="Code Java pour reconnaître du texte à partir d'un png avec Aspose OCR"}
-
 ## Étape par étape : reconnaître du texte à partir d'un png
 
 Ci‑dessous, nous découpons l'implémentation en parties claires et gérables. Chaque partie est un titre H2, afin que vous puissiez aller directement à la section qui vous intéresse.

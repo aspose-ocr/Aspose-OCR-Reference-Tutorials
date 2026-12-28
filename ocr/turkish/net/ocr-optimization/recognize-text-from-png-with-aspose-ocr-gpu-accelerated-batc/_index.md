@@ -200,5 +200,3 @@ Artık **png dosyalarından metin tanıma** işlemini GPU hızlandırmasını et
 Sonraki adımlar? Engellemesiz işlem gerekiyorsa `Recognize` çağrısını `ocrEngine.RecognizeAsync` ile değiştirin veya Aspose'un sağladığı farklı görüntü ön işleme seçenekleriyle (ör. ikilileştirme) deney yapın. OCR sonuçlarını bir veritabanına veya tam metin arama çözümü için bir arama indeksine de aktarabilirsiniz.
 
 Çok sayfalı PDF'leri nasıl ele alacağınızla ilgili sorularınız mı var, ya da Aspose OCR'yi Tesseract ile karşılaştırmak mı istiyorsunuz? Bir yorum bırakın veya **batch OCR C#**, **OCR performans ipuçları** ve **GPU‑tabanlı görüntü işleme** konularındaki diğer öğreticilerimize göz atın. Kodlamanın tadını çıkarın!  
-
-![GPU hızlandırmasıyla png dosyalarından tanınan karakter sayısını gösteren konsol çıktısı](image-placeholder.png "png'den metin tanıma çıktısı örneği")

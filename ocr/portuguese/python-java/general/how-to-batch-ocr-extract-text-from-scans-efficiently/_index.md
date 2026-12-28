@@ -48,8 +48,6 @@ Neste tutorial vamos percorrer uma solução completa, pronta‑para‑executar,
 
 Se você já tem isso, ótimo—vamos começar.
 
-![fluxo de batch OCR](image-placeholder.png){alt="fluxo de batch OCR"}
-
 ## Etapa 1 – Inicializar o Motor de OCR (como fazer batch OCR)
 
 Antes de podermos processar qualquer coisa, precisamos de uma instância do motor de OCR. Pense nele como o “cérebro” que lerá cada imagem e gerará texto. Inicializá‑lo uma única vez e reutilizá‑lo ao longo de todo o lote é o padrão mais eficiente.

@@ -191,5 +191,3 @@ Se vuoi approfondire, prova:
 * **Integrazione con Azure Search** – indicizza le stringhe estratte per un rapido recupero dei documenti.
 
 Provalo, modifica le impostazioni e lascia che l'OCR faccia il lavoro pesante per te. Buon coding!  
-
-![convert image to text example](placeholder-image.png){alt="esempio di conversione immagine in testo"}

@@ -225,8 +225,6 @@ public class SimpleOcrExample {
 
 Uruchomienie programu wypisuje wyodrębniony ciąg na konsolę, kończąc przepływ pracy **convert image to text**.
 
-![przepływ pracy konwersji obrazu na tekst w Javie](image-placeholder.png){: .align-center alt="przepływ pracy konwersji obrazu na tekst w Javie"}
-
 ## Podsumowanie
 
 Teraz wiesz, jak **convert image to text** w Javie przy użyciu Aspose OCR, od ustawienia obrazu (`set image OCR`) po wywołanie `recognize()` i w końcu **reading text from image**. Przykład demonstruje podstawowe kroki — tworzenie silnika, wczytywanie obrazu, dostosowywanie parametrów rozpoznawania i obsługę wyniku — jednocześnie omawiając najczęstsze przypadki brzegowe.

@@ -69,8 +69,6 @@ Thay đổi ngôn ngữ thực chất là một quy trình ba bước:
 
 Dưới đây là một script tối thiểu, có thể chạy đầy đủ, minh họa các bước trên.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## Bước 1: Tạo Hoặc Lấy Thể Hiện Engine OCR
 
 Đầu tiên chúng ta cần một engine. Trong các dự án thực tế, engine có thể được tạo ở nơi khác và truyền qua lại; để rõ ràng, chúng ta sẽ khởi tạo ngay tại đây.

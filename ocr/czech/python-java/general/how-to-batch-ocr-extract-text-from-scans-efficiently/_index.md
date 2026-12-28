@@ -47,8 +47,6 @@ V tomto tutoriálu projdeme kompletním, připraveným řešením, které **extr
 
 Pokud už to máte, skvělé — ponořme se do toho.
 
-![workflow hromadného OCR](image-placeholder.png){alt="workflow hromadného OCR"}
-
 ## Krok 1 – Inicializace OCR enginu (jak provádět hromadné OCR)
 
 Než budeme moci něco zpracovat, potřebujeme instanci OCR enginu. Považujte ji za „mozek“, který přečte každý obrázek a vypíše text. Jednorázová inicializace a opakované používání během celé dávky je nejefektivnější vzor.

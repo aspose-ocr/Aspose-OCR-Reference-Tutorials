@@ -43,8 +43,6 @@ Jeśli znasz podstawy Pythona, jesteś gotowy. Nie wymaga się wcześniejszego d
 
 ---
 
-![How to use OCR on a PNG image](placeholder.png "How to use OCR on a PNG image – step-by-step guide")
-
 ## Jak używać OCR – wczytaj obraz i rozpoznaj tekst {#how-to-use-ocr}
 
 ### Krok 1: Zainstaluj bibliotekę OCR

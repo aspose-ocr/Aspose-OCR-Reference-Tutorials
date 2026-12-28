@@ -214,5 +214,3 @@ Próbáld ki saját szerződéseiden, számláidon vagy archivált kutatási any
 További kérdéseid vannak **ocr scanned pdf python** témában, vagy segítségre van szükséged egy nehéz beolvasás megoldásához? Hagyj egy megjegyzést alul, és boldog kódolást!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}

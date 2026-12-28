@@ -211,5 +211,3 @@ Nous venons de démontrer comment **définir la limite de mémoire GPU** lors de
 Et ensuite ? Essayez d’expérimenter avec des images plus grandes, d’autres langues, ou même de paralléliser plusieurs instances de `OcrEngine` — n’oubliez pas de garder le `MaxMemory` de chaque instance dans le budget total de VRAM. Si vous avez trouvé ce guide utile, partagez‑le avec vos collègues ou laissez un commentaire si vous rencontrez des problèmes.
 
 Bon codage, et que votre GPU reste au frais ! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

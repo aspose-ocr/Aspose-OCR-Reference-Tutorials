@@ -236,6 +236,4 @@ Siap untuk langkah selanjutnya? Cobalah bereksperimen dengan konversi PDF multiâ
 
 ---
 
-![contoh mengonversi gambar ke teks](image-placeholder.png "mengonversi gambar ke teks")
-
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah dan kami akan membantu memecahkan bersama.*

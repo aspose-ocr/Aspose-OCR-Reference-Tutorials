@@ -36,8 +36,6 @@ url: /zh-hant/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutoria
 
 就這樣。如果你已備妥上述項目，我們即可直接進入解決方案。
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Java code to recognize text from png using Aspose OCR"}
-
 ## 步驟說明：辨識 PNG 文字
 
 以下我們將實作分解為清晰且易於管理的區塊。每個區塊皆以 H2 標題呈現，讓你能直接跳至感興趣的部分。

@@ -42,8 +42,6 @@ In deze gids lopen we stap voor stap door **hoe OCR te extraheren**, een **hoe O
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt‑tekst: diagram dat laat zien hoe OCR op een afbeelding wordt uitgevoerd en hoe de coördinaten van begrenzende vakken worden gevisualiseerd*
 
 ## Stap 1 – OCR uitvoeren op afbeelding en gestructureerde regio’s ophalen

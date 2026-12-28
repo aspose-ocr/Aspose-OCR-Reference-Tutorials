@@ -41,8 +41,6 @@ url: /hi/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: इमेज पर OCR करने और बाउंडिंग बॉक्स कॉर्डिनेट्स को विज़ुअलाइज़ करने की प्रक्रिया दिखाने वाला डायग्राम*
 
 ## चरण 1 – इमेज पर OCR करें और संरचित क्षेत्रों को प्राप्त करें

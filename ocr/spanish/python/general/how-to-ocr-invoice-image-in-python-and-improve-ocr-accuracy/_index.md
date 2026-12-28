@@ -227,8 +227,6 @@ Desde aquí podrías explorar:
 
 ¡Feliz codificación y disfruta del aumento en la fiabilidad del procesamiento de facturas!  
 
-![Diagrama del pipeline de procesamiento de imagen de factura OCR con post‑procesador de IA](placeholder.png){: .center-image alt="Diagrama del pipeline de procesamiento de imagen de factura OCR con post‑procesador de IA"}
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

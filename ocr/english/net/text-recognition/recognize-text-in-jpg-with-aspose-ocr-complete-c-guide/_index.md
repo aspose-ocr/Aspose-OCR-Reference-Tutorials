@@ -225,5 +225,3 @@ From here you might:
 Give it a try, experiment with different image qualities, and let the OCR engine do the heavy lifting. Happy coding!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

@@ -131,8 +131,6 @@ Terms and Conditions
 
 C’est le point culminant—**comment utiliser Aspose** pour transformer une pile de PDF ou JPEG numérisés en texte consultable et modifiable.
 
-![Exemple de sortie Aspose OCR](image-placeholder.png "Exemple de sortie Aspose OCR")
-
 *Texte alternatif de l’image : “Exemple de sortie Aspose OCR montrant le texte reconnu à partir de numérisations.”*
 
 ## Optionnel : Ajuster la précision – Quand **Extract Text from Images** a besoin d’un coup de pouce

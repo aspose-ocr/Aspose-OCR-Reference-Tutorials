@@ -274,8 +274,6 @@ Röviden, most már tudod, **hogyan OCR PDF-et** készíthetsz úgy, hogy egy eg
 
 Próbáld ki a saját számláiddal, nyugtáiddal vagy szkennelt szerződéseiddel. Ha elakadsz, írj egy megjegyzést alább, vagy nézd meg az SDK hivatalos dokumentációját – általában rengeteg további példát tartalmaz. Boldog kódolást, és élvezd az új képességet, hogy bármely képet azonnal kereshetővé tegyél! 
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is felfedezhess.

@@ -262,5 +262,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 现在就动手吧——尝试代码，实验不同的图像质量，让引擎完成繁重的工作。如果遇到问题，社区（以及 Aspose 的文档）随时可查。祝编码愉快！
 
 ---
-
-![如何使用 OCR 示例截图](placeholder-image.png "C# 中如何使用 OCR 示例")

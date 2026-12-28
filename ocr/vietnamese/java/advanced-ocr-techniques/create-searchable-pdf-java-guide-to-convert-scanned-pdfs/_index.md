@@ -110,8 +110,6 @@ Aspose OCR hỗ trợ **hơn 50 ngôn ngữ**, có thể xử lý **lên đế
 
 Không cần framework nặng, không có dịch vụ bên ngoài—chỉ Java thuần và một JAR của bên thứ ba.
 
-![ví dụ tạo pdf có thể tìm kiếm](placeholder-image.png "Minh họa PDF có thể tìm kiếm được tạo từ tài liệu đã quét")
-
 [ví dụ tạo pdf có thể tìm kiếm](placeholder-image.png "Minh họa PDF có thể tìm kiếm được tạo từ tài liệu đã quét")
 
 *Văn bản thay thế hình ảnh:* **tạo pdf có thể tìm kiếm** minh họa cho trước‑và‑sau của một PDF đã quét được chuyển thành văn bản có thể tìm kiếm.

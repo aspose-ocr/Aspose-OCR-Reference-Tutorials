@@ -224,8 +224,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## 시각적 개요
 
-![배치 OCR 처리 흐름도](image-placeholder.png "배치 OCR 처리 단계들을 보여주는 다이어그램")
-
 *이미지 대체 텍스트:* *파일 리스트 생성, 병렬 OCR 실행, 결과 요약을 보여주는 배치 OCR 처리 흐름도.*
 
 ---

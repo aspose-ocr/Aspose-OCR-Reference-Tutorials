@@ -37,8 +37,6 @@ url: /ko/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 
 그게 전부입니다. 추가 SDK, 외부 서비스, 숨겨진 설정 단계가 없습니다.
 
-![검색 가능한 PDF 예시](image-placeholder.png "검색 가능한 PDF 미리보기")
-
 ## Step 1 – Initialize the OCR Engine and Load the English Model
 
 이미지를 검색 가능한 텍스트로 변환하기 전에 OCR 엔진이 어떤 언어를 인식해야 하는지 알아야 합니다. Aspose OCR은 필요에 따라 로드할 수 있는 언어 팩을 제공합니다.

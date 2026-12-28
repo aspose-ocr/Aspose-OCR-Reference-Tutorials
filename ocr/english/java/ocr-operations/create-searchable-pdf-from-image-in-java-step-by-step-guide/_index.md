@@ -237,6 +237,4 @@ Take the next step by experimenting with different image formats, adjusting DPI,
 
 If you found this guide helpful, give it a star on GitHub or drop a comment below. Happy coding, and enjoy turning those boring scans into fully searchable documents!  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

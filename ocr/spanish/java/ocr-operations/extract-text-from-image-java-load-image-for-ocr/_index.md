@@ -216,6 +216,4 @@ Pruébalo, ajusta la configuración para que coincida con tus documentos especí
 
 ---
 
-![extraer texto de imagen java](placeholder-image.png "extraer texto de imagen java")
-
 *Figura: Representación visual del pipeline OCR – desde el archivo de imagen hasta la salida JSON.*

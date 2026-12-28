@@ -110,8 +110,6 @@ Aspose OCR supports **50+ languages**, can process **up to 500 pages per min
 
 No heavy frameworks, no external services—just pure Java and a single third‑party JAR.
 
-![пример создания поискового pdf](placeholder-image.png "Иллюстрация поискового PDF, созданного из отсканированного документа")
-
 [пример создания поискового pdf](placeholder-image.png "Иллюстрация поискового PDF, созданного из отсканированного документа")
 
 *Текст alt изображения:* **create searchable pdf** иллюстрация, показывающая до‑и‑после отсканированного PDF, преобразованного в поисковый текст.

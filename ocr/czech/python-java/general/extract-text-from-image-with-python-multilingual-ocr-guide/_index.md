@@ -214,5 +214,3 @@ Od sem můžete:
 Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")

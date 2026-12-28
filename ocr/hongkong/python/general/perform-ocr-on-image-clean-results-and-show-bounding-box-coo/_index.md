@@ -38,8 +38,6 @@ url: /zh-hant/python/general/perform-ocr-on-image-clean-results-and-show-boundin
 
 ---
 
-![在圖像上執行 OCR 範例](image-placeholder.png "在圖像上執行 OCR 範例")
-
 *Alt text: 顯示如何在圖像上執行 OCR 並視覺化邊界框座標的示意圖*
 
 ## 步驟 1 – 在圖像上執行 OCR 並取得結構化區域

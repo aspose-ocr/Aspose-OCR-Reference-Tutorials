@@ -216,6 +216,4 @@ Deneyin, ayarları belgelerinize göre özelleştirin ve makinenin ağır işini
 
 ---
 
-![görüntüden metin çıkarma java](placeholder-image.png "görüntüden metin çıkarma java")
-
 *Şekil: OCR boru hattının görsel temsili – görüntü dosyasından JSON çıktısına.*  

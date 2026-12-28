@@ -44,8 +44,6 @@ Kami akan membahas semuanya: pustaka yang diperlukan, penjabaran kode per kode, 
 
 Jika Anda memiliki semua itu, mari kita mulai.
 
-![Contoh PDF yang Dapat Dicari](image-placeholder.png "Buat PDF yang dapat dicari dari PNG menggunakan Aspose OCR")
-
 ## Langkah 1: Tambahkan Aspose OCR untuk Java ke Proyek Anda
 
 Hal pertama yang perlu dilakukan—proyek Anda memerlukan JAR Aspose OCR. Cara termudah adalah mengambilnya dari Maven Central.

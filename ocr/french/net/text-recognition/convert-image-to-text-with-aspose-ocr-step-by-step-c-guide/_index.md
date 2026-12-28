@@ -235,6 +235,4 @@ Prêt pour l’étape suivante ? Essayez la conversion de PDF multipages, int�
 
 ---
 
-![exemple de conversion d'image en texte](image-placeholder.png "exemple de conversion d'image en texte")
-
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous et nous résoudrons cela ensemble.*

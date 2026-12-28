@@ -174,5 +174,3 @@ Todas essas funcionalidades se baseiam na mesma fundação que você acabou de m
 * Agora você tem um padrão reutilizável para **image to searchable PDF**, **recognize text from image**, **extract text from jpg** e **convert jpg to pdf**.
 
 Teste com seus próprios documentos, ajuste as configurações de idioma se necessário e deixe o OCR fazer o trabalho pesado por você. Boa codificação!  
-
-![Create searchable PDF example](placeholder.png){alt="Create searchable PDF"}

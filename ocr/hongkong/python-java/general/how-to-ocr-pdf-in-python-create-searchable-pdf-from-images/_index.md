@@ -270,8 +270,6 @@ if __name__ == "__main__":
 
 快把它套用在自己的發票、收據或掃描合約上吧。若遇到任何問題，歡迎在下方留言或查閱 SDK 官方文件——那裡通常還有更多範例。祝開發愉快，盡情享受將任何影像即時變為可搜尋的全新能力！
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## 接下來該學什麼？
 
 以下教學與本指南示範的技術緊密相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。

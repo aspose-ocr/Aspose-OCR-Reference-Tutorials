@@ -180,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Searchable PDF उदाहरण बनाएं](placeholder-image.png){: .align-center alt="searchable pdf उदाहरण बनाएं"}
-
 *ऊपर का स्क्रीनशॉट एक searchable PDF को दर्शाता है जो व्यूअर में खुला है और छिपी हुई टेक्स्ट लेयर सक्रिय है।*
 
 ---

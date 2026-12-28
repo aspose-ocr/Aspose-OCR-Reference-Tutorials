@@ -257,8 +257,6 @@ Stručně řečeno, nyní víte **jak OCR PDF** soubory tím, že jednoduchý ob
 
 Vyzkoušejte to na vlastních fakturách, účtenkách nebo naskenovaných smlouvách. Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci SDK – obvykle obsahuje spoustu dalších příkladů. Šťastné programování a užívejte si nově získanou schopnost učinit jakýkoli obrázek okamžitě prohledávatelným! 
 
-![Příklad OCR PDF ukazující původní obrázek a překrytí prohledávatelným PDF](placeholder.png "How to OCR PDF example")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

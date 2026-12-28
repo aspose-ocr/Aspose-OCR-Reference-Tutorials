@@ -215,6 +215,4 @@ Aspose OCR を使った **extract text from image java** の簡潔で本番環�
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*

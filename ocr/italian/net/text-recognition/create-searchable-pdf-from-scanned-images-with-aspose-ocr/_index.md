@@ -29,8 +29,6 @@ Hai mai dovuto **creare un PDF ricercabile** da una fattura solo cartacea ma non
 
 In questa guida vedremo passo passo tutto ciò che serve per **convertire PDF scansionati** in PDF completamente ricercabili, spiegheremo perché ogni passaggio è importante e mostreremo anche come **estrarre testo da PDF** se preferisci le stringhe grezze a un output PDF. Alla fine avrai uno snippet riutilizzabile che gestisce il comune problema del “PDF solo immagine” e una serie di consigli per i casi limite.
 
-![crea PDF ricercabile usando Aspose OCR](image-placeholder.png "crea PDF ricercabile usando Aspose OCR")
-
 ## Cosa Ti Serve
 
 - .NET 6.0 o successivo (l'API funziona su .NET Core, .NET Framework e .NET 5+)

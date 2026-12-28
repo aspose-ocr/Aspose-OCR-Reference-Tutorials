@@ -222,7 +222,6 @@ Hello World
 --- 
 
 *Εικόνα που απεικονίζει την έξοδο του κώδικα*  
-![perform OCR on image Java example](image-placeholder.png){alt="εκτέλεση OCR σε εικόνα χρησιμοποιώντας Aspose OCR Java"}
 
 ## Τι πρέπει να μάθετε στη συνέχεια;
 

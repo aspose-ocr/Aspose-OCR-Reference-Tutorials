@@ -216,7 +216,6 @@ Hello World
 --- 
 
 *コード出力を示す画像*  
-![perform OCR on image Java example](image-placeholder.png){alt="Aspose OCR Java を使用した画像の OCR 実行"}
 
 ## 次に学ぶべきことは？
 

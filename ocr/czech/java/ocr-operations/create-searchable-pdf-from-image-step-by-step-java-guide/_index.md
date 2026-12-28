@@ -187,5 +187,3 @@ Právě jsme prošli vším, co potřebujete k **create searchable PDF** soubor�
 Jste připraveni na další krok? Vyzkoušejte hromadné zpracování složky s naskenovanými účtenkami nebo spojte tento workflow s cloudovým spouštěčem (AWS Lambda, Azure Functions) a automatizujte pipeline pro ingestování dokumentů. Možnosti jsou neomezené—experimentujte!
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, zanechte komentář níže. Šťastné kódování!  
-
-![Diagram ukazující tok: obrázek → OCR engine → prohledávatelné PDF](image-placeholder.png "create searchable pdf flowchart")

@@ -227,5 +227,3 @@ Innen tovább:
 Próbáld ki, kísérletezz különböző képminőségekkel, és hagyd, hogy az OCR motor végezze a nehéz munkát. Jó kódolást!
 
 ---
-
-![szöveg felismerése jpg kimeneti képernyőkép](placeholder-image.png "szöveg felismerése jpg példa")

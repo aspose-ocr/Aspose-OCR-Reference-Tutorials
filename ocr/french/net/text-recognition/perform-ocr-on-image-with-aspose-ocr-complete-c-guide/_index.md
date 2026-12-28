@@ -40,8 +40,6 @@ Dans ce tutoriel, nous allons parcourir un exemple réel qui non seulement **con
 
 ---
 
-![diagramme du flux de travail de l'OCR sur image](image-placeholder.png "diagramme du flux de travail de l'OCR sur image")
-
 ## Effectuer l'OCR sur une image – Implémentation étape par étape
 
 Voici le code complet, exécutable. N’hésitez pas à le copier‑coller dans un nouveau projet console, appuyer sur F5 et observer la magie.

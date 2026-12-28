@@ -67,8 +67,6 @@ Změna jazyka je v podstatě tříkrokový tanec:
 
 Níže je minimální, plně spustitelný skript, který tyto kroky demonstruje.
 
-![Jak změnit jazyk v OCR screenshot](image-placeholder.png "Jak změnit jazyk v OCR příklad")
-
 ## Krok 1: Vytvořit nebo získat instanci OCR engine
 
 Nejprve potřebujeme engine. Ve skutečných projektech může být engine vytvořen jinde a předáván mezi komponentami; pro přehlednost jej zde vytvoříme.

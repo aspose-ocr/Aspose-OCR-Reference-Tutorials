@@ -237,6 +237,4 @@ Hãy tiếp tục thử nghiệm với các định dạng ảnh khác, điều 
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một sao trên GitHub hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc biến những bản quét nhàm chán thành tài liệu có thể tìm kiếm đầy tiện ích!  
 
-![Ví dụ tạo PDF có thể tìm kiếm](placeholder-image.png "ví dụ tạo pdf có thể tìm kiếm")
-
 ---

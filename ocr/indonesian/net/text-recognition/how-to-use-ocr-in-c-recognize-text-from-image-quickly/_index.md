@@ -260,5 +260,3 @@ Dari sini Anda dapat:
 - Gabungkan OCR dengan pemrosesan bahasa alami untuk mengindeks dokumen yang dipindai.
 
 Jadi silakan—coba kode tersebut, bereksperimen dengan kualitas gambar yang berbeda, dan biarkan mesin melakukan pekerjaan berat. Jika Anda mengalami kendala, komunitas (dan dokumentasi Aspose) hanya sejauh pencarian. Selamat coding!
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")

@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Ringkasan Visual
 
-![contoh mengenali teks dari gambar](image-placeholder.png "contoh mengenali teks dari gambar")
-
 *Alt text:* “Diagram yang menunjukkan alur mengenali teks dari gambar menggunakan Java OCR dengan pemrosesan paralel”
 
 ---

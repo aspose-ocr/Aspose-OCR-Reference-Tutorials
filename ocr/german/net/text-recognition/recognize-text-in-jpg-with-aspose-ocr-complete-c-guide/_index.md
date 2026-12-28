@@ -227,5 +227,3 @@ Ab hier könnten Sie:
 Probieren Sie es aus, experimentieren Sie mit verschiedenen Bildqualitäten und lassen Sie die OCR‑Engine die schwere Arbeit übernehmen. Viel Spaß beim Coden!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

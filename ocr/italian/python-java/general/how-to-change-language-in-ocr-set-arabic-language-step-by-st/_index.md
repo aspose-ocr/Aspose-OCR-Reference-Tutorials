@@ -67,8 +67,6 @@ Cambiare lingua è essenzialmente una danza in tre passi:
 
 Di seguito trovi uno script minimale, completamente eseguibile, che dimostra questi passaggi.
 
-![Come cambiare lingua nell'OCR screenshot](image-placeholder.png "Esempio di come cambiare lingua nell'OCR")
-
 ## Passo 1: Creare o Ottenere l'Istanza del Motore OCR
 
 Per prima cosa ci serve un motore. Nei progetti reali il motore potrebbe essere creato altrove e passato di pari passo; per chiarezza lo istanzieremo proprio qui.

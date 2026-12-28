@@ -62,8 +62,6 @@ Ebben az útmutatóban egy tiszta, vég‑től‑végig példán keresztül muta
 
 ---
 
-![Kereshető PDF létrehozásának munkafolyamata](image-placeholder.png "Diagram a kereshető PDF folyamatáról beolvasott képekből a végső PDF-ig")
-
 ## 1. lépés: Állítsd be az OCR motort **Kereshető PDF létrehozására**
 
 Az első dolog, amit az OCR motorral közölnöd kell, az a kívánt kimenet típusa. Alapértelmezés szerint sok SDK egyszerű szöveget vagy raszteres PDF-et ad ki, ami nem kereshető. A formátum átváltása elvégzi a nehéz munkát helyetted.

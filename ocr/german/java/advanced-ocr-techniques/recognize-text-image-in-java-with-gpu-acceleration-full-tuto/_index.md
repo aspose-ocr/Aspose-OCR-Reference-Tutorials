@@ -71,8 +71,6 @@ Alles, was Sie benötigen, ist eine Java 17 (oder höher) Runtime und eine CUD
 
 ---
 
-![Texterkennung Bild mit Aspose OCR Java](image-placeholder.png "Beispiel für Texterkennung Bild")
-
 *Alt‑Text: Texterkennung Bild mit Aspose OCR Java*
 
 ## Voraussetzungen – Was Sie bereithalten sollten

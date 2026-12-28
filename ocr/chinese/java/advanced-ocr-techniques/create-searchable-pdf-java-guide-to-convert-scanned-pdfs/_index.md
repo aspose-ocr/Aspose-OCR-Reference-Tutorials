@@ -103,8 +103,6 @@ Aspose OCR 支持 **50+ 种语言**，在标准 3.2 GHz 服务器上每分�
 
 无需繁重的框架，也不需要外部服务——仅使用纯 Java 和一个第三方 JAR。
 
-![创建可搜索 PDF 示例](placeholder-image.png "从扫描文档创建的可搜索 PDF 的示意图")
-
 [创建可搜索 PDF 示例](placeholder-image.png "从扫描文档创建的可搜索 PDF 的示意图")
 
 *图片替代文字:* **create searchable pdf** 插图，展示扫描 PDF 转换为可搜索文本的前后对比。

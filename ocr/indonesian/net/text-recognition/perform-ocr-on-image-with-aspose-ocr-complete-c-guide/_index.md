@@ -40,8 +40,6 @@ Dalam tutorial ini kita akan menelusuri contoh dunia nyata yang tidak hanya **co
 
 ---
 
-![diagram alur melakukan OCR pada gambar](image-placeholder.png "diagram alur melakukan OCR pada gambar")
-
 ## Lakukan OCR pada Gambar – Implementasi Langkah‑per‑Langkah
 
 Berikut adalah kode lengkap yang dapat dijalankan. Silakan salin‑tempel ke proyek konsol baru, tekan F5, dan saksikan keajaibannya.

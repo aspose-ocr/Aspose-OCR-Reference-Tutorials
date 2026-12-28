@@ -177,5 +177,3 @@ Pokud vás zajímají další kroky, zkuste:
 * **Integrace s Azure Search** – indexujte extrahované řetězce pro rychlé vyhledávání dokumentů.
 
 Vyzkoušejte to, upravte nastavení a nechte OCR udělat těžkou práci za vás. Šťastné programování!  
-
-![příklad převodu obrázku na text](placeholder-image.png){alt="příklad převodu obrázku na text"}

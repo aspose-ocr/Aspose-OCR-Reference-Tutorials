@@ -46,8 +46,6 @@ In this tutorial we’ll walk through a complete, ready‑to‑run solution that
 
 If you already have these, great—let’s dive in.
 
-![how to batch OCR workflow](image-placeholder.png){alt="how to batch OCR workflow"}
-
 ## Step 1 – Initialize the OCR Engine (how to batch OCR)
 
 Before we can process anything, we need an OCR engine instance. Think of it as the “brain” that will read each image and spit out text. Initializing it once and re‑using it across the whole batch is the most efficient pattern.

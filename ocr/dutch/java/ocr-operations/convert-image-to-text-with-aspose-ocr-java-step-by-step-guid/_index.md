@@ -240,5 +240,3 @@ Wil je dieper gaan? Probeer te experimenteren met:
 - De output integreren met een zoekindex zoals Elasticsearch voor snelle documentopvraging  
 
 Als je tegen problemen aanloopt of ideeën hebt voor uitbreidingen, laat dan een reactie achter. Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar doorzoekbare tekst! 
-
-![voorbeeld van afbeelding naar tekst converteren](image-placeholder.png "voorbeeld van afbeelding naar tekst converteren")

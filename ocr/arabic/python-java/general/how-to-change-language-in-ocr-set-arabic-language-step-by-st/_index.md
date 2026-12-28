@@ -67,8 +67,6 @@ url: /ar/python-java/general/how-to-change-language-in-ocr-set-arabic-language-s
 
 فيما يلي سكريبت بسيط، قابل للتنفيذ بالكامل، يوضح هذه الخطوات.
 
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
-
 ## الخطوة 1: إنشاء أو الحصول على نسخة محرك OCR
 
 أولاً نحتاج إلى محرك. في المشاريع الحقيقية قد يتم إنشاء المحرك في مكان آخر وتمريره؛ من أجل الوضوح سنقوم بإنشائه هنا مباشرة.

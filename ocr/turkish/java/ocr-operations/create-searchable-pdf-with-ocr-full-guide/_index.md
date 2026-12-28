@@ -60,8 +60,6 @@ Bu öğreticide, bir Java OCR motoru kullanarak **aranabilir PDF oluşturmayı**
 
 **Önkoşullar** – Java 8+ yüklü, uyumlu bir OCR SDK'sı (kod ABBYY FineReader Engine API'sini kullanıyor, ancak kavramlar `setOutputFormat` ve `setPdfCompression` sunan herhangi bir kütüphane için geçerlidir). IntelliJ IDEA veya Eclipse gibi bir IDE işleri kolaylaştırır, ancak basit bir metin düzenleyicisi de yeterlidir.
 
-![Aranabilir PDF oluşturma iş akışı](image-placeholder.png "Tarama görüntülerinden son PDF'ye aranabilir pdf sürecini gösteren diyagram")
-
 ## Adım 1: OCR Motorunu **Aranabilir PDF Oluşturacak Şekilde** Ayarlama
 
 OCR motoruna söylemeniz gereken ilk şey, hangi tür çıktıyı beklediğinizdir. Varsayılan olarak birçok SDK düz metin veya raster PDF üretir, bu da aranabilir değildir. Formatı değiştirmek sizin yerinize ağır işi yapar.

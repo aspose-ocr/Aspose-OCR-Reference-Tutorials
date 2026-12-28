@@ -221,8 +221,6 @@ Kör skriptet med `python batch_ocr.py` och se terminalen fyllas med koncisa sta
 
 ## Visuell översikt
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram som illustrerar batch OCR‑bearbetningssteg")
-
 *Bild‑alt‑text:* *Diagram som illustrerar batch OCR‑bearbetningssteg, visar skapande av fillista, parallell OCR‑exekvering och resultatsammanfattning.*
 
 ---

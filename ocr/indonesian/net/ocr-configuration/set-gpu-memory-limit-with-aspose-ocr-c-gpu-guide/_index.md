@@ -213,5 +213,3 @@ Kami baru saja menunjukkan cara **mengatur batas memori GPU** saat menggunakan m
 Apa selanjutnya? Cobalah bereksperimen dengan gambar yang lebih besar, bahasa lain, atau bahkan memparalelkan beberapa instance `OcrEngine`—tetap ingat untuk menjaga `MaxMemory` tiap instance dalam batas total VRAM. Jika panduan ini membantu, bagikan kepada rekan tim atau tinggalkan komentar bila Anda menemui kendala.
 
 Selamat coding, semoga GPU Anda tetap dingin! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

@@ -45,8 +45,6 @@ dotnet add package Aspose.OCR
 
 Er zijn geen extra native libraries nodig; Aspose levert de CUDA‑runtime mee.
 
-![how to ocr image diagram](image-placeholder.png "Diagram illustrating the GPU‑accelerated OCR pipeline – how to OCR image")
-
 ## Stap 1: Maak de OCR‑engine en stel GPU‑apparaat‑ID in  
 
 Het eerste wat je moet doen is Aspose vertellen op de GPU te draaien. Hier komt **set GPU device ID** van pas—als je meerdere GPU’s hebt kun je degene kiezen die het beste bij je workload past.

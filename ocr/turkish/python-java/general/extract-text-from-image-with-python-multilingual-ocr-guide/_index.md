@@ -229,5 +229,3 @@ From here you might:
 Happy coding, and may your OCR pipelines be ever accurate!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")

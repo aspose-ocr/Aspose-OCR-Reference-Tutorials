@@ -216,5 +216,3 @@ We’ve just completed a **c# ocr tutorial** that walks you through **extracting
 Next steps? Try feeding the OCR output into a search index, feed it to a translation service, or combine it with Azure Cognitive Services for even richer data pipelines. The sky’s the limit once you’ve mastered the basics of image‑to‑text conversion in C#.
 
 Happy coding, and don’t forget to experiment with different image qualities—your OCR engine will thank you! 
-
-![c# ocr tutorial – example of OCR output on a mixed‑script PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")

@@ -222,8 +222,6 @@ Voer het script uit met `python batch_ocr.py` en zie hoe de terminal vult met be
 
 ## Visueel overzicht
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Afbeeldings‑alt‑tekst:* *Batch OCR-verwerkingsstroomdiagram dat het maken van de bestandslijst, parallelle OCR‑executie en resultaatsamenvatting toont.*
 
 ---

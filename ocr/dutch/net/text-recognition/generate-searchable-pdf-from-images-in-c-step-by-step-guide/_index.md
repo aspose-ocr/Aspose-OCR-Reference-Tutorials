@@ -41,8 +41,6 @@ In deze gids lopen we het volledige proces door, van het laden van een PNG‑bes
 
 > **Prerequisites** – Je hebt .NET 6+ (of .NET Framework 4.7+), Visual Studio 2022 (of een andere editor), en een Aspose OCR‑licentie (of een gratis proefversie) nodig. Er zijn geen andere externe bibliotheken vereist.
 
-![voorbeeld van gegenereerde doorzoekbare pdf](image-placeholder.png "Voorbeeld van een gegenereerde doorzoekbare PDF")
-
 ## Stap 1: Installeer Aspose  OCR en maak de engine
 
 Allereerst—voeg het NuGet‑pakket toe aan je project:

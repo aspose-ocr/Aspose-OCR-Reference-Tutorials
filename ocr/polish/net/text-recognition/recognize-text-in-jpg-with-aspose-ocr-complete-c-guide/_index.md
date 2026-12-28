@@ -227,5 +227,3 @@ Od tego momentu możesz:
 Wypróbuj, eksperymentuj z różnymi jakością obrazów i pozwól silnikowi OCR wykonać ciężką pracę. Szczęśliwego kodowania!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")

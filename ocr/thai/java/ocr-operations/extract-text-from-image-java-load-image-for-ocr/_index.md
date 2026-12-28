@@ -213,6 +213,4 @@ public class JsonExportExample {
 
 ---
 
-![ดึงข้อความจากรูปภาพด้วย Java](placeholder-image.png "ดึงข้อความจากรูปภาพด้วย Java")
-
 *รูปภาพ: การแสดงภาพกระบวนการ OCR – จากไฟล์รูปภาพไปยังผลลัพธ์ JSON.*

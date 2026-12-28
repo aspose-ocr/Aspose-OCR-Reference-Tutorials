@@ -180,8 +180,6 @@ Open `output.pdf` and you should be able to type any word from the original TIFF
 
 ---
 
-![Ejemplo de PDF buscable](placeholder-image.png){: .align-center alt="ejemplo de pdf buscable"}
-
 *La captura de pantalla anterior muestra un PDF buscable abierto en un visor con la capa de texto oculta activa.*
 
 ---

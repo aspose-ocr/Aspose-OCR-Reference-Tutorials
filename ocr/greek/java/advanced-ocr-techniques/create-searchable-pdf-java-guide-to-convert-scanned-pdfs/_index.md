@@ -113,8 +113,6 @@ Aspose OCR υποστηρίζει **50+ languages**, μπορεί να επε�
 
 ---
 
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
-
 [create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 *Image alt text:* **create searchable pdf** illustration showing before‑and‑after of a scanned PDF turned into searchable text.

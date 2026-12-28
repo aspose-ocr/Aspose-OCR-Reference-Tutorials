@@ -38,8 +38,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua mọi thứ bạn cần biết
 
 Đó là tất cả. Không cần Maven, không cần Gradle, không có phụ thuộc bổ sung — chỉ cần JAR Aspose.OCR nằm trong classpath của bạn.
 
-![cách sử dụng OCR ví dụ](image-placeholder.png "cách sử dụng OCR ví dụ")
-
 ## Bước 1 – Tải Bản Quyền Aspose.OCR của Bạn (Tại Sao Điều Này Quan Trọng)
 
 Trước khi engine có thể chạy ở tốc độ tối đa, bạn phải cho nó biết vị trí tệp giấy phép. Bỏ qua bước này sẽ buộc thư viện vào chế độ đánh giá, khiến đầu ra có watermark và có thể giới hạn độ chính xác.

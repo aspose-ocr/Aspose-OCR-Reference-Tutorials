@@ -147,8 +147,6 @@ Nyní máte **extrahovaný text z obrázku** a efektivně **převést text ze sk
 Níže je jednoduchý diagram toku procesu.  
 *Alt text:* “Diagram ukazující, jak extrahovat text z obrázku pomocí dávkového zpracování Aspose OCR v C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Pokud tento tutoriál publikujete na statické stránce, nahraďte zástupný obrázek skutečným SVG nebo PNG.)*
 
 ## Frequently Asked Questions

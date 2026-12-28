@@ -180,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="مثال على إنشاء PDF قابل للبحث"}
-
 *الصورة أعلاه تُظهر ملف PDF قابل للبحث مفتوحًا في عارض مع تفعيل طبقة النص المخفي.*
 
 ---

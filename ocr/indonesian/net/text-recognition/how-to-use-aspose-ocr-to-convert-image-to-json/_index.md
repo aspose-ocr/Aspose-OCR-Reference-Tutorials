@@ -42,8 +42,6 @@ Dalam beberapa menit ke depan kami akan membahas semua yang Anda perlukan: mengi
 
 Itu saja—tanpa dependensi tambahan, tanpa layanan eksternal. Siap? Mari kita mulai.
 
-![cara menggunakan mesin aspose OCR](image-placeholder.png "cara menggunakan mesin aspose OCR")
-
 ## Cara Menggunakan Aspose OCR – Mengonfigurasi Output JSON
 
 Hal pertama yang harus Anda lakukan ketika **how to use aspose** untuk OCR adalah membuat instance `OcrEngine` dan memberitahukannya untuk menghasilkan JSON. Saklar konfigurasi kecil ini menyelamatkan Anda dari harus men-serialize hasil secara manual nanti.

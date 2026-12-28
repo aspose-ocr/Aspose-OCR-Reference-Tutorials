@@ -200,5 +200,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 祝程式開發順利，願你的 OCR 流程永遠精確！  
 
 ---  
-
-![提取多語言文字的螢幕截圖 – 從圖像提取文字範例](image-placeholder.png "從圖像提取文字範例")

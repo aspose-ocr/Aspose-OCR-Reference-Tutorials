@@ -103,8 +103,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 该输出证明你已经成功 **extract text from PDF** 并使用 Aspose OCR **recognize text from PDF**。现在可以把这些字符串写入数据库、搜索索引或任何下游 NLP 流程。
 
-![如何 OCR PDF 示例](placeholder-image.png "如何 OCR PDF 示例")
-
 *图片替代文字:* **如何 OCR PDF 示例** – 展示每页识别文本的控制台输出。
 
 ## 将扫描的 PDF 转换为文本 – 保存输出

@@ -211,5 +211,3 @@ namespace ImageToEpubDemo
 ลองใช้งาน, ทดลองกับคุณภาพภาพที่ต่างกัน, ให้ OCR engine ทำงานหนักแทนคุณ. Happy coding!
 
 ---
-
-![ภาพหน้าจอผลลัพธ์การจดจำข้อความใน jpg](placeholder-image.png "ตัวอย่างการจดจำข้อความใน jpg")

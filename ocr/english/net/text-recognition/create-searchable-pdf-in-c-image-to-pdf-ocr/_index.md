@@ -180,8 +180,6 @@ Open `output.pdf` and you should be able to type any word from the original TIFF
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="create searchable pdf example"}
-
 *The screenshot above shows a searchable PDF opened in a viewer with the hidden text layer active.*
 
 ---

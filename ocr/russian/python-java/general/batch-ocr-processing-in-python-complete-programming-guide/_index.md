@@ -223,8 +223,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## Визуальный обзор
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Текст alt изображения:* *Диаграмма потоков пакетной обработки OCR, показывающая создание списка файлов, параллельное выполнение OCR и суммирование результатов.*
 
 ---

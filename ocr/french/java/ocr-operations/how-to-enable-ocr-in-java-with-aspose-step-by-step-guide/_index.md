@@ -192,8 +192,6 @@ System.out.println(fullText);
 
 ## Vue d'ensemble visuelle
 
-![exemple de capture d'écran d'activation de l'OCR](image-placeholder.png "exemple d'activation de l'OCR")
-
 *L'image ci‑dessus illustre le flux : charger l'image → activer le correcteur orthographique → reconnaître → sortie.*
 
 ## Récapitulatif : ce que nous avons couvert

@@ -171,5 +171,3 @@ Most már van egy **teljes, futtatható példa**, amely megmutatja, hogyan **sz�
 Készen állsz a következő kihívásra? Próbáld meg egy élő videófolyamot betáplálni a `GpuOcrEngine`-be valós idejű számlafelismeréshez, vagy integráld az eredményt egy könyvelő API-ba. A lehetőségek végtelenek, ha a gyors GPU OCR-t tiszta C# tervezéssel kombinálod.
 
 *Boldog kódolást, és legyen az OCR mindig gyors!*
-
-![szöveg felismerése képről demó képernyőkép](placeholder-image.png "szöveg felismerése képről példa")

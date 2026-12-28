@@ -41,8 +41,6 @@ Wenn Sie mit grundlegenden Python-Kenntnissen vertraut sind, sind Sie startklar.
 
 ---
 
-![Wie man OCR auf ein PNG‑Bild anwendet](placeholder.png "Wie man OCR auf ein PNG‑Bild anwendet – Schritt‑für‑Schritt‑Anleitung")
-
 ## Wie man OCR verwendet – Bild laden und Text erkennen {#how-to-use-ocr}
 
 ### Schritt 1: OCR‑Bibliothek installieren

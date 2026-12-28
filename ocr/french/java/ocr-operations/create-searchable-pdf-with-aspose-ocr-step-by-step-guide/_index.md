@@ -232,8 +232,6 @@ Ouvrez `searchable.pdf` dans n'importe quel visualiseur PDF, essayez de sélecti
 
 ---
 
-![exemple de création de PDF consultable](image-placeholder.png "exemple de création de PDF consultable")
-
 [exemple de création de PDF consultable](image-placeholder.png "exemple de création de PDF consultable")
 
 *La capture d'écran ci‑dessus (espace réservé) montrerait généralement le visualiseur PDF avec du texte sélectionnable sur une page numérisée.*

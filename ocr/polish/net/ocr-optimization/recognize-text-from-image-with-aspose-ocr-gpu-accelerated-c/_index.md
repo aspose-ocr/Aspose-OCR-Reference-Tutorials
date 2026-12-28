@@ -181,5 +181,3 @@ Masz teraz **kompletny, działający przykład**, który pokazuje, jak **rozpozn
 Gotowy na kolejne wyzwanie? Spróbuj podać strumień wideo na żywo do `GpuOcrEngine` w celu skanowania paragonów w czasie rzeczywistym lub zintegrować wynik z API księgowym. Nie ma granic, gdy połączysz szybki OCR GPU z czystym projektem w C#.
 
 *Miłego kodowania i niech Twój OCR będzie zawsze szybki!* 
-
-![zrzut ekranu demonstracji rozpoznawania tekstu z obrazu](placeholder-image.png "przykład rozpoznawania tekstu z obrazu")

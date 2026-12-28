@@ -61,8 +61,6 @@ W tym samouczku przeprowadzimy czysty, kompleksowy przykład, który pokaże dok
 
 ---
 
-![Przepływ tworzenia przeszukiwalnego PDF](image-placeholder.png "Diagram przedstawiający proces tworzenia przeszukiwalnego pdf z zeskanowanych obrazów do finalnego PDF")
-
 ## Krok 1: Ustaw silnik OCR na **Create Searchable PDF**
 
 Pierwszą rzeczą, którą musisz powiedzieć silnikowi OCR, jest rodzaj oczekiwanego wyjścia. Domyślnie wiele SDK zwraca zwykły tekst lub rasterowy PDF, który nie jest przeszukiwalny. Zmiana formatu wykonuje ciężką pracę za Ciebie.

@@ -232,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![aranabilir pdf örneği](image-placeholder.png "aranabilir pdf örneği")
-
 [aranabilir pdf örneği](image-placeholder.png "aranabilir pdf örneği")
 
 *Yukarıdaki ekran görüntüsü (yer tutucu) genellikle taranmış bir sayfa üzerindeki seçilebilir metni gösteren bir PDF görüntüleyiciyi gösterir.*

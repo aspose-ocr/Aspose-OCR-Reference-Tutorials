@@ -230,5 +230,3 @@ We’ve covered **how to use OCR** in C# from loading a license to extracting cl
 Ready for the next challenge? Try adding region‑of‑interest cropping, integrate with Azure Blob storage, or feed the OCR output into a natural‑language processing pipeline. The sky’s the limit, and now you have a solid foundation to build on.
 
 ---
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")

@@ -244,5 +244,3 @@ Nyní máte kompletní, end‑to‑end odpověď na **jak provést OCR PDF** pom
 Jste připraveni na další krok? Zkuste předat výstup OCR do full‑textového vyhledávače jako Lucene.NET, nebo generovat prohledávatelná PDF překrytím rozpoznaného textu na původní obrázky. Možnosti jsou neomezené a právě jste získali nástroje, jak je využít.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

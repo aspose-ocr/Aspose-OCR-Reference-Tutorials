@@ -220,7 +220,6 @@ Ab hier können Sie verwandte Themen erkunden, wie **Text aus JPEG in großen Me
 --- 
 
 *Bild, das die Codeausgabe veranschaulicht*  
-![perform OCR on image Java example](image-placeholder.png){alt="OCR auf Bild mit Aspose OCR Java ausführen"}
 
 ## Was sollten Sie als Nächstes lernen?
 

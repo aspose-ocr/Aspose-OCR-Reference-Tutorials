@@ -282,5 +282,3 @@ Innen tovább:
 Tehát nyugodtan próbáld ki a kódot, kísérletezz különböző képminőségekkel, és hagyd, hogy a motor végezze a nehéz munkát. Ha elakadsz, a közösség (és az Aspose dokumentáció) csak egy keresésre van. Boldog kódolást!
 
 ---
-
-![OCR használati példa képernyőkép](placeholder-image.png "OCR használata C#-ban példa")

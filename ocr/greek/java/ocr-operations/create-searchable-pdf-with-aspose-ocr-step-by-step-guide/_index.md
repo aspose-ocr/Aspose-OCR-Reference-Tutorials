@@ -233,8 +233,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Το παραπάνω στιγμιότυπο (placeholder) θα έδειχνε συνήθως τον προβολέα PDF με επιλέξιμο κείμενο πάνω σε μια σαρωμένη σελίδα.*

@@ -35,8 +35,6 @@ PNG から **テキストを認識** したいけど、どのライブラリを�
 
 以上です。これらが揃ったら、すぐに解決策に取り掛かれます。
 
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Aspose OCR を使用した PNG からテキストを認識する Java コード"}
-
 ## 手順別: PNG からテキストを認識する
 
 以下では実装を明確で管理しやすいチャンクに分割しています。各チャンクは H2 見出しなので、必要な部分にすぐジャンプできます。

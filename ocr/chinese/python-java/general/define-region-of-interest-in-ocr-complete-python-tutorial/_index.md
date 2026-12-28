@@ -45,8 +45,6 @@ url: /zh/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Define region of interest example showing a highlighted rectangle on an ID card image"}
-
 ## 第一步：安装并导入 OCR 库
 
 首先，你需要一个提供 `OcrEngine` 类的库，类似于你看到的代码片段。本文将使用虚构的 `ocr` 包，但相同的概念同样适用于 `pytesseract`、`easyocr` 或任何能够设置语言和 ROI 的包装器。

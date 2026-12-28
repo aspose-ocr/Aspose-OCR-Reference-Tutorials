@@ -232,8 +232,6 @@ Buka `searchable.pdf` di penampil PDF apa pun, coba pilih teks, dan Anda akan me
 
 ---
 
-![contoh create searchable pdf](image-placeholder.png "contoh create searchable pdf")
-
 [contoh create searchable pdf](image-placeholder.png "contoh create searchable pdf")
 
 *Tangkapan layar di atas (placeholder) biasanya akan menampilkan penampil PDF dengan teks yang dapat dipilih di atas halaman yang dipindai.*

@@ -235,6 +235,4 @@ Klar för nästa steg? Prova att experimentera med flersidiga PDF‑konvertering
 
 ---
 
-![exempel på konvertera bild till text](image-placeholder.png "konvertera bild till text")
-
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan så hjälper vi till att felsöka tillsammans.*

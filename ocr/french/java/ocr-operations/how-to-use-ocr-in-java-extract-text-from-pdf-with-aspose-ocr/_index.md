@@ -39,8 +39,6 @@ Dans ce tutoriel, nous passerons en revue tout ce que vous devez savoir—de la 
 
 C’est tout. Pas de Maven, pas de Gradle, pas de dépendances supplémentaires—juste le JAR Aspose.OCR dans votre classpath.
 
-![exemple d'utilisation de l'OCR](image-placeholder.png "exemple d'utilisation de l'OCR")
-
 ## Étape 1 – Charger votre licence Aspose.OCR (Pourquoi c'est important)
 
 Avant que le moteur puisse fonctionner à pleine vitesse, vous devez lui indiquer où se trouve votre licence. Ignorer cette étape force la bibliothèque en mode d'évaluation, ce qui ajoute des filigranes à la sortie et peut limiter la précision.

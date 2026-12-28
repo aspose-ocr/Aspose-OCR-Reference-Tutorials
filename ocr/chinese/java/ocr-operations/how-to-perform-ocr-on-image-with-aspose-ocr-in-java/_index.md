@@ -218,7 +218,6 @@ Hello World
 --- 
 
 *展示代码输出的图像*  
-![perform OCR on image Java example](image-placeholder.png){alt="使用 Aspose OCR Java 执行图像 OCR"}
 
 ## 接下来您应该学习什么？
 

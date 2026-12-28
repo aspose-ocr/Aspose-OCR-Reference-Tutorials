@@ -194,8 +194,6 @@ System.out.println(fullText);
 
 ## 시각적 개요
 
-![OCR 활성화 예시 스크린샷](image-placeholder.png "OCR 활성화 예시")
-
 *위 이미지는 흐름을 보여줍니다: 이미지 로드 → 맞춤법 교정기 활성화 → 인식 → 출력.*
 
 ## 요약: 다룬 내용

@@ -179,5 +179,3 @@ Nyní máte **complete, runnable example**, který ukazuje, jak **recognize text
 Jste připraveni na další výzvu? Zkuste posílat živý video stream do `GpuOcrEngine` pro real‑time skenování dokladů, nebo integrujte výsledek do účetního API. Možnosti jsou neomezené, když spojíte rychlé GPU OCR s čistým C# designem.
 
 *Šťastné programování a ať je vaše OCR vždy rychlé!*
-
-![ukázkový screenshot rozpoznání textu z obrázku](placeholder-image.png "příklad rozpoznání textu z obrázku")

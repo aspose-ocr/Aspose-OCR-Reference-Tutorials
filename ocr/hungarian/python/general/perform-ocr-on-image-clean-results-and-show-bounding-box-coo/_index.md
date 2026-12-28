@@ -42,8 +42,6 @@ Ebben az útmutatóban végigvezetünk a **OCR kinyerésének**, egy **OCR tiszt
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: diagram, amely bemutatja, hogyan kell OCR-t végrehajtani képen, és a körülhatároló doboz koordinátákat megjeleníteni*
 
 ## 1. lépés – OCR végrehajtása képen és strukturált régiók lekérése

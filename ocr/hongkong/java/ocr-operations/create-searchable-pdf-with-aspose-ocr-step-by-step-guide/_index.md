@@ -209,8 +209,6 @@ Searchable PDF created.
 
 在任何 PDF 檢視器中開啟 `searchable.pdf`，嘗試選取文字，即可看到隱形層的效果。你已成功**create searchable pdf** 從掃描圖像。
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *上方的螢幕截圖（佔位）通常會顯示 PDF 檢視器，文字可在掃描頁面上被選取。*

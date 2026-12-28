@@ -190,8 +190,6 @@ System.out.println(fullText);
 
 ## Visão Geral Visual
 
-![captura de tela do exemplo de como habilitar OCR](image-placeholder.png "exemplo de como habilitar OCR")
-
 *The image above illustrates the flow: load image → enable spell‑corrector → recognize → output.*
 
 *The image above illustrates the flow: carregar imagem → habilitar corretor ortográfico → reconhecer → saída.*

@@ -178,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Görsel Özet
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt metin:* “Java OCR ile paralel işleme kullanarak görüntüden metin tanıma akışını gösteren diyagram”
 
 ---

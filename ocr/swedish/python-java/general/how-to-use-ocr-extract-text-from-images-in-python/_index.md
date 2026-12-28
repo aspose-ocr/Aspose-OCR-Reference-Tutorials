@@ -39,8 +39,6 @@ Vi täcker allt från att installera rätt bibliotek till att hantera flerspråk
 
 Om du är bekväm med grundläggande Python är du redo. Ingen tidigare OCR‑erfarenhet behövs, även om en snabb titt på bibliotekets dokumentation aldrig skadar.
 
-![Hur man använder OCR på en PNG-bild](placeholder.png "Hur man använder OCR på en PNG-bild – steg‑för‑steg‑guide")
-
 ## Så använder du OCR – Läs in bild och läs av text {#how-to-use-ocr}
 
 ### Steg 1: Installera OCR‑biblioteket

@@ -40,8 +40,6 @@ Aspose OCR 사용 방법은 개발자가 사진에서 텍스트를 추출해야 
 
 그게 전부입니다—추가 종속성이나 외부 서비스가 필요 없습니다. 준비되셨나요? 바로 시작해봅시다.
 
-![Aspose OCR 엔진 사용 방법](image-placeholder.png "Aspose OCR 엔진 사용 방법")
-
 ## Aspose OCR 사용 방법 – JSON 출력 구성
 
 OCR에 대해 **how to use aspose**를 사용할 때 가장 먼저 해야 할 일은 `OcrEngine` 인스턴스를 생성하고 JSON을 출력하도록 지정하는 것입니다. 이 작은 구성 스위치를 사용하면 나중에 결과를 수동으로 직렬화할 필요가 없습니다.

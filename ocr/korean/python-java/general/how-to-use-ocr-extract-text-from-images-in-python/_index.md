@@ -40,8 +40,6 @@ url: /ko/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 
 ---
 
-![How to use OCR on a PNG image](placeholder.png "How to use OCR on a PNG image – step-by-step guide")
-
 ## OCR 사용 방법 – 이미지 로드 및 텍스트 인식 {#how-to-use-ocr}
 
 ### 단계 1: OCR 라이브러리 설치

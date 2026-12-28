@@ -42,8 +42,6 @@ Bu rehberde **OCR çıkarımını nasıl yapacağınızı**, bir **OCR temizleme
 
 ---
 
-![görüntüde OCR yapma örneği](image-placeholder.png "görüntüde OCR yapma örneği")
-
 *Alt metin: görüntüde OCR yapma ve sınırlayıcı kutu koordinatlarını görselleştirme diyagramı*
 
 ## Adım 1 – Görüntüde OCR Yap ve Yapılandırılmış Bölgeleri Al

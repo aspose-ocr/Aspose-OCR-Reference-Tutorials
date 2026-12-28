@@ -189,5 +189,3 @@ Wenn Sie neugierig auf die nächsten Schritte sind, probieren Sie:
 * **Integration mit Azure Search** – indexieren Sie die extrahierten Zeichenketten für eine schnelle Dokumentenabfrage.
 
 Probieren Sie es aus, passen Sie die Einstellungen an und lassen Sie die OCR die schwere Arbeit für Sie übernehmen. Viel Spaß beim Coden!  
-
-![convert image to text example](placeholder-image.png){alt="Beispiel für Bild‑zu‑Text‑Konvertierung"}

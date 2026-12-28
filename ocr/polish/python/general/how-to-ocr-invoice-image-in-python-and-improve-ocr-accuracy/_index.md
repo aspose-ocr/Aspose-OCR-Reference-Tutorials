@@ -227,8 +227,6 @@ Od tego momentu możesz rozważyć:
 
 Miłego kodowania i ciesz się zwiększoną niezawodnością przetwarzania faktur!  
 
-![Diagram przetwarzania obrazu faktury OCR z post‑procesorem AI](placeholder.png){: .center-image alt="Diagram przedstawiający przetwarzanie obrazu faktury OCR z post‑procesorem AI"}
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

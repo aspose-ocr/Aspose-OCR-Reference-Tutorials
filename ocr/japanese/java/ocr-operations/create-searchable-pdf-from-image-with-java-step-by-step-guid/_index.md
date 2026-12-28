@@ -41,8 +41,6 @@ url: /ja/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-
 
 これらが揃っていれば、さっそく始めましょう。
 
-![検索可能な PDF の例](image-placeholder.png "Aspose OCR を使用して PNG から検索可能な PDF を作成")
-
 ## 手順 1: Aspose OCR for Java をプロジェクトに追加
 
 まず最初に、プロジェクトに Aspose OCR の JAR が必要です。最も簡単なのは Maven Central から取得することです。

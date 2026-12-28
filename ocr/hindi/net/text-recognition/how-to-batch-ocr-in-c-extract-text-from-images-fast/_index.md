@@ -40,8 +40,6 @@ url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="how to batch OCR workflow diagram"}
-
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose.OCR इंस्टॉल करें
 
 सबसे पहले, एक कंसोल ऐप बनाएं (या मौजूदा को पुनः उपयोग करें) और Aspose.OCR पैकेज जोड़ें:

@@ -42,8 +42,6 @@ In questa guida vedremo **come estrarre OCR**, eseguire un **come pulire OCR** p
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Testo alternativo: diagramma che mostra come eseguire OCR su immagine e visualizzare le coordinate delle bounding box*
 
 ## Passo 1 – Esegui OCR su Immagine e Ottieni Regioni Strutturate

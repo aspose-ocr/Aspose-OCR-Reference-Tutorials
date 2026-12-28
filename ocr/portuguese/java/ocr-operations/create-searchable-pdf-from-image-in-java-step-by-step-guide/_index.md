@@ -237,6 +237,4 @@ Dê o próximo passo experimentando diferentes formatos de imagem, ajustando o D
 
 Se este guia foi útil, dê uma estrela no GitHub ou deixe um comentário abaixo. Boa codificação e aproveite para transformar aqueles scans entediantes em documentos totalmente pesquisáveis!  
 
-![Captura de tela do exemplo de PDF pesquisável](placeholder-image.png "exemplo de pdf pesquisável")
-
 ---

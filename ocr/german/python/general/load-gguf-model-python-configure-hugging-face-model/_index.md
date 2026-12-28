@@ -62,8 +62,6 @@ Ever wondered how to **load GGUF model python** without wrestling with obscure C
 
 In this tutorial we’ll walk through the exact steps to load a GGUF model in Python using the Aspose AI SDK, **increase model context size**, and show you **how to configure Hugging Face model** parameters so you can squeeze every last token out of your GPU. No fluff, just a complete, runnable example you can copy‑paste today.
 
-![Diagramm zum Laden von GGUF Model Python](placeholder.png "Diagramm zum Laden von GGUF Model Python")
-
 ## Was Sie bauen werden
 
 By the end of this guide you’ll have a small Python script that:

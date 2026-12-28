@@ -49,8 +49,6 @@ No se requiere dominio previo de OCR, solo un entorno Python 3 funcional y un 
 
 ---
 
-![Define region of interest illustration](placeholder.png){alt="Ejemplo de definición de región de interés que muestra un rectángulo resaltado en una imagen de tarjeta de identificación"}
-
 ## Paso 1: Instalar e Importar la Biblioteca OCR
 
 Lo primero es que necesitas una biblioteca que exponga una clase `OcrEngine` similar al fragmento que viste. Para esta guía usaremos el paquete ficticio `ocr`, pero los mismos conceptos se aplican a `pytesseract`, `easyocr`, o cualquier wrapper que permita establecer un idioma y una ROI.

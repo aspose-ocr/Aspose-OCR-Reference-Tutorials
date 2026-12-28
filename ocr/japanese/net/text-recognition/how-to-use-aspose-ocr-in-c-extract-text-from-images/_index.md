@@ -127,8 +127,6 @@ Terms and Conditions
 
 これが **Aspose の使い方** で、スキャンした PDF や JPEG の山を検索可能で編集可能なテキストに変換する甘美な瞬間です。
 
-![Aspose OCR の使用例出力](image-placeholder.png "Aspose OCR の使用例出力")
-
 *画像代替テキスト: 「Aspose OCR の使用例出力 – スキャンから認識されたテキストを示す」*
 
 ## オプション: 精度調整 – **画像からテキストを抽出** したいときのブースト

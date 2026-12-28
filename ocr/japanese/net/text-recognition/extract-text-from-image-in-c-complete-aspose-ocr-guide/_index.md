@@ -146,8 +146,6 @@ Data tables and figures follow.
 以下はプロセスを示すシンプルなフローダイアグラムです。  
 *Alt text:* “Aspose OCR のバッチ処理を使用して画像からテキストを抽出する方法を示す図”。
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(静的サイトにこのチュートリアルを公開する場合は、プレースホルダーを実際の SVG または PNG に置き換えてください。)*
 
 ## Frequently Asked Questions

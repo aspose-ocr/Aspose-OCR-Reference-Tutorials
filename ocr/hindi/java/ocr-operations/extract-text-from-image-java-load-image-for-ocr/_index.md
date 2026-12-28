@@ -215,6 +215,4 @@ Give it a try, tweak the settings to match your specific documents, and let the 
 
 ---
 
-![इमेज जावा से टेक्स्ट निकालें](placeholder-image.png "extract text from image java")
-
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*

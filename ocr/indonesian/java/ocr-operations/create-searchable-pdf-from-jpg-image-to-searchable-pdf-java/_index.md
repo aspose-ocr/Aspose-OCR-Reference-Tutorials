@@ -173,5 +173,3 @@ Semua ini dibangun di atas fondasi yang baru saja Anda siapkan.
 * Anda kini memiliki pola yang dapat digunakan kembali untuk **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, dan **convert jpg to pdf**.
 
 Cobalah dengan dokumen Anda sendiri, sesuaikan pengaturan bahasa jika diperlukan, dan biarkan OCR melakukan pekerjaan berat untuk Anda. Selamat coding!  
-
-![Create searchable PDF example](placeholder.png){alt="Contoh PDF yang dapat dicari"}

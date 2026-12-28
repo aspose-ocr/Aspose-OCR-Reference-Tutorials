@@ -38,8 +38,6 @@ En esta guía recorreremos un ejemplo del mundo real que te muestra exactamente 
 
 Eso es todo—nada exótico. Si ya tienes estos elementos básicos, estás listo para comenzar a convertir Djvu a texto.
 
-![ejemplo de conversión de djvu a texto](image-placeholder.png "Captura de pantalla que muestra a Aspose OCR extrayendo texto de un archivo DjVu")
-
 ## Paso 1: Instalar el paquete NuGet Aspose.OCR
 
 Primero, agrega la biblioteca Aspose OCR a tu proyecto. Abre una terminal en la carpeta de tu solución y ejecuta:

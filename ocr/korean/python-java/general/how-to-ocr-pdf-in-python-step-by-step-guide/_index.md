@@ -104,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 이 출력은 **PDF에서 텍스트 추출**과 **PDF에서 텍스트 인식**을 성공적으로 수행했음을 증명합니다. 이제 문자열을 데이터베이스, 검색 인덱스, 혹은 downstream NLP 파이프라인에 전달할 수 있습니다.
 
-![OCR PDF 예시](placeholder-image.png "OCR PDF 예시")
-
 *이미지 대체 텍스트:* **OCR PDF 예시** – 페이지별 인식된 텍스트의 콘솔 출력 예시.
 
 ## 스캔 PDF를 텍스트로 변환 – 결과 저장

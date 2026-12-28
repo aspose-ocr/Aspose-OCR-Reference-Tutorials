@@ -273,8 +273,6 @@ Kısaca, sadece üç satır Python ile basit bir görüntüyü **aranabilir PDF/
 
 Kendi faturalarınız, makbuzlarınız veya taranmış sözleşmelerinizle deneyin. Sorun yaşarsanız, aşağıya yorum bırakın ya da SDK'nın resmi dokümantasyonuna göz atın—genellikle ekstra örneklerle doludur. İyi kodlamalar ve herhangi bir görüntüyü anında aranabilir hâle getirme yeteneğinin tadını çıkarın! 
 
-![PDF'yi OCR'lamak örneği, orijinal görüntü ve aranabilir PDF katmanı gösteriyor](placeholder.png "PDF'yi OCR'lamak örneği")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.

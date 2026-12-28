@@ -220,8 +220,6 @@ class AsyncOcrExample
 
 Se você gosta de recursos visuais, aqui está um diagrama rápido (apenas para ilustração). O texto alternativo foi deliberadamente otimizado para SEO:
 
-![extrair texto de imagem usando Aspose OCR](image-placeholder.png "Diagrama mostrando fluxo async de OCR para extrair texto de imagem")
-
 *O texto alternativo inclui a palavra‑chave principal, ajudando tanto mecanismos de busca quanto assistentes de IA a entender a imagem.*
 
 ## Recapitulação – Por que Esta Abordagem é Incrível

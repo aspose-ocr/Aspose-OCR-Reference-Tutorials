@@ -235,6 +235,4 @@ Pronto para o próximo passo? Experimente converter PDFs de várias páginas, in
 
 ---
 
-![exemplo de converter imagem em texto](image-placeholder.png "exemplo de converter imagem em texto")
-
 *Feliz codificação! Se encontrar algum obstáculo, deixe um comentário abaixo e vamos solucionar juntos.*

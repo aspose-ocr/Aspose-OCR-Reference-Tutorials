@@ -213,5 +213,3 @@ Właśnie pokazaliśmy, jak **ustawić limit pamięci GPU** przy użyciu silnika
 Co dalej? Wypróbuj większe obrazy, inne języki lub równoległe uruchamianie wielu instancji `OcrEngine` — pamiętaj tylko, aby każdy `MaxMemory` mieścił się w całkowitym budżecie VRAM. Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem lub zostaw komentarz, jeśli napotkasz problemy.
 
 Miłego kodowania i niech Twój GPU pozostaje chłodny! 
-
-![przykład ustawienia limitu pamięci GPU](placeholder-image.png "przykład ustawienia limitu pamięci GPU")

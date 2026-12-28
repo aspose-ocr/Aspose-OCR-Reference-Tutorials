@@ -46,8 +46,6 @@ url: /ko/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 
 이미 준비되었다면, 좋습니다—시작해봅시다.
 
-![배치 OCR 워크플로우](image-placeholder.png){alt="배치 OCR 워크플로우"}
-
 ## Step 1 – OCR 엔진 초기화 (how to batch OCR)
 
 무엇이든 처리하기 전에 OCR 엔진 인스턴스가 필요합니다. 이를 각 이미지를 읽고 텍스트를 출력하는 “두뇌”라고 생각하면 됩니다. 한 번 초기화하고 전체 배치에서 재사용하는 것이 가장 효율적인 패턴입니다.

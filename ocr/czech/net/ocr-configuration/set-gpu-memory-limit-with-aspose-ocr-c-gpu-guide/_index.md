@@ -210,5 +210,3 @@ Právě jsme ukázali, jak **set GPU memory limit** při použití GPU enginu As
 Co dál? Zkuste experimentovat s většími obrázky, různými jazyky nebo dokonce paralelizovat více instancí `OcrEngine` — jen nezapomeňte, aby `MaxMemory` každé instance zůstala v rámci celkového rozpočtu VRAM. Pokud vám tento návod přišel užitečný, sdílejte ho s kolegy nebo zanechte komentář, pokud narazíte na potíže.
 
 Šťastné programování a ať vám GPU zůstane chladné! 
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")

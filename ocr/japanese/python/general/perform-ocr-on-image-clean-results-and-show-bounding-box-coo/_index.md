@@ -38,8 +38,6 @@ url: /ja/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![画像でOCRを実行しバウンディングボックス座標を可視化する図](image-placeholder.png "画像でOCRを実行しバウンディングボックス座標を可視化する図")
-
 *Alt text: diagram showing how to perform OCR on image and visualize bounding box coordinates*
 
 ## ステップ 1 – 画像でOCRを実行し構造化された領域を取得

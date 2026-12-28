@@ -200,5 +200,3 @@ Bạn giờ đã biết cách **recognize text from png** các tệp một cách
 Bước tiếp theo? Hãy thử thay thế lời gọi `Recognize` bằng `ocrEngine.RecognizeAsync` nếu bạn cần xử lý không chặn, hoặc thử nghiệm các tùy chọn tiền xử lý ảnh khác nhau (ví dụ, nhị phân hoá) mà Aspose cung cấp. Bạn cũng có thể đưa kết quả OCR vào cơ sở dữ liệu hoặc chỉ mục tìm kiếm để có giải pháp tìm kiếm toàn văn.  
 
 Có câu hỏi về việc xử lý PDF đa trang, hoặc muốn so sánh Aspose OCR với Tesseract? Hãy để lại bình luận hoặc khám phá các hướng dẫn khác của chúng tôi về **batch OCR C#**, **mẹo hiệu năng OCR**, và **xử lý ảnh bằng GPU**. Chúc lập trình vui vẻ!  
-
-![Kết quả console hiển thị số ký tự đã nhận dạng cho các tệp PNG – nhận dạng văn bản từ png bằng tăng tốc GPU](image-placeholder.png "ví dụ đầu ra nhận dạng văn bản từ png")

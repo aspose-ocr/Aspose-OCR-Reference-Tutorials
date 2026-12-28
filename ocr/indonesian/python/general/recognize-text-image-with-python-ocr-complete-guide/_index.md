@@ -237,8 +237,6 @@ Kami baru saja menelusuri cara yang ringkas dan siap produksi untuk **recognize 
 
 Cobalah dengan tangkapan layar Anda sendiri, bereksperimen dengan pra‑pemrosesan gambar, dan Anda akan segera mengekstrak teks dari PNG apa pun yang Anda gunakan. Ada pertanyaan? Tinggalkan komentar—selamat OCRing!  
 
-![contoh mengenali gambar teks](placeholder.png)
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.

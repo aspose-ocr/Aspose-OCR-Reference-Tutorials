@@ -127,8 +127,6 @@ Terms and Conditions
 
 이것이 바로 **how to use Aspose**가 스캔된 PDF 또는 JPEG 여러 장을 검색 가능하고 편집 가능한 텍스트로 변환하는 핵심 포인트입니다.
 
-![Aspose OCR 사용 예시 출력](image-placeholder.png "Aspose OCR 사용 예시 출력")
-
 *이미지 대체 텍스트: “Aspose OCR 사용 예시 출력 – 스캔에서 인식된 텍스트 표시.”*
 
 ## 선택 사항: 정확도 조정 – **Extract Text from Images** 향상이 필요할 때

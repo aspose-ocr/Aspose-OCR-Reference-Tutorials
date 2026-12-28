@@ -233,6 +233,4 @@ public class PdfSearchableUtil {
 
 如果本指南对你有帮助，请在 GitHub 上给我们点星或在下方留言。祝编码愉快，尽情把那些枯燥的扫描件变成完整可搜索的文档吧！  
 
-![Create searchable PDF example screenshot](placeholder-image.png "create searchable pdf example")
-
 ---

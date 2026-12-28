@@ -236,8 +236,6 @@ Właśnie przeszliśmy przez kompaktowy, gotowy do produkcji sposób na **rozpoz
 
 Wypróbuj go na własnych zrzutach ekranu, baw się przetwarzaniem obrazu i wkrótce będziesz wyodrębniać tekst z dowolnego PNG, który poddasz. Masz pytania? zostaw komentarz — powodzenia w OCR!  
 
-![przykład rozpoznawania obrazu tekstowego](placeholder.png)
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

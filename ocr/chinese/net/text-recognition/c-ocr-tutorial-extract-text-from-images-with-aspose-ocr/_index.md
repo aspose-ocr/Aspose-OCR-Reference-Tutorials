@@ -212,5 +212,3 @@ Text saved to: C:\Images\mixed-script.txt
 下一步？尝试将 OCR 输出写入搜索索引，或送入翻译服务，或与 Azure Cognitive Services 结合，构建更丰富的数据管道。一旦掌握了 C# 中图像转文本的基础，可能性无限。
 
 祝编码愉快，别忘了尝试不同的图像质量——你的 OCR 引擎会感谢你的！ 
-
-![c# ocr tutorial – example of OCR output on a mixed‑script PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")

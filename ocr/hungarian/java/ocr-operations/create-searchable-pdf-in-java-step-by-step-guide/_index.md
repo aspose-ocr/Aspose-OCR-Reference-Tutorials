@@ -76,7 +76,6 @@ Load the source PDF with `PdfOcrProcessor`, configure optional DPI and language 
 
 ---
 
-![Kereshető PDF példa](image-placeholder.png "Kereshető PDF példa")
 [Create searchable PDF example](image-placeholder.png "Kereshető PDF példa")
 
 ## Kereshető PDF létrehozása – áttekintés

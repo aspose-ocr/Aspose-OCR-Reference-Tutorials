@@ -40,8 +40,6 @@ url: /el/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
-
 ## Εκτέλεση OCR σε εικόνα – Υλοποίηση βήμα προς βήμα
 
 Παρακάτω βρίσκεται ο πλήρης, εκτελέσιμος κώδικας. Μπορείτε να τον αντιγράψετε‑επικολλήσετε σε ένα νέο project console, πατήστε F5 και δείτε τη μαγεία να συμβαίνει.

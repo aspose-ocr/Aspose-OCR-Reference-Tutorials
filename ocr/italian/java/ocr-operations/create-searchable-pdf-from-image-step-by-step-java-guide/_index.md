@@ -186,5 +186,3 @@ Abbiamo appena coperto tutto ciò che ti serve per **create searchable PDF** da 
 Pronto per il passo successivo? Prova a elaborare in batch una cartella di ricevute scansionate, o combina questo flusso di lavoro con un trigger di storage cloud (AWS Lambda, Azure Functions) per automatizzare le pipeline di ingestione documenti. Le possibilità sono infinite—sperimenta!
 
 Se incontri problemi o hai idee per miglioramenti, lascia un commento qui sotto. Buona programmazione!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")

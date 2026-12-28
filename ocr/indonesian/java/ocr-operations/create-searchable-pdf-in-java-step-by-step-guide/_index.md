@@ -76,7 +76,6 @@ Muat PDF sumber dengan `PdfOcrProcessor`, konfigurasikan pengaturan DPI dan baha
 
 ---
 
-![Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 [Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 
 ## Membuat PDF yang dapat dicari – ikhtisar

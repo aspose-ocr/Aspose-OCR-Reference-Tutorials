@@ -173,5 +173,3 @@ Všechny tyto úkoly staví na stejné základně, kterou jste právě vytvořil
 * Nyní máte znovupoužitelný vzor pro **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, a **convert jpg to pdf**.
 
 Vyzkoušejte to s vlastními dokumenty, upravte nastavení jazyka podle potřeby a nechte OCR udělat těžkou práci za vás. Šťastné kódování!  
-
-![Příklad vytvoření prohledávatelného PDF](placeholder.png){alt="Příklad vytvoření prohledávatelného PDF"}

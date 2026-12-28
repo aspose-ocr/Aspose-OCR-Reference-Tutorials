@@ -75,7 +75,6 @@ Carica il PDF di origine con `PdfOcrProcessor`, configura DPI e impostazioni lin
 
 ---
 
-![Esempio di PDF ricercabile](image-placeholder.png "create searchable pdf example")
 [Esempio di PDF ricercabile](image-placeholder.png "create searchable pdf example")
 
 ## Creare PDF ricercabile – panoramica

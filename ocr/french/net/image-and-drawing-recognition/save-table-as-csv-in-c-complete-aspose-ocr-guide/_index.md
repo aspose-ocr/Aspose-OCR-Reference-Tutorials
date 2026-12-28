@@ -49,8 +49,6 @@ La bonne nouvelle ? Avec Aspose.OCR, vous pouvez **extraire la table**, la tra
 
 Si l’un de ces éléments vous est inconnu, récupérez simplement le dernier SDK .NET de Microsoft et installez le package NuGet avec `dotnet add package Aspose.OCR`. Aucune autre bibliothèque externe n’est requise.
 
-![Diagramme montrant comment enregistrer une table au format csv avec Aspose OCR](image-placeholder.png "diagramme d'enregistrement de table au format csv")
-
 ## Étape 1 : Charger l’image contenant la table
 
 Tout d’abord, nous avons besoin d’un `Bitmap` qui pointe vers le fichier sur le disque. La classe `Bitmap` se trouve dans `System.Drawing`, qui fait partie du runtime .NET.

@@ -41,8 +41,6 @@ W tym przewodniku przejdziemy przez **wyodrębnianie OCR**, uruchomienie **post�
 
 ---
 
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
-
 *Alt text: diagram pokazujący, jak wykonać OCR na obrazie i zwizualizować współrzędne prostokątów ograniczających*
 
 ## Krok 1 – Wykonaj OCR na obrazie i uzyskaj strukturalne regiony

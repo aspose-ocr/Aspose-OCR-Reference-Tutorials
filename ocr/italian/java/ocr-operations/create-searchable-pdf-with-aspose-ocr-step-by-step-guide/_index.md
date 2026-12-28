@@ -227,8 +227,6 @@ Searchable PDF created.
 
 Apri `searchable.pdf` in qualsiasi visualizzatore PDF, prova a selezionare il testo e vedrai il livello invisibile in azione. Hai creato con successo **PDF ricercabile** da un'immagine scansionata.
 
-![esempio di creazione PDF ricercabile](image-placeholder.png "esempio di creazione PDF ricercabile")
-
 [esempio di creazione PDF ricercabile](image-placeholder.png "esempio di creazione PDF ricercabile")
 
 *Lo screenshot sopra (segnaposto) mostrerebbe tipicamente il visualizzatore PDF con testo selezionabile sopra una pagina scansionata.*

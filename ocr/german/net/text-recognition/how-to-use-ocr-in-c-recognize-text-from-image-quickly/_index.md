@@ -259,5 +259,3 @@ Ab hier können Sie:
 - OCR mit Natural‑Language‑Processing kombinieren, um gescannte Dokumente zu indizieren.
 
 Also, los—probieren Sie den Code aus, experimentieren Sie mit verschiedenen Bildqualitäten und lassen Sie die Engine die schwere Arbeit erledigen. Wenn Sie auf ein Problem stoßen, ist die Community (und die Aspose‑Dokumentation) nur eine Suche entfernt. Viel Spaß beim Coden! 
-
-![Beispiel‑Screenshot zur Verwendung von OCR](placeholder-image.png "Beispiel für die Verwendung von OCR in C#")

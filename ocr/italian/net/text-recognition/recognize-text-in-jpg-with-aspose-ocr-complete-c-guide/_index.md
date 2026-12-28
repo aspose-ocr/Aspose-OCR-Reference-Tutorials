@@ -211,5 +211,3 @@ Da qui potresti:
 - Estendere il flusso di lavoro con API di traduzione per creare e‑book multilingue automaticamente.
 
 Provalo, sperimenta con diverse qualità di immagine e lascia che il motore OCR faccia il lavoro pesante. Buon coding!
-
-![screenshot dell'output di riconoscimento testo in jpg](placeholder-image.png "esempio di riconoscimento testo in jpg")

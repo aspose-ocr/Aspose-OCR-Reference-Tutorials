@@ -223,8 +223,6 @@ Futtasd a szkriptet a `python batch_ocr.py` paranccsal, és figyeld, ahogy a ter
 
 ## Vizuális áttekintés
 
-![Kötegelt OCR feldolgozási folyamatábra](image-placeholder.png "Ábra, amely bemutatja a kötegelt OCR feldolgozási lépéseket")
-
 *Image alt text:* *Kötegelt OCR feldolgozási folyamatábra, amely a fájllista létrehozását, a párhuzamos OCR végrehajtást és az eredmények összegzését mutatja.*
 
 ---

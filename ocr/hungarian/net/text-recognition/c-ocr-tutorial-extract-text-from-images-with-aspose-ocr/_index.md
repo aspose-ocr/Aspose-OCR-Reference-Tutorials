@@ -216,5 +216,3 @@ Most befejeztük a **c# ocr tutorial**‑t, amely végigvezet a **extracting tex
 Következő lépések? Próbáld meg az OCR kimenetet egy keresőindexbe betáplálni, egy fordítási szolgáltatásba, vagy kombináld az Azure Cognitive Services‑szel a még gazdagabb adatfolyamatokért. A lehetőségek határtalanok, ha már elsajátítottad a kép‑szöveggé konvertálás alapjait C#‑ban.
 
 Boldog kódolást, és ne felejts el különböző képminőségekkel kísérletezni – az OCR motorod meg fogja köszönni!
-
-![c# ocr tutorial – példa az OCR kimenetre egy vegyes‑írású PNG‑n](placeholder-image.png "c# ocr tutorial – OCR eredmény képernyőképe")

@@ -181,8 +181,6 @@ Otwórz `output.pdf` i powinieneś móc wpisać dowolne słowo z oryginalnego TI
 
 ---
 
-![Przykład tworzenia przeszukiwalnego PDF](placeholder-image.png){: .align-center alt="przykład tworzenia przeszukiwalnego pdf"}
-
 *Powyższy zrzut ekranu pokazuje przeszukiwalny PDF otwarty w przeglądarce z aktywną ukrytą warstwą tekstu.*
 
 ---

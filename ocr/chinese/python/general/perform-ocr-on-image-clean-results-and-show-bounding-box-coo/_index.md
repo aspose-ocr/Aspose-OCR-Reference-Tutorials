@@ -38,8 +38,6 @@ url: /zh/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 
 ---
 
-![对图像执行 OCR 示例](image-placeholder.png "对图像执行 OCR 示例")
-
 *Alt text: 展示如何对图像执行 OCR 并可视化边界框坐标的示意图*
 
 ## 第一步 – 对图像执行 OCR 并获取结构化区域

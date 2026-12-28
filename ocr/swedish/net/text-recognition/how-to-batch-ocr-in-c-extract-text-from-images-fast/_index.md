@@ -39,8 +39,6 @@ Inga extra tjänster, inga molnnycklar—bara ren C#‑kod som körs lokalt.
 
 ---
 
-![how to batch OCR workflow](placeholder.png){alt="batch OCR arbetsflöde diagram"}
-
 ## Steg 1: Ställ in projektet och installera Aspose.OCR
 
 Först och främst, skapa en konsolapp (eller återanvänd en befintlig) och lägg till Aspose.OCR‑paketet:

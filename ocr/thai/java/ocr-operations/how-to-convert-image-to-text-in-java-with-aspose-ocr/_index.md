@@ -223,8 +223,6 @@ public class SimpleOcrExample {
 
 การรันโปรแกรมจะแสดงสตริงที่สกัดออกมาที่คอนโซล, เสร็จสมบูรณ์ขั้นตอน **convert image to text** workflow
 
-![workflow การแปลงรูปภาพเป็นข้อความใน Java](image-placeholder.png){: .align-center alt="workflow การแปลงรูปภาพเป็นข้อความใน Java"}
-
 ## Conclusion
 
 คุณตอนนี้รู้วิธี **convert image to text** ใน Java ด้วย Aspose OCR ตั้งแต่การตั้งค่ารูปภาพ (`set image OCR`) ไปจนถึงการเรียก `recognize()` และสุดท้าย **reading text from image** ตัวอย่างแสดงขั้นตอนหลัก—การสร้าง engine, โหลดรูปภาพ, ปรับพารามิเตอร์การจดจำ, และจัดการผลลัพธ์—พร้อมครอบคลุมกรณีขอบที่พบบ่อยที่สุด

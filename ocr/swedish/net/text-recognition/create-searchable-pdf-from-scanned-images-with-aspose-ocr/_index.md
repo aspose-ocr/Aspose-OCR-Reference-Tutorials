@@ -30,8 +30,6 @@ Har du någonsin behövt **skapa sökbar PDF** från en faktura som bara finns p
 
 I den här guiden går vi igenom allt du behöver för att **convert scanned pdf** filer till helt sökbara PDF:er, förklarar varför varje steg är viktigt, och visar även hur du **extract text from pdf** om du föredrar råa strängar framför en PDF-utdata. I slutet har du ett återanvändbart kodsnutt som hanterar det vanliga “endast bild‑PDF”‑problemet och några tips för kantfall.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## Vad du behöver
 
 - .NET 6.0 eller senare (API:et fungerar på .NET Core, .NET Framework och .NET 5+)

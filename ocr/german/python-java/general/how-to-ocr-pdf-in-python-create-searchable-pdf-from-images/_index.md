@@ -273,8 +273,6 @@ Kurz gesagt, Sie wissen jetzt **wie man PDF OCR‑t**, indem Sie ein einfaches B
 
 Probieren Sie es mit Ihren eigenen Rechnungen, Belegen oder gescannten Verträgen aus. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder schauen Sie in die offizielle Dokumentation des SDK – dort finden Sie meist weitere Beispiele. Viel Spaß beim Coden und genießen Sie die neue Möglichkeit, jedes Bild sofort durchsuchbar zu machen! 
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

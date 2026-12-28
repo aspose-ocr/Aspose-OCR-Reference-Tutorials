@@ -174,5 +174,3 @@ public class SearchablePdfExample {
 * لديك الآن نمط قابل لإعادة الاستخدام لـ **image to searchable PDF**، **recognize text from image**، **extract text from jpg**، و **convert jpg to pdf**.
 
 جرّبه مع مستنداتك الخاصة، عدّل إعدادات اللغة إذا لزم الأمر، ودع OCR يتولى العمل الشاق. برمجة سعيدة!  
-
-![إنشاء مثال PDF قابل للبحث](placeholder.png){alt="إنشاء مثال PDF قابل للبحث"}

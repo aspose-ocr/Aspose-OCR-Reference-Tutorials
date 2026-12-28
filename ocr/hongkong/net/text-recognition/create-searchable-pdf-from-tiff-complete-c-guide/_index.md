@@ -36,8 +36,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-gu
 
 就這樣。無需額外 SDK、無需外部服務，也沒有隱藏的設定步驟。
 
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
-
 ## 步驟 1 – 初始化 OCR 引擎並載入英文模型
 
 在將影像轉換為可搜尋文字之前，OCR 引擎必須知道要辨識哪種語言。Aspose OCR 附帶可按需載入的語言套件。

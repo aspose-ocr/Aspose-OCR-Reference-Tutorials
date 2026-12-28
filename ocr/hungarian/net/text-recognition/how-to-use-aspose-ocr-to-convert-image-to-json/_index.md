@@ -42,8 +42,6 @@ A következő néhány percben végigvezetünk mindenen, amire szükséged van: 
 
 Ennyi—nincsenek extra függőségek, nincs külső szolgáltatás. Készen állsz? Merüljünk el benne.
 
-![hogyan használjuk az aspose OCR motorját](image-placeholder.png "hogyan használjuk az aspose OCR motorját")
-
 ## Hogyan használjuk az Aspose OCR‑t – JSON‑kimenet beállítása
 
 Az első dolog, amit meg kell tenned, amikor **how to use aspose** OCR‑hez, az egy `OcrEngine` példány létrehozása és a JSON‑kimenet engedélyezése. Ez a kis konfigurációs kapcsoló megment attól, hogy később manuálisan kelljen sorosítani az eredményt.

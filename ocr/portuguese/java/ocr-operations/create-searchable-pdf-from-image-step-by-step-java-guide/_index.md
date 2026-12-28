@@ -174,4 +174,3 @@ Acabamos de cobrir tudo o que você precisa para **criar PDF pesquisável** a pa
 Pronto para o próximo passo? Tente processar em lote uma pasta de recibos escaneados, ou combine este fluxo de trabalho com um gatilho de armazenamento em nuvem (AWS Lambda, Azure Functions) para automatizar pipelines de ingestão de documentos. As possibilidades são infinitas—vá em frente e experimente!
 
 Se encontrar algum problema ou tiver ideias de melhorias, deixe um comentário abaixo. Feliz codificação!  
-![Diagrama mostrando o fluxo: imagem → motor OCR → PDF pesquisável](image-placeholder.png "fluxograma de criação de PDF pesquisável")

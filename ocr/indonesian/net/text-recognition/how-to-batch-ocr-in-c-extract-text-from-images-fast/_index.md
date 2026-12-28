@@ -41,8 +41,6 @@ Tidak ada layanan tambahan, tidak ada kunci cloud—hanya kode C# murni yang ber
 
 ---
 
-![alur batch OCR](placeholder.png){alt="diagram alur batch OCR"}
-
 ## Langkah 1: Siapkan Proyek dan Instal Aspose.OCR
 
 Pertama-tama, buat aplikasi console (atau gunakan yang sudah ada) dan tambahkan paket Aspose.OCR:

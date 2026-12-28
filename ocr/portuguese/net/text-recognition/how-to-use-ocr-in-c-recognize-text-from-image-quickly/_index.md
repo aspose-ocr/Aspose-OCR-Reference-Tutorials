@@ -260,5 +260,3 @@ A partir daqui você pode:
 - Combinar OCR com processamento de linguagem natural para indexar documentos escaneados.
 
 Então vá em frente—experimente o código, teste diferentes qualidades de imagem, e deixe o motor fazer o trabalho pesado. Se encontrar algum problema, a comunidade (e a documentação da Aspose) está a apenas uma busca de distância. Feliz codificação! 
-
-![exemplo de como usar OCR](placeholder-image.png "exemplo de como usar OCR em C#")

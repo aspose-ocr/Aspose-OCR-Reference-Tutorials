@@ -179,5 +179,3 @@ Bây giờ bạn đã có một **complete, runnable example** cho thấy cách 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa luồng video trực tiếp vào `GpuOcrEngine` để quét biên lai thời gian thực, hoặc tích hợp kết quả vào API kế toán. Không gì là không thể khi bạn kết hợp OCR GPU nhanh với thiết kế C# sạch sẽ.
 
 *Chúc lập trình vui vẻ, và chúc OCR của bạn luôn nhanh chóng!* 
-
-![ảnh chụp demo nhận dạng văn bản từ hình ảnh](placeholder-image.png "ví dụ nhận dạng văn bản từ hình ảnh")

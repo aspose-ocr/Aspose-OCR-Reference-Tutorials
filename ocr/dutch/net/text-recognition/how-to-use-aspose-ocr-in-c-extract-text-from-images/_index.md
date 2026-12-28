@@ -130,8 +130,6 @@ Terms and Conditions
 
 Dat is het zoete punt—**hoe je Aspose** kunt gebruiken om een stapel gescande PDF’s of JPEG’s om te zetten in doorzoekbare, bewerkbare tekst.
 
-![Hoe Aspose OCR voorbeeldoutput](image-placeholder.png "Hoe Aspose OCR voorbeeldoutput")
-
 *Afbeeldings‑alt‑tekst: “Hoe Aspose OCR voorbeeldoutput toont herkende tekst van scans.”*
 
 ## Optioneel: Nauwkeurigheid bijstellen – Wanneer **tekst uit afbeeldingen extraheren** een boost nodig heeft

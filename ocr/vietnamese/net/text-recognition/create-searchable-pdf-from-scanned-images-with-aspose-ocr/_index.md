@@ -30,8 +30,6 @@ Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một hoá �
 
 Trong hướng dẫn này, chúng tôi sẽ đi qua mọi thứ bạn cần để **chuyển đổi pdf đã quét** thành các PDF hoàn toàn có thể tìm kiếm, giải thích lý do mỗi bước quan trọng, và thậm chí chỉ ra cách **trích xuất văn bản từ pdf** nếu bạn thích chuỗi thô hơn đầu ra PDF. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng giải quyết vấn đề “PDF chỉ có hình ảnh” phổ biến và một vài mẹo cho các trường hợp đặc biệt.
 
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
-
 ## Những gì bạn cần
 
 - .NET 6.0 hoặc phiên bản mới hơn (API hoạt động trên .NET Core, .NET Framework và .NET 5+)

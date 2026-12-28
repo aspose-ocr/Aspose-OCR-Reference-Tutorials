@@ -219,5 +219,3 @@ Từ đây bạn có thể:
 Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn chính xác!  
 
 ---  
-
-![Ảnh chụp màn hình văn bản đa ngôn ngữ đã trích xuất – ví dụ trích xuất văn bản từ hình ảnh](image-placeholder.png "ví dụ trích xuất văn bản từ hình ảnh")

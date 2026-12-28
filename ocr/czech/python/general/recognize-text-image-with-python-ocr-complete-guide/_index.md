@@ -236,8 +236,6 @@ Právě jsme prošli kompaktním, produkčně připraveným způsobem, jak **rec
 
 Vyzkoušejte ho na vlastních screenshotů, pohrabujte se s předzpracováním obrázků a brzy budete extrahovat text z jakéhokoli PNG, který na něj hodíte. Máte otázky? Zanechte komentář – šťastné OCRování!  
 
-![recognize text image example](placeholder.png)
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

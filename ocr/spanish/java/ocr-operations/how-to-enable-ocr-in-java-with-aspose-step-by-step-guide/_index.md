@@ -192,8 +192,6 @@ Este patrón mantiene el mismo motor activo, reutilizando la configuración que 
 
 ## Visión general visual
 
-![ejemplo de cómo habilitar OCR captura de pantalla](image-placeholder.png "ejemplo de cómo habilitar OCR")
-
 *La imagen anterior ilustra el flujo: cargar imagen → habilitar corrector ortográfico → reconocer → salida.*
 
 ## Recapitulación: lo que cubrimos

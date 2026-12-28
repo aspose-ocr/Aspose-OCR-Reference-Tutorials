@@ -204,8 +204,6 @@ Searchable PDF created.
 
 在任意 PDF 查看器中打开 `searchable.pdf`，尝试选择文本，您将看到隐藏层的实际效果。您已成功**从扫描图像创建可搜索 PDF**。
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *上面的截图（占位符）通常会显示 PDF 查看器中可在扫描页面上选择文本的效果。*

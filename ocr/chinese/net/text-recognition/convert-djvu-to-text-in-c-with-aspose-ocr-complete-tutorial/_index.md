@@ -37,8 +37,6 @@ url: /zh/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete
 
 就这些——没有任何奇怪的要求。如果你已经具备这些基础，就可以开始将 Djvu 转换为文本了。
 
-![转换 Djvu 为文本示例](image-placeholder.png "显示 Aspose OCR 从 DjVu 文件提取文本的截图")
-
 ## 第一步：安装 Aspose.OCR NuGet 包
 
 首先，将 Aspose OCR 库添加到项目中。在解决方案文件夹的终端中运行：

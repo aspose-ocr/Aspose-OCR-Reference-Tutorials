@@ -249,5 +249,3 @@ Bây giờ bạn đã có một câu trả lời toàn diện, đầu‑tới‑
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa kết quả OCR vào công cụ tìm kiếm toàn văn như Lucene.NET, hoặc tạo PDF có thể tìm kiếm bằng cách phủ lên văn bản đã nhận dạng lên các hình ảnh gốc. Không có giới hạn, và bạn đã có công cụ để thực hiện.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")

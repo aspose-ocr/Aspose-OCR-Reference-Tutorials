@@ -36,8 +36,6 @@ url: /ja/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 
 ---
 
-![画像の OCR 実行ワークフロー図](image-placeholder.png "画像の OCR 実行ワークフロー図")
-
 ## 画像の OCR 実行 – 手順ごとの実装
 
 以下は完全に実行可能なコードです。新しいコンソール プロジェクトにコピー＆ペーストして F5 を押すだけで、魔法が起きます。

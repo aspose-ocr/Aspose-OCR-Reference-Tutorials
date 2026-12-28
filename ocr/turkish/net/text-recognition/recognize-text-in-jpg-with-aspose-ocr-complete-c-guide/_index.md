@@ -226,5 +226,3 @@ Buradan şunları yapabilirsiniz:
 Deneyin, farklı görüntü kaliteleriyle oynayın ve OCR motorunun zor işini yapmasına izin verin. Kodlamanın tadını çıkarın!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")
