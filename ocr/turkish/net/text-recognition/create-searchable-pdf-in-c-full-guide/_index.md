@@ -39,8 +39,6 @@ Bu öğreticide, Aspose OCR for .NET kullanarak **PDF'yi aranabilir hâle dön
 
 Özel ön koşullar yok—sadece .NET 6 (veya daha yeni) ve bir Aspose OCR lisansı (ücretsiz deneme testi için yeterli). Hadi başlayalım.
 
-![Aranabilir PDF örneği oluşturma](https://example.com/image.png "Aranabilir PDF örneği oluşturma")
-
 ## Ön Koşullar
 
 | Gereksinim | Neden Önemli |

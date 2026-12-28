@@ -44,8 +44,6 @@ Dobrá zpráva? S Aspose OCR můžete **extrahovat text z obrázku** a pomocí
 
 Žádné složité nastavení, žádné externí služby, jen pár NuGet balíčků.
 
-![Extrahování textu z obrázku pomocí C# s Aspose OCR](https://example.com/assets/ocr-sample.png)
-
 *Alt text: extrahování textu z obrázku pomocí C# s Aspose OCR*
 
 ## Krok 1: Načtěte obrázek, který chcete zpracovat  

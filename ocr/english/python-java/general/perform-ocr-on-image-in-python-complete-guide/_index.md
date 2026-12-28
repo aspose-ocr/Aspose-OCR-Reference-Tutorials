@@ -185,8 +185,6 @@ What’s next? Try swapping the whitelist for lowercase letters, experiment with
 
 Got questions or a quirky image that refuses to cooperate? Drop a comment below, and happy coding! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

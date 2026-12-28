@@ -202,8 +202,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 下面是一张占位示意图，左侧为原始倾斜图像，右侧为校正并降噪后的图像。
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – 原始图像与处理后图像的视觉对比。
 
 ## 结论

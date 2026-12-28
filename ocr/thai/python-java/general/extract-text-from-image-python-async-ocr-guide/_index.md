@@ -32,8 +32,6 @@ url: /th/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 ไม่มีการพึ่งพาระบบเพิ่มเติม; Aspose OCR รวมทุกอย่างที่คุณต้องการไว้แล้ว
 
-![แผนภาพแสดงกระบวนการ async OCR – สกัดข้อความจากรูปภาพด้วย Python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## ขั้นตอนที่ 1 – ตั้งค่า Asynchronous Helper Function  
 
 หัวใจของวิธีแก้คือฟังก์ชัน `async` ที่โหลดรูปภาพ, เริ่ม OCR, แล้วรอผลลัพธ์ การทำฟังก์ชันเป็น async หมายความว่าคุณสามารถรัน coroutine อื่น ๆ (เช่น ดาวน์โหลดไฟล์เพิ่มเติม) ในขณะที่เอนจิน OCR ทำงานเบื้องหลัง

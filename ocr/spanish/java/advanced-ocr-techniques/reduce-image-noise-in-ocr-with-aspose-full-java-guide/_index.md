@@ -176,8 +176,6 @@ Si la imagen original era ruidosa, notarás muchos menos caracteres desordenados
 
 ## Resumen visual  
 
-![Imagen de muestra de entrada mostrando ruido antes del procesamiento – ejemplo de reducción de ruido de imagen](https://example.com/images/noisy-scan.png "reducir ruido de imagen")
-
 [Imagen de muestra de entrada mostrando ruido antes del procesamiento – ejemplo de reducción de ruido de imagen](https://example.com/images/noisy-scan.png "reducir ruido de imagen")
 
 El texto alternativo anterior contiene la **palabra clave principal**, cumpliendo con SEO y describiendo la imagen para accesibilidad.

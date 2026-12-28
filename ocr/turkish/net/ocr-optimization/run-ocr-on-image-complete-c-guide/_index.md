@@ -81,7 +81,6 @@ GPU'nuz yoksa, kod otomatik olarak CPU moduna geçer—endişelenmeyin.
 
 ---
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
 *Alt metin: Tanınan makbuz metnini gösteren Görüntüde OCR Çalıştırma örnek çıktısı.*
 
 ---

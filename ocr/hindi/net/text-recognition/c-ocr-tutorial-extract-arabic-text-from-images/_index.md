@@ -227,5 +227,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 कोई सवाल या ऐसी इमेज जो सहयोग नहीं कर रही हो? कमेंट करें, हम साथ में ट्रबलशूट करेंगे। Happy coding, और तस्वीरों को सर्चेबल टेक्स्ट में बदलने का आनंद लें!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")

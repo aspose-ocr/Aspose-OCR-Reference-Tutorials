@@ -41,8 +41,6 @@ url: /ru/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 
 ---
 
-![Диаграмма, показывающая конвейер OCR – загрузка изображения, предобработка, распознавание, вывод текста](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
-
 *Текст альтернативного изображения: иллюстрация конвейера extract text from image using Aspose OCR.*
 
 ## Шаг 1 – Загрузка изображения для OCR

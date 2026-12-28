@@ -249,8 +249,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 对 **aspose ocr pdf** 还有更多疑问，或想深入了解 PDF 定制？欢迎留言，祝编码愉快！  
 
-![创建可搜索 PDF 示例](https://example.com/images/create-searchable-pdf.png "展示 Aspose OCR 生成的可搜索 PDF 的截图")
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。

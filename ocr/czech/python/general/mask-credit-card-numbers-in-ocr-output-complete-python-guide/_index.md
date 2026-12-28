@@ -257,5 +257,3 @@ Právě jsme vám ukázali, jak **maskovat čísla kreditních karet** v OCR vý
 Jste připraveni na další krok? Zkuste propojit tuto masku s rutinou **vkládání do databáze**, která ukládá jen poslední čtyři číslice pro referenci, nebo integrujte **batch processor**, který během noci prohledá celý adresář účtenek. Můžete také prozkoumat další **OCR post‑processing** úkoly, jako je standardizace adres nebo detekce jazyka – každý z nich následuje stejný vzor, který jsme zde použili.
 
 Máte otázky ohledně okrajových případů, výkonu nebo toho, jak přizpůsobit kód pro jinou OCR knihovnu? Zanechte komentář níže a pojďme konverzaci posunout dál. Šťastné kódování a zůstaňte v bezpečí!  
-
-![Diagram ilustrující, jak maskování čísel kreditních karet funguje v OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram post‑processing maskování v OCR")

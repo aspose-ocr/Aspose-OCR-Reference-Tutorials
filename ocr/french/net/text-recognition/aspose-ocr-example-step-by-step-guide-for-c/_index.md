@@ -80,8 +80,6 @@ Si l'un de ces éléments manque, le tutoriel restera compréhensible, mais le c
 
 Voici un diagramme qui visualise le flux.  
 
-![diagramme du flux d'exemple aspose ocr](https://example.com/ocr-workflow.png "diagramme du flux d'exemple aspose ocr")
-
 *Texte alternatif de l'image : flux d'exemple aspose ocr montrant la création du moteur, le chargement de l'image, la reconnaissance, la conversion en JSON et l'enregistrement du fichier.*
 
 ## Étape 1 – Créer le moteur OCR (Configuration principale)

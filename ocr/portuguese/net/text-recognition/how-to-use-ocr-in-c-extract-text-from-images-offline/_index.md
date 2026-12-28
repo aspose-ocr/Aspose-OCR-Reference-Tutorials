@@ -232,5 +232,3 @@ Pegue o código acima, substitua pelos seus próprios caminhos de imagem e comec
 Bom código, e sinta‑se à vontade para experimentar — OCR é surpreendentemente tolerante quando o motor está configurado corretamente!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

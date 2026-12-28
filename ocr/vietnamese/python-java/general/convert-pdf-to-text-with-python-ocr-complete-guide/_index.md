@@ -71,8 +71,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một giải pháp thực t�
 
 Không có công cụ GUI nặng, không cần sao chép thủ công—chỉ là mã thuần mà bạn có thể đưa vào pipeline CI hoặc tiện ích desktop.
 
-![Convert PDF to Text using Python OCR](https://example.com/images/convert-pdf-to-text.png "Convert PDF to Text using Python OCR")
-
 ## Yêu cầu trước
 
 Trước khi chúng ta bắt đầu, hãy chắc chắn rằng bạn đã có:

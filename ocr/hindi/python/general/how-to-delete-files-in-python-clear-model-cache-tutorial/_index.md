@@ -30,8 +30,6 @@ url: /hi/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial
 
 इस गाइड में हम आपको एक संक्षिप्त, तैयार‑चलाने‑योग्य समाधान दिखाएंगे जो न केवल **how to delete files** सिखाता है बल्कि **clear model cache**, **list directory files python**, **filter files by extension**, और **delete file python** को एक सुरक्षित, क्रॉस‑प्लेटफ़ॉर्म तरीके से समझाता है। अंत तक आपके पास एक‑लाइनर स्क्रिप्ट होगी जिसे आप किसी भी प्रोजेक्ट में डाल सकते हैं, साथ ही किनारे के मामलों को संभालने के लिए कुछ टिप्स भी मिलेंगे।
 
-![how to delete files illustration](https://example.com/clear-cache.png "how to delete files in Python")
-
 ## Python में फ़ाइलें कैसे हटाएँ – मॉडल कैश साफ़ करें
 
 ### ट्यूटोरियल में क्या कवर किया गया है

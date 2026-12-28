@@ -186,8 +186,6 @@ Welcome to our multilingual brochure.
 
 你可以将 `multilang_page.png` 替换为任何包含其他语言文本的图片——得益于**自动检测语言 OCR**，脚本仍会返回合理的语言标签和对应的文本。
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## 结论
 
 现在，你已经掌握了**如何从图像中提取 OCR 文本**、如何启用**自动检测语言 OCR**，以及如何用最少的代码处理**多语言图像 OCR**场景。通过创建 OCR 引擎实例、打开自动语言检测，并调用 `recognize_image`，你可以可靠地获取语言标识和原始文本。

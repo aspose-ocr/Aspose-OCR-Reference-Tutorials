@@ -215,4 +215,3 @@ Co dalej? Spróbuj zamienić `DenoiseFilter` na `GaussianBlurFilter`, jeśli Two
 Miłego kodowania i niech wyniki OCR będą krystalicznie czyste!  
 
 *Obraz ilustrujący pipeline przetwarzania wstępnego*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

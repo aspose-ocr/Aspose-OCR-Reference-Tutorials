@@ -46,8 +46,6 @@ url: /ko/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 일반 OCR 엔진을 사용해 손글씨 메모에서 엉터리 텍스트가 나왔던 경험이 있다면, “handwritten OCR mode” 플래그가 바로 당신이 놓치고 있던 게임 체인저입니다. 또한 Hugging Face 모델 덕분에 Python 환경을 떠나지 않고도 전문가 수준의 교정을 받을 수 있습니다.
 
-![OCR 실행 흐름도](https://example.com/ocr-workflow.png "OCR 실행 흐름도")
-
 *이미지 대체 텍스트: OCR 실행 흐름도*
 
 ## 단계 1: 필요한 패키지 설치

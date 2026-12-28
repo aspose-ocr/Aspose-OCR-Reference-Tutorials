@@ -70,8 +70,6 @@ Nincs szükség külső dokumentációra – minden, amire szükséged van, itt 
 
 Ennyi – nincsenek nehéz függőségek, nincs GPU varázslat, csak tiszta Python.
 
-![szöveg kinyerése képekből példa](https://example.com/ocr-demo.png "Képernyőkép, amely a képekből kinyert szöveg kimenetét mutatja")
-
 *Alt szöveg: képekből szöveg kinyerése demó képernyőkép*
 
 ## 1. lépés – Az OCR motor beállítása (Elsődleges kulcsszó akcióban)

@@ -148,8 +148,6 @@ Bir klasördeki görüntüleri işlemeyi planlıyorsanız, tüm akışı bir `fo
 
 ---
 
-![OCR hatalarını düzeltme akış diyagramı](https://example.com/diagram.png "Görüntüyü yüklemeden AI sonrası işleme kadar doğru OCR hataları boru hattını gösteren diyagram")
-
 *Görsel alt metni: "OCR hatalarını düzeltme boru hattı genel bakışı"*
 
 ---

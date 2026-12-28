@@ -58,8 +58,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **เคล็ดลับระดับมืออาชีพ:** หากคุณเจอข้อผิดพลาด *out‑of‑memory* ให้ลดขีดจำกัดหน่วยความจำหรือแบ่งภาพขนาดใหญ่เป็นหลายส่วนก่อนทำการจดจำ.
 
-![แผนภาพการกำหนดค่า GPU](https://example.com/placeholder.png "แผนภาพแสดงขั้นตอนการกำหนดค่า GPU – วิธีกำหนดค่า GPU")
-
 ## ขั้นตอนที่ 2: แทรกการตั้งค่า GPU ลงใน OCR Engine
 
 ตอนนี้เรามีอินสแตนซ์ `GpuSettings` แล้ว, เราต้องส่งต่อให้กับ `OcrEngine`. ที่นี่คือจุดที่คีย์เวิร์ด **configure gpu settings** รองรับโดยธรรมชาติ.

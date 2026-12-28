@@ -252,6 +252,4 @@ Tem perguntas sobre escalabilidade, licenciamento ou integração com armazename
 
 ---
 
-![Diagrama mostrando o fluxo OCR de arquivo TIFF para texto extraído](https://example.com/placeholder-image.png "Extrair texto de TIFF usando Python")
-
 *Texto alternativo da imagem: Extrair texto de TIFF usando Python*

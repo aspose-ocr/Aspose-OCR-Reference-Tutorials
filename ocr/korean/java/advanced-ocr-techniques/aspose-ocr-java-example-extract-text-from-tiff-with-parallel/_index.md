@@ -114,7 +114,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **이미지 일러스트**  
-> ![Aspose OCR Java example showing parallel processing of a TIFF image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt text:* Aspose OCR Java 예제가 TIFF 이미지의 병렬 처리를 보여줍니다.
 

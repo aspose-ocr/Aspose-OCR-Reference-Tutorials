@@ -137,8 +137,6 @@ class Program
 }
 ```
 
-![使用 Aspose OCR 從掃描影像建立 PDF/A 的 C# 程式碼](https://example.com/placeholder-image.png "使用 Aspose OCR 從掃描影像建立 PDF/A 的 C# 程式碼")
-
 ### 預期輸出
 
 執行程式會印出確認訊息，並產生 `archived-document.pdf`：

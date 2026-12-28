@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Tip:** Pokud pracujete s dokumenty, které mohou být vzhůru nohama, povolte příznak `setAutoRotate` na `DeskewFilter` (k dispozici v novějších verzích Aspose). Automaticky otočí o 180° podle potřeby.
 
-![Diagram ukazující před a po rotaci – jak vyrovnat obrázek](https://example.com/deskew-diagram.png "příklad, jak vyrovnat obrázek")
-
 *Text alternativy obrázku: příklad, jak vyrovnat obrázek*
 
 ---

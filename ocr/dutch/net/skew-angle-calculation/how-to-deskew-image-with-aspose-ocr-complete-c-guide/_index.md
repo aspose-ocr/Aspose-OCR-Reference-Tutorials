@@ -203,8 +203,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Hieronder staat een placeholder‑illustratie die de originele scheve afbeelding links toont en de rechtgezette, gedenoiseerde versie rechts.
 
-![Hoe een afbeelding rechtzetten – vóór en na verwerking](https://example.com/deskew-before-after.png "voorbeeld van hoe een afbeelding rechtzetten")
-
 *Alt‑tekst:* hoe een afbeelding rechtzetten – visuele vergelijking van origineel vs. bewerkte afbeelding.
 
 ## Conclusie

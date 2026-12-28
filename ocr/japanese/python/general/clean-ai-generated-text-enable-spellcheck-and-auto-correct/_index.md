@@ -164,8 +164,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 以下は、生の出力からクリーンテキストへのプロセスを示すシンプルなフローダイアグラムです。
 
-![clean ai generated text ワークフロー](https://example.com/images/clean-ai-text-workflow.png "生の AI 出力がスペルチェック ポストプロセッサを通過して clean ai generated text になる様子を示す図")
-
 *Alt text:* clean ai generated text workflow
 
 ## まとめ：なぜ重要か

@@ -179,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Visual Overview
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *Screenshot menampilkan panel `ProcessingSettings` tempat Anda dapat menyesuaikan jumlah thread dan mengaktifkan tiling.*
 
 ---

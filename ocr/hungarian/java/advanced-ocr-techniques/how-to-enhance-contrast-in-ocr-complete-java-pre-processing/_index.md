@@ -154,8 +154,6 @@ Ha az eredmény még mindig homályos, fontold meg a `ContrastEnhancementFilter`
 
 A látás a hit. Az alábbi helyőrző illusztráció az eredeti fájlt hasonlítja a feldolgozott változathoz. Az alt‑szöveg kifejezetten tartalmazza a fő kulcsszót a SEO‑hoz.
 
-![Diagram a kontraszt növeléséről OCR előfeldolgozásban – eredeti vs. javított kép](https://example.com/contrast-demo.png "Hogyan növeljük a kontrasztot OCR előfeldolgozásban")
-
 *Ha a saját képedre futtatod a kódot, ugyanazt a drámai javulást fogod észrevenni az olvashatóságban.*
 
 ---

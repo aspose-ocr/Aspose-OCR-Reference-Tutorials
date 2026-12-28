@@ -215,8 +215,6 @@ dotnet run
 
 Du bör se teckenantalet och de genererade `.txt`‑filerna visas bredvid varje PDF.
 
-![Batch PDF OCR GPU‑bearbetningsdiagram](https://example.com/image.png "Batch PDF OCR med GPU")
-
 *Bildtext: **Batch PDF OCR med GPU**‑bearbetningsdiagram som visar PDF → GPU OCR → Textutdata.*
 
 ## Nästa steg & relaterade ämnen

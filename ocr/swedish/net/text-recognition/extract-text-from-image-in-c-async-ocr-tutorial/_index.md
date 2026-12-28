@@ -46,8 +46,6 @@ I den här handledningen visar vi exakt hur du **extraherar text från bild** me
 
 Inga ytterligare bibliotek krävs—Aspose sköter det tunga arbetet.
 
-![Exempel på extrahera text från bild](https://example.com/ocr-result.png "Skärmbild som visar extraherad text – extract text from image")
-
 ## Steg 1 – Installera Aspose.OCR och konfigurera projektet
 
 Innan vi kan **create OCR engine**, måste själva biblioteket vara tillgängligt.

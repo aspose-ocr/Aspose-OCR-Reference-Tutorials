@@ -216,8 +216,6 @@ Diese Anpassungen stellen sicher, dass **Text aus Bild extrahieren** zuverlässi
 
 ## Visuelles Ergebnis
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Der obige Screenshot zeigt ein PDF, bei dem das Bild sichtbar ist, die Textebene jedoch durchsucht werden kann.*
 
 ## Fazit

@@ -52,8 +52,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 3. **استدعاء** `RecognizeImage` على ملف JPG محلي.  
 4. **طباعة** السلسلة المستخرجة إلى وحدة التحكم أو توجيهها إلى سير عملك الخاص.
 
-![استخراج النص من الصورة باستخدام Aspose OCR في C#](https://example.com/placeholder-image.png){.align-center alt="استخراج النص من الصورة باستخدام Aspose OCR في C#"}
-
 *المخطط توضيحي فقط؛ الشيفرة تقوم بالعمل الشاق.*
 
 ## استخراج النص من الصورة – المفاهيم الأساسية

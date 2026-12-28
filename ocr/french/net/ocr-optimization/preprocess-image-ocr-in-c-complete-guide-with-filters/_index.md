@@ -150,8 +150,6 @@ Même si le fichier d’origine était tourné de 10°, présentait des taches e
 
 Voici une illustration rapide du pipeline de prétraitement. Le diagramme n’est pas requis pour que le code fonctionne, mais il aide à visualiser le flux.
 
-![diagramme de prétraitement OCR d'image](https://example.com/ocr-pipeline.png "pipeline de prétraitement OCR d'image")
-
 *Texte alternatif : diagramme de prétraitement OCR d'image montrant les étapes de désinclinaison, débruitage, amélioration du contraste et binarisation adaptative.*
 
 ---

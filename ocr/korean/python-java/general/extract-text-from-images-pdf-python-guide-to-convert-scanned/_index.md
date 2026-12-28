@@ -46,8 +46,6 @@ url: /ko/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 
 **전제 조건**: Python 3.8 이상, `asyncio` 또는 `concurrent.futures`에 대한 기본 이해, 그리고 예제와 유사한 `OcrEngine` 클래스를 제공하는 OCR 라이브러리(예: Aspose.OCR, Tesseract 래퍼, 혹은 커스텀 래퍼). 별도의 복잡한 설정은 필요 없으며, 라이브러리만 설치하면 바로 시작할 수 있습니다.
 
-![이미지 PDF에서 텍스트 추출](https://example.com/placeholder.png "OCR 출력 스크린샷 – 이미지 PDF에서 텍스트 추출")
-
 ## 이미지 PDF에서 텍스트 추출 – OCR 엔진 설정하기
 
 먼저 문서 언어에 맞게 구성된 OCR 엔진 인스턴스가 필요합니다. 여기서는 프랑스어를 사용하지만, 지원되는 언어라면 어떤 것이든 교체할 수 있습니다.

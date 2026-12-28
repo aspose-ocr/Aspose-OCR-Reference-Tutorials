@@ -178,8 +178,6 @@ Sekarang Anda memiliki **contoh c# ocr** lengkap yang tidak hanya meningkatkan a
 
 Berikut diagram singkat yang menggambarkan alur dari gambar mentah ke teks yang sudah dibersihkan.  
 
-![contoh cara meningkatkan OCR – diagram alur pra‑pemrosesan](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **contoh cara meningkatkan OCR – diagram alur pra‑pemrosesan yang menampilkan langkah deskew dan denoise**
 
 ## Pertanyaan yang Sering Diajukan

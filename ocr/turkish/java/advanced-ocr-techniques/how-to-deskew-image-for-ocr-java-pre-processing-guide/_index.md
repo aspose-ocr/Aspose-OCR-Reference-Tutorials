@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Pro tip:** Belgelerinizin baş aşağı olma ihtimali varsa, `DeskewFilter` üzerindeki `setAutoRotate` bayrağını etkinleştirin (yeni Aspose sürümlerinde bulunur). Gerekli olduğunda otomatik olarak 180° döndürür.
 
-![Dönüşüm öncesi ve sonrası diyagramı – görüntüyü nasıl düzeltiriz](https://example.com/deskew-diagram.png "görüntüyü nasıl düzeltiriz örneği")
-
 *Görsel alt metni: görüntüyü nasıl düzeltiriz örneği*
 
 ---

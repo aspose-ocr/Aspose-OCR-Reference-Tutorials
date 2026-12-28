@@ -37,8 +37,6 @@ Why does this matter? Because confidence scores let you filter low‑quality res
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extract text from pdf")
-
 *Image alt text: “extract text from pdf using Aspose OCR engine in Python”*
 
 ## Step 1 – Install and Import Aspose OCR

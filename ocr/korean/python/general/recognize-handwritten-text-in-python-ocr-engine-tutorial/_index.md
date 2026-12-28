@@ -147,8 +147,6 @@ OCR 엔진이 문자를 하나도 감지하지 못하면 `text` 필드가 빈 �
 
 ## Quick Visual Recap
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *위 이미지는 스크립트가 일반 텍스트로 변환할 수 있는 전형적인 손글씨 메모를 보여줍니다.*
 
 ## Full Working Example (One‑File Script)

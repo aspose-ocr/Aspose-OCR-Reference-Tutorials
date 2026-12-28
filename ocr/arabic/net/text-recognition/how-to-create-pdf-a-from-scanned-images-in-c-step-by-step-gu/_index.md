@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![كود C# لإنشاء PDF/A من صورة ممسوحة ضوئياً باستخدام Aspose OCR](https://example.com/placeholder-image.png "كود C# لإنشاء PDF/A من صورة ممسوحة ضوئياً باستخدام Aspose OCR")
-
 ### النتيجة المتوقعة
 
 عند تشغيل البرنامج سيظهر سطر تأكيد، والملف `archived-document.pdf` الناتج:

@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visual Overview
 
-![TIFF से खोज योग्य PDF बनाएं उदाहरण](https://example.com/images/create-searchable-pdf.png "TIFF से खोज योग्य PDF बनाएं उदाहरण")
-
 *स्क्रीनशॉट में Acrobat में खुला PDF दिखाया गया है जहाँ सर्च बार ने पाया गया टेक्स्ट हाइलाइट किया है।*
 
 ---

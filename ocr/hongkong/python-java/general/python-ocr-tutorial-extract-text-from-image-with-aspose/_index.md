@@ -199,8 +199,6 @@ if __name__ == "__main__":
 
 執行腳本後，主控台會顯示收據內容，同時會產生 `receipt_output.txt`，內含相同資料。
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *圖片替代文字:* **python ocr tutorial – sample receipt output**
 
 ## 重點回顧與後續步驟

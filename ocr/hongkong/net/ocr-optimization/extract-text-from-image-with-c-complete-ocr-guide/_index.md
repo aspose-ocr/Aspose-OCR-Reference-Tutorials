@@ -37,8 +37,6 @@ url: /zh-hant/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-g
 
 ---
 
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
-
 *圖片說明文字：使用 Aspose OCR 流程圖說明從圖像提取文字。*
 
 ## Step 1 – Load Image for OCR

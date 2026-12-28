@@ -37,8 +37,6 @@ Goed nieuws: deze tutorial laat je een kant‑klaar oplossing zien die **een Hug
 
 Dat is alles—geen extra binaries, geen handmatig modelgeknutsel. Laten we erin duiken.
 
-![voorbeeld van OCR uitvoeren](https://example.com/ocr-demo.png "voorbeeld van OCR uitvoeren")
-
 ## Stap 1: Importeer Aspose OCR Klassen & Zet de Omgeving Op
 
 We beginnen met het ophalen van de benodigde klassen uit de Aspose OCR‑bibliotheek. Alles in één keer importeren houdt het script overzichtelijk en maakt het makkelijk om ontbrekende afhankelijkheden te spotten.

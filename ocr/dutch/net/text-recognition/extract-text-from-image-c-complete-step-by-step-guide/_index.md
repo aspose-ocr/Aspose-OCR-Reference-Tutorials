@@ -40,8 +40,6 @@ In deze tutorial lopen we een praktische oplossing door met behulp van de Aspose
 
 **Prerequisites** – je hebt .NET 6 of later nodig, Visual Studio 2022 (of een andere editor naar keuze), en een afbeeldingsbestand dat je wilt verwerken. Ervaring met OCR is niet vereist.
 
-![voorbeeld van tekst extraheren uit afbeelding c#](https://example.com/placeholder.png "screenshot van tekst extraheren uit afbeelding c#")
-
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 
 Voordat we code schrijven, is het eerste wat je moet doen de Aspose OCR‑bibliotheek aan je project toevoegen. Het pakket bundelt alle native modellen en biedt je een nette C#‑API.

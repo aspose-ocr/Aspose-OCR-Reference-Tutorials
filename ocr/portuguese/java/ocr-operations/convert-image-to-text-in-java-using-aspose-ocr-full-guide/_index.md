@@ -218,8 +218,6 @@ O que vem a seguir? Experimente alimentar o motor OCR com PDFs, experimente as c
 
 Tem perguntas ou uma imagem complicada que se recusa a cooperar? Deixe um comentário abaixo, e feliz codificação! 
 
-![Diagrama mostrando o fluxo de arquivo de imagem → InputStream → OcrEngine → Saída de Texto – converter imagem em texto](https://example.com/convert-image-to-text-diagram.png "diagrama do fluxo de converter imagem em texto")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

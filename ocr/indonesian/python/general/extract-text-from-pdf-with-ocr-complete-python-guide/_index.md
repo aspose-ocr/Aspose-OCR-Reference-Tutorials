@@ -39,8 +39,6 @@ Mengapa ini penting? Karena skor kepercayaan memungkinkan Anda menyaring hasil b
 
 ---
 
-![Ekstrak teks dari PDF menggunakan Aspose OCR](https://example.com/placeholder-image.jpg "ekstrak teks dari pdf")
-
 *Teks alt gambar: “ekstrak teks dari pdf menggunakan mesin Aspose OCR di Python”*
 
 ## Langkah 1 – Instal dan Impor Aspose OCR

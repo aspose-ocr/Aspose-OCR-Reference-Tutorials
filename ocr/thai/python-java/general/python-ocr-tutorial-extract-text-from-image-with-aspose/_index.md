@@ -201,8 +201,6 @@ if __name__ == "__main__":
 
 การรันสคริปต์จะทำให้แสดงเนื้อหาใบเสร็จในคอนโซลและสร้างไฟล์ `receipt_output.txt` ที่มีข้อมูลเดียวกัน
 
-![Python OCR tutorial – ตัวอย่างผลลัพธ์ใบเสร็จ](https://example.com/receipt_output.png "ตัวอย่าง python ocr tutorial")
-
 *ข้อความแทนภาพ:* **python ocr tutorial – ตัวอย่างผลลัพธ์ใบเสร็จ**
 
 ## สรุป & ขั้นตอนต่อไป

@@ -173,8 +173,6 @@ Speichern, bauen (`dotnet build`) und ausführen (`dotnet run`). Die Konsole gib
 
 ## Visuelle Übersicht (optional)
 
-![Diagramm zum Erkennen von Hindi-Text](https://example.com/recognize-hindi-text-diagram.png "Diagramm, das den Ablauf der Erkennung von Hindi-Text mit Aspose OCR zeigt")
-
 *Alt‑Text:* *Diagramm zum Erkennen von Hindi-Text* – das Bild veranschaulicht die Engine‑Initialisierung, das Festlegen der Sprache, den Ressourcen‑Download und die Textextraktion.
 
 ---

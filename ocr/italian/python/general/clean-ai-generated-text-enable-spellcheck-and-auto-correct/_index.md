@@ -169,8 +169,6 @@ Questo mantiene basso l'uso della memoria e fornisce comunque la stessa qualità
 
 Di seguito è riportato un semplice diagramma di flusso che illustra il processo dall'output grezzo al testo pulito.
 
-![flusso di lavoro del clean ai generated text](https://example.com/images/clean-ai-text-workflow.png "Diagramma che mostra come l'output grezzo dell'AI passa attraverso il post‑processor di controllo ortografico per diventare clean ai generated text")
-
 *Testo alternativo:* flusso di lavoro del clean ai generated text
 
 ## Riepilogo: Perché è Importante

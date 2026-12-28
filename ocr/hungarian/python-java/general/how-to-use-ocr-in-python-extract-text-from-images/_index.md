@@ -71,8 +71,6 @@ pip install aspose-ocr-python-java
 
 Ezeknek a feltételeknek a megléte biztosítja a zökkenőmentes munkafolyamatot, és elkerüli a későbbi „module not found” meglepetéseket.
 
-![Hogyan használjunk OCR-t Pythonban munkafolyamat](https://example.com/ocr-workflow.png "Hogyan használjunk OCR-t Pythonban – lépésről‑lépésre illusztráció")
-
 *Kép alternatív szöveg: Diagram, amely bemutatja, hogyan használjunk OCR-t Pythonban szöveg kinyerésére egy képből.*
 
 ## 1. lépés: Aspose OCR licenc alkalmazása (alkalmazásonként egyszer szükséges)

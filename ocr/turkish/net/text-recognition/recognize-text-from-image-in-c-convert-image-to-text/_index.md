@@ -60,8 +60,6 @@ Kurulumdan çok sayfalı PDF'ler veya düşük çözünürlüklü resimler gibi 
 
 Hepsi bu—ekstra DLL'ler yok, dış hizmetler yok, sadece saf C#.
 
-![görüntüden metin tanıma örneği](https://example.com/ocr-screenshot.png "görüntüden metin tanıma örneği")
-
 *(Ekran görüntüsü, örnek bir JPG'nin tanınmasından sonra konsol çıktısını gösterir.)*
 
 ## Adım 1: Aspose OCR'yi NuGet üzerinden kurun

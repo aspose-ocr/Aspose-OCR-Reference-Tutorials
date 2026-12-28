@@ -200,8 +200,6 @@ Eseguilo e vedrai immediatamente sia l'elenco dei modelli nella cache **che** la
 
 ## Panoramica visiva
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Testo alternativo:* *elenca i modelli nella cache – output della console che mostra i nomi dei modelli in cache e il percorso della directory di cache.*
 
 ## Conclusione

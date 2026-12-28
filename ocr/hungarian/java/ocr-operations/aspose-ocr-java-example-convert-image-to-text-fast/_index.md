@@ -219,5 +219,3 @@ Most már rendelkezel egy **teljes aspose ocr java példával**, amely bemutatja
 Mi a következő lépés? Próbáld ki a nyelvkódot `"en"`‑re az angolhoz, kísérletezz különböző képformátumokkal, vagy kombináld az Aspose OCR‑t egy PDF‑könyvtárral, hogy közvetlenül a beolvasott dokumentumokból nyerj szöveget. A lehetőségek végtelenek, és ezzel az alapokkal készen állsz robusztus, termelés‑kész OCR csővezetékek építésére Java‑ban.
 
 Van kérdésed vagy egy makacs kép, ami nem működik? Írj egy megjegyzést alul – jó kódolást!  
-
-![aspose ocr java példa kimenet](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

@@ -270,7 +270,6 @@ A: 可以。`OcrResult` 对象提供 `getConfidence()` 方法，返回每个字�
 
 祝编码愉快，愿您的 OCR 始终清晰如晶！
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

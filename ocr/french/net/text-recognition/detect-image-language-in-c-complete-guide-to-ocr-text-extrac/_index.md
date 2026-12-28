@@ -40,8 +40,6 @@ Dans ce tutoriel, nous vous montrerons exactement comment détecter la langue d'
 
 C’est tout. Si vous avez déjà ces éléments, vous pouvez passer directement au code.
 
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
-
 ## Étape 1 : Configurer le moteur OCR (détecter la langue d'image)
 
 Créer une instance du moteur OCR est la première chose à faire. Pensez au moteur comme le cerveau qui examinera les pixels, déterminera la langue, puis lira les caractères.

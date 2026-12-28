@@ -50,8 +50,6 @@ Ingen tidigare erfarenhet av OCR krävs—bara en fungerande Python 3‑miljö
 
 ## Skapa sökbar PDF – Översikt
 
-![Flödesdiagram för att skapa sökbar PDF](https://example.com/flowchart.png "Flödesdiagram för att skapa sökbar PDF")
-
 *Alt text: Flödesdiagram för att skapa sökbar PDF som visar motorinitiering, bildladdning, OCR‑igenkänning, PDF‑konvertering och filskrivning.*
 
 ---

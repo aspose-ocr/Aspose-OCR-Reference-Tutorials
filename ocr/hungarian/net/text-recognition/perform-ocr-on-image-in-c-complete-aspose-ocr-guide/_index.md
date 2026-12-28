@@ -40,8 +40,6 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **
 
 > **Előfeltétel:** .NET 6.0 vagy újabb, Visual Studio (vagy bármely C# IDE), valamint az Aspose OCR NuGet csomag. OCR‑tapasztalat nem szükséges.
 
-![kép OCR példája](https://example.com/placeholder-image.png "kép OCR példája")
-
 ## 1. lépés: Aspose OCR NuGet csomag telepítése
 
 Mielőtt **képről OCR‑t hajtanál végre**, szükséged van az Aspose OCR könyvtárra a projektedben. Nyisd meg a NuGet Package Manager‑t, és futtasd:

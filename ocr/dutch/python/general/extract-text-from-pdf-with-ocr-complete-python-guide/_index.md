@@ -38,8 +38,6 @@ Waarom is dit belangrijk? Omdat confidence‑scores je in staat stellen om autom
 
 ---
 
-![extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "tekst uit pdf extraheren")
-
 *Afbeeldings‑alt‑tekst: “tekst uit pdf extraheren met Aspose OCR‑engine in Python”*
 
 ## Stap 1 – Installeer en importeer Aspose OCR

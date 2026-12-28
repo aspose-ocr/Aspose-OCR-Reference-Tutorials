@@ -219,8 +219,6 @@ class JsonResultDemo
 
 Az alábbi gyors diagram a adatfolyamot ábrázolja: kép fájl → OCR motor → JSON kimenet → tárolás. Segít megérteni, hogy az egyes lépések hogyan illeszkednek egy nagyobb folyamatba.
 
-![OCR végrehajtása képen munkafolyamat diagram](https://example.com/ocr-workflow.png "OCR végrehajtása képen")
-
 *Alt szöveg: Diagram, amely bemutatja, hogyan végezzünk OCR-t képen az Aspose OCR használatával, JSON-re konvertálva és fájlba mentve.*
 
 ## Példa bővítése

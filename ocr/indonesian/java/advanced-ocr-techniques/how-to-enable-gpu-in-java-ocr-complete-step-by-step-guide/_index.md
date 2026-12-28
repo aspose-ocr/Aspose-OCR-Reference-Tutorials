@@ -236,8 +236,6 @@ Apa selanjutnya? Coba tambahkan paket bahasa, bereksperimen dengan format gambar
 
 Punya pertanyaan lebih lanjut tentang OCR yang dipercepat GPU atau butuh bantuan menyesuaikan pengaturan? Tinggalkan komentar, dan selamat coding!
 
-![How to enable GPU in Java OCR example](https://example.com/images/gpu-ocr-java.png "How to enable GPU in Java OCR")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

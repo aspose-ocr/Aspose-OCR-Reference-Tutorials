@@ -171,7 +171,6 @@ Aşağıda isteğe bağlı ayarlamalar, toplu işleme ve dosya çıktısı içer
 
 Running this will **recognize text from picture** files, **convert image to text**, and finally **perform OCR on PNG** (or any supported format) while writing everything into `ocr-output.txt`.
 
-![Aspose OCR kullanarak görüntüden metin okuma](https://example.com/placeholder-image.png "Aspose OCR kullanarak görüntüden metin okuma")
 [Aspose OCR kullanarak görüntüden metin okuma](https://example.com/placeholder-image.png "Aspose OCR kullanarak görüntüden metin okuma")
 
 *Yukarıdaki görsel, bir resimden metin çıkarma fikrini basitçe gösterir; gerçek OCR işlemi kod içinde gerçekleşir.*

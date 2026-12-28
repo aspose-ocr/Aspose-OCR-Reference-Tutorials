@@ -41,8 +41,6 @@ Bu öğreticide, Aspose OCR'e özel bir sözlük ekleyerek **OCR'ı nasıl geli�
 
 Ek OCR modelleri yok, harici API'ler yok—sadece Aspose OCR ve birkaç satır C#.
 
-![OCR'ı nasıl geliştirebileceğiniz örneği](https://example.com/placeholder.png "OCR'ı nasıl geliştirebileceğiniz örneği – özel sözlük eylemde")
-
 *Görsel alt metni: “Aspose OCR'de özel sözlük kullanımını gösteren OCR'ı nasıl geliştirebileceğiniz örneği.”*
 
 ## Adım 1 – Projeyi Kurun ve Aspose OCR'yi İçe Aktarın

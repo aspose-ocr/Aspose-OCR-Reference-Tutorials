@@ -37,8 +37,6 @@ url: /th/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 ไม่มีข้อกำหนดล่วงหน้าที่ซับซ้อน—แค่ .NET 6 (หรือใหม่กว่า) และไลเซนส์ Aspose OCR (รุ่นทดลองฟรีก็ใช้ทดสอบได้) มาเริ่มกันเลย
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## ข้อกำหนดเบื้องต้น
 
 | ข้อกำหนด | ทำไมจึงสำคัญ |

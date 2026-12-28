@@ -37,8 +37,6 @@ url: /ja/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![OCR実行例](https://example.com/ocr-demo.png "PythonでOCRを実行 – 認識されたテキストが表示")  
-
 *画像の代替テキスト: PythonでOCRを実行 – サンプル出力*  
 
 ## Step 1 – トライアルライセンスを有効化（ファイルパス不要）  

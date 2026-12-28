@@ -238,6 +238,4 @@ Successivamente, prova a concatenare l’output in un file CSV, inserire le righ
 
 Hai domande su come gestire ricevute a bassa risoluzione o scalare questo a elaborazioni batch? Lascia un commento qui sotto, e buona programmazione!  
 
-![Esempio di estrazione tabelle da immagine](https://example.com/assets/extract-tables-from-image.png "Estrai tabelle da immagine – output di esempio")
-
 ---

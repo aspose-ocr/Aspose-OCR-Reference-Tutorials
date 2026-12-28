@@ -189,5 +189,3 @@ namespace AsposeOcrDemo
 接下來要做什麼？試著將 English 模型換成其他語言、測試不同的圖像格式，或將 JSON 負載整合至搜尋索引。只要有這些基礎，你就能應對任何文字提取的挑戰。
 
 祝程式開發順利，願你的 OCR 結果永遠精準！ 
-
-![說明如何在 C# 中使用 Aspose OCR 函式庫執行 OCR 的示意圖](https://example.com/ocr-diagram.png)

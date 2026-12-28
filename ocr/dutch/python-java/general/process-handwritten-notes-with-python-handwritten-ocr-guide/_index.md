@@ -40,8 +40,6 @@ We lopen elke stap door – het importeren van de Aspose OCR‑bibliotheek, het 
 
 ---
 
-![Voorbeeld van handgeschreven notities verwerken](https://example.com/handwritten-notes.png "handgeschreven notities verwerken")
-
 *Alt‑tekst: handgeschreven notities verwerken – voorbeeldafbeelding met handgeschreven tekst klaar voor OCR.*
 
 ## Handgeschreven notities verwerken: de OCR‑engine instellen

@@ -198,5 +198,3 @@ Most már egy teljes, vég‑végi megoldásod van a **how to OCR PDF** C#‑ban
 Következő lépések? Próbáld meg összekapcsolni ezt a munkafolyamatot egy dokumentumkezelő rendszerrel, vagy kísérletezz különböző nyelvekkel (`engine.Language = OcrLanguage.French;`). Továbbá felfedezheted a kötegelt feldolgozást több fájlra egy mappában – egyszerűen iterálj a lépéseken egy új `engine` példányt használva minden alkalommal.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

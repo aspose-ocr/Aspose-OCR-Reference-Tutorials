@@ -153,7 +153,6 @@ Below is the complete program that includes optional tweaks, batch processing, a
 
 Running this will **recognize text from picture** files, **convert image to text**, and finally **perform OCR on PNG** (or any supported format) while writing everything into `ocr-output.txt`.
 
-![使用 Aspose OCR 从图像读取文本](https://example.com/placeholder-image.png "使用 Aspose OCR 从图像读取文本")
 [使用 Aspose OCR 从图像读取文本](https://example.com/placeholder-image.png "使用 Aspose OCR 从图像读取文本")
 
 *上图仅用于说明从图片提取文本的概念；实际的 OCR 工作在代码中完成。*

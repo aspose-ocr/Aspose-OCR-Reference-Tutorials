@@ -82,8 +82,6 @@ url: /el/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 Below is a diagram that visualizes the flow.  
 
-![Διάγραμμα ροής παραδείγματος aspose ocr](https://example.com/ocr-workflow.png "Διάγραμμα ροής παραδείγματος aspose ocr")
-
 *Κείμενο εναλλακτικής εικόνας: διάγραμμα ροής παραδείγματος aspose ocr που δείχνει τη δημιουργία του κινητήρα, τη φόρτωση της εικόνας, την αναγνώριση, τη μετατροπή σε JSON και την αποθήκευση του αρχείου.*
 
 ## Βήμα 1 – Δημιουργία του OCR Engine (Πρωτεύουσα Ρύθμιση)

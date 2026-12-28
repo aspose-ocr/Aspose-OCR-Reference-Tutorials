@@ -199,5 +199,3 @@ Sie haben nun eine vollständige End‑zu‑End‑Lösung, um **Texte aus Bildda
 Als Nächstes möchten Sie vielleicht **Post‑Processing** der OCR‑Ausgabe erkunden (Rechtschreibprüfung, Regex‑Extraktion von Rechnungsnummern usw.) oder das Ergebnis in eine Datenbank für durchsuchbare Archive integrieren. Wenn Sie neugierig auf andere Formate sind, probieren Sie, ein JPEG oder PNG in dieselbe Pipeline zu speisen – die API ist formatunabhängig.
 
 Haben Sie Fragen zur GPU‑Auswahl, zu Sprachpaketen oder zur Skalierung auf Hunderte von Seiten pro Tag? Hinterlassen Sie einen Kommentar unten, und viel Spaß beim Coden!  
-
-![Diagramm, das die OCR-Pipeline zeigt, bei der ein hochauflösendes TIFF in die GPU-Engine eingespeist wird und erkannter Text ausgegeben wird – Texterkennung aus Bild](https://example.com/ocr-pipeline.png "Texterkennung aus Bild mit Aspose OCR GPU-Engine")

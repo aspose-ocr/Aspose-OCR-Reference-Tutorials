@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visual Overview
 
-![TIFF에서 검색 가능한 PDF 만들기 예시](https://example.com/images/create-searchable-pdf.png "TIFF에서 검색 가능한 PDF 만들기 예시")
-
 *스크린샷은 Acrobat 에서 PDF 를 열고 검색창에 찾은 텍스트가 강조 표시된 모습을 보여줍니다.*
 
 ---

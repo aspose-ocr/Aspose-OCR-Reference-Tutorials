@@ -199,5 +199,3 @@ Anda kini memiliki solusi lengkap, end‑to‑end untuk **mengenali teks dari ga
 Selanjutnya, Anda mungkin ingin mengeksplor **pemrosesan lanjutan** output OCR (pemeriksaan ejaan, ekstraksi regex nomor faktur, dll.) atau mengintegrasikan hasil ke dalam basis data untuk arsip yang dapat dicari. Jika Anda penasaran dengan format lain, coba masukkan JPEG atau PNG ke pipeline yang sama—API bersifat format‑agnostik.
 
 Ada pertanyaan tentang pemilihan GPU, paket bahasa, atau skala hingga ratusan halaman per hari? Tinggalkan komentar di bawah, dan selamat coding!  
-
-![Diagram yang menggambarkan pipeline OCR dimana TIFF resolusi tinggi dimasukkan ke mesin GPU, menghasilkan output teks yang dikenali – mengenali teks dari gambar](https://example.com/ocr-pipeline.png "mengenali teks dari gambar menggunakan mesin Aspose OCR GPU engine")

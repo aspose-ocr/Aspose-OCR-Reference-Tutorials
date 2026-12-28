@@ -85,8 +85,6 @@ var imagePaths = new List<string>
 
 Replace `YOUR_DIRECTORY` with the actual folder path. If you have a dynamic set, you could also use `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` and feed the result into the list. The key point is that **extract text from PNG** is just a matter of feeding the right filenames to the queue.
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Image alt text: how to batch OCR workflow diagram*
 
 ## C# OCR tutorial – Configuring the recognition queue

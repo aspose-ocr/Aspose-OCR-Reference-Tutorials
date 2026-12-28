@@ -212,5 +212,3 @@ class Program
 Happy coding, and feel free to experiment—OCR is surprisingly forgiving once the engine is set up correctly!  
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

@@ -48,8 +48,6 @@ Ti guideremo passo passo su tutto ciò che ti serve: dall'installazione dell'Asp
 
 Se hai mai provato un motore OCR vanilla e ottenuto nonsense su note scritte a mano, il flag “handwritten OCR mode” è il cambiamento di gioco che ti è mancato. E grazie al modello Hugging Face, otterrai anche una rifinitura di livello professionale senza uscire dal tuo ambiente Python.
 
-![diagramma del flusso di lavoro per eseguire OCR](https://example.com/ocr-workflow.png "come eseguire OCR")
-
 *Testo alternativo immagine: diagramma del flusso di lavoro per eseguire OCR*
 
 ## Passo 1: Installa i pacchetti richiesti

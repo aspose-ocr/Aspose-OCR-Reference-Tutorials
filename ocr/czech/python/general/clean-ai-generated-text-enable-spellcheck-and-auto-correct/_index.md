@@ -168,8 +168,6 @@ Tím se udržuje nízká spotřeba paměti a stále poskytuje stejnou kvalitu **
 
 Níže je jednoduchý diagram toku ilustrující proces od surového výstupu po vyčištěný text.
 
-![workflow čistého AI generovaného textu](https://example.com/images/clean-ai-text-workflow.png "Diagram ukazující, jak surový výstup AI prochází post‑processorem kontroly pravopisu a stává se clean ai generated text")
-
 *Alt text:* workflow čistého AI generovaného textu
 
 ## Shrnutí: Proč je to důležité

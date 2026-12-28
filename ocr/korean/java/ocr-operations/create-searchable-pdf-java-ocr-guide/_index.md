@@ -235,5 +235,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 설정을 하드웨어에 맞게 조정하고, 검색 가능한 PDF가 무거운 작업을 대신하도록 해보세요. Happy coding!
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="검색 가능한 PDF 워크플로우 다이어그램"}

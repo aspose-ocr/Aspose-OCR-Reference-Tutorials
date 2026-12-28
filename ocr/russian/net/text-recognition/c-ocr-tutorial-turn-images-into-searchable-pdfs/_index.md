@@ -218,5 +218,3 @@ dotnet run
 - При желании записать поисковый PDF (**image to pdf ocr**).  
 
 Всё это возможно с помощью всего нескольких строк кода, бесплатной пробной версии Aspose.OCR и приведённого выше кода. Попробуйте, измените список языков, и у вас будет готовый к продакшену OCR‑конвейер за считанные минуты.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

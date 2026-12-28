@@ -41,8 +41,6 @@ url: /zh-hant/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi
 
 就這樣 — 不需要額外的 OCR 引擎、也不需要本機二進位檔，只要一個 JAR 與授權檔即可。
 
-![how to use ocr example](https://example.com/ocr-demo.png "在 Java 中使用 OCR – 流程的視覺概覽")
-
 *Image alt text: 在 Java 中使用 OCR – 載入、辨識與輸出文字的視覺概覽.*
 
 ## 步驟 1：設定 OCR 引擎 – 正確 **使用 OCR**

@@ -57,8 +57,6 @@ Cubrirémos todo, desde la instalación del paquete NuGet hasta el manejo de cas
 - Un archivo de imagen (JPG, PNG, BMP…) que contenga texto legible
 - Acceso a Internet para obtener el paquete NuGet `Aspose.OCR`
 
-![ejemplo de reconocimiento de texto de imagen](https://example.com/ocr-screenshot.png "ejemplo de reconocimiento de texto de imagen")
-
 *(La captura de pantalla muestra la salida de consola después de reconocer un JPG de ejemplo.)*
 
 ## Paso 1: Instalar Aspose  OCR vía NuGet

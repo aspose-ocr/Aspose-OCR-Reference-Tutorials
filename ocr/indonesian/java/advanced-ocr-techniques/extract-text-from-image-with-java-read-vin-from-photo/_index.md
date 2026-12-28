@@ -271,7 +271,6 @@ Apa selanjutnya? Cobalah mengintegrasikan potongan kode ini ke dalam microservic
 
 Selamat coding, semoga OCR Anda selalu jernih!
 
-![ekstrak teks dari contoh gambar](https://example.com/ocr-demo.png "ekstrak teks dari contoh gambar")
 [ekstrak teks dari contoh gambar](https://example.com/ocr-demo.png "ekstrak teks dari contoh gambar")
 
 ---

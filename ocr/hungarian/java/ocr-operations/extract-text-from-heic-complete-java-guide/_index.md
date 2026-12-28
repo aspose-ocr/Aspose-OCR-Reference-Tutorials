@@ -25,8 +25,6 @@ Gondoltad már, hogyan **HEIC‑ből szöveget nyerhetsz ki** anélkül, hogy el
 
 Ebben a tutorialban megmutatjuk, hogyan **konvertálhatod a HEIC‑t szöveggé** egyetlen, tiszta pipeline‑ban, így a kódot bármely Java projektbe beillesztheted, és már ma elkezdheted a karakterláncok kinyerését ezekből a nagy hatékonyságú képekből.
 
-![HEIC‑ből szöveg kinyerése példa](https://example.com/placeholder.png "HEIC‑ből szöveg kinyerése példa")
-
 ## Mit tanulhatsz meg
 
 - Hogyan állítsd be az Aspose OCR‑t egy Maven/Gradle projektben.  

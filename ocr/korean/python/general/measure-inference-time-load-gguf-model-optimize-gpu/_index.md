@@ -53,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="추론 시간 측정 다이어그램"}
-
 ## 단계 1: GGUF 모델 로드 – HuggingFace 모델 구성
 
 먼저 Aspose AI가 모델을 어디서 가져올지, 어떻게 다룰지를 알려주는 구성 객체가 필요합니다. 여기서 **GGUF 모델을 로드**하고 **huggingface 모델** 파라미터를 **구성**합니다.

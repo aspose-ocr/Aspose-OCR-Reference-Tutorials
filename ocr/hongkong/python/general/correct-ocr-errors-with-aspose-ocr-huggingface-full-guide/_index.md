@@ -136,8 +136,6 @@ ai_processor.free_resources()
 
 如果你打算處理整個影像資料夾，請將整個流程包在 `for` 迴圈中，並在每個檔案處理完畢後呼叫 `free_resources()`，以避免記憶體洩漏。
 
-![修正 OCR 錯誤流程圖](https://example.com/diagram.png "顯示從載入影像到 AI 後處理的修正 OCR 錯誤流程圖")
-
 *圖片替代文字：「修正 OCR 錯誤流程概覽」*
 
 ## 常見問題與特殊情況

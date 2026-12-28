@@ -235,5 +235,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 جرّبها، عدّل الإعدادات لتناسب عتادك، ودع ملفات PDF القابلة للبحث تقوم بالعمل الشاق نيابةً عنك. برمجة سعيدة!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="مخطط إنشاء PDF قابل للبحث"}

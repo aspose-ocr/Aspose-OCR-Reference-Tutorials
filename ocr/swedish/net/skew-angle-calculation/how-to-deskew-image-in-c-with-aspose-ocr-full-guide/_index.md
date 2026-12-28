@@ -46,8 +46,6 @@ Det är allt. Inga extra OCR‑motorer, inga inhemska DLL‑filer, bara en enda 
 
 Nedan delar vi upp processen i logiska steg. Varje steg har en tydlig rubrik, ett kodexempel och ett kort “varför”-avsnitt så att du förstår resonemanget bakom anropet.
 
-![exempel på hur man räta upp bild](https://example.com/deskew-demo.png "hur man räta upp bild")
-
 ### Steg 1: Konfigurera OCR‑motorn
 
 Först skapar vi en `OcrEngine`‑instans. `using`‑blocket garanterar korrekt borttagning, vilket frigör inhemska resurser så snart vi är klara.

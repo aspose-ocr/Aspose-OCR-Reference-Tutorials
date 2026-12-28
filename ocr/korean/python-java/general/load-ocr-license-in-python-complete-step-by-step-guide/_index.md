@@ -181,8 +181,6 @@ load_license_from_path(user_selected_path)
 
 ## Visual Summary
 
-![Diagram showing how to load OCR license in Python and apply an updated license without restarting](https://example.com/images/load-ocr-license-diagram.png "Load OCR license workflow")
-
 *Alt text:* **Python에서 OCR 라이선스를 로드하고 재시작 없이 업데이트된 라이선스를 적용하는 흐름** – 초기 `set_license` 호출부터 업데이트된 라이선스 적용 및 유효성 검증까지의 흐름을 도식화한 이미지.
 
 ---

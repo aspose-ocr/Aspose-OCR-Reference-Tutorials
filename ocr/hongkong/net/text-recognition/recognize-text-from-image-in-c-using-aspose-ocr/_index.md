@@ -200,8 +200,6 @@ dotnet run
 
 ## 加分：視覺說明
 
-![顯示從 PNG → 自訂 ONNX 模型 → Aspose OCR 引擎 → 主控台輸出 流程圖](https://example.com/ocr-flow.png "recognize text from image 流程圖")
-
 *Alt text:* *recognize text from image 流程圖，說明 PNG 如何透過自訂 ONNX 模型使用 Aspose OCR 進行處理。*
 
 ## 結論

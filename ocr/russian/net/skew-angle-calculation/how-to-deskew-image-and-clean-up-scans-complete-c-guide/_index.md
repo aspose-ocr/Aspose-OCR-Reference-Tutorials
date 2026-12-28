@@ -207,8 +207,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![пример исправления наклона изображения](https://example.com/deskew-demo.png "пример исправления наклона изображения")
-
 *Текст alt изображения:* **пример исправления наклона изображения** — показывает до/после вращённого TIFF, исправленного AutoDeskewFilter.
 
 ---

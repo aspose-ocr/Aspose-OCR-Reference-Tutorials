@@ -148,8 +148,6 @@ Total: $123.45
 
 Nedan är en snabb illustration av preprocess‑pipeline. Diagrammet krävs inte för att koden ska köras, men det hjälper till att visualisera flödet.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: preprocess image OCR pipeline som visar deskew, denoise, contrast boost och adaptive binarization‑steg.*
 
 ---

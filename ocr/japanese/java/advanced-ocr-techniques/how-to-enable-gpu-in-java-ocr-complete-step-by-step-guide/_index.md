@@ -234,8 +234,6 @@ for (String path : imagePaths) {
 
 GPU 加速 OCR についてさらに質問がある、または設定調整のサポートが必要な場合はコメントを残してください。 Happy coding!
 
-![How to enable GPU in Java OCR example](https://example.com/images/gpu-ocr-java.png "How to enable GPU in Java OCR")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。 各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。

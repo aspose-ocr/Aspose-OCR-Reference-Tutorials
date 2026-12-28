@@ -37,8 +37,6 @@ In this tutorial we’ll walk through a complete, runnable example that shows ho
 
 No fancy prerequisites—just .NET 6 (or later) and an Aspose OCR license (the free trial works for testing). Let’s dive in.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Prerequisites
 
 | Requirement | Why it matters |

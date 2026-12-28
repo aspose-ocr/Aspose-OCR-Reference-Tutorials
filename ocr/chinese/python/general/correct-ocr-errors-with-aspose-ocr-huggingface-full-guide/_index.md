@@ -146,8 +146,6 @@ ai_processor.free_resources()
 
 ---
 
-![纠正 OCR 错误流程图](https://example.com/diagram.png "展示从加载图像到 AI 后处理的纠正 OCR 错误流水线示意图")
-
 *图片替代文字：“纠正 OCR 错误流水线概览”*
 
 ---

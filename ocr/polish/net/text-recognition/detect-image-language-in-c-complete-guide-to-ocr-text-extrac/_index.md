@@ -39,8 +39,6 @@ W tym samouczku pokażemy dokładnie, jak wykrywać język obrazu **i** wyodręb
 
 To wszystko. Jeśli już masz te elementy, możesz od razu przejść do kodu.
 
-![wykrywanie języka obrazu przy użyciu Aspose OCR w C#](https://example.com/aspose-ocr-demo.png "wykrywanie języka obrazu przy użyciu Aspose OCR w C#")
-
 ## Krok 1: Konfiguracja silnika OCR (wykrywanie języka obrazu)
 
 Utworzenie instancji silnika OCR jest pierwszym krokiem. Traktuj silnik jako mózg, który przyjrzy się pikselom, zdecyduje o języku, a następnie odczyta znaki.

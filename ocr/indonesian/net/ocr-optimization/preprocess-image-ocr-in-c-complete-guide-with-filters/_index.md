@@ -149,8 +149,6 @@ Bahkan jika file asli diputar 10°, memiliki speckles, dan kontras rendah, filte
 
 Di bawah ini ilustrasi cepat dari **preprocessing pipeline**. Diagram tidak diperlukan agar kode berjalan, tetapi membantu memvisualisasikan alurnya.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: preprocess image OCR pipeline showing deskew, denoise, contrast boost, and adaptive binarization steps.*
 
 ---

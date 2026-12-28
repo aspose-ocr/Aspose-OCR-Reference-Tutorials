@@ -50,8 +50,6 @@ Nous passerons en revue tout ce que vous devez savoir :
 
 Si vous avez déjà tout cela, c’est parti.
 
-![exemple d'utilisation d'OCR](https://example.com/ocr-receipt.png "exemple d'utilisation d'OCR")
-
 ## Étape 1 : Installer Aspose.OCR et créer un nouveau projet
 
 Première chose à faire : vous avez besoin de la bibliothèque qui fait réellement le travail lourd. Ouvrez un terminal dans le dossier de votre projet et exécutez :

@@ -220,5 +220,3 @@ Mindegyik azonos alapokra épül – **kép betöltése OCR-hez**, **GPU eszköz
 Áttekintettük egy teljes C# konzolalkalmazás lépéseit, amely **GPU gyorsítást engedélyez** az Aspose.OCR‑ben, **betölti a képet OCR-hez**, **kiválasztja a GPU eszközt**, és végül **kinyeri a szöveget a nyugtáról** a **szöveg felismerése a képről** segítségével. A kód készen áll a futtatásra, a koncepciók érthetőek, és van egy világos út a megoldás bővítéséhez kötegelt feldolgozás vagy mélyebb adatkinyerés esetén.
 
 Próbáld ki a saját nyugtáiddal, finomítsd a nyelvi beállításokat, és figyeld, ahogy a teljesítmény ugrik. Ha elakadsz, nyugodtan hagyj megjegyzést – jó kódolást! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

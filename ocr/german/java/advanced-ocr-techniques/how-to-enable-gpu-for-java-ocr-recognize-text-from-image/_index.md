@@ -244,8 +244,6 @@ Probieren Sie es aus, passen Sie die Bild‑Vorverarbeitung an und experimentier
 
 ---
 
-![Diagramm, das die GPU‑beschleunigte OCR‑Pipeline zeigt – wie man die GPU für Java OCR aktiviert](https://example.com/images/gpu-ocr-pipeline.png "wie man die gpu für java ocr aktiviert")
-
 [Diagramm, das die GPU‑beschleunigte OCR‑Pipeline zeigt – wie man die GPU für Java OCR aktiviert](https://example.com/images/gpu-ocr-pipeline.png "wie man die gpu für java ocr aktiviert")
 
 ---

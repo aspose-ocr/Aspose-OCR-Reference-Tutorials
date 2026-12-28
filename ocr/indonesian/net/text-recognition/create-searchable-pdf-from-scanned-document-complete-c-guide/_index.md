@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan membahas seluruh proses—cara **mengenali teks PDF
 
 Itu saja—tanpa layanan eksternal, tanpa alat baris perintah yang berantakan. Mari kita mulai.
 
-![Buat contoh PDF yang dapat dicari](https://example.com/create-searchable-pdf.png "buat contoh pdf yang dapat dicari")
-
 ## Langkah 1 – Siapkan Proyek Anda dan Instal Aspose.OCR
 
 Sebelum menulis kode apa pun, buat proyek konsol baru dan tambahkan paket Aspose.OCR:

@@ -241,5 +241,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 स्केलेबिलिटी, एरर हैंडलिंग, या Azure Functions के साथ इंटीग्रेशन के बारे में सवाल हैं? कमेंट करें या GitHub पर मुझे पिंग करें। Happy coding, और आपका OCR हमेशा साफ़ रहे! 
 
 ---
-
-![OCR JSON आउटपुट का स्क्रीनशॉट – इमेज टेक्स्ट पहचान उदाहरण](https://example.com/ocr-example.png "इमेज टेक्स्ट पहचान उदाहरण")

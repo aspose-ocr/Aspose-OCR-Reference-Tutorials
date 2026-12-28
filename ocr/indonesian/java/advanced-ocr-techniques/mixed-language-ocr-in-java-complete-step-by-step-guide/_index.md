@@ -231,8 +231,6 @@ mixed-ocr-demo/
 
 Menyertakan seluruh tata letak proyek dalam artikel memudahkan pembaca menyalin struktur ke IDE mereka dan menjalankannya secara instan.
 
-![output contoh OCR bahasa campuran](https://example.com/assets/mixed-ocr-output.png "output contoh OCR bahasa campuran")
-
 *Teks alt gambar:* output contoh OCR bahasa campuran – menampilkan teks English dan Malayalam yang diekstrak dari gambar yang sama.
 
 ## Ringkasan & Langkah Selanjutnya

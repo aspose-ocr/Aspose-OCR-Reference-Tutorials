@@ -44,8 +44,6 @@ url: /ja/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "JavaでOCRを使用する方法 – 処理フローのビジュアル概要")
-
 *画像代替テキスト: JavaでOCRを使用する方法 – 読み込み、認識、テキスト出力のビジュアル概要。*
 
 ---

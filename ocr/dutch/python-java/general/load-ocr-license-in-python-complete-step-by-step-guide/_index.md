@@ -181,8 +181,6 @@ Nu heb je een herbruikbare helper die **set license file** kan uitvoeren op basi
 
 ## Visual Summary
 
-![Diagram dat laat zien hoe je OCR‑licentie laadt in Python en een bijgewerkte licentie toepast zonder te herstarten](https://example.com/images/load-ocr-license-diagram.png "Workflow voor het laden van OCR‑licentie")
-
 *Alt‑tekst:* **Diagram dat laat zien hoe je OCR‑licentie laadt in Python** – de afbeelding schetst de stroom van de initiële `set_license`‑aanroep tot het toepassen van een bijgewerkte licentie en het verifiëren van de geldigheid.
 
 ---

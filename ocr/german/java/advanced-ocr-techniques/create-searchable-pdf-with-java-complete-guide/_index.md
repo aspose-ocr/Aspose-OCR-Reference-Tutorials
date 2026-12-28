@@ -191,7 +191,6 @@ Diese kleine Änderung kann die Verarbeitungszeit bei großen Verträgen, bei de
 
 Unten ist ein einfaches Diagramm, das den Ablauf von einem gescannten PDF zu einem durchsuchbaren PDF zeigt. Der Alt‑Text enthält das Haupt‑Keyword und hilft sowohl Suchmaschinen als auch KI‑Modellen, den Bildkontext zu verstehen.
 
-![Beispiel für durchsuchbares PDF erstellen](https://example.com/images/create-searchable-pdf.png "Workflow für durchsuchbares PDF erstellen")
 [Beispiel für durchsuchbares PDF erstellen](https://example.com/images/create-searchable-pdf.png "Workflow für durchsuchbares PDF erstellen")
 
 ## Vollständiges funktionierendes Beispiel (kopier‑und‑einfügen bereit)

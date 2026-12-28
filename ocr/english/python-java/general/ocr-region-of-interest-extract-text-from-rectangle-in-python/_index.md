@@ -220,8 +220,6 @@ Now that you’ve mastered the basics, consider extending the workflow: add barc
 
 If you hit a snag, drop a comment below—happy OCRing!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

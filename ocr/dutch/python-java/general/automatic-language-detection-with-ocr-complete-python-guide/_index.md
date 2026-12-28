@@ -211,8 +211,6 @@ Je zou de taalcodes moeten zien gevolgd door de geëxtraheerde tekst, net als de
 
 ## Visueel Overzicht
 
-![automatische taalherkenning voorbeeldoutput](https://example.com/auto-lang-detect.png "automatische taalherkenning")
-
 *Alt‑tekst:* automatische taalherkenning voorbeeldoutput die gedetecteerde taalcodes en geëxtraheerde meertalige tekst toont.
 
 ---

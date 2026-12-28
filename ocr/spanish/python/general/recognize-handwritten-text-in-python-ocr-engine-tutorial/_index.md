@@ -147,8 +147,6 @@ Si estás procesando cientos de notas en lote, llama a `ocr_engine.dispose()` de
 
 ## Recapitulación visual rápida
 
-![ejemplo de reconocimiento de texto manuscrito](https://example.com/handwritten-note.png "ejemplo de reconocimiento de texto manuscrito")
-
 *La imagen anterior muestra una nota manuscrita típica que nuestro script puede convertir en texto plano.*
 
 ## Ejemplo completo funcional (script de un solo archivo)

@@ -41,8 +41,6 @@ Neste tutorial, percorreremos o carregamento de uma imagem para OCR, a aplicaç�
 
 ---
 
-![Diagrama mostrando o pipeline de OCR – carregar imagem, pré‑processar, reconhecer, saída de texto](https://example.com/ocr-pipeline.png "extrair texto de imagem usando Aspose OCR")
-
 *Texto alternativo da imagem: extrair texto de imagem usando ilustração do pipeline Aspose OCR.*
 
 ## Etapa 1 – Carregar Imagem para OCR

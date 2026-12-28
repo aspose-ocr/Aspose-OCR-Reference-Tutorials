@@ -42,8 +42,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-
 
 不需要繁重的設定，也不需要外部服務，只要幾個 NuGet 套件即可。
 
-![使用 C# 透過 Aspose OCR 從圖像提取文字](https://example.com/assets/ocr-sample.png)
-
 *Alt text: 使用 C# 及 Aspose OCR 從圖像提取文字*
 
 ## 步驟 1：載入要處理的圖像  

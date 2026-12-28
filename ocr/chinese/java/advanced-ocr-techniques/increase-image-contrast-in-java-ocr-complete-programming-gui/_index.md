@@ -86,8 +86,6 @@ url: /zh/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 如果你已经准备好这些，让我们开始吧。
 
-![提升图像对比度 Java OCR 示例](https://example.com/ocr-contrast.png "提升图像对比度")
-
 *图片说明文字: 提升图像对比度 Java OCR 示例*
 
 ---

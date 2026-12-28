@@ -306,8 +306,6 @@ Als Nächstes könnten Sie erkunden:
 
 Fühlen Sie sich frei zu experimentieren, die Parameter anzupassen und Ihre Ergebnisse zu teilen. Viel Spaß beim Coden, und mögen Ihre Bilder stets in sauberen, durchsuchbaren Text verwandelt werden! 
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -80,7 +80,6 @@ Tidak memerlukan layanan eksternal—hanya pustaka lokal dan contoh gambar struk
 
 Jika Anda tidak memiliki GPU, kode akan otomatis beralih ke mode CPU—tidak masalah.
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
 *Alt text: Contoh output Run OCR pada gambar yang menampilkan teks struk yang dikenali.*
 
 ## Langkah 1: Run OCR on Image – Menyiapkan Mesin

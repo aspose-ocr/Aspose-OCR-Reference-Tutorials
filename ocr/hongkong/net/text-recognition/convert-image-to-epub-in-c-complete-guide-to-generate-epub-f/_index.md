@@ -37,8 +37,6 @@ url: /zh-hant/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-
 
 > **專業提示：** 每張圖片請控制在 5 MB 以下；Aspose OCR 雖然能處理較大的檔案，但記憶體使用會快速飆升。
 
-![使用 Aspose OCR 轉換圖像為 ePub 的工作流程圖](https://example.com/workflow.png "使用 Aspose OCR 轉換圖像為 ePub 的工作流程")
-
 *Alt text: 使用 Aspose OCR 轉換圖像為 ePub 的工作流程*
 
 ## 第一步 – 設定 OCR 引擎（為何重要）

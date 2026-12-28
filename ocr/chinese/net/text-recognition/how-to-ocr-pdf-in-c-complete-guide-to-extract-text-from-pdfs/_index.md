@@ -37,8 +37,6 @@ url: /zh/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 
 不需要额外的库；Aspose 在内部已经同时处理了 PDF 解析和 OCR。
 
-![Diagram showing how a scanned PDF is turned into plain text – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
-
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
 我们首先创建一个 `OcrEngine` 实例，并指定要识别的语言。英语是最常用的，但 Aspose 支持数十种语言；只需将 `OcrLanguage.English` 替换为你需要的语言即可。

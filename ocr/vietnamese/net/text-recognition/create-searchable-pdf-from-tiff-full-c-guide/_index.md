@@ -179,8 +179,6 @@ namespace SearchablePdfDemo
 
 ## Tổng quan trực quan
 
-![Tạo PDF có thể tìm kiếm từ ví dụ TIFF](https://example.com/images/create-searchable-pdf.png "Tạo PDF có thể tìm kiếm từ ví dụ TIFF")
-
 *Ảnh chụp màn hình cho thấy PDF được mở trong Acrobat với thanh tìm kiếm làm nổi bật văn bản đã tìm được.*
 
 ---

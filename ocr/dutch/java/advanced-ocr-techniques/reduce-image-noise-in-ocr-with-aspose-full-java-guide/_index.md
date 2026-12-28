@@ -174,8 +174,6 @@ Als de originele afbeelding ruisig was, zul je veel minder onsamenhangende teken
 
 ## Visuele samenvatting  
 
-![Voorbeeld van invoerafbeelding die ruis vóór verwerking toont – voorbeeld van ruisreductie](https://example.com/images/noisy-scan.png "ruis verminderen")
-
 [Voorbeeld van invoerafbeelding die ruis vóór verwerking toont – voorbeeld van ruisreductie](https://example.com/images/noisy-scan.png "ruis verminderen")
 
 De alt‑tekst hierboven bevat het **primaire zoekwoord**, wat voldoet aan SEO en tegelijkertijd de afbeelding beschrijft voor toegankelijkheid.

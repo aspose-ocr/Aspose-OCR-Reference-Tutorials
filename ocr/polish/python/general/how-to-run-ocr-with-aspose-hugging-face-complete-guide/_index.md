@@ -38,8 +38,6 @@ Dobre wieści: ten poradnik pokazuje gotowe rozwiązanie, które **używa modelu
 
 To wszystko—bez dodatkowych binarek, bez ręcznego manipulowania modelem. Zanurzmy się.
 
-![przykład uruchamiania OCR](https://example.com/ocr-demo.png "przykład uruchamiania OCR")
-
 ## Krok 1: Importuj klasy Aspose OCR i skonfiguruj środowisko
 
 Zaczynamy od pobrania niezbędnych klas z biblioteki Aspose OCR. Importowanie wszystkiego na początku utrzymuje skrypt w porządku i ułatwia wykrycie brakujących zależności.

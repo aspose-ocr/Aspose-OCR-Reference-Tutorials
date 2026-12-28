@@ -194,5 +194,3 @@ Most már egy átfogó, vég‑től‑végig megoldással rendelkezel **hogyan v
 Mi a következő lépés? Próbáld ki egy másik nyelvi modellre cserélni az angolt, kísérletezz különböző képformátumokkal, vagy integráld a JSON payload‑ot egy keresőindexbe. A lehetőségek végtelenek, és ezekkel az építőelemekkel készen állsz bármilyen szöveg‑kivonási kihívás megoldására.
 
 Boldog kódolást, és legyen az OCR eredményed mindig pontos!
-
-![Diagram, amely bemutatja, hogyan végezzünk OCR-t C#‑ban az Aspose OCR könyvtárral](https://example.com/ocr-diagram.png)

@@ -229,6 +229,4 @@ Bon codage, et que votre liste de modèles soit toujours à jour !
 
 ---
 
-![how to list models screenshot](https://example.com/images/how-to-list-models.png "Comment lister les modèles")
-
 *Texte alternatif de l'image :* **capture d'écran de la liste des modèles** (remplit l'exigence du mot‑clé principal).

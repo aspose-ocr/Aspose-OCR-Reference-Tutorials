@@ -160,8 +160,6 @@ public class ParallelOcrDemo {
 
 ## Görsel Genel Bakış
 
-![Aspose OCR Java’da maksimum iş parçacığı yapılandırması](https://example.com/images/set-max-threads.png "Aspose OCR Java’da maksimum iş parçacığı yapılandırması")
-
 *Ekran görüntüsü, iş parçacığı sayısını ayarlayabileceğiniz ve döşemeyi açıp kapatabileceğiniz `ProcessingSettings` panelini gösterir.*
 
 ## Sık Sorulan Sorular & Özel Durumlar

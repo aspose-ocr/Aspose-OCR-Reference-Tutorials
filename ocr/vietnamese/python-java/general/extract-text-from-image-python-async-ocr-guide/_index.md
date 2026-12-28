@@ -35,8 +35,6 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn qua một ví dụ ho
 
 Không cần phụ thuộc hệ thống bổ sung nào; Aspose OCR đã gói mọi thứ bạn cần.
 
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Bước 1 – Thiết lập hàm trợ giúp bất đồng bộ  
 
 Trọng tâm của giải pháp là một hàm `async` tải hình ảnh, khởi động OCR, và sau đó chờ kết quả. Giữ hàm này bất đồng bộ có nghĩa là bạn có thể chạy các coroutine khác (ví dụ: tải xuống thêm tệp) trong khi engine OCR hoạt động ở nền.

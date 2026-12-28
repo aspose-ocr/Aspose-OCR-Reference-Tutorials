@@ -198,5 +198,3 @@ Agora você tem uma solução completa, de ponta a ponta, para **how to OCR PDF*
 Próximos passos? Experimente encadear este fluxo de trabalho com um sistema de gerenciamento de documentos, ou experimente diferentes idiomas (`engine.Language = OcrLanguage.French;`). Você também pode explorar o processamento em lote de vários arquivos em uma pasta — basta percorrer as etapas com uma nova instância `engine` a cada vez.
 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis! 
-
-![Exemplo de Como fazer OCR em PDF mostrando arquivos de entrada e saída](https://example.com/ocr-pdf-demo.png "como fazer ocr pdf")

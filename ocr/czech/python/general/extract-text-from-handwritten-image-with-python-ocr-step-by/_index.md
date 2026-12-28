@@ -36,8 +36,6 @@ Už jste se někdy zamýšleli **jak rozpoznat ručně psaný text** na fotograf
 
 V tomto tutoriálu projdeme kompletní, připravený příklad, který vám ukáže, jak **převést ručně psanou fotografii na text** pomocí populární Python OCR knihovny. Žádné vágní odkazy, jen konkrétní kód, vysvětlení a tipy, které můžete dnes zkopírovat a vložit.
 
-![extrahování textu z ručně psaného obrázku](https://example.com/placeholder-handwritten.jpg "extrahování textu z ručně psaného obrázku")
-
 ## Co budete potřebovat
 
 Než se pustíme do práce, ujistěte se, že máte následující:

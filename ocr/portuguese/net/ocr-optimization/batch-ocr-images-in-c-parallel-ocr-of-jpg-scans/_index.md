@@ -211,5 +211,3 @@ Acabamos de demonstrar um fluxo de trabalho limpo de **batch OCR images** que **
 Pronto para o próximo passo? Experimente trocar a linguagem para francês, adicionar conversão de PDF para imagem, ou armazenar o texto OCR em um banco de dados. O padrão permanece o mesmo: inicializar uma vez, alimentar uma lista e deixar a Aspose fazer o trabalho pesado em paralelo.
 
 Tem perguntas ou quer compartilhar suas próprias adaptações? Deixe um comentário abaixo, e feliz codificação! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

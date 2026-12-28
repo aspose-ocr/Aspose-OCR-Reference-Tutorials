@@ -38,8 +38,6 @@ Kabar baiknya, Aspose OCR untuk Java membuatnya sangat mudah untuk **recognize p
 
 Itu saja. Tidak ada mesin OCR berat, tidak ada binari native, hanya Java murni.
 
-![Diagram proses OCR mengenali teks pdf](https://example.com/ocr-flow.png "Diagram proses OCR mengenali teks pdf")
-
 *​Teks alt gambar: diagram yang menunjukkan bagaimana Aspose OCR mengenali teks pdf dari halaman yang dipindai.*
 
 ## Implementasi Langkah‑per‑Langkah

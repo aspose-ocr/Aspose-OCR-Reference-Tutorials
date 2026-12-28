@@ -161,8 +161,6 @@ Windows alatt például `C:\Users\you\AppData\Local\ai\models` formátumban jele
 
 ## Vizuális összefoglaló
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Diagram, amely bemutatja a **gyorsítótárazott AI modellek listázásának** folyamatát az AI SDK használatával Pythonban.
 
 ---

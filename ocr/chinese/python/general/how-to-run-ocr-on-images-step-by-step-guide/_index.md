@@ -192,5 +192,3 @@ python ocr_demo.py
 准备好迎接下一个挑战了吗？尝试将 **extract text from image** 集成到可搜索的数据库，或为你的业务领域定制后处理规则。只要管道搭建得当，错别字几乎不再出现。
 
 祝编码愉快！ 🚀
-
-![如何运行 OCR 示例](https://example.com/ocr-demo.png "如何运行 OCR 示例")

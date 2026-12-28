@@ -50,8 +50,6 @@ Si vous avez déjà essayé un moteur OCR « vanilla » et obtenu du charabi
 
 ---
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *Texte alternatif de l’image : diagramme du flux de travail OCR*
 
 ---

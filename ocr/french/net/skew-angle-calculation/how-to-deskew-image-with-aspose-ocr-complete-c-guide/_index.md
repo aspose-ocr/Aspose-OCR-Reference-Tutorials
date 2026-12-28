@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Voici une illustration de substitution montrant l'image originale inclinée à gauche et la version redressée et débruitée à droite.
 
-![Comment redresser une image – avant et après le traitement](https://example.com/deskew-before-after.png "exemple de comment redresser une image")
-
 *Texte alternatif :* comment redresser une image – comparaison visuelle de l'original vs. l'image traitée.
 
 ## Conclusion

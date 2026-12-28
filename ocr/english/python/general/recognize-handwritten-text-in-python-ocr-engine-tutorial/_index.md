@@ -148,8 +148,6 @@ If you’re processing hundreds of notes in a batch, call `ocr_engine.dispose()`
 
 ## Quick Visual Recap
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *The image above shows a typical handwritten note that our script can turn into plain text.*
 
 ## Full Working Example (One‑File Script)

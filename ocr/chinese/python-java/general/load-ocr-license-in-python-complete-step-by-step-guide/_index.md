@@ -177,8 +177,6 @@ load_license_from_path(user_selected_path)
 
 ## 可视化概览
 
-![展示如何在 Python 中加载 OCR 许可证并在不重启的情况下应用更新许可证的示意图](https://example.com/images/load-ocr-license-diagram.png "加载 OCR 许可证工作流")
-
 *Alt text:* **展示如何在 Python 中加载 OCR 许可证的示意图** – 该图片概述了从初始 `set_license` 调用到应用更新许可证并验证有效性的流程。
 
 ---

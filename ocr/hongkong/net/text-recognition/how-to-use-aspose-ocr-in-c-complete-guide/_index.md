@@ -187,5 +187,3 @@ class Program
 盡情玩味吧：換個語言套件、嘗試 PDF 頁面，或將程式碼掛接到更大的服務中。核心流程不變——建立引擎、設為離線、選擇語言、辨識、讀取輸出。
 
 對其他文字或大規模影像處理有疑問嗎？歡迎留言，祝開發順利！  
-
-![如何使用 aspose OCR 範例](https://example.com/placeholder-image.png "如何使用 aspose OCR 範例")

@@ -47,8 +47,6 @@ Wenn Sie jemals auf einen Stapel gescannter PDFs gestarrt haben und dachten: „
 
 **Voraussetzungen**: Python 3.8+, ein grundlegendes Verständnis von `asyncio` oder `concurrent.futures` und eine OCR‑Bibliothek, die eine `OcrEngine`‑Klasse ähnlich der im Beispiel bereitstellt (z. B. Aspose.OCR, Tesseract‑Wrapper oder ein benutzerdefinierter Wrapper). Keine aufwändige Einrichtung nötig – einfach die Bibliothek installieren und Sie können loslegen.
 
-![Text aus Bild‑PDFs extrahieren](https://example.com/placeholder.png "Screenshot der OCR‑Ausgabe – Text aus Bild‑PDFs extrahieren")
-
 ## Text aus Bild‑PDFs extrahieren – Einrichtung der OCR‑Engine
 
 Das Erste, was Sie benötigen, ist eine OCR‑Engine‑Instanz, die für die Sprache Ihrer Dokumente konfiguriert ist. In unserem Fall verwenden wir Französisch, aber Sie können sie durch jede unterstützte Sprache ersetzen.

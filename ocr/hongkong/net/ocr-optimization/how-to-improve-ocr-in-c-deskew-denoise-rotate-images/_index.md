@@ -173,8 +173,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 以下是一張快速示意圖，說明從原始影像到清理後文字的流程。  
 
-![how to improve OCR example – 前處理流程圖，展示 deskew 與 denoise 步驟](https://example.com/ocr-flowchart.png)
-
 ## 常見問題
 
 **Q: 這能用於 JPEG 或 PNG 嗎？**  

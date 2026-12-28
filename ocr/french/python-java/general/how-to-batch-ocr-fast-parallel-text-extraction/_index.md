@@ -157,8 +157,6 @@ Si vous savez que la majeure partie de votre charge de travail est constituée d
 
 ## Vue d'ensemble visuelle (optionnel)
 
-![diagramme du flux de batch ocr](https://example.com/ocr-workflow.png "flux de batch ocr")
-
 *Le diagramme illustre le flux depuis la découverte des fichiers → création du lot → exécution parallèle → agrégation des résultats.*
 
 ## Script complet à copier‑coller

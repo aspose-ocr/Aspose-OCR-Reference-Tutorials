@@ -189,8 +189,6 @@ Welcome to our multilingual brochure.
 
 Voel je vrij om `multilang_page.png` te vervangen door elke afbeelding die tekst in andere talen bevat—dankzij **auto‑detect taal OCR** geeft het script je nog steeds een zinvolle taaltag en de bijbehorende tekst.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Conclusie
 
 Je weet nu precies **hoe OCR‑tekst te extraheren** uit een afbeelding, hoe je **auto‑detect taal OCR** inschakelt, en hoe je **meertalige afbeelding‑OCR**‑scenario's met minimale code afhandelt. Door een OCR‑engine‑instantie te maken, automatische taaldetectie aan te zetten en `recognize_image` aan te roepen, kun je betrouwbaar zowel de taalidentificatie als de ruwe tekst ophalen.

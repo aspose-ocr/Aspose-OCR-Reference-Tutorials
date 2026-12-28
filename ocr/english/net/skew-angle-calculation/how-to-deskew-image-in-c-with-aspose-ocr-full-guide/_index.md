@@ -47,8 +47,6 @@ That’s it. No extra OCR engines, no native DLLs, just a single NuGet reference
 
 Below we break the process into logical steps. Each step has a clear heading, a code snippet, and a short “why” paragraph so you understand the reasoning behind the call.
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image")
-
 ---
 
 ### Step 1: Set Up the OCR Engine

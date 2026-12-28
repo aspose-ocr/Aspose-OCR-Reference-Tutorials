@@ -195,8 +195,6 @@ class Program
 
 ---
 
-![스캔된 이미지 → OCR 엔진 → 내장 폰트가 포함된 PDF/A‑2b 흐름을 보여주는 다이어그램](https://example.com/flow-diagram.png "검색 가능한 PDF 워크플로우")
-
 *Image alt text: 검색 가능한 PDF 워크플로우 다이어그램 – OCR, 폰트 삽입, PDF/A‑2b 출력 과정을 시각화.*
 
 ---

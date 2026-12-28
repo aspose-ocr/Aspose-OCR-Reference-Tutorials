@@ -217,8 +217,6 @@ Sırada ne var? OCR motorunu PDF'lerle beslemeyi deneyin, dil ayarlarıyla oynay
 
 Sorularınız mı var ya da işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
-![Görüntü dosyasından → InputStream → OcrEngine → Metin çıktısına akış diyagramı – görüntüyü metne dönüştürme](https://example.com/convert-image-to-text-diagram.png "görüntüyü metne dönüştürme akış diyagramı")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.

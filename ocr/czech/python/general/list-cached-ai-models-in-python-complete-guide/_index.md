@@ -160,8 +160,6 @@ Na Windows můžete vidět něco jako `C:\Users\you\AppData\Local\ai\models`. Zn
 
 ## Vizualizace
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Diagram ilustrující proces **seznamu uložených AI modelů** pomocí AI SDK v Pythonu.
 
 ---

@@ -209,8 +209,6 @@ A nyelvkódot és a kinyert szöveget kell látnod, pontosan úgy, mint a fenti 
 
 ## Vizuális áttekintés
 
-![automatikus nyelvfelismerés példa kimenet](https://example.com/auto-lang-detect.png "automatikus nyelvfelismerés")
-
 *Alt szöveg:* automatikus nyelvfelismerés példa kimenet, amely a felismert nyelvkódot és a kinyert többnyelvű szöveget mutatja.
 
 ---

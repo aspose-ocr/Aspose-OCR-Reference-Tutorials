@@ -39,8 +39,6 @@ In this tutorial we’ll walk through a clean, end‑to‑end solution using Asp
 
 If you’ve got these, we can skip the “what‑if‑I‑don’t‑have‑them” part and dive straight in.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## Step 1 – Install Aspose.OCR via NuGet
 
 First, add the Aspose OCR library to your project. Open a terminal in your solution folder and run:

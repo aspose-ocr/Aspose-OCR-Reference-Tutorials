@@ -239,6 +239,4 @@ Boldog kódolást, és legyen a modelllistád mindig naprakész!
 
 ---
 
-![Hogyan listázzuk a modelleket képernyőkép](https://example.com/images/how-to-list-models.png "Hogyan listázzuk a modelleket")
-
 *Kép alternatív szöveg:* **hogyan listázzuk a modelleket képernyőkép** (teljesíti az elsődleges kulcsszó követelményt).

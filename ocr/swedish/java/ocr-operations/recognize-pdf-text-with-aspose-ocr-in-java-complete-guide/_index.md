@@ -38,8 +38,6 @@ Den goda nyheten är att Aspose OCR för Java gör det enkelt att **recognize pd
 
 Det är allt. Inga tunga OCR‑motorer, inga inhemska binärer, bara ren Java.
 
-![Diagram över OCR‑processen som känner igen pdf‑text](https://example.com/ocr-flow.png "Diagram över OCR‑processen som känner igen pdf‑text")
-
 *Bildtext: diagram som visar hur Aspose OCR känner igen pdf‑text från skannade sidor.*
 
 ## Steg‑för‑steg‑implementation

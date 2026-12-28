@@ -211,8 +211,6 @@ Bạn sẽ thấy mã ngôn ngữ theo sau là văn bản đã trích xuất, gi
 
 ## Tổng quan Trực quan
 
-![kết quả ví dụ phát hiện ngôn ngữ tự động](https://example.com/auto-lang-detect.png "phát hiện ngôn ngữ tự động")
-
 *Alt text:* ví dụ kết quả phát hiện ngôn ngữ tự động hiển thị mã ngôn ngữ và văn bản đa ngôn ngữ đã trích xuất.
 
 ---

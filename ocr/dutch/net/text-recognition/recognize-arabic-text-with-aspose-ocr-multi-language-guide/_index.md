@@ -227,4 +227,3 @@ Happy coding, en moge je OCR‑pijplijnen altijd accuraat zijn!
 --- 
 
 *Image illustration (optional)*  
-![herken Arabische tekst voorbeeld](https://example.com/arabic-ocr.png "Schermafbeelding die Arabische OCR in actie toont")

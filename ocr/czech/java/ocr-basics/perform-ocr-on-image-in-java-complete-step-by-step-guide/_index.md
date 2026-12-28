@@ -306,8 +306,6 @@ Dále můžete zkoumat:
 
 Neváhejte experimentovat, ladit parametry a sdílet své poznatky. Šťastné kódování a ať se vaše obrázky vždy převádějí na čistý, prohledávatelný text! 
 
-![Diagram ukazující OCR workflow pro perform OCR on image](https://example.com/ocr-workflow.png "příklad perform OCR on image")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

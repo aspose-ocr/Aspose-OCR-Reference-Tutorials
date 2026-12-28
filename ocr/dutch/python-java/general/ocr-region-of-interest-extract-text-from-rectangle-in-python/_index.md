@@ -220,8 +220,6 @@ Nu je de basis onder de knie hebt, overweeg het uitbreiden van de workflow: voeg
 
 Als je tegen een probleem aanloopt, laat dan een reactie achter—veel succes met OCRen!
 
-![ocr region of interest voorbeeld](https://example.com/ocr_roi_example.png "ocr region of interest voorbeeld")
-
 ## Wat kun je hierna leren?
 
 - [Hoe tekst uit afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)

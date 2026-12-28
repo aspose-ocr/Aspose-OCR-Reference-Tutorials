@@ -38,8 +38,6 @@ Kabar baik: tutorial ini menunjukkan solusi siap‑jalankan yang **menggunakan m
 
 Itu saja—tidak ada binari tambahan, tidak ada penyesuaian model manual. Mari kita mulai.
 
-![contoh cara menjalankan OCR](https://example.com/ocr-demo.png "contoh cara menjalankan OCR")
-
 ## Langkah 1: Impor Kelas Aspose OCR & Siapkan Lingkungan
 
 Kita mulai dengan mengambil kelas yang diperlukan dari pustaka Aspose OCR. Mengimpor semuanya di awal membuat skrip rapi dan memudahkan menemukan ketergantungan yang hilang.

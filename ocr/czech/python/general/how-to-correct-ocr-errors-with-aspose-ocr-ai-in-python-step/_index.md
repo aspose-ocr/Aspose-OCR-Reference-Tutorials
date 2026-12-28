@@ -31,8 +31,6 @@ V tomto tutoriálu projdeme kompletní, spustitelným řešením, které ukazuje
 
 > **Pro tip:** Pokud potřebujete vyčistit jen několik slov, rychlý model vám obvykle ušetří jak čas, tak paměť GPU. Těžký model si nechte na hromadné zpracování.
 
-![Diagram pracovního postupu ilustrující, jak opravit OCR pomocí modelů Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram ukazující, jak opravit OCR pomocí Aspose AI modelů")
-
 ## Co se naučíte
 
 - Jak nastavit **Aspose OCR AI** v novém Python prostředí.  

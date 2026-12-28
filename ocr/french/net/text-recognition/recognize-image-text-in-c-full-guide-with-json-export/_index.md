@@ -242,5 +242,3 @@ Et après ? Essayez de remplacer Aspose par un autre moteur (Tesseract, Micros
 Des questions sur la mise à l’échelle, la gestion des erreurs ou l’intégration avec Azure Functions ? Laissez un commentaire ou contactez‑moi sur GitHub. Bon codage, et que votre OCR reste toujours net !
 
 ---
-
-![Capture d’écran de la sortie JSON OCR – exemple de reconnaissance de texte d'image](https://example.com/ocr-example.png "exemple de reconnaissance de texte d'image")

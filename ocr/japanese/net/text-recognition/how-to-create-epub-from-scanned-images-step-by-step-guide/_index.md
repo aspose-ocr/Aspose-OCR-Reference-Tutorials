@@ -281,4 +281,3 @@ Aspose ePub は EPUB 3.2 仕様に準拠しており、ほとんどの最新�
 --- 
 
 *Image illustrating the workflow (alt text: “Aspose OCR と ePub ライブラリを使用してスキャン画像から ePub を作成する方法”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

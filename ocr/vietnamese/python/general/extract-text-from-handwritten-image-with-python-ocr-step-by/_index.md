@@ -35,8 +35,6 @@ Bạn đã bao giờ tự hỏi **cách nhận dạng văn bản viết tay** tr
 
 Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho bạn thấy chính xác cách **chuyển đổi ảnh viết tay thành văn bản** bằng một thư viện Python OCR phổ biến. Không có những tham chiếu mơ hồ, chỉ có mã cụ thể, giải thích và các mẹo bạn có thể sao chép‑dán ngay hôm nay.
 
-![trích xuất văn bản từ hình ảnh viết tay](https://example.com/placeholder-handwritten.jpg "trích xuất văn bản từ hình ảnh viết tay")
-
 ## Những gì bạn cần
 
 Trước khi chúng ta bắt đầu, hãy chắc chắn rằng bạn có những thứ sau:

@@ -85,8 +85,6 @@ var imagePaths = new List<string>
 
 `YOUR_DIRECTORY` kısmını gerçek klasör yolu ile değiştirin. Dinamik bir kümeniz varsa, `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` kullanıp sonucu listeye ekleyebilirsiniz. Önemli nokta, **extract text from PNG** işleminin sadece doğru dosya adlarını kuyruğa beslemek olduğudur.
 
-![Toplu OCR iş akışı](https://example.com/placeholder.png "PNG dosyaları koleksiyonunda toplu OCR'un nasıl yapılacağını gösteren diyagram")
-
 *Görsel alt metni: toplu OCR iş akışı diyagramı*
 
 ## C# OCR öğreticisi – Tanıma kuyruğunu yapılandırma

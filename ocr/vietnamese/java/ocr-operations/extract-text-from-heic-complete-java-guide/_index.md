@@ -25,8 +25,6 @@ Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản
 
 Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **chuyển đổi HEIC sang văn bản** trong một pipeline duy nhất, sạch sẽ, để bạn có thể chèn mã vào bất kỳ dự án Java nào và bắt đầu lấy chuỗi từ những hình ảnh hiệu suất cao này ngay hôm nay.
 
-![extract text from heic example](https://example.com/placeholder.png "extract text from heic example")
-
 ## Những gì bạn sẽ học
 
 - Cách thiết lập Aspose OCR trong dự án Maven/Gradle.  

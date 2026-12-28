@@ -154,7 +154,6 @@ Aspose OCR은 각 페이지를 내부적으로 이미지로 처리하므로 동�
 
 이 코드를 실행하면 **picture** 파일을 **텍스트로 인식**하고, **이미지를 텍스트로 변환**하며, 최종적으로 **PNG**(또는 지원되는 다른 포맷)에서 **OCR을 수행**하면서 모든 결과를 `ocr-output.txt`에 기록합니다.
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *위 이미지는 사진에서 텍스트를 추출하는 아이디어를 단순히 보여주는 것이며, 실제 OCR 작업은 코드에서 이루어집니다.*

@@ -136,8 +136,6 @@ Thank you for your business!
 
 Metin bozuk görünüyorsa, orijinal taramanın çözünürlüğünü (300 dpi iyi bir temel) tekrar kontrol edin ve `DenoiseFilter` gücünü ayarlamayı düşünün.
 
-![OCR için görüntü ön işleme örneği](https://example.com/images/preprocess-ocr.png "OCR için görüntü ön işleme örneği")
-
 *Yukarıdaki resim, üç filtre uygulandıktan sonra taranmış bir sayfanın ön‑ve‑son halini gösterir.*
 
 ## Tarama Dosyalarından Gürültüyü Kaldırmak İçin Ek İpuçları

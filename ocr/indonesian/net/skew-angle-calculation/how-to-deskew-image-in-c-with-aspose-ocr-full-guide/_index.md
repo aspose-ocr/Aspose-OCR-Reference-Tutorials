@@ -47,8 +47,6 @@ Itu saja. Tidak ada mesin OCR tambahan, tidak ada DLL native, hanya satu referen
 
 Di bawah ini kami membagi proses menjadi langkah‑langkah logis. Setiap langkah memiliki judul yang jelas, potongan kode, dan paragraf singkat “mengapa” sehingga Anda memahami alasan di balik pemanggilan tersebut.
 
-![contoh cara menghilangkan kemiringan gambar](https://example.com/deskew-demo.png "contoh cara menghilangkan kemiringan gambar")
-
 ### Langkah 1: Siapkan Mesin OCR
 
 Pertama kami membuat instance `OcrEngine`. Blok `using` menjamin pembuangan yang tepat, yang membebaskan sumber daya native segera setelah selesai.

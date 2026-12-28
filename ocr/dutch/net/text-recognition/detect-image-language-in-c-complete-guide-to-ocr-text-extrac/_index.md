@@ -39,8 +39,6 @@ In deze tutorial laten we je precies zien hoe je afbeeldings­taal **en** tekst 
 
 Dat is alles. Als je deze onderdelen al hebt, kun je direct naar de code gaan.
 
-![detecteer afbeeldings­taal met Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detecteer afbeeldings­taal met Aspose OCR in C#")
-
 ## Stap 1: OCR‑engine instellen (detecteer afbeeldings­taal)
 
 Het maken van een OCR‑engine‑instantie is het eerste wat je doet. Beschouw de engine als het brein dat naar de pixels kijkt, de taal bepaalt en vervolgens de tekens leest.

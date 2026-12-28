@@ -199,5 +199,3 @@ Most már egy teljes, vég‑ponttól‑vég‑pontig megoldással rendelkezel a
 A következő lépésként érdemes lehet **utófeldolgozni** az OCR kimenetet (helyesírás-ellenőrzés, regex‑alapú számlaszám‑kivonás stb.) vagy az eredményt egy adatbázisba integrálni kereshető archívumokhoz. Ha más formátumok érdekelnek, próbáld meg egy JPEG‑et vagy PNG‑t ugyanabba a folyamatba vinni – az API formátum‑független.  
 
 Van kérdésed a GPU kiválasztásával, nyelvi csomagokkal vagy a napi több száz oldalra való skálázással kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!  
-
-![Diagram, amely bemutatja az OCR csővezetékét, ahol egy nagy felbontású TIFF a GPU motorba kerül, és felismert szövegkimenetet eredményez – képről szöveg felismerése](https://example.com/ocr-pipeline.png "képről szöveg felismerése az Aspose OCR GPU motorral")

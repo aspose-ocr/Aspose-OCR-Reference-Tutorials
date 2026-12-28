@@ -252,6 +252,4 @@ Des questions sur la mise à l’échelle, la licence ou l’intégration avec l
 
 ---
 
-![Diagramme montrant le flux OCR du fichier TIFF au texte extrait](https://example.com/placeholder-image.png "Extraire du texte à partir de TIFF avec Python")
-
 *Texte alternatif de l’image : Diagramme montrant le flux OCR du fichier TIFF au texte extrait*

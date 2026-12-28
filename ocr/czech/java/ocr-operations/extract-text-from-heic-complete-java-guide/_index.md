@@ -25,8 +25,6 @@ Už jste se někdy zamýšleli, jak **extrahovat text z HEIC** souborů, aniž b
 
 V tomto tutoriálu vám také ukážeme, jak **převést HEIC na text** v jedné čisté pipeline, takže můžete vložit kód do libovolného Java projektu a začít dnes získávat řetězce z těchto vysoce efektivních obrázků.
 
-![příklad extrakce textu z HEIC](https://example.com/placeholder.png "příklad extrakce textu z HEIC")
-
 ## Co se naučíte
 
 - Jak nastavit Aspose OCR v Maven/Gradle projektu.  

@@ -171,8 +171,6 @@ Určitě. Zabalte logiku načítání a rozpoznávání do smyčky `foreach (var
 
 ## Vizualní přehled
 
-![Diagram ukazující offline OCR tok – extrahovat text z obrázku → načíst obrázek pro OCR → rozpoznat text z png → výstupní text](https://example.com/ocr-flow.png "Workflow extrahování textu z obrázku")
-
 *Ilustrace zdůrazňuje čtyři hlavní fáze pokryté v tomto průvodci.*
 
 ## Závěr

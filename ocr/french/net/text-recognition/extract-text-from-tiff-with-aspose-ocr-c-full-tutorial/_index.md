@@ -250,5 +250,3 @@ Toutes ces extensions s'appuient sur l'idée centrale d'**extraire du texte d'un
 ---
 
 *Bon codage ! Si vous rencontrez des particularités, laissez un commentaire ci‑dessous – je ferai de mon mieux pour vous aider à affiner votre pipeline OCR.* 
-
-![Extraire du texte d'un TIFF avec Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extraire du texte d'un TIFF avec Aspose OCR")

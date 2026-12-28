@@ -76,8 +76,6 @@ Du kommer att se hur du konfigurerar AI‑modellen, aktiverar automatiska nedlad
 
 Du avslutar med en körbar konsolapplikation som skriver ut den korrigerade OCR‑texten till konsolen.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram som visar hur man kör stavningskontroll‑postprocessor på OCR‑resultat med Aspose OCR"}
-
 ## Steg 1: Installera erforderliga NuGet‑paket
 
 Öppna din projektmapp i en terminal och kör:

@@ -207,8 +207,6 @@ Anda harus melihat teks yang dikenali dicetak ke konsol, mengonfirmasi bahwa **m
 
 ## Bonus: Bantuan Visual
 
-![Diagram yang menunjukkan alur dari PNG → Model ONNX Kustom → Mesin Aspose OCR → Output Konsol](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Teks alternatif:* *diagram alur mengenali teks dari gambar yang menggambarkan bagaimana PNG diproses melalui model ONNX kustom menggunakan Aspose OCR.*
 
 ## Kesimpulan

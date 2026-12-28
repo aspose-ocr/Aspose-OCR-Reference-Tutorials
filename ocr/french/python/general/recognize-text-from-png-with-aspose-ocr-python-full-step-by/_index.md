@@ -269,8 +269,6 @@ Des questions sur la gestion des arrière‑plans colorés ou des documents mult
 
 ---
 
-![exemple de reconnaissance de texte à partir de png](https://example.com/ocr-png-screenshot.png "exemple de reconnaissance de texte à partir de png")
-
 *L'image montre une fenêtre de terminal où le script affiche le texte extrait d'un fichier PNG.*
 
 ## Que devriez‑vous apprendre ensuite ?

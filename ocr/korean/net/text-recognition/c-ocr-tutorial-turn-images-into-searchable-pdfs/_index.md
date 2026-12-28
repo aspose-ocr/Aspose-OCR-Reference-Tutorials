@@ -219,5 +219,3 @@ dotnet run
 이 모든 작업은 몇 줄의 코드와 무료 Aspose.OCR 체험판만으로 가능합니다. 직접 실행해 보고 언어 목록을 조정하면 몇 분 안에 프로덕션 수준의 OCR 파이프라인을 구축할 수 있습니다.
 
 ---
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

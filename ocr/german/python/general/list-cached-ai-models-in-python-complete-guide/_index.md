@@ -161,8 +161,6 @@ Unter Windows sehen Sie möglicherweise etwas wie `C:\Users\you\AppData\Local\ai
 
 ## Visuelle Zusammenfassung
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt‑Text:* Diagramm, das den Prozess zum **Auflisten zwischengespeicherter KI‑Modelle** mit dem AI‑SDK in Python veranschaulicht.
 
 ---

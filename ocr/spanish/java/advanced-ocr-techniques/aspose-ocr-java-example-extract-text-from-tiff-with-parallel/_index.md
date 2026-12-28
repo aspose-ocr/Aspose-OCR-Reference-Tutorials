@@ -116,7 +116,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Ilustración de la imagen**  
-> ![Ejemplo de Aspose OCR Java procesando una imagen](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Texto alternativo:* Ejemplo de Aspose OCR Java que muestra el procesamiento paralelo de una imagen TIFF.
 

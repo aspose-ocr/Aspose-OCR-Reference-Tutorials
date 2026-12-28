@@ -200,8 +200,6 @@ Exécutez‑le et vous verrez instantanément à la fois la liste des modèles e
 
 ## Vue d'ensemble visuelle
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Texte alternatif :* *list cached models – sortie console affichant les noms des modèles en cache et le chemin du répertoire du cache.*
 
 ## Conclusion

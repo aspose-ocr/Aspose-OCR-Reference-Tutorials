@@ -78,8 +78,6 @@ public class PreprocessDemo {
 
 > **เคล็ดลับ:** หากต้องจัดการกับเอกสารที่อาจกลับหัว, เปิดฟลัก `setAutoRotate` บน `DeskewFilter` (พร้อมใช้งานในเวอร์ชันใหม่ของ Aspose). มันจะพลิก 180° อัตโนมัติเมื่อจำเป็น
 
-![Diagram showing before and after rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
-
 *Image alt text: how to deskew image example*
 
 ---

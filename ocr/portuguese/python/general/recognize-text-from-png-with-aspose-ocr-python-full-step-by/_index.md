@@ -270,8 +270,6 @@ Tem dúvidas sobre como lidar com fundos coloridos ou documentos multilingues? D
 
 ---
 
-![exemplo de reconhecimento de texto de png](https://example.com/ocr-png-screenshot.png "reconhecer texto de png")
-
 *Imagem mostra uma janela de terminal onde o script imprime o texto extraído de um arquivo PNG.*
 
 ## O que você deve aprender a seguir?

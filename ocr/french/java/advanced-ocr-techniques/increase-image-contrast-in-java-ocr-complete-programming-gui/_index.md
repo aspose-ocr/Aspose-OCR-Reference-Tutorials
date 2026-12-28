@@ -90,8 +90,6 @@ Dans ce tutoriel, nous parcourrons un exemple pratique, de bout en bout, en util
 
 Si vous avez tout cela, plongeons-y.
 
-![exemple d'augmentation du contraste d'image Java OCR](https://example.com/ocr-contrast.png "augmentation du contraste d'image")
-
 *Texte alternatif de l'image : exemple d'augmentation du contraste d'image Java OCR*
 
 ---

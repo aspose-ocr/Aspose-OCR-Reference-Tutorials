@@ -221,6 +221,4 @@ A: 使用 `list_remote()` 查看 Aspose 是否提供特定語言的模型。若�
 
 祝開發順利，願你的模型清單永遠保持最新！
 
-![如何列出模型截圖](https://example.com/images/how-to-list-models.png "如何列出模型")
-
 *圖片替代文字:* **如何列出模型截圖**（符合主要關鍵字需求）。

@@ -213,8 +213,6 @@ Queste regolazioni garantiscono che **estrarre testo da immagine** funzioni in m
 
 ## Risultato visivo
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Lo screenshot sopra mostra un PDF in cui l'immagine è visibile, ma il livello di testo può essere ricercato.*
 
 ## Conclusione

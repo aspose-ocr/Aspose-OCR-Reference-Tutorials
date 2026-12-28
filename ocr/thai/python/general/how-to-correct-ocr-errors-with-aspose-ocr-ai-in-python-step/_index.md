@@ -31,8 +31,6 @@ url: /th/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 
 > **Pro tip:** หากคุณต้องการทำความสะอาดเพียงไม่กี่คำ โมเดลที่เร็วจะช่วยคุณประหยัดทั้งเวลาและหน่วยความจำ GPU ได้มาก เก็บโมเดลหนักไว้สำหรับการประมวลผลเป็นกลุ่ม
 
-![แผนภาพการทำงานที่แสดงวิธีแก้ไข OCR ด้วยโมเดล Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "แผนภาพแสดงวิธีแก้ไข OCR ด้วยโมเดล Aspose AI models")
-
 ## สิ่งที่คุณจะได้เรียนรู้
 
 - วิธีตั้งค่า **Aspose OCR AI** ในสภาพแวดล้อม Python ใหม่  

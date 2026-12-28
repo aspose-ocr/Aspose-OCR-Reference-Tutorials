@@ -200,8 +200,6 @@ if __name__ == "__main__":
 
 ## Οπτική Επισκόπηση
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – console output displaying cached model names and the cache directory path.*
 
 ## Συμπέρασμα

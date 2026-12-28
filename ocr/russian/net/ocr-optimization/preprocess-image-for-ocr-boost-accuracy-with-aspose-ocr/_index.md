@@ -136,8 +136,6 @@ Thank you for your business!
 
 Если текст выглядит искажённым, дважды проверьте разрешение оригинального скана (300 dpi — хорошая отправная точка) и подумайте о настройке силы `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *На изображении выше показан вид «до» и «после» отсканированной страницы после применения трёх фильтров.*
 
 ## Дополнительные советы по удалению шума из скан‑файлов

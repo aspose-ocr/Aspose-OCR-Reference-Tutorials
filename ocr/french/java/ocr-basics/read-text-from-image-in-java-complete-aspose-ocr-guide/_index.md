@@ -153,7 +153,6 @@ Ci‑dessous se trouve le programme complet incluant les ajustements optionnels,
 
 Exécuter ceci **recognize text from picture** fichiers, **convert image to text**, et enfin **perform OCR on PNG** (ou tout format supporté) tout en écrivant le tout dans `ocr-output.txt`.
 
-![lire le texte à partir d'une image avec Aspose OCR](https://example.com/placeholder-image.png "lire le texte à partir d'une image avec Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *L'image ci‑dessus illustre simplement l'idée d'extraire du texte d'une image ; le véritable travail d'OCR se fait dans le code.*

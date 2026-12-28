@@ -39,8 +39,6 @@ Dans ce guide, nous vous fournirons une solution complète, prête à l’emploi
 
 C’est tout. Si vous avez déjà Visual Studio, ouvrez un nouveau projet console et vous êtes prêt à copier‑coller.
 
-![exemple de tutoriel c# OCR montrant le traitement d'une image de reçu](https://example.com/placeholder.jpg "exemple de tutoriel c# OCR")
-
 *(Texte alternatif : tutoriel c# OCR – capture d'écran du moteur OCR traitant une image de reçu)*
 
 ## Étape 1 – Créer et configurer le moteur OCR (fondation du tutoriel c# OCR)

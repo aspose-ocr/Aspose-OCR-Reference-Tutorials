@@ -40,8 +40,6 @@ Dalam tutorial ini kami akan membahas contoh langsung yang menunjukkan secara te
 
 Tidak ada model OCR tambahan, tidak ada API eksternal—hanya Aspose OCR dan beberapa baris C#.
 
-![contoh cara meningkatkan OCR](https://example.com/placeholder.png "contoh cara meningkatkan OCR – kamus khusus dalam aksi")
-
 *Teks alt gambar: “contoh cara meningkatkan OCR yang menunjukkan penggunaan kamus khusus dalam Aspose OCR.”*
 
 ## Langkah 1 – Siapkan Proyek dan Impor Aspose OCR

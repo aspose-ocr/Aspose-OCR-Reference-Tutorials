@@ -261,8 +261,6 @@ Et ensuite ? Essayez de changer la langue en français, expérimentez avec `Re
 
 Si vous rencontrez des problèmes ou avez des idées d'amélioration, n'hésitez pas à laisser un commentaire ci‑dessous. Bon codage !
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.

@@ -246,5 +246,3 @@ Bạn vừa học **cách trích xuất OCR** từ hình ảnh bằng C#. Bằng
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa một loạt hoá đơn quét vào cùng một pipeline, thử nghiệm các gói ngôn ngữ khác nhau, hoặc tích hợp đầu ra JSON vào cơ sở dữ liệu có khả năng tìm kiếm. Bầu trời là giới hạn, và đoạn mã bạn vừa viết là bệ phóng.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp, star repo, hoặc để lại bình luận với câu chuyện thành công OCR của bạn. Happy coding! 
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

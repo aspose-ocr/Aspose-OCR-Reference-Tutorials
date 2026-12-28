@@ -219,8 +219,6 @@ Amount: 1,245.67
 
 หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างได้เลย—ขอให้ OCR สนุก!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

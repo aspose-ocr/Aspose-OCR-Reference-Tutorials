@@ -36,8 +36,6 @@ url: /zh/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 
 > **先决条件：** .NET 6.0 或更高版本，Visual Studio（或任何 C# IDE），以及 Aspose OCR NuGet 包。无需任何 OCR 经验。
 
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
-
 ## 第一步：安装 Aspose OCR NuGet 包
 
 在**对图像执行 OCR**之前，你需要在项目中添加 Aspose OCR 库。打开 NuGet 包管理器并运行：

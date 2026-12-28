@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Pro tip:** Als je te maken hebt met documenten die mogelijk ondersteboven staan, schakel dan de `setAutoRotate`‑vlag in op de `DeskewFilter` (beschikbaar in nieuwere Aspose‑releases). Deze draait automatisch 180° wanneer nodig.
 
-![Diagram dat vóór‑ en na‑rotatie toont – hoe een afbeelding rechtzetten](https://example.com/deskew-diagram.png "voorbeeld van hoe een afbeelding rechtzetten")
-
 *Afbeeldings‑alt‑tekst: voorbeeld van hoe een afbeelding rechtzetten*
 
 ---

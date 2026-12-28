@@ -70,8 +70,6 @@ Aucune documentation externe requise — tout ce dont vous avez besoin se trou
 
 C’est tout — aucune dépendance lourde, aucune magie GPU, juste du Python pur.
 
-![exemple d'extraction de texte à partir d'images](https://example.com/ocr-demo.png "Capture d'écran montrant la sortie d'extraction de texte à partir d'images")
-
 *Texte alternatif : capture d'écran de démonstration d'extraction de texte à partir d'images*
 
 ## Étape 1 – Configurer le moteur OCR (Mot‑clé principal en action)

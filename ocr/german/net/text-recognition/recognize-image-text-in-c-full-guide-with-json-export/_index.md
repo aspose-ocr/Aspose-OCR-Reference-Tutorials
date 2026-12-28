@@ -239,5 +239,3 @@ Wir haben gerade **recognize image text** in C# von Anfang bis Ende durchgeführ
 Was kommt als Nächstes? Versuchen Sie, Aspose durch eine andere Engine (Tesseract, Microsoft OCR) zu ersetzen und die Konfidenzwerte zu vergleichen, oder speisen Sie das JSON in eine Datenbank für die Spesenabrechnung ein. Sie könnten die Konsolen‑App auch zu einer ASP .NET Core Web‑API ausbauen, die Bild‑Uploads akzeptiert und sofort JSON zurückgibt.
 
 Haben Sie Fragen zu Skalierung, Fehlerbehandlung oder der Integration mit Azure Functions? Hinterlassen Sie einen Kommentar oder melden Sie sich auf GitHub. Viel Spaß beim Coden, und möge Ihre OCR immer scharf sein! 
-
-![Screenshot der OCR‑JSON‑Ausgabe – Beispiel für recognize image text](https://example.com/ocr-example.png "Beispiel für recognize image text")

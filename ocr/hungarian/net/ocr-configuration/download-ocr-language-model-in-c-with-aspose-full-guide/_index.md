@@ -41,8 +41,6 @@ Ebben az útmutatóban egy tiszta, vég‑ponttól‑vég‑pontig megoldáson v
 
 Ha ezek megvannak, kihagyhatjuk a „mi van, ha nincs meg” részt, és egyenesen belevágunk.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## 1. lépés – Aspose.OCR telepítése NuGet-en keresztül
 
 Először add hozzá az Aspose OCR könyvtárat a projektedhez. Nyiss egy terminált a megoldás mappájában, és futtasd:

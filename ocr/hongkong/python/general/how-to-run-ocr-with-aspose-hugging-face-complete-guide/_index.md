@@ -35,8 +35,6 @@ url: /zh-hant/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-gu
 
 就這些——不需要額外的二進位檔，也不需要手動調整模型。現在就開始吧。
 
-![如何執行 OCR 示例](https://example.com/ocr-demo.png "如何執行 OCR 示例")
-
 ## 步驟 1：匯入 Aspose OCR 類別並設定環境
 
 我們先從 Aspose OCR 函式庫中匯入必要的類別。一次匯入全部可以讓腳本保持整潔，也方便快速發現缺少的相依性。

@@ -229,8 +229,6 @@ Anda akan melihat jumlah karakter dan file `.txt` yang dihasilkan muncul di samp
 
 ---
 
-![Diagram pemrosesan Batch PDF OCR dengan GPU](https://example.com/image.png "Batch PDF OCR dengan GPU")
-
 *Teks alt gambar: **Batch PDF OCR dengan GPU** diagram pemrosesan yang menunjukkan PDF → GPU OCR → Output teks.*
 
 ---

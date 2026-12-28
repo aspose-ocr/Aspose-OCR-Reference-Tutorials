@@ -79,8 +79,6 @@ Trong tutorial này, chúng tôi sẽ chỉ cho bạn cách **nhận dạng văn
 
 Không yêu cầu kinh nghiệm trước về OCR; chỉ cần hiểu cơ bản C# và môi trường phát triển .NET (Visual Studio, Rider, hoặc CLI). Hãy bắt đầu.
 
-![nhận dạng văn bản tiếng Ả Rập từ hình ảnh bằng Aspose OCR](https://example.com/images/arabic-ocr.png "nhận dạng văn bản tiếng Ả Rập từ hình ảnh bằng Aspose OCR")
-
 ## Yêu cầu trước
 
 | Yêu cầu | Lý do |

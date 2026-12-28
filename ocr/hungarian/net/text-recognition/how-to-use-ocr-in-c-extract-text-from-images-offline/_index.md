@@ -233,5 +233,3 @@ Vedd a fenti kódot, cseréld ki a saját képad útvonalait, és kezdj el olyan
 Boldog kódolást, és nyugodtan kísérletezz – az OCR meglepően toleráns, ha a motor megfelelően van beállítva!
 
 --- 
-
-![Diagram az offline OCR munkafolyamatról – hogyan használjunk OCR‑t biztonságos környezetben](https://example.com/ocr-workflow.png "hogyan használjunk OCR diagram")

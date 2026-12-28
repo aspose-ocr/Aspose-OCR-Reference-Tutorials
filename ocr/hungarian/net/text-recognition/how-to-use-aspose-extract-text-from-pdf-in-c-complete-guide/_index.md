@@ -199,5 +199,3 @@ Futtasd a programot, nyisd meg a `book.txt`‑t, és sikeresen **extract text fr
 Innen tovább kísérletezhetsz kötegelt feldolgozással, nyelvi beállításokkal, vagy a kinyert karakterlánc átadásával későbbi elemzéseknek. A minta skálázható, és mivel a kód önálló, beillesztheted bármely .NET konzolalkalmazásba vagy háttérszolgáltatásba.
 
 Van kérdésed a titkosított PDF‑ek kezelésével vagy az Aspose.PDF integrálásával vegyes tartalmú fájlok esetén? Hagyj megjegyzést, és jó kódolást! 
-
-![Aspose OCR munkafolyamat diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram, amely bemutatja, hogyan használjuk az Aspose OCR‑t szöveg kinyerésére PDF‑ből")

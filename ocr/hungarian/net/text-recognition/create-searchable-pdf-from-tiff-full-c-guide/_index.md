@@ -180,8 +180,6 @@ namespace SearchablePdfDemo
 
 ## Vizuális áttekintés
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *A képernyőkép az Acrobatban megnyitott PDF‑et mutatja, a keresősáv kiemeli a megtalált szöveget.*
 
 ---

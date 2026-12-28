@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Thay `YOUR_DIRECTORY` bằng đường dẫn thư mục thực tế. Nếu bạn có một tập hợp động, bạn cũng có thể dùng `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` và đưa kết quả vào danh sách. Điểm quan trọng là **extract text from PNG** chỉ là việc cung cấp đúng tên tệp cho hàng đợi.
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Văn bản thay thế hình ảnh: sơ đồ quy trình OCR hàng loạt*
 
 ## Hướng dẫn OCR C# – Cấu hình hàng đợi nhận dạng

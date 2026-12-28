@@ -233,5 +233,3 @@ Nyní máte robustní, end‑to‑end řešení pro **extrahování tabulek z ob
 Dále zkuste propojit výstup do CSV souboru, vložit řádky do relační databáze nebo zkombinovat krok OCR s rutinou pro extrakci celkové částky z účtenky. Stejný vzor funguje pro faktury, ceníky i jakýkoli naskenovaný dokument, který skrývá data za mřížkou.  
 
 Máte otázky ohledně zpracování nízkého rozlišení účtenek nebo škálování na dávkové zpracování? Zanechte komentář níže a šťastné programování!  
-
-![Příklad extrahování tabulek z obrázku](https://example.com/assets/extract-tables-from-image.png "Extrahování tabulek z obrázku – ukázkový výstup")

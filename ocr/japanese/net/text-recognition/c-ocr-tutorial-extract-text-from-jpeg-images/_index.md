@@ -35,8 +35,6 @@ url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 以上です。Visual Studio がすでにインストールされていれば、新しいコンソールプロジェクトを作成してコピー＆ペーストするだけで始められます。
 
-![c# OCR チュートリアルの例 – レシート画像を処理中](https://example.com/placeholder.jpg "c# OCR チュートリアル例")
-
 *(Alt text: c# OCR チュートリアル – レシート画像を処理しているスクリーンショット)*
 
 ## Step 1 – OCR エンジンの作成と設定 (c# OCR チュートリアルの基礎)

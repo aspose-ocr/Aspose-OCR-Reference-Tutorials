@@ -41,8 +41,6 @@ To wszystko. Żadnych dodatkowych bibliotek, żadnych ciężkich frameworków pr
 
 ---
 
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
-
 *Image alt text: wyodrębnianie tekstu z obrazu przy użyciu ilustracji pipeline OCR Aspose*
 
 ## Krok 1 – Załaduj obraz do OCR

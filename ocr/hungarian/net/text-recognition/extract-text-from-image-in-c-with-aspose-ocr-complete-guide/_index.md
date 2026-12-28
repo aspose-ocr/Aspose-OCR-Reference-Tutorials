@@ -261,8 +261,6 @@ Mi a következő lépés? Próbáld ki a nyelvet franciára cserélni, kísérle
 
 Ha elakadsz vagy van ötleted a fejlesztésre, nyugodtan hagyj megjegyzést alább. Jó kódolást!
 
-![Képről szöveg kinyerése Aspose OCR-rel C#-ban](https://example.com/placeholder-image.png "Képről szöveg kinyerése Aspose OCR-rel C#-ban")
-
 ## Mi legyen a következő tanulnivalód?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is kipróbálhass a saját projektjeidben.

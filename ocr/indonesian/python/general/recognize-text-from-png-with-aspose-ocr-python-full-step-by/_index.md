@@ -272,8 +272,6 @@ Punya pertanyaan tentang penanganan latar belakang berwarna atau dokumen multiba
 
 ---
 
-![contoh mengenali teks dari png](https://example.com/ocr-png-screenshot.png "mengenali teks dari png")
-
 *Gambar menunjukkan jendela terminal di mana skrip mencetak teks yang diekstrak dari file PNG.*
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?

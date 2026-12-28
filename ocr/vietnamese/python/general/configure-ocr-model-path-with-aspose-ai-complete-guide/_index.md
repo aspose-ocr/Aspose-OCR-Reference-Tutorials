@@ -57,8 +57,6 @@ pip install aspose-ocr-python-net
 
 Bây giờ, chúng ta cùng bắt đầu.
 
-![Đoạn mã Python hiển thị cấu hình đường dẫn mô hình OCR và đăng ký bộ xử lý hậu kỳ](https://example.com/placeholder-image.png){.align-center width=600 alt="Configure OCR model path in Python using Aspose AI OCR"}
-
 ## Bước 1: Nhập Aspose AI OCR Helper – Đặt nền tảng
 
 Điều đầu tiên bạn làm là đưa lớp `AsposeAI` vào phạm vi. Lớp này bao bọc việc quản lý mô hình nặng và logic xử lý hậu kỳ.

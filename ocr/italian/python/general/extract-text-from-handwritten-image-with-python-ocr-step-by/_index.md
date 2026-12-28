@@ -36,8 +36,6 @@ Ti sei mai chiesto **come riconoscere il testo scritto a mano** in una foto scat
 
 In questo tutorial ti guideremo attraverso un esempio completo, pronto‑da‑eseguire, che mostra esattamente come **convertire foto scritta a mano in testo** usando una popolare libreria Python OCR. Nessun riferimento vago, solo codice concreto, spiegazioni e consigli che puoi copiare‑incollare subito.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## Cosa ti servirà
 
 | Requisito | Perché è importante |

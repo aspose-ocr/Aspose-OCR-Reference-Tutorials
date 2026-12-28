@@ -25,8 +25,6 @@ Har du någonsin undrat hur man **extraherar text från HEIC**-filer utan att f�
 
 I den här handledningen visar vi också hur du **konverterar HEIC till text** i en enda, ren pipeline, så att du kan klistra in koden i vilket Java‑projekt som helst och börja hämta strängar från dessa hög‑effektiva bilder redan idag.
 
-![extract text from heic example](https://example.com/placeholder.png "extract text from heic example")
-
 ## Vad du kommer att lära dig
 
 - Hur du konfigurerar Aspose OCR i ett Maven/Gradle‑projekt.  

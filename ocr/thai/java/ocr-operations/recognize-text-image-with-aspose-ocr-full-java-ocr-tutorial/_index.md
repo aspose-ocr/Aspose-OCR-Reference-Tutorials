@@ -53,8 +53,6 @@ url: /th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 
 แค่นั้นเอง—ไม่มีไบนารีเนทีฟเพิ่มเติมหรือไฟล์การกำหนดค่าที่ซับซ้อน
 
-![แผนภาพแสดงกระบวนการ OCR สำหรับการจดจำข้อความจากรูปภาพโดยใช้ Aspose OCR Java](https://example.com/ocr-pipeline.png "จดจำข้อความจากรูปภาพโดยใช้ Aspose OCR Java")
-
 *ข้อความแทนภาพ: recognize text image using Aspose OCR Java*
 
 ## ทำไมตัวอย่าง java ocr example นี้จึงสำคัญ

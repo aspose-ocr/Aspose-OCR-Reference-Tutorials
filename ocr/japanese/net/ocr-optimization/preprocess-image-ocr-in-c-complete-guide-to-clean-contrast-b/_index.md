@@ -204,4 +204,3 @@ class Program
 コーディングを楽しんで、OCR の結果がクリアになることを願っています！  
 
 *画像 OCR 前処理ワークフロー*  
-![画像 OCR 前処理ワークフロー](https://example.com/ocr-workflow.png "画像 OCR 前処理ワークフロー")

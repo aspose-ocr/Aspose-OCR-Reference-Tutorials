@@ -191,5 +191,3 @@ namespace AsposeOcrDemo
 अगला क्या? English मॉडल को किसी अन्य भाषा से बदलें, विभिन्न इमेज फ़ॉर्मेट के साथ प्रयोग करें, या JSON पेलोड को सर्च इंडेक्स में इंटीग्रेट करें। संभावनाएँ असीमित हैं, और इन बिल्डिंग ब्लॉक्स के साथ आप किसी भी टेक्स्ट‑एक्सट्रैक्शन चुनौती को संभालने के लिए तैयार हैं।
 
 हैप्पी कोडिंग, और आपकी OCR परिणाम हमेशा सटीक रहें! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

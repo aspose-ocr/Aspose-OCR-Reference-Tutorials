@@ -194,8 +194,6 @@ class Program
 
 Ниже представлена быстрая выдержка вывода консоли, который вы должны увидеть после успешного запуска.
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *Изображение показывает, как консоль выводит распознанную строку на каннада.*
 
 ## Заключение

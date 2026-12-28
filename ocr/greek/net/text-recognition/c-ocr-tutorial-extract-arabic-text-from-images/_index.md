@@ -207,5 +207,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική δουλειά, και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")

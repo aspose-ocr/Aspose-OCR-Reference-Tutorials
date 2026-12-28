@@ -211,8 +211,6 @@ Vous devriez voir le code de langue suivi du texte extrait, exactement comme l'e
 
 ## Aperçu visuel
 
-![exemple de sortie de détection automatique de la langue montrant le code de langue détecté et le texte multilingue extrait](https://example.com/auto-lang-detect.png "détection automatique de la langue")
-
 *Texte alternatif :* exemple de sortie de détection automatique de la langue montrant le code de langue détecté et le texte multilingue extrait.
 
 ---

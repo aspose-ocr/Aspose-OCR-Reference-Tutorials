@@ -39,8 +39,6 @@ Miért fontos ez? Mert a bizalmi pontszámok lehetővé teszik az alacsony minő
 
 ---
 
-![Szöveg kinyerése PDF-ből Aspose OCR használatával](https://example.com/placeholder-image.jpg "szöveg kinyerése pdf-ből")
-
 *Kép alternatív szöveg: “szöveg kinyerése pdf-ből Aspose OCR motor használatával Pythonban”*
 
 ## 1. lépés – Aspose OCR telepítése és importálása

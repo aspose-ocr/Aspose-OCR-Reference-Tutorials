@@ -255,8 +255,6 @@ Pruébala, ajusta el DPI, cambia los paquetes de idioma, o canaliza el texto ext
 
 No dudes en dejar un comentario si encuentras algún problema o quieres compartir tus propias mejoras. ¡Feliz codificación!  
 
-![Diagrama de flujo para crear PDF buscable](https://example.com/images/searchable-pdf-flow.png "Diagrama de flujo para crear PDF buscable")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

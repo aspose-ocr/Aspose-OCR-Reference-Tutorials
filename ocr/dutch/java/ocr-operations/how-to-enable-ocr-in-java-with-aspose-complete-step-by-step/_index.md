@@ -222,5 +222,3 @@ We hebben behandeld **hoe OCR in te schakelen** in Java met Aspose, laten zien h
 Klaar voor de volgende stap? Probeer een hele map PNG‑bestanden te verwerken, experimenteer met verschillende taalpakketten, of pipe de OCR‑output naar een zoekindex. De mogelijkheden zijn eindeloos zodra je de basis onder de knie hebt.
 
 Heb je vragen of loop je tegen een probleem aan? Laat een reactie achter, en laten we samen troubleshootten. Happy coding!  
-
-![illustratie hoe OCR in te schakelen](https://example.com/placeholder-image.png "hoe OCR in Java in te schakelen met Aspose")

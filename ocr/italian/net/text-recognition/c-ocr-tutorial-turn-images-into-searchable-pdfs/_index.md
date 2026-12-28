@@ -220,5 +220,3 @@ Questo **c# ocr tutorial** ti mostra come:
 - Facoltativamente scrivere un PDF ricercabile (**image to pdf ocr**).  
 
 Tutto ciò è realizzabile con poche righe di codice, una prova gratuita di Aspose.OCR e il codice sopra. Provalo, modifica l'elenco delle lingue e avrai una pipeline OCR pronta per la produzione in pochi minuti.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

@@ -198,5 +198,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑tới‑cu�
 Bước tiếp theo? Hãy thử nối quy trình này với hệ thống quản lý tài liệu, hoặc thử nghiệm các ngôn ngữ khác (`engine.Language = OcrLanguage.French;`). Bạn cũng có thể khám phá xử lý hàng loạt nhiều file trong một thư mục—chỉ cần lặp lại các bước với một thể hiện `engine` mới mỗi lần.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể tìm kiếm! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

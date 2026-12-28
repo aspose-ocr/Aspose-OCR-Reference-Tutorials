@@ -257,5 +257,3 @@ Wir haben Ihnen gezeigt, wie Sie **Kreditkartennummern** in OCR‑Ergebnissen mi
 Bereit für den nächsten Schritt? Kombinieren Sie diese Maske mit einer **Datenbank‑Einfüge‑Routine**, die nur die letzten vier Ziffern zur Referenz speichert, oder integrieren Sie einen **Batch‑Processor**, der über Nacht einen ganzen Ordner mit Belegen scannt. Sie können zudem weitere **OCR‑Post‑Processing**‑Aufgaben erkunden, etwa Adressstandardisierung oder Spracherkennung – jedes folgt dem gleichen Muster, das wir hier verwendet haben.
 
 Haben Sie Fragen zu Randfällen, Performance oder zur Anpassung des Codes für eine andere OCR‑Bibliothek? Hinterlassen Sie einen Kommentar unten, und wir setzen das Gespräch fort. Viel Spaß beim Coden und bleiben Sie sicher!  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

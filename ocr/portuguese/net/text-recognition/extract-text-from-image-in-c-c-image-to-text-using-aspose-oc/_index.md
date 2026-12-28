@@ -44,8 +44,6 @@ Neste tutorial, percorreremos uma solução prática que permite **ler texto de 
 
 Se você tem isso, vamos mergulhar.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## Etapa 1 – Carregar a Imagem para OCR
 
 A primeira coisa que você precisa fazer é fornecer algo para o motor OCR ler. O Aspose OCR funciona com uma variedade de formatos, mas PNG é uma escolha comum para capturas de tela e gráficos escaneados.

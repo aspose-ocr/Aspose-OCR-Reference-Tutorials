@@ -58,8 +58,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Tip:** Pokud narazíte na chyby *out‑of‑memory*, snižte limit paměti nebo rozdělte velké obrázky na dlaždice před rozpoznáním.
 
-![diagram jak nakonfigurovat gpu](https://example.com/placeholder.png "Diagram ukazující kroky konfigurace GPU – jak nakonfigurovat gpu")
-
 ## Krok 2: Vložit nastavení GPU do OCR enginu
 
 Teď, když máme instanci `GpuSettings`, musíme ji předat `OcrEngine`. Zde se přirozeně hodí sekundární klíčové slovo **configure gpu settings**.

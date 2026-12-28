@@ -217,8 +217,6 @@ dotnet run
 
 Deberías ver los recuentos de caracteres y los archivos `.txt` generados aparecer junto a cada PDF.
 
-![Diagrama de procesamiento de OCR por lotes de PDF con GPU](https://example.com/image.png "OCR por lotes de PDF con GPU")
-
 *Texto alternativo de la imagen: **OCR por lotes de PDF con GPU** diagrama de procesamiento que muestra PDF → OCR GPU → Salida de texto.*
 
 ## Próximos pasos y temas relacionados

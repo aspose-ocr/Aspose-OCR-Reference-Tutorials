@@ -197,8 +197,6 @@ Each of these ideas builds on the core concepts of **ocr image to pdf**, **recog
 
 ---
 
-![Sơ đồ cho thấy luồng từ hình ảnh quét → engine OCR → PDF/A‑2b với phông chữ được nhúng](https://example.com/flow-diagram.png "luồng tạo PDF có thể tìm kiếm")
-
 *Image alt text: sơ đồ luồng tạo PDF có thể tìm kiếm minh họa OCR, nhúng phông chữ và đầu ra PDF/A‑2b.*
 
 ---

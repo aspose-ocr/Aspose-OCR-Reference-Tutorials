@@ -179,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Przegląd wizualny
 
-![konfiguracja set max threads w Aspose OCR Java](https://example.com/images/set-max-threads.png "konfiguracja set max threads w Aspose OCR Java")
-
 *Zrzut ekranu pokazuje panel `ProcessingSettings`, w którym możesz dostosować liczbę wątków i przełączać dzielenie.*
 
 ---

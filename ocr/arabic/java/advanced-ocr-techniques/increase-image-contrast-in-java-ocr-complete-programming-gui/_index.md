@@ -89,7 +89,6 @@ url: /ar/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 إذا كان لديك كل ذلك، لنبدأ.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
 *نص بديل للصورة: مثال زيادة تباين الصورة Java OCR*
 
 ---

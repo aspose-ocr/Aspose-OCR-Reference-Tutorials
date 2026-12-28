@@ -168,8 +168,6 @@ To utrzymuje niskie zużycie pamięci i nadal dostarcza tę samą jakość **cle
 
 Poniżej prosty diagram przepływu ilustrujący proces od surowego wyniku do oczyszczonego tekstu.
 
-![przepływ oczyszczonego tekstu generowanego przez AI](https://example.com/images/clean-ai-text-workflow.png "Diagram pokazujący, jak surowy wynik AI przechodzi przez post‑processor sprawdzania pisowni, aby stać się clean ai generated text")
-
 *Tekst alternatywny:* clean ai generated text workflow
 
 ## Podsumowanie: Dlaczego to ważne

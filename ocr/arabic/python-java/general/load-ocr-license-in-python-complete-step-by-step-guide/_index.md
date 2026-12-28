@@ -181,8 +181,6 @@ load_license_from_path(user_selected_path)
 
 ## ملخص بصري
 
-![Diagram showing how to load OCR license in Python and apply an updated license without restarting](https://example.com/images/load-ocr-license-diagram.png "Load OCR license workflow")
-
 *نص بديل:* **مخطط يوضح كيفية تحميل رخصة OCR في بايثون** – الصورة توضح التدفق من استدعاء `set_license` الأولي إلى تطبيق ترخيص محدث والتحقق من صلاحيته.
 
 ---

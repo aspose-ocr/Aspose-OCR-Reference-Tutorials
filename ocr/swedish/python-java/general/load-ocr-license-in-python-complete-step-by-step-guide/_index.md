@@ -177,8 +177,6 @@ load_license_from_path(user_selected_path)
 
 ## Visuell sammanfattning
 
-![Diagram som visar hur man laddar OCR-licens i Python och applicerar en uppdaterad licens utan omstart](https://example.com/images/load-ocr-license-diagram.png "Arbetsflöde för att ladda OCR-licens")
-
 *Alt‑text:* **Diagram som visar hur man laddar OCR-licens i Python** – bilden beskriver flödet från det initiala `set_license`‑anropet till att applicera en uppdaterad licens och verifiera giltigheten.
 
 ---

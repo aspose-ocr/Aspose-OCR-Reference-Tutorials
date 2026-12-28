@@ -41,8 +41,6 @@ Bez zewnętrznych narzędzi, bez ręcznego kopiowania‑wklejania, tylko kilka l
 
 > **Pro tip:** Trzymaj obrazy poniżej 5 MB każdy; Aspose OCR radzi sobie z większymi plikami, ale zużycie pamięci gwałtownie rośnie.
 
-![Diagram przepływu konwersji obrazu do ePub przy użyciu Aspose OCR](https://example.com/workflow.png "Przepływ konwersji obrazu do ePub przy użyciu Aspose OCR")
-
 *Alt text: Przepływ konwersji obrazu do ePub przy użyciu Aspose OCR*
 
 ## Krok 1 – Konfiguracja silnika OCR (Dlaczego to ważne)

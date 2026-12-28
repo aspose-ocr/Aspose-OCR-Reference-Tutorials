@@ -50,8 +50,6 @@ Nincs külső szolgáltatás, nincs bonyolult parancssori eszköz – csak tiszt
 
 Ennyi. További konfiguráció nem szükséges.
 
-![Kereshető PDF példa](https://example.com/create-searchable-pdf.png){: .align-center alt="Kereshető PDF példa"}
-
 ## 1. lépés – Az OCR motor inicializálása (ocr engine c#)
 
 Mielőtt bármilyen képet feldolgoznánk, szükségünk van egy `OcrEngine` példányra. Ez az objektum tárolja az összes OCR beállítást, és a háttérben végzi a nehéz munkát.

@@ -218,5 +218,3 @@ Anda kini tahu cara **mengenali teks dari gambar** menggunakan pipeline **OCR ya
 Langkah selanjutnya? Coba rangkaikan kode ini dengan generator PDF untuk membuat PDF yang dapat dicari, atau alirkan string yang diekstrak ke pipeline pemrosesan bahasa alami. Anda juga dapat bereksperimen dengan `GpuMode.Auto` agar aplikasi Anda dapat beradaptasi dengan lingkungan tanpa GPU.
 
 Selamat coding, semoga proses OCR Anda secepat kilat! 
-
-![contoh mengenali teks dari gambar](https://example.com/ocr-demo.png "mengenali teks dari gambar menggunakan OCR yang dipercepat GPU")

@@ -70,8 +70,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada dependensi berat, tidak ada keajaiban GPU, hanya Python biasa.
 
-![ekstrak teks dari gambar contoh](https://example.com/ocr-demo.png "Tangkapan layar menunjukkan output ekstrak teks dari gambar")
-
 *Alt text: contoh tangkapan layar demo ekstrak teks dari gambar*
 
 ## Langkah 1 – Siapkan Mesin OCR (Kata Kunci Utama dalam Aksi)

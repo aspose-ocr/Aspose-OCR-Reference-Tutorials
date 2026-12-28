@@ -83,8 +83,6 @@ Si vous n’avez pas de GPU, le code reviendra simplement en mode CPU — pa
 
 ---
 
-![Exemple de sortie d'OCR sur image](https://example.com/ocr-output.png "Exécution de l'OCR sur une image – exemple de sortie console")
-
 *Texte alternatif : Exemple de sortie d'OCR sur image montrant le texte du reçu reconnu.*
 
 ---

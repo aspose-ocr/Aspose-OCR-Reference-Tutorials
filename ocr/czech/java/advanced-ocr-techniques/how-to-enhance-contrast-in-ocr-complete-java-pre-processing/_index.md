@@ -142,8 +142,6 @@ Pokud výsledek stále vypadá rozmazaně, zvažte doladění parametrů `Contra
 
 Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
 
-![Diagram ukazující, jak zlepšit kontrast v OCR předzpracování – originál vs. vylepšený obrázek](https://example.com/contrast-demo.png "Jak zlepšit kontrast v OCR předzpracování")
-
 *Pokud spustíte kód na vlastním obrázku, všimnete si stejného dramatického nárůstu čitelnosti.*
 
 ## Časté problémy a jak je opravit

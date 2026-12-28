@@ -145,8 +145,6 @@ Meeting notes:
 
 ## 快速視覺回顧
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *上圖展示了一張典型的手寫筆記，腳本可以將其轉換為純文字。*
 
 ## 完整可執行範例（單一檔案腳本）

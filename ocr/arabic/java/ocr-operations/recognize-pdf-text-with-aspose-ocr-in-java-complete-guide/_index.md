@@ -38,8 +38,6 @@ url: /ar/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 
 هذا كل شيء. لا محركات OCR ضخمة، لا ثنائيات أصلية، فقط Java صافية.
 
-![مخطط عملية OCR للتعرف على نص PDF](https://example.com/ocr-flow.png "مخطط عملية OCR للتعرف على نص PDF")
-
 *نص بديل للصورة: مخطط يوضح كيفية تعرف Aspose OCR على نص PDF من الصفحات الممسوحة ضوئيًا.*
 
 ## تنفيذ خطوة بخطوة

@@ -239,6 +239,4 @@ A: Вызовите `list_remote()`, чтобы проверить, предла
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).

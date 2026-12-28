@@ -239,5 +239,3 @@ C# で **画像テキストを認識** する一連の流れを実装しまし�
 スケーリング、エラーハンドリング、Azure Functions との統合に関する質問がありますか？コメントを残すか、GitHub でメンションしてください。コーディングを楽しんで、OCR が常に鮮明でありますように！
 
 ---
-
-![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")

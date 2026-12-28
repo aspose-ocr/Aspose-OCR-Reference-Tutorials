@@ -30,8 +30,6 @@ Pernah bertanya-tanya **how to delete files** yang tidak lagi Anda perlukan, ter
 
 Dalam panduan ini kami akan menunjukkan solusi singkat yang siap‑jalan yang tidak hanya mengajarkan **how to delete files** tetapi juga menjelaskan **clear model cache**, **list directory files python**, **filter files by extension**, dan **delete file python** dengan cara yang aman dan lintas‑platform. Pada akhir tutorial Anda akan memiliki skrip satu baris yang dapat Anda masukkan ke dalam proyek apa pun, plus beberapa tips untuk menangani kasus tepi.
 
-![ilustrasi cara menghapus file](https://example.com/clear-cache.png "cara menghapus file di Python")
-
 ## Cara Menghapus File di Python – Membersihkan Cache Model
 
 ### Apa yang dibahas dalam tutorial ini

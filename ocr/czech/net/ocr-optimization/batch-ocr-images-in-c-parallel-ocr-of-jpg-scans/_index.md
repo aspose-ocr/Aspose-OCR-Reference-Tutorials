@@ -209,5 +209,3 @@ Právě jsme předvedli čistý workflow **batch OCR images**, který **extracts
 Jste připraveni na další krok? Zkuste změnit jazyk na francouzštinu, přidejte konverzi PDF‑na‑obrázek nebo uložte OCR text do databáze. Vzor zůstává stejný: inicializovat jednou, předat seznam a nechat Aspose provést těžkou práci paralelně.
 
 Máte otázky nebo chcete sdílet vlastní úpravy? Zanechte komentář níže a šťastné programování!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

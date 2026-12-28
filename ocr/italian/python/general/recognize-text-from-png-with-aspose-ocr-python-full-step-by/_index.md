@@ -253,8 +253,6 @@ Cosa fare dopo? Prova a inviare l'output OCR a una pipeline di linguaggio natura
 
 Hai domande su come gestire sfondi colorati o documenti multilingua? Lascia un commento qui sotto, e buona programmazione!
 
-![esempio di riconoscimento testo da png](https://example.com/ocr-png-screenshot.png "esempio di riconoscimento testo da png")
-
 *L'immagine mostra una finestra del terminale in cui lo script stampa il testo estratto da un file PNG.*
 
 ## Cosa dovresti imparare dopo?

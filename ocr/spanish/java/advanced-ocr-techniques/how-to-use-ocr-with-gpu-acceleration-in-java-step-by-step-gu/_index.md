@@ -164,8 +164,6 @@ Ahora que dominas **reconocer texto en imágenes** y **extraer texto de PNG**, p
 
 ¿Tienes más preguntas sobre OCR, aceleración GPU o funciones de Aspose? No dudes en dejar un comentario o explorar la documentación oficial de Aspose OCR para opciones de personalización más avanzadas. ¡Feliz codificación! 🚀
 
-![diagrama de cómo usar OCR](https://example.com/images/ocr-gpu-diagram.png "diagrama de cómo usar OCR")
-
 ---
 
 **Última actualización:** 2026-09-18  

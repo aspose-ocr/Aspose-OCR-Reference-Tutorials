@@ -200,8 +200,6 @@ if __name__ == "__main__":
 
 ## Görsel Özet
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt metin:* *list cached models – önbelleğe alınmış model adlarını ve önbellek dizin yolunu gösteren konsol çıktısı.*
 
 ## Sonuç

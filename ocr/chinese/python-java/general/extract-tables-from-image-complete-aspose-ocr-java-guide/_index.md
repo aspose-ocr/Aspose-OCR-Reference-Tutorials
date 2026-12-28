@@ -234,6 +234,4 @@ public class TableExtractor {
 
 对低分辨率收据的处理或批量处理有疑问？欢迎在下方留言，祝编码愉快！  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

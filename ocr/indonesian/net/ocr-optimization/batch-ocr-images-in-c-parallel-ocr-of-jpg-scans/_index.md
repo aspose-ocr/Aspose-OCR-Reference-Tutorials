@@ -210,5 +210,3 @@ Kami baru saja mendemonstrasikan alur kerja **batch OCR images** yang bersih, ya
 Siap untuk langkah berikutnya? Coba ganti bahasa ke French, tambahkan konversi PDF‑ke‑gambar, atau simpan teks OCR ke basis data. Polanya tetap sama: inisialisasi sekali, beri daftar, dan biarkan Aspose melakukan pekerjaan berat secara paralel.
 
 Ada pertanyaan atau ingin berbagi modifikasi Anda? Tinggalkan komentar di bawah, dan selamat coding! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

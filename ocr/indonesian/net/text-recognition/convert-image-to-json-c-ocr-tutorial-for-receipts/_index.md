@@ -182,8 +182,6 @@ Jika Anda mendapatkan error seperti *401 Unauthorized*, periksa kembali bahwa ku
 
 ## Gambaran Visual
 
-![Diagram yang menunjukkan alur dari file gambar → OCR client → respons JSON → parsing khusus → output JSON akhir](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *diagram alur convert image to json yang menggambarkan langkah‑langkah yang dibahas dalam tutorial ini.*
 
 ## Ringkasan

@@ -149,8 +149,6 @@ Total: $123.45
 
 नीचे प्रीप्रोसेसिंग पाइपलाइन का एक त्वरित चित्रण है। डायग्राम कोड चलाने के लिए आवश्यक नहीं है, लेकिन फ्लो को विज़ुअलाइज़ करने में मदद करता है।
 
-![preprocess image OCR डायग्राम](https://example.com/ocr-pipeline.png "preprocess image OCR पाइपलाइन")
-
 *Alt text: preprocess image OCR पाइपलाइन दिखा रहा है deskew, denoise, contrast boost, और adaptive binarization चरण.*
 
 ---

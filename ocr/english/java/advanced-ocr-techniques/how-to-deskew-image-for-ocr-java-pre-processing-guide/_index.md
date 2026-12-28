@@ -78,8 +78,6 @@ public class PreprocessDemo {
 
 > **Pro tip:** If you’re dealing with documents that may be upside‑down, enable the `setAutoRotate` flag on the `DeskewFilter` (available in newer Aspose releases). It automatically flips 180° when needed.
 
-![Diagram showing before and after rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
-
 *Image alt text: how to deskew image example*
 
 ---

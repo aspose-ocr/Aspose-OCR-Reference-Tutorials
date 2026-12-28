@@ -204,7 +204,6 @@ Thank you for your purchase!
 Als je een lege string krijgt, controleer dan of de afbeeldingen **herkenbare tekst** bevatten (duidelijke contrast, geen foto van een wazig bord). Aspose OCR werkt het beste met scans van hoge kwaliteit—denk aan 300 dpi of hoger.
 
 > **Image example**  
-> ![tekst herkennen uit png voorbeeldoutput](https://example.com/ocr-output.png "tekst herkennen uit png – console output")
 
 ---
 

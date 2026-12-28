@@ -162,8 +162,6 @@ Powinieneś zobaczyć coś bardzo zbliżonego do tego, z minimalną liczbą lite
 
 ## Podsumowanie wizualne
 
-![Zrzut ekranu wyjścia silnika OCR pokazujący wyodrębniony tekst po zastosowaniu filtrów](https://example.com/ocr-output.png "Wyjście OCR po użyciu filtrów")
-
 *Alt text: Zrzut ekranu wyjścia silnika OCR pokazujący wyodrębniony tekst po zastosowaniu filtrów.*
 
 ---

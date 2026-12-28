@@ -218,8 +218,6 @@ ROI가 잘못 정렬되면 `Amount: 1245.6S` 와 같이 “S” 같은 잡음이
 
 문제가 발생하면 아래에 댓글을 남겨 주세요—즐거운 OCR 작업 되세요!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

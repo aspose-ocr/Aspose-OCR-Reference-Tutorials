@@ -191,8 +191,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![voorbeeld van afbeelding rechtzetten](https://example.com/deskew-demo.png "voorbeeld van afbeelding rechtzetten")
-
 *Afbeeldings‑alt‑tekst:* **voorbeeld van afbeelding rechtzetten** – toont een vóór/na van een gedraaide TIFF gecorrigeerd door AutoDeskewFilter.
 
 ## Conclusie

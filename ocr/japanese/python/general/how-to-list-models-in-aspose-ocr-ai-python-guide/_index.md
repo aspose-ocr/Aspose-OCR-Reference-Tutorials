@@ -236,6 +236,4 @@ Happy coding, and may your model list always be up‑to‑date!
 
 ---
 
-![モデル一覧表示のスクリーンショット](https://example.com/images/how-to-list-models.png "モデル一覧表示")
-
 *画像の代替テキスト:* **モデル一覧表示のスクリーンショット** (主要キーワード要件を満たす)。

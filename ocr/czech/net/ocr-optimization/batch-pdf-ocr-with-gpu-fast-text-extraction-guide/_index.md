@@ -215,8 +215,6 @@ dotnet run
 
 Měli byste vidět počty znaků a vygenerované soubory `.txt` vedle každého PDF.
 
-![Diagram zpracování hromadného PDF OCR s GPU](https://example.com/image.png "Hromadné PDF OCR s GPU")
-
 *Alt text obrázku: **Hromadné PDF OCR s GPU** diagram ukazující PDF → GPU OCR → Výstup textu.*
 
 ## Další kroky a související témata

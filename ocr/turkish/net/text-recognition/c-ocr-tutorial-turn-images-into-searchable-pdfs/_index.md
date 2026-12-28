@@ -216,5 +216,3 @@ Bu **c# ocr tutorial** size şunları gösterir:
 - İsteğe bağlı olarak aranabilir bir PDF yazın (**image to pdf ocr**).
 
 Bunların hepsi sadece birkaç satır kod, ücretsiz bir Aspose.OCR deneme sürümü ve yukarıdaki kodla mümkündür. Deneyin, dil listesini ayarlayın ve dakikalar içinde üretime hazır bir OCR hattına sahip olun.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

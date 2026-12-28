@@ -252,6 +252,4 @@ Har du frågor om skalning, licensiering eller integration med molnlagring? Läm
 
 ---
 
-![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
-
 *Bildtext: Extrahera text från TIFF med Python*

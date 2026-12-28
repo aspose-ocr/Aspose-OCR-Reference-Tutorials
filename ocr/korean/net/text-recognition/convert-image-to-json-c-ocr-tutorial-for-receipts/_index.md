@@ -180,8 +180,6 @@ Custom JSON output:
 
 ## 시각적 개요
 
-![이미지 파일 → OCR 클라이언트 → JSON 응답 → 사용자 지정 파싱 → 최종 JSON 출력 흐름을 보여주는 다이어그램](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *이미지 파일 → OCR 클라이언트 → JSON 응답 → 사용자 지정 파싱 → 최종 JSON 출력 흐름을 보여주는 다이어그램*.
 
 ## 정리

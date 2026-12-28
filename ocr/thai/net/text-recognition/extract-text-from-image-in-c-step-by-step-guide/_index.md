@@ -58,8 +58,6 @@ url: /th/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงการไหลของข้อมูล:
 
-![ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR ใน C#](https://example.com/placeholder-image.png){.align-center alt="ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR ใน C#"}
-
 *แผนภาพนี้เป็นเพียงการอธิบาย; โค้ดทำหน้าที่หลักทั้งหมด.*
 
 ## ดึงข้อความจากรูปภาพ – แนวคิดหลัก

@@ -40,8 +40,6 @@ Przejdziemy przez każdy krok — importowanie biblioteki Aspose OCR, wczytanie 
 
 ---
 
-![Przykład przetwarzania odręcznych notatek](https://example.com/handwritten-notes.png "przetwarzanie odręcznych notatek")
-
 *Tekst alternatywny: przetwarzanie odręcznych notatek – przykładowy obraz pokazujący odręczny tekst gotowy do OCR.*
 
 ## Przetwarzanie odręcznych notatek: Konfiguracja silnika OCR

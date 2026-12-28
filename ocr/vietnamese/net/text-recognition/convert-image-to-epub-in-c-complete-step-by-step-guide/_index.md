@@ -302,8 +302,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử nghiệm với **Aspose OCR C#**
 
 Chúc lập trình vui vẻ, và chúc các chuyển đổi ePub của bạn nhanh chóng và hoàn hảo! 
 
-![Sơ đồ cho thấy luồng từ tệp hình ảnh → engine OCR → đầu ra ePub (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

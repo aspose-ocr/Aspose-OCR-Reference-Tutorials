@@ -40,8 +40,6 @@ Jó hír: ez a tutorial egy azonnal futtatható megoldást mutat be, amely **Hug
 
 Ennyi—nincsenek extra binárisok, nincs kézi modellkezelés. Merüljünk el benne.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## 1. lépés: Aspose OCR osztályok importálása és a környezet beállítása
 
 Először beolvassuk a szükséges osztályokat az Aspose OCR könyvtárból. Az összes importálása előre rendezi a szkriptet, és megkönnyíti a hiányzó függőségek észlelését.

@@ -194,8 +194,6 @@ if __name__ == "__main__":
 
 ## 可视化概览
 
-![列出缓存模型截图](https://example.com/images/list-cached-models.png "列出缓存模型 – 控制台输出显示模型名称和缓存路径")
-
 *Alt text:* *列出缓存模型 – 控制台输出显示已缓存模型名称以及缓存目录路径。*
 
 ## 结论

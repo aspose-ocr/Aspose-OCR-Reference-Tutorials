@@ -237,5 +237,3 @@ Vanaf hier kun je verder gaan met:
 Probeer het, pas de instellingen aan op jouw hardware, en laat de doorzoekbare PDF’s het zware werk voor je doen. Veel programmeerplezier!  
 
 ---
-
-![Doorzoekbare PDF diagram](https://example.com/images/create-searchable-pdf.png "Voorbeeld van doorzoekbare PDF"){: alt="workflow diagram voor doorzoekbare PDF"}

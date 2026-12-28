@@ -194,8 +194,6 @@ Vous pouvez également afficher les scores de confiance en inspectant `result.Co
 
 Voici un aperçu rapide de la sortie console que vous devriez obtenir après une exécution réussie.
 
-![reconnaître du texte à partir d'une image sortie](https://example.com/ocr-output.png "exemple de reconnaissance de texte à partir d'une image")
-
 *L’image montre la console affichant la chaîne Kannada reconnue.*
 
 ## Conclusion

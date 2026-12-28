@@ -80,8 +80,6 @@ Zanim rozpoczniesz, upewnij się, że masz:
 
 Po zakończeniu będziesz mieć działającą aplikację konsolową, która wypisuje poprawiony tekst OCR w konsoli.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram przedstawiający, jak uruchomić postprocesor sprawdzania pisowni na wynikach OCR przy użyciu Aspose OCR"}
-
 ## Step 1: Install required NuGet packages
 
 Otwórz folder projektu w terminalu i wykonaj:

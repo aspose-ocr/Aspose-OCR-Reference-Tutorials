@@ -25,8 +25,6 @@ Hiç **HEIC** dosyalarından metin çıkarmayı, önce JPEG ya da PNG'ye dönü�
 
 Bu öğreticide ayrıca **HEIC'i metne dönüştürme** işlemini tek, temiz bir pipeline içinde nasıl yapacağınızı göstereceğiz, böylece kodu herhangi bir Java projesine ekleyebilir ve bu yüksek verimli görüntülerden metin çekmeye hemen başlayabilirsiniz.
 
-![HEIC'ten metin çıkarma örneği](https://example.com/placeholder.png "HEIC'ten metin çıkarma örneği")
-
 ## Öğrenecekleriniz
 
 - Maven/Gradle projesine Aspose OCR nasıl eklenir.  

@@ -306,8 +306,6 @@ Sedan kan du utforska:
 
 Känn dig fri att experimentera, justera parametrarna och dela dina resultat. Lycka till med kodandet, och må dina bilder alltid förvandlas till ren, sökbar text! 
 
-![Diagram som visar OCR‑arbetsflödet för att utföra OCR på bild](https://example.com/ocr-workflow.png "exempel på att utföra OCR på bild")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

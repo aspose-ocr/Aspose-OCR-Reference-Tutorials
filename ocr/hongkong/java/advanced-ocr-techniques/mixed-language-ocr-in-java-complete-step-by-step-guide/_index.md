@@ -229,8 +229,6 @@ mixed-ocr-demo/
 
 在文章中提供完整的專案結構，可讓讀者輕鬆將目錄複製至 IDE，立即執行。
 
-![混合語言 OCR 範例輸出](https://example.com/assets/mixed-ocr-output.png "混合語言 OCR 範例輸出")
-
 *Image alt text:* mixed language OCR example output – 顯示從同一張圖片中擷取的英語與馬來亞拉姆語文字。
 
 ## 重點回顧與後續步驟

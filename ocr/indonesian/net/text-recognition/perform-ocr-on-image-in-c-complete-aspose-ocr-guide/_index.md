@@ -40,8 +40,6 @@ Dalam tutorial ini kami akan membimbing contoh langsung yang menunjukkan secara 
 
 > **Prasyarat:** .NET 6.0 atau lebih baru, Visual Studio (atau IDE C# apa pun), dan paket Aspose OCR NuGet. Tidak diperlukan pengalaman OCR sebelumnya.
 
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
-
 ## Langkah 1: Instal Paket NuGet Aspose OCR
 
 Sebelum Anda dapat **perform OCR on image**, Anda memerlukan pustaka Aspose OCR dalam proyek Anda. Buka NuGet Package Manager dan jalankan:

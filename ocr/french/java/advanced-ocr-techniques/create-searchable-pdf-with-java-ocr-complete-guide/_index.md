@@ -64,8 +64,6 @@ Avant de commencer, assurez‑vous d’avoir :
 
 Si l’un de ces éléments vous est inconnu, ne paniquez pas – les étapes ci‑dessous incluent les commandes exactes pour vous mettre en route.
 
-![Créer un PDF interrogeable avec Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Créer un PDF interrogeable avec Aspose OCR Java")
-
 ## Étape 1 : Configurer le projet et **Créer un PDF interrogeable** – Initialisation du projet
 
 Tout d’abord, créez un projet Maven. Ouvrez un terminal et exécutez :

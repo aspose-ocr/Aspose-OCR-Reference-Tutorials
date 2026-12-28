@@ -219,8 +219,6 @@ else
 
 ## 圖片範例
 
-![建立可搜尋 PDF 輸出範例](https://example.com/images/searchable-pdf.png "使用 Aspose OCR 建立可搜尋 PDF")
-
 *Alt text:* **create searchable pdf** 範例，顯示前（掃描）與後（可搜尋）視圖。
 
 ---

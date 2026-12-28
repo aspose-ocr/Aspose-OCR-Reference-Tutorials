@@ -157,8 +157,6 @@ Si sabes que la mayor parte de tu carga de trabajo son PDFs, podrías asignar m�
 
 ## Visión general visual (opcional)
 
-![diagrama del flujo de OCR por lotes](https://example.com/ocr-workflow.png "flujo de OCR por lotes")
-
 *El diagrama ilustra el flujo desde el descubrimiento de archivos → creación del lote → ejecución paralela → agregación de resultados.*
 
 ## Script completo que puedes copiar y pegar

@@ -258,5 +258,3 @@ Acabamos de mostrarte cómo **enmascarar números de tarjetas de crédito** en r
 ¿Listo para el siguiente paso? Prueba combinar este enmascarado con una rutina de **inserción en base de datos** que almacene solo los últimos cuatro dígitos como referencia, o integra un **procesador por lotes** que escanee una carpeta completa de recibos durante la noche. También podrías explorar otras tareas de **post‑processing OCR** como la estandarización de direcciones o la detección de idioma—cada una sigue el mismo patrón que usamos aquí.
 
 ¿Tienes preguntas sobre casos límite, rendimiento o cómo adaptar el código a otra biblioteca OCR? Deja un comentario abajo y mantengamos la conversación. ¡Feliz codificación y mantente seguro!  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

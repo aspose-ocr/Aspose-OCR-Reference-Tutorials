@@ -216,5 +216,3 @@ Total Amount: $1,235.00
 다음 단계는? 이 코드를 PDF 생성기와 연결해 검색 가능한 PDF를 만들거나, 추출된 문자열을 자연어 처리 파이프라인에 전달해 보세요. 또한 `GpuMode.Auto` 를 사용해 GPU가 없는 환경에서도 앱이 적응하도록 실험해 볼 수 있습니다.
 
 Happy coding, and may your OCR runs be lightning‑quick! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

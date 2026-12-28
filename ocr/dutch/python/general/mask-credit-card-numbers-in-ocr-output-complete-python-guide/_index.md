@@ -238,5 +238,3 @@ We hebben je net laten zien hoe je **creditcardnummers kunt maskeren** in OCR‑
 Klaar voor de volgende stap? Probeer deze maskering te koppelen aan een **database‑invoeg**‑routine die alleen de laatste vier cijfers opslaat voor referentie, of integreer een **batch‑processor** die ’s nachts een hele map bonnen scant. Je kunt ook andere **OCR post‑processing**‑taken verkennen, zoals adresstandaardisatie of taaldetectie—elk volgt hetzelfde patroon dat we hier hebben gebruikt.
 
 Heb je vragen over randgevallen, prestaties, of hoe je de code kunt aanpassen voor een andere OCR‑bibliotheek? Laat een reactie achter hieronder, en laten we het gesprek voortzetten. Veel plezier met coderen, en blijf veilig!
-
-![Diagram dat laat zien hoe het maskeren van creditcardnummers werkt in een OCR‑pipeline](https://example.com/images/ocr-mask-flow.png "Diagram van OCR post‑processing maskeringsstroom")

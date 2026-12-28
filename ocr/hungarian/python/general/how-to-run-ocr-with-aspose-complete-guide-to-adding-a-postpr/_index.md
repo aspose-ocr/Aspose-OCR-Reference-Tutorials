@@ -243,5 +243,3 @@ Innen tovább felfedezheted:
 - A megoldás skálázása egy soros rendszerrel több ezer kép kötegelt feldolgozásához.
 
 Próbáld ki, finomítsd a paramétereket, és hagyd, hogy az AI végezze a nehéz munkát az OCR projektjeidben. Boldog kódolást!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

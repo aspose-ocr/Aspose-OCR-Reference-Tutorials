@@ -184,8 +184,6 @@ Dieses kleine Snippet zeigt, wie man rohe OCR‑Ausgabe in strukturierte Daten u
 
 ## Bildillustration
 
-![c# ocr tutorial liest Hindi-Text aus PNG‑Beleg](https://example.com/placeholder-image.png "c# ocr tutorial – Text aus PNG‑Beleg lesen")
-
 *Der Screenshot zeigt einen Hindi‑Beleg vor und nach der OCR‑Konvertierung.*
 
 ## Zusammenfassung: Was wir behandelt haben

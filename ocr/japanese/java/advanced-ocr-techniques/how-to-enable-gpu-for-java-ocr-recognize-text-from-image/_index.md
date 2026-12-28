@@ -242,8 +242,6 @@ Give it a spin, tweak the image preprocessing, and experiment with batch jobs. T
 
 ---
 
-![GPUアクセラレートOCRパイプライン – Java OCRでGPUを有効にする方法](https://example.com/images/gpu-ocr-pipeline.png "Java OCRでGPUを有効にする方法")
-
 [GPUアクセラレートOCRパイプライン – Java OCRでGPUを有効にする方法](https://example.com/images/gpu-ocr-pipeline.png "Java OCRでGPUを有効にする方法")
 
 ---

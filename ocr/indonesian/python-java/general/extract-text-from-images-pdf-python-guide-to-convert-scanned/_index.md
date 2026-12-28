@@ -48,8 +48,6 @@ Jika Anda pernah menatap tumpukan PDF yang dipindai dan berpikir, “Harusnya ad
 
 **Prerequisites**: Python 3.8+, pemahaman dasar tentang `asyncio` atau `concurrent.futures`, dan perpustakaan OCR yang menyediakan kelas `OcrEngine` serupa dengan contoh (misalnya, Aspose.OCR, wrapper Tesseract, atau wrapper khusus). Tidak memerlukan pengaturan berat—cukup instal perpustakaan dan Anda siap.
 
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
-
 ## Ekstrak Teks dari PDF Gambar – Menyiapkan Mesin OCR
 
 Hal pertama yang Anda butuhkan adalah sebuah instance mesin OCR yang dikonfigurasi untuk bahasa dokumen Anda. Dalam kasus kami, kami akan menggunakan bahasa Prancis, tetapi Anda dapat menggantinya dengan bahasa apa pun yang didukung.

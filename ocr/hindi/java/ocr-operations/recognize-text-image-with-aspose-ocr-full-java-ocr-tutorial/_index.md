@@ -54,8 +54,6 @@ url: /hi/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 
 बस इतना ही—कोई अतिरिक्त नेटिव बाइनरी या जटिल कॉन्फ़िग फ़ाइलों की जरूरत नहीं।
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "recognize text image using Aspose OCR Java")
-
 *Image alt text: Aspose OCR Java का उपयोग करके टेक्स्ट इमेज को पहचानने की प्रक्रिया*
 
 ## Why this java ocr example matters

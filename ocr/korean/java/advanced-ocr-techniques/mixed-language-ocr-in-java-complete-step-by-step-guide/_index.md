@@ -231,8 +231,6 @@ mixed-ocr-demo/
 
 Having the entire project layout in the article makes it easy for readers to copy the structure into their IDE and run it instantly.
 
-![혼합 언어 OCR 예시 출력](https://example.com/assets/mixed-ocr-output.png "혼합 언어 OCR 예시 출력")
-
 *이미지 대체 텍스트:* 혼합 언어 OCR 예시 출력 – 동일한 사진에서 추출된 영어와 말라얄람어 텍스트를 보여줍니다.
 
 ## 요약 및 다음 단계

@@ -52,8 +52,6 @@ url: /zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java
 
 就這樣——不需要額外的原生二進位檔或複雜設定檔。
 
-![顯示使用 Aspose OCR Java 進行文字影像辨識的 OCR 流程圖](https://example.com/ocr-pipeline.png "使用 Aspose OCR Java 進行文字影像辨識")
-
 *圖片說明：使用 Aspose OCR Java 進行文字影像辨識*
 
 ## 為何這個 java ocr 範例重要

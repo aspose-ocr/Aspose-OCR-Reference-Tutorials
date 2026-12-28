@@ -216,8 +216,6 @@ Você deverá ver o texto reconhecido impresso no console, confirmando que **rec
 
 ## Bônus: recurso visual
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Texto alternativo:* *diagrama de fluxo de reconhecer texto de imagem ilustrando como um PNG é processado através de um modelo ONNX personalizado usando Aspose OCR.*
 
 ---

@@ -31,8 +31,6 @@ url: /ko/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 
 > **팁:** 몇 개의 단어만 정리하면 된다면, 빠른 모델을 사용하면 시간과 GPU 메모리를 모두 절약할 수 있습니다. 대량 처리에는 무거운 모델을 저장해 두세요.
 
-![Aspose OCR AI 모델을 사용한 OCR 수정 워크플로우 다이어그램](https://example.com/ocr-correction-workflow.png "Aspose AI 모델을 사용한 OCR 수정 방법을 보여주는 다이어그램")
-
 ## 배울 내용
 
 - 새 Python 환경에서 **Aspose OCR AI**를 설정하는 방법.  

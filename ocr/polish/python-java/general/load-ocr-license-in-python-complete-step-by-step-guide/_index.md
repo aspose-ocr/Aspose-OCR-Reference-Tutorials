@@ -181,8 +181,6 @@ Teraz masz wielokrotnego użytku pomocnik, który może **ustawić plik licencji
 
 ## Podsumowanie wizualne
 
-![Diagram przedstawiający, jak załadować licencję OCR w Pythonie i zastosować zaktualizowaną licencję bez ponownego uruchamiania](https://example.com/images/load-ocr-license-diagram.png "Workflow ładowania licencji OCR")
-
 *Alt text:* **Diagram przedstawiający, jak załadować licencję OCR w Pythonie** – obraz przedstawia przepływ od początkowego wywołania `set_license` po zastosowanie zaktualizowanej licencji i weryfikację ważności.
 
 ---

@@ -206,8 +206,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Ниже показана заглушка‑иллюстрация, где слева оригинальное наклонённое изображение, а справа выпрямленная и денойзированная версия.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* как исправить наклон изображения – визуальное сравнение оригинала и обработанного изображения.
 
 ## Заключение

@@ -247,8 +247,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 **aspose ocr pdf**에 대해 더 궁금한 점이 있거나 PDF 커스터마이징에 대한 심층 내용을 보고 싶다면 댓글을 남겨 주세요. 즐거운 코딩 되세요!  
 
-![검색 가능한 PDF 예제](https://example.com/images/create-searchable-pdf.png "Aspose OCR으로 생성된 검색 가능한 PDF를 보여주는 스크린샷")
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.

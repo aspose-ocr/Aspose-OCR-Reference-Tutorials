@@ -202,8 +202,6 @@ Nyní, když ovládáte základy, zvažte rozšíření workflow: přidejte sken
 
 Pokud narazíte na problém, zanechte komentář níže – šťastné OCRování!
 
-![příklad oblasti zájmu OCR](https://example.com/ocr_roi_example.png "příklad oblasti zájmu OCR")
-
 ## Co byste se měli naučit dál?
 
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

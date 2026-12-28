@@ -168,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Berikut ilustrasi singkat sebelum‑dan‑sesudah (output Anda mungkin berbeda).
 
-![Hasil Lakukan OCR pada Gambar](https://example.com/ocr-before-after.png "Lakukan OCR pada Gambar – pra‑proses vs asli")
-
 *Alt text:* “Lakukan OCR pada Gambar – perbandingan pemindaian berisik asli dan versi yang dipra‑proses siap untuk OCR”.
 
 ---

@@ -55,8 +55,6 @@ url: /el/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 
 Αυτό είναι όλο—χωρίς επιπλέον εγγενή δυαδικά αρχεία ή πολύπλοκα αρχεία διαμόρφωσης.
 
-![Διάγραμμα που δείχνει τη ροή OCR για την αναγνώριση κειμένου σε εικόνα χρησιμοποιώντας Aspose OCR Java](https://example.com/ocr-pipeline.png "αναγνώριση κειμένου σε εικόνα χρησιμοποιώντας Aspose OCR Java")
-
 *Κείμενο alt εικόνας: αναγνώριση κειμένου σε εικόνα χρησιμοποιώντας Aspose OCR Java*
 
 ## Γιατί αυτό το java ocr example είναι σημαντικό

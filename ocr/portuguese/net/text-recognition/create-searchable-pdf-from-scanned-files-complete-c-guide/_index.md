@@ -255,8 +255,6 @@ Teste, ajuste o DPI, troque os pacotes de idioma ou canalize o texto extraído p
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo ou quiser compartilhar suas próprias melhorias. Boa codificação!  
 
-![Diagrama de fluxo para criar PDF pesquisável](https://example.com/images/searchable-pdf-flow.png "Diagrama de fluxo para criar PDF pesquisável")
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.

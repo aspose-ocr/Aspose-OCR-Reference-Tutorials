@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### 预期输出
 
 运行程序后会打印确认信息，生成的 `archived-document.pdf` 将：

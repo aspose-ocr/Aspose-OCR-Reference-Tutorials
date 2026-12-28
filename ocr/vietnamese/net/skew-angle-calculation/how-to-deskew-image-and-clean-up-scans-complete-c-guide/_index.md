@@ -189,8 +189,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![ví dụ cách deskew image](https://example.com/deskew-demo.png "ví dụ cách deskew image")
-
 *Văn bản thay thế hình ảnh:* **ví dụ cách deskew image** – hiển thị trước/sau của một TIFF bị xoay được chỉnh sửa bằng AutoDeskewFilter.
 
 ## Kết Luận

@@ -251,8 +251,6 @@ Vous pouvez désormais automatiser le traitement des reçus, archiver des contra
 
 Vous avez d'autres questions sur **aspose ocr pdf** ou souhaitez approfondir la personnalisation des PDF ? Laissez un commentaire, et bon codage !  
 
-![exemple de création de PDF consultable](https://example.com/images/create-searchable-pdf.png "Capture d'écran montrant un PDF consultable généré par Aspose OCR")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.

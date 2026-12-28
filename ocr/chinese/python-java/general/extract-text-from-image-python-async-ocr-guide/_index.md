@@ -32,8 +32,6 @@ url: /zh/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 无需额外的系统依赖；Aspose OCR 已捆绑所有必需组件。
 
-![显示异步 OCR 流程的图示 – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## 第一步 – 设置异步辅助函数  
 
 解决方案的核心是一个 `async` 函数，它加载图像、启动 OCR 并等待结果。保持函数异步意味着你可以在 OCR 引擎后台工作时运行其他协程（例如下载更多文件）。

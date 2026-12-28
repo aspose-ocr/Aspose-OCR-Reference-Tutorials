@@ -168,8 +168,6 @@ Cách này giữ mức sử dụng bộ nhớ thấp và vẫn mang lại chất
 
 Dưới đây là một sơ đồ luồng đơn giản minh họa quy trình từ đầu ra thô đến văn bản đã được làm sạch.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* luồng công việc clean ai generated text
 
 ## Tóm Tắt: Tại Sao Điều Này Quan Trọng

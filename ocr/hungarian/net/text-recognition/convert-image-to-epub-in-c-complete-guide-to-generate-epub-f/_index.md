@@ -41,8 +41,6 @@ Nincs szükség külső eszközökre, nincs manuális másolás‑beillesztés, 
 
 > **Pro tipp:** Tartsd a képeket 5 MB-nál kisebb méreten; az Aspose OCR nagyobb fájlokkal is megbirkózik, de a memóriahasználat gyorsan megugrik.
 
-![Munkafolyamat diagram a kép ePub-ra konvertálásához Aspose OCR használatával](https://example.com/workflow.png "Munkafolyamat a kép ePub-ra konvertálásához Aspose OCR használatával")
-
 *Alt text: Munkafolyamat a kép ePub-ra konvertálásához Aspose OCR használatával*
 
 ## 1. lépés – Az OCR motor beállítása (Miért fontos)

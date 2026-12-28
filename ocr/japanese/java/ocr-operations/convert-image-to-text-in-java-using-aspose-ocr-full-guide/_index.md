@@ -213,8 +213,6 @@ Java で Aspose OCR を使用して **convert image to text** を行う方法を
 
 質問や、なかなか認識してくれない画像があれば下のコメント欄にどうぞ。 happy coding!
 
-![画像ファイル → InputStream → OcrEngine → テキスト出力 のフローを示す図 – convert image to text](https://example.com/convert-image-to-text-diagram.png "画像をテキストに変換するフローダイアグラム")
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。

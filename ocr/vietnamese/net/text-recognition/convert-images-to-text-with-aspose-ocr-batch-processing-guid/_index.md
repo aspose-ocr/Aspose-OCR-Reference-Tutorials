@@ -59,8 +59,6 @@ Bạn đã bao giờ tự hỏi làm thế nào để **chuyển đổi hình �
 
 Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế, từ đầu đến cuối, sử dụng `BatchRecognizer` của Aspose OCR để thực hiện **xử lý OCR hàng loạt**, gắn kết với các sự kiện tiến độ, và cuối cùng **xuất văn bản dòng đầu tiên** cho mỗi hình ảnh. Không có phần thừa, chỉ có mã bạn có thể đưa vào một ứng dụng console và chạy ngay hôm nay.
 
-> ![chuyển đổi hình ảnh thành văn bản bằng Aspose OCR](https://example.com/convert-images-to-text.png "Minh hoạ việc chuyển đổi hình ảnh thành văn bản với Aspose OCR")
-
 ## Những Điều Bạn Sẽ Học
 
 - Cách thiết lập một engine Aspose OCR trong dự án C#.

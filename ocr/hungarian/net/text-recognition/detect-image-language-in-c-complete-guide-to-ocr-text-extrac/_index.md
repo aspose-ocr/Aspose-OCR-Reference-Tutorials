@@ -39,8 +39,6 @@ In this tutorial we’ll show you exactly how to detect image language **and** e
 
 Ennyi. Ha már megvannak ezek, közvetlenül a kódba ugorhatsz.
 
-![kép nyelvének felismerése Aspose OCR segítségével C#‑ban](https://example.com/aspose-ocr-demo.png "kép nyelvének felismerése Aspose OCR segítségével C#‑ban")
-
 ## 1. lépés: OCR motor beállítása (kép nyelvének felismerése)
 
 Az OCR motor példányának létrehozása az első dolog, amit megteszel. Gondolj a motorra úgy, mint az agyra, amely a pixeleket nézi, meghatározza a nyelvet, majd elolvassa a karaktereket.

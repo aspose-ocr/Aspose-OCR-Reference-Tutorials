@@ -239,6 +239,4 @@ Selamat coding, semoga daftar model Anda selalu terbaru!
 
 ---
 
-![Cara menampilkan model screenshot](https://example.com/images/how-to-list-models.png "Cara menampilkan model")
-
 *Image alt text:* **tangkapan layar cara menampilkan model** (fulfills primary keyword requirement).

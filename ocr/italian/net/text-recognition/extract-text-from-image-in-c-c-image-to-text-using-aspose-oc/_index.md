@@ -45,8 +45,6 @@ In questo tutorial ti guideremo passo passo attraverso una soluzione pratica che
 
 Se li hai, immergiamoci.
 
-![Estrai testo da immagine usando Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "estrai testo da immagine usando Aspose OCR")
-
 ## Passo 1 – Carica l'immagine per OCR
 
 La prima cosa da fare è fornire al motore OCR qualcosa da leggere. Aspose OCR supporta diversi formati, ma PNG è una scelta comune per screenshot e grafiche scannerizzate.

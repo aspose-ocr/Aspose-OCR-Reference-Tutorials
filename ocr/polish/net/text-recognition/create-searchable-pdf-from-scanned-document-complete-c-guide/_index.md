@@ -40,8 +40,6 @@ W tym tutorialu przejdziemy przez cały proces — jak **rozpoznać tekst w PDF*
 
 To wszystko — bez zewnętrznych usług, bez nieporęcznych narzędzi wiersza poleceń. Zanurzmy się.
 
-![Utwórz przykład przeszukiwalnego PDF](https://example.com/create-searchable-pdf.png "przykład przeszukiwalnego pdf")
-
 ## Krok 1 – Utwórz projekt i zainstaluj Aspose.OCR
 
 Zanim napiszesz jakikolwiek kod, utwórz nowy projekt konsolowy i dodaj pakiet Aspose.OCR:

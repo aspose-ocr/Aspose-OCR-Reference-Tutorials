@@ -233,8 +233,6 @@ mixed-ocr-demo/
 
 Het volledige projectoverzicht in het artikel maakt het voor lezers eenvoudig om de structuur in hun IDE te kopiëren en direct uit te voeren.
 
-![voorbeeld uitvoer gemengde taal OCR](https://example.com/assets/mixed-ocr-output.png "voorbeeld uitvoer gemengde taal OCR")
-
 *Afbeeldingsalt‑tekst:* voorbeeld uitvoer gemengde taal OCR – toont Engelse en Malayalam‑tekst die uit dezelfde afbeelding is gehaald.
 
 ## Samenvatting & volgende stappen

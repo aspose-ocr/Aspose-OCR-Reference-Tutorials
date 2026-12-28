@@ -37,8 +37,6 @@ Proč je to důležité? Protože skóre důvěry vám umožní automaticky filt
 
 ---
 
-![Extrahování textu z PDF pomocí Aspose OCR](https://example.com/placeholder-image.jpg "extrahování textu z pdf")
-
 *Popisek obrázku: “extrahování textu z pdf pomocí Aspose OCR engine v Pythonu”*
 
 ## Krok 1 – Instalace a import Aspose OCR

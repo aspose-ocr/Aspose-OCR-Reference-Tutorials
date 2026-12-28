@@ -32,8 +32,6 @@ url: /hi/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 
 > **Pro tip:** यदि आपको केवल कुछ शब्द साफ़ करने की ज़रूरत है, तो तेज़ मॉडल आमतौर पर समय और GPU मेमोरी दोनों बचाता है। भारी मॉडल को बड़े पैमाने पर प्रोसेसिंग के लिए रखें।
 
-![Aspose OCR AI मॉडलों का उपयोग करके OCR को कैसे सुधारें, यह दर्शाने वाला वर्कफ़्लो आरेख](https://example.com/ocr-correction-workflow.png "Aspose AI मॉडलों का उपयोग करके OCR को कैसे सुधारें, यह दर्शाने वाला आरेख")
-
 ## आप क्या सीखेंगे
 
 - एक नई Python पर्यावरण में **Aspose OCR AI** को सेट अप करने का तरीका।  

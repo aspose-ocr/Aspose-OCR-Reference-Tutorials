@@ -59,8 +59,6 @@ url: /hi/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 नीचे एक त्वरित डायग्राम है जो डेटा फ्लो को दर्शाता है:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="Aspose OCR का उपयोग करके C# में इमेज से टेक्स्ट निकालना"}
-
 *डायग्राम केवल दर्शनीय है; वास्तविक कार्य कोड करता है।*
 
 ## इमेज से टेक्स्ट निकालना – मुख्य अवधारणाएँ

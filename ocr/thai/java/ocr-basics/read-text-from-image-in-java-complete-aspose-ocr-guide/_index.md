@@ -155,7 +155,6 @@ Aspose OCR ถือแต่ละหน้าว่าเป็นภาพภ
 
 การรันนี้จะ **recognize text from picture** ไฟล์, **convert image to text**, และสุดท้าย **perform OCR on PNG** (หรือรูปแบบที่รองรับ) พร้อมเขียนทุกอย่างลงใน `ocr-output.txt`
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *ภาพด้านบนเป็นเพียงการอธิบายแนวคิดการสกัดข้อความจากรูปภาพ; งาน OCR จริงทำในโค้ด*

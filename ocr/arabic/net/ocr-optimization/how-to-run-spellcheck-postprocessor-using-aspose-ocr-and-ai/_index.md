@@ -76,8 +76,6 @@ url: /ar/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 
 ستنتهي بتطبيق وحدة تحكم قابل للتنفيذ يطبع النص المصحح من OCR إلى وحدة التحكم.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="مخطط يوضح كيفية تشغيل معالج ما بعد التدقيق الإملائي على نتائج OCR باستخدام Aspose OCR"}
-
 ## الخطوة 1: تثبيت حزم NuGet المطلوبة
 
 افتح مجلد المشروع في الطرفية ونفّذ:

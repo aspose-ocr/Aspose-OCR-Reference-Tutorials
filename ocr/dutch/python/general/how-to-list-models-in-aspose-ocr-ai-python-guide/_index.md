@@ -225,6 +225,4 @@ Volgende stappen? Probeer het standaardmodel te vervangen door een handgeschreve
 
 Veel plezier met coderen, en moge je modellijst altijd up‑to‑date zijn! 
 
-![Screenshot van modellen vermelden](https://example.com/images/how-to-list-models.png "Modellen vermelden")
-
 *Afbeeldingsalt‑tekst:* **screenshot van modellen vermelden** (voldoet aan de primaire trefwoordvereiste).

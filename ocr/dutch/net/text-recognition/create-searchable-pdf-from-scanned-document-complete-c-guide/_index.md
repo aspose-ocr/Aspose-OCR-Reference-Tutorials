@@ -37,8 +37,6 @@ In deze tutorial lopen we het volledige proces door—hoe je **PDF‑tekst herke
 
 Dat is alles—geen externe services, geen rommelige command‑line tools. Laten we beginnen.
 
-![Voorbeeld van doorzoekbare PDF maken](https://example.com/create-searchable-pdf.png "voorbeeld van doorzoekbare pdf maken")
-
 ## Stap 1 – Zet je project op en installeer Aspose.OCR
 
 Voordat je enige code schrijft, maak je een nieuw console‑project aan en voeg je het Aspose.OCR‑pakket toe:

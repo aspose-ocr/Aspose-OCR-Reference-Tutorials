@@ -211,8 +211,6 @@ Máte otázky nebo potřebujete pomoci s nastavením paměti pro konkrétní har
 
 ---
 
-![Aspose OCR Java Example diagram zobrazující tok od vstupu obrázku → GPU‑akcelerované OCR → výstup textu](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram aspose ocr java example")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.

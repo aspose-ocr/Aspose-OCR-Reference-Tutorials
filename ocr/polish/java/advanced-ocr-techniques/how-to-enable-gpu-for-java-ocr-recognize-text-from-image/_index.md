@@ -245,8 +245,6 @@ Wypróbuj to, dostosuj wstępną obróbkę obrazu i eksperymentuj z zadaniami ws
 
 ---
 
-![Diagram przedstawiający przyspieszony GPU pipeline OCR – jak włączyć GPU dla Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak włączyć gpu dla Java OCR")
-
 [Diagram przedstawiający przyspieszony GPU pipeline OCR – jak włączyć GPU dla Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak włączyć gpu dla Java OCR")
 
 ---

@@ -79,8 +79,6 @@ Verás cómo configurar el modelo de IA, habilitar descargas automáticas y obte
 
 Terminarás con una aplicación de consola ejecutable que imprime el texto OCR corregido en la consola.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagrama que muestra cómo ejecutar el postprocesador de corrección ortográfica en resultados de OCR usando Aspose OCR"}
-
 ## Paso 1: Instalar los paquetes NuGet requeridos
 
 Abre la carpeta de tu proyecto en una terminal y ejecuta:

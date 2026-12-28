@@ -220,5 +220,3 @@ Setiap hal ini dibangun di atas fondasi yang sama—**load image for OCR**, **se
 Kami telah menelusuri aplikasi konsol C# lengkap yang **enables GPU acceleration** untuk Aspose.OCR, **loads image for OCR**, **selects GPU device**, dan akhirnya **extracts text from receipt** dengan **recognizing text from image**. Kode siap dijalankan, konsep telah dijelaskan, dan Anda memiliki jalur yang jelas untuk memperluas solusi ini untuk pemrosesan batch atau ekstraksi data yang lebih mendalam.
 
 Cobalah dengan struk Anda sendiri, sesuaikan pengaturan bahasa, dan saksikan lonjakan performa. Jika Anda menemui kendala, silakan tinggalkan komentar—selamat coding! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

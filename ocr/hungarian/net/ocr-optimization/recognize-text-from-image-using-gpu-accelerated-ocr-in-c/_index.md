@@ -215,5 +215,3 @@ Most már tudod, hogyan **ismerj fel szöveget képről** egy **GPU‑gyorsítot
 Következő lépések? Próbáld meg összekapcsolni ezt a kódot egy PDF generátorral, hogy kereshető PDF‑eket hozz létre, vagy add a kinyert karakterláncokat egy természetes nyelvfeldolgozó csővezetéknek. Kísérletezhetsz a `GpuMode.Auto`‑val is, hogy az alkalmazásod alkalmazkodjon a GPU‑ nélküli környezetekhez.
 
 Boldog kódolást, és legyen az OCR futtatásod villámgyors!
-
-![szövegfelismerés képről példa](https://example.com/ocr-demo.png "szövegfelismerés képről GPU‑gyorsított OCR használatával")

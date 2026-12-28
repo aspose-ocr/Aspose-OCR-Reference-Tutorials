@@ -60,8 +60,6 @@ url: /el/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 Παρακάτω υπάρχει ένα γρήγορο διάγραμμα που απεικονίζει τη ροή των δεδομένων:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR σε C#"}
-
 *Το διάγραμμα είναι καθαρά εικονογραφικό· ο κώδικας κάνει τη βαριά δουλειά.*
 
 ## Εξαγωγή Κειμένου από Εικόνα – Βασικές Έννοιες

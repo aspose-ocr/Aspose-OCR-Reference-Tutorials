@@ -48,8 +48,6 @@ Nie wymagana jest żadna zewnętrzna dokumentacja; wszystko, czego potrzebujesz,
 
 Jeśli masz to wszystko, zanurzmy się.
 
-![Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#](https://example.com/aspsoe-ocr-demo.png "wyodrębnić tekst z obrazu przy użyciu Aspose OCR")
-
 ## Krok 1 – Załaduj obraz do OCR
 
 Pierwszą rzeczą, którą musisz zrobić, jest dostarczenie silnikowi OCR czegoś do odczytania. Aspose OCR obsługuje różne formaty, ale PNG jest popularnym wyborem dla zrzutów ekranu i zeskanowanych grafik.

@@ -49,8 +49,6 @@ Pokud jste někdy zkusili běžný OCR engine a na rukopisných poznámkách vá
 
 ---
 
-![diagram průběhu OCR](https://example.com/ocr-workflow.png "jak spustit OCR")
-
 *Popisek obrázku: diagram průběhu OCR*
 
 ---

@@ -235,5 +235,3 @@ A partir de aquí podrías explorar:
 Pruébalo, ajusta la configuración a tu hardware y deja que los PDFs buscables hagan el trabajo pesado por ti. ¡Feliz codificación!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Ejemplo de crear PDF buscable"){: alt="diagrama del flujo de crear PDF buscable"}

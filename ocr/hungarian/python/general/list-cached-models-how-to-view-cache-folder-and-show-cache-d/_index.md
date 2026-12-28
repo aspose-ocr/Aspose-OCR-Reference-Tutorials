@@ -200,8 +200,6 @@ Futtasd, és azonnal megjelenik mind a **list cached models**, mind a gyorsító
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – konzolkimenet, amely a gyorsítótárban lévő modellek nevét és a gyorsítótár könyvtár útvonalát mutatja.*
 
 ## Conclusion

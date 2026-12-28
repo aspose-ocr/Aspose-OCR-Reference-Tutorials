@@ -238,6 +238,4 @@ Artık Aspose OCR for Java kullanarak **görüntüden tablo çıkarma** dosyalar
 
 Düşük çözünürlüklü fişleri nasıl ele alacağınız ya da toplu işleme nasıl ölçeklendireceğiniz hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!  
 
-![Görüntüden tablo çıkarma örneği](https://example.com/assets/extract-tables-from-image.png "Görüntüden tablo çıkarma – örnek çıktı")
-
 ---

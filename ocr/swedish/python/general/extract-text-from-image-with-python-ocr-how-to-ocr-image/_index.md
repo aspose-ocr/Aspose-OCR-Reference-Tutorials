@@ -159,7 +159,6 @@ print(recognized_text)
 ```
 
 *Bildexempel:*  
-![Extrahera text från bild exempelutdata](https://example.com/ocr-output.png "Extrahera text från bild exempelutdata")
 
 > **Obs:** `print`‑anropet använder UTF‑8‑kodning som standard i modern Python, så du bör se specialtecken korrekt i de flesta terminaler. Om du får förvrängd utdata, ställ in din konsol på UTF‑8 eller skriv strängen till en fil med `encoding='utf-8'`.
 

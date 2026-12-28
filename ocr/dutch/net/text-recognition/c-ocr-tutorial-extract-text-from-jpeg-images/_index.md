@@ -38,8 +38,6 @@ In deze gids geven we je een complete, kant‑klaar werkende oplossing. Je leert
 
 Dat is alles. Als je Visual Studio al hebt, open een nieuw console‑project en je bent klaar om te copy‑pasten.
 
-![c# OCR tutorial voorbeeld dat een bonafbeelding verwerkt](https://example.com/placeholder.jpg "c# OCR tutorial voorbeeld")
-
 *(Alt‑tekst: c# OCR tutorial – screenshot van OCR‑engine die een bonafbeelding verwerkt)*
 
 ## Stap 1 – Maak en configureer de OCR‑engine (c# OCR tutorial basis)

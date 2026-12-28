@@ -204,7 +204,6 @@ Thank you for your purchase!
 Falls Sie einen leeren String erhalten, überprüfen Sie, ob die Bilder **erkennbaren Text** enthalten (klarer Kontrast, kein Foto von einem unscharfen Schild). Aspose OCR funktioniert am besten mit hochqualitativen Scans – denken Sie an 300 dpi oder mehr.
 
 > **Image example**  
-> ![Beispielausgabe Text aus PNG erkennen](https://example.com/ocr-output.png "Text aus PNG erkennen – Konsolenausgabe")
 
 ---
 

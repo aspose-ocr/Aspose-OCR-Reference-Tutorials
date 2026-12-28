@@ -37,8 +37,6 @@ url: /hi/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 कोई जटिल प्री‑रिक्विज़िट नहीं—बस .NET 6 (या बाद का) और Aspose OCR लाइसेंस (टेस्टिंग के लिए फ्री ट्रायल चलती है)। चलिए शुरू करते हैं।
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## प्री‑रिक्विज़िट्स
 
 | Requirement | Why it matters |

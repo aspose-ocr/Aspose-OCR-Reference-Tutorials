@@ -192,5 +192,3 @@ Anda kini memiliki solusi end‑to‑end yang jelas untuk **cara melakukan OCR**
 Apa selanjutnya? Cobalah mengganti model Inggris dengan bahasa lain, bereksperimen dengan format gambar yang berbeda, atau integrasikan payload JSON ke dalam indeks pencarian. Tidak ada batasan, dan dengan blok bangunan ini Anda siap menghadapi tantangan ekstraksi teks apa pun yang datang.
 
 Selamat coding, semoga hasil OCR Anda selalu akurat! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

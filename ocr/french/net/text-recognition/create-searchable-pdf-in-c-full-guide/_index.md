@@ -39,8 +39,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 Pas de prérequis compliqués — juste .NET 6 (ou ultérieur) et une licence Aspose OCR (l'essai gratuit suffit pour les tests). Plongeons‑y.
 
-![Exemple de création de PDF consultable](https://example.com/image.png "Exemple de création de PDF consultable")
-
 ## Prérequis
 
 | Exigence | Pourquoi c'est important |

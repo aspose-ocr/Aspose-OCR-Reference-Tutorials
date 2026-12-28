@@ -47,8 +47,6 @@ url: /hi/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "जावा में OCR का उपयोग – प्रक्रिया का दृश्य अवलोकन")
-
 *Image alt text: जावा में OCR का उपयोग – लोडिंग, पहचान और टेक्स्ट आउटपुट का दृश्य अवलोकन.*
 
 ---

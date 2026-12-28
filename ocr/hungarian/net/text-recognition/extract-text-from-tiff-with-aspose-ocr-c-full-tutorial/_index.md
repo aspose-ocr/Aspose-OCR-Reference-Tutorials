@@ -250,5 +250,3 @@ Mindezek a kiterjesztések visszavezetnek a **szöveg kinyerése TIFF‑ből** h
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkozol, írj egy megjegyzést alul – a lehető legjobban segítek finomhangolni az OCR csővezetéked.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

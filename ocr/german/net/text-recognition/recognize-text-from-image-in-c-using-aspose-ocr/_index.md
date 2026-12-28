@@ -207,8 +207,6 @@ Sie sollten den erkannten Text in der Konsole sehen, was bestätigt, dass **Text
 
 ## Bonus: Visuelle Hilfe
 
-![Diagramm, das den Ablauf von PNG → benutzerdefiniertes ONNX‑Modell → Aspose OCR‑Engine → Konsolenausgabe zeigt](https://example.com/ocr-flow.png "Diagramm zum Erkennen von Text aus Bild")
-
 *Alt‑Text:* *Diagramm zum Erkennen von Text aus Bild, das zeigt, wie ein PNG durch ein benutzerdefiniertes ONNX‑Modell mit Aspose OCR verarbeitet wird.*
 
 ## Fazit

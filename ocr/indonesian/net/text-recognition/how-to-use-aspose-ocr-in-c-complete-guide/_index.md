@@ -188,5 +188,3 @@ Anda sekarang tahu **how to use Aspose** untuk melakukan OCR di C#, mulai dari m
 Silakan bereksperimen: ganti paket bahasa, beri halaman PDF, atau hubungkan kode ke layanan yang lebih besar. Pola inti tetap sama—buat engine, atur offline, pilih bahasa yang tepat, kenali, dan baca output.
 
 Ada pertanyaan tentang menangani skrip lain atau menskalakan ini ke ratusan gambar? Tinggalkan komentar, dan selamat coding!  
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")

@@ -156,8 +156,6 @@ Batch result:
 
 ## Visual Overview (optional)
 
-![배치 OCR 워크플로우 다이어그램](https://example.com/ocr-workflow.png "배치 OCR 워크플로우")
-
 *다이어그램은 파일 탐색 → 배치 생성 → 병렬 실행 → 결과 집계 흐름을 보여줍니다.*
 
 ## Full Script You Can Copy‑Paste

@@ -252,6 +252,4 @@ Masz pytania dotyczące skalowania, licencjonowania lub integracji z chmurą? Zo
 
 ---
 
-![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
-
 *Tekst alternatywny obrazu: Diagram przedstawiający przepływ OCR od pliku TIFF do wyodrębnionego tekstu* 

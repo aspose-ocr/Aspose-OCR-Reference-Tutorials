@@ -286,4 +286,3 @@ Next, try extending the tutorial: add a table of contents, embed the original sc
 --- 
 
 *說明工作流程的圖示（alt text: “如何使用 Aspose OCR 與 ePub 函式庫從掃描圖像建立 epub”）*
-![如何使用 Aspose OCR 與 ePub 函式庫從掃描圖像建立 epub](https://example.com/placeholder-image.png)

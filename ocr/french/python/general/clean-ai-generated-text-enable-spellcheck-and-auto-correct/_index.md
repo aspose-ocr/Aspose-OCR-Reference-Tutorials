@@ -170,8 +170,6 @@ Cela maintient une faible utilisation de la mémoire tout en conservant la même
 
 Voici un diagramme de flux simple illustrant le processus du résultat brut au texte nettoyé.
 
-![workflow de texte AI généré propre](https://example.com/images/clean-ai-text-workflow.png "Diagramme montrant comment la sortie brute d'AI passe par le post‑processor de vérification orthographique pour devenir un clean ai generated text")
-
 *Texte alternatif :* workflow de texte AI généré propre
 
 ## Récapitulatif : pourquoi c’est important

@@ -156,8 +156,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Aşağıda hızlı bir önce‑ve‑sonra illüstrasyonu (gerçek çıktınız farklı olabilir).
 
-![Görüntü Üzerinde OCR Sonucu](https://example.com/ocr-before-after.png "Görüntü Üzerinde OCR – ön işlenmiş vs orijinal")
-
 *Alt metin:* “Görüntü Üzerinde OCR – orijinal gürültülü taramanın ve OCR için hazır ön işlenmiş sürümün karşılaştırması”.
 
 ## ## Özet: Tam Çalışan Örnek

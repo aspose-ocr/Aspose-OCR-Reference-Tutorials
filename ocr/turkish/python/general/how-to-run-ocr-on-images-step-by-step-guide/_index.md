@@ -196,5 +196,3 @@ Artık **how to run OCR**'ı herhangi bir resimde, resmi yüklemekten metin çı
 Bir sonraki meydan okumaya hazır mısınız? **extract text from image**'ı aranabilir bir veritabanına entegre etmeyi deneyin ya da alanınıza özel özelleştirilmiş post‑processing kurallarıyla deney yapın. Gökyüzü sınırdır ve doğru pipeline ile bir yazım hatasının tekrar kaçmasına nadiren şahit olursunuz.
 
 Kodlamanın tadını çıkarın! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

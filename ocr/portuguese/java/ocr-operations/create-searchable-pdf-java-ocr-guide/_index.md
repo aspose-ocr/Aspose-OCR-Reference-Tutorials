@@ -236,5 +236,3 @@ A partir daqui você pode explorar:
 Experimente, ajuste as configurações ao seu hardware e deixe os PDFs pesquisáveis fazerem o trabalho pesado por você. Feliz codificação!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Exemplo de Create searchable PDF"){: alt="diagrama de fluxo de pdf pesquisável"}

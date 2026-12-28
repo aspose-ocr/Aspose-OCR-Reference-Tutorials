@@ -181,8 +181,6 @@ Wenn Sie einen Fehler wie *401 Unauthorized* erhalten, prüfen Sie, ob Ihr API�
 
 ## Visuelle Übersicht
 
-![Diagramm, das den Ablauf von Bilddatei → OCR‑Client → JSON‑Antwort → benutzerdefinierte Verarbeitung → endgültige JSON‑Ausgabe zeigt](https://example.com/ocr-flow-diagram.png "Bild in JSON konvertieren")
-
 *Alt‑Text:* *Flussdiagramm „Bild in JSON konvertieren“, das die in diesem Tutorial behandelten Schritte veranschaulicht.*
 
 ## Zusammenfassung

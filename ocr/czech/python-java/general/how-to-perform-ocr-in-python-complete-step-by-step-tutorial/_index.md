@@ -41,8 +41,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který ukazuje **jak prové
 
 ---  
 
-![příklad provedení OCR](https://example.com/ocr-demo.png "jak provést OCR v Pythonu – zobrazený rozpoznaný text")  
-
 *Alternativní text obrázku: jak provést OCR v Pythonu – ukázkový výstup*  
 
 ## Krok 1 – Aktivace zkušební licence (není potřeba cesta k souboru)  

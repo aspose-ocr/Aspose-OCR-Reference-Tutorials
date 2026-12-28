@@ -227,5 +227,3 @@ Anda kini memiliki fondasi yang kuat untuk tugas **recognize image text**—baik
 Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar, dan kami akan memecahkan masalah bersama. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!  
 
 ---
-
-![tutorial c# ocr mengekstrak teks Arab dari gambar](https://example.com/placeholder-image.jpg "tutorial c# ocr – ekstrak teks Arab dari gambar")

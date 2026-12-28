@@ -195,8 +195,6 @@ public static class CyrillicOcrDemo
 
 Jalankan `CyrillicOcrDemo.RecognizeCyrillic();` dari `Main()` dan Anda akan melihat karakter Cyrillic yang diekstrak tercetak di konsol.
 
-![Contoh ekstrak teks dari gambar](https://example.com/ocr-screenshot.png "Tangkapan layar yang menunjukkan ekstrak teks dari gambar menggunakan Aspose OCR")
-
 *Teks alt gambar: “Tangkapan layar yang menunjukkan ekstrak teks dari gambar menggunakan Aspose OCR”* – ini memenuhi persyaratan alt gambar untuk kata kunci utama.
 
 ## Menangani Kasus Edge Umum

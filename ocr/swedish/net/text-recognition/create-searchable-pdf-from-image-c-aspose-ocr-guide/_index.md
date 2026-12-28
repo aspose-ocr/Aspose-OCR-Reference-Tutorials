@@ -215,8 +215,6 @@ Dessa justeringar säkerställer att **extract text from image** fungerar pålit
 
 ## Visuellt resultat
 
-![Sökbar PDF skapad med Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Skärmdumpen ovan visar en PDF där bilden är synlig, men textlagret kan sökas.*
 
 ## Slutsats

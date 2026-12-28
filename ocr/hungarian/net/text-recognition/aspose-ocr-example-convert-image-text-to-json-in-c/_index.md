@@ -216,8 +216,6 @@ A példa egyetlen képre fókuszál, de könnyen bejárhatod az egyes oldalak k�
 - **JSON size:** Ha csak a szövegre van szükséged, hagyd el a `Regions` tulajdonságot, hogy a payload kicsi maradjon.  
 - **Version check:** Ez a tutorial az Aspose.OCR 23.9.0‑val lett tesztelve; az újabb verziók ugyanazt az API‑felületet tartják, de mindig nézd meg a kiadási jegyzeteket a töréspontokért.
 
-![Minta OCR JSON kimenet – aspose ocr példa](https://example.com/sample-ocr-json.png "aspose ocr példa JSON előnézet")
-
 ## Következtetés
 
 Áttekintettünk egy komplett **aspose ocr example**-t, amely beolvassa a képet, kinyeri a szöveget, és a eredményt egy JSON fájlba írja tiszta C# használatával. A megoldás önálló, production‑kész, és könnyen bővíthető—legyen szó nyelvtámogatás hozzáadásáról, megbízhatósági küszöbök finomhangolásáról, vagy a JSON downstream szolgáltatásba való betáplálásáról.

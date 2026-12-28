@@ -207,8 +207,6 @@ python automatic_language_detection_ocr.py
 
 ## 可视化概览
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* 自动语言检测示例输出，显示检测到的语言代码和提取的多语言文本。
 
 ---

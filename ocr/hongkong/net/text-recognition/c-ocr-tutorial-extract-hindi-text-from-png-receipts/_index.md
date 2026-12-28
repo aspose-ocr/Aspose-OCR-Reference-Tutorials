@@ -194,8 +194,6 @@ if (amountMatch.Success)
 
 ## 圖片說明
 
-![c# OCR 教學：從 PNG 收據讀取印地語文字](https://example.com/placeholder-image.png "c# OCR 教學 – 從 PNG 收據讀取文字")
-
 *此截圖顯示印地語收據在 OCR 轉換前後的樣子。*
 
 ---

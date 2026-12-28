@@ -45,8 +45,6 @@ url: /ko/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-ful
 
 아래에서는 프로세스를 논리적인 단계로 나눕니다. 각 단계는 명확한 제목, 코드 스니펫, 그리고 해당 호출이 왜 필요한지 설명하는 짧은 “왜” 단락을 포함합니다.
 
-![이미지 기울기 보정 예시](https://example.com/deskew-demo.png "이미지 기울기 보정")
-
 ### 단계 1: OCR 엔진 설정
 
 먼저 `OcrEngine` 인스턴스를 생성합니다. `using` 블록은 적절한 해제를 보장하여 작업이 끝나는 즉시 네이티브 리소스를 해제합니다.

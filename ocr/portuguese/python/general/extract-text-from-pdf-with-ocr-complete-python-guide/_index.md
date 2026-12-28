@@ -38,8 +38,6 @@ Por que isso importa? Porque as pontuações de confiança permitem filtrar resu
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extract text from pdf")
-
 *Image alt text: “extract text from pdf using Aspose OCR engine in Python”*
 
 ## Etapa 1 – Instalar e Importar Aspose OCR

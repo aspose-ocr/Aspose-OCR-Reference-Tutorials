@@ -240,5 +240,3 @@ Härifrån kan du utforska:
 - Skala lösningen med ett kö‑system för batch‑behandling av tusentals bilder.
 
 Ge det ett försök, justera parametrarna, och låt AI:n göra det tunga arbetet för dina OCR‑projekt. Lycka till med kodandet!  
-
-![Diagram som visar OCR‑motorn som matar in en bild, sedan skickar råresultat till AI‑postprocessorn, slutligen producerar korrigerad text – hur man kör OCR med Aspose och post‑processar](https://example.com/ocr-postprocess-diagram.png)

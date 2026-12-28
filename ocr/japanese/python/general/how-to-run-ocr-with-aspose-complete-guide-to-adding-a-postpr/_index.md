@@ -241,5 +241,3 @@ A: 各ページを画像に変換（例: `pdf2image` 使用）し、同じ `ocr_
 - キューシステムで数千枚の画像をバッチ処理するようにスケールアウトする  
 
 ぜひ試してパラメータを調整し、AI に OCR プロジェクトの重い作業を任せてみてください。ハッピーコーディング！
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

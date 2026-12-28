@@ -195,8 +195,6 @@ class Program
 
 ---
 
-![顯示從掃描影像 → OCR 引擎 → 具嵌入字型的 PDF/A‑2b 流程圖](https://example.com/flow-diagram.png "create searchable pdf 工作流程")
-
 *圖片替代文字：create searchable pdf 工作流程圖，說明 OCR、字型嵌入與 PDF/A‑2b 輸出。*
 
 ---

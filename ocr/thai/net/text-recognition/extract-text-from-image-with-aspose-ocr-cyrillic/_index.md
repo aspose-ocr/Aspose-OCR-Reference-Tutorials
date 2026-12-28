@@ -193,8 +193,6 @@ public static class CyrillicOcrDemo
 
 เรียก `CyrillicOcrDemo.RecognizeCyrillic();` จาก `Main()` แล้วคุณจะเห็นอักขระซิริลิกที่ดึงออกมาถูกพิมพ์บนคอนโซล
 
-![ตัวอย่างการดึงข้อความจากรูปภาพ](https://example.com/ocr-screenshot.png "ภาพหน้าจอแสดงการดึงข้อความจากรูปภาพโดยใช้ Aspose OCR")
-
 *Image alt text: “Screenshot showing extract text from image using Aspose OCR”* – this satisfies the image‑alt requirement for the primary keyword.
 
 ## การจัดการกรณีขอบที่พบบ่อย

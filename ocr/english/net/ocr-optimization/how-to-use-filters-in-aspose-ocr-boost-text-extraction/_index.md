@@ -161,8 +161,6 @@ You should see something very close to that, with minimal misspellings. Without 
 
 ## Visual Summary
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt text: Screenshot of OCR engine output showing extracted text after applying filters.*
 
 ---

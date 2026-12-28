@@ -59,8 +59,6 @@ Už jste se někdy zamysleli, jak **převést obrázky na text** bez ručního o
 
 V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které využívá `BatchRecognizer` z Aspose OCR k provedení **dávkového zpracování OCR**, připojení k událostem postupu a nakonec **výstupu první řádky textu** pro každý obrázek. Žádné zbytečnosti, jen kód, který můžete vložit do konzolové aplikace a spustit ještě dnes.
 
-> ![převod obrázků na text pomocí Aspose OCR](https://example.com/convert-images-to-text.png "Illustration of converting images to text with Aspose OCR")
-
 ## Co se naučíte
 
 - Jak nastavit OCR engine Aspose v projektu C#.  

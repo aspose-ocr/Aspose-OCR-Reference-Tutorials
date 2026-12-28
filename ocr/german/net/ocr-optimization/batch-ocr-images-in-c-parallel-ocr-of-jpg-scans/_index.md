@@ -210,5 +210,3 @@ We’ve just demonstrated a clean, **batch OCR images** workflow that **extracts
 Ready for the next step? Try swapping the language to French, add PDF‑to‑image conversion, or store the OCR text in a database. The pattern stays the same: initialise once, feed a list, and let Aspose do the heavy lifting in parallel.
 
 Got questions or want to share your own tweaks? Drop a comment below, and happy coding! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

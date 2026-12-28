@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alt text:* **příklad rozpoznání textového obrázku** z C# OCR konzolové aplikace.
 
 ---

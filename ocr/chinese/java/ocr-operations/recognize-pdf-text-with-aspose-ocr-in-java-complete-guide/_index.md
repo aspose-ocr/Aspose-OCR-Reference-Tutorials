@@ -36,8 +36,6 @@ url: /zh/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 
 就是这样。无需重量级 OCR 引擎，也不需要本地二进制文件，纯 Java 即可。
 
-![OCR 过程识别 PDF 文本的示意图](https://example.com/ocr-flow.png "OCR 过程识别 PDF 文本的示意图")
-
 *图片说明：展示 Aspose OCR 如何从扫描页中识别 PDF 文本的示意图。*
 
 ## 步骤实现

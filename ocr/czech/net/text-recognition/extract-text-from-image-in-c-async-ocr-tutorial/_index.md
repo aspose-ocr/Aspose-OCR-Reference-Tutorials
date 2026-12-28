@@ -46,8 +46,6 @@ In this tutorial we’ll show you exactly how to **extract text from image** usi
 
 No additional libraries are required—Aspose handles the heavy lifting.
 
-![Příklad extrakce textu z obrázku](https://example.com/ocr-result.png "Snímek obrazovky ukazující extrahovaný text – extrakce textu z obrázku")
-
 ## Step 1 – Install Aspose.OCR and Set Up the Project
 
 Before we can **create OCR engine**, the library itself has to be available.

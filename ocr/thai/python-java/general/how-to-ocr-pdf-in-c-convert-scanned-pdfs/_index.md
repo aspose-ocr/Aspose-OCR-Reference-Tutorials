@@ -196,5 +196,3 @@ namespace OcrPdfDemo
 ขั้นตอนต่อไป? ลองเชื่อมโยงเวิร์กโฟลว์นี้กับระบบจัดการเอกสาร หรือทดลองใช้ภาษาต่าง ๆ (`engine.Language = OcrLanguage.French;`) คุณยังสามารถสำรวจการประมวลผลเป็นชุดหลายไฟล์ในโฟลเดอร์—เพียงวนลูปขั้นตอนด้วยอินสแตนซ์ `engine` ใหม่ทุกครั้ง.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ PDF ของคุณสามารถค้นหาได้เสมอ! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

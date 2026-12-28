@@ -190,5 +190,3 @@ Most már tudod, **hogyan használjuk az Aspose-t** OCR végrehajtásához C#-ba
 Nyugodtan kísérletezz: cseréld ki a nyelvi csomagot, tölts be egy PDF oldalt, vagy csatlakoztasd a kódot egy nagyobb szolgáltatáshoz. Az alapminta változatlan marad – hozd létre a motort, állítsd offline módba, válaszd ki a megfelelő nyelvet, ismerd fel, és olvasd ki a kimenetet.
 
 Kérdésed van más írásrendszerek kezeléséről vagy arról, hogyan skálázható ez több száz képre? Írj egy megjegyzést, és jó kódolást!
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")

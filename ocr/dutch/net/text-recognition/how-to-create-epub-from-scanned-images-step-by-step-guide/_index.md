@@ -283,4 +283,3 @@ Probeer nu de tutorial uit te breiden: voeg een inhoudsopgave toe, embed de orig
 --- 
 
 *Afbeelding die de workflow illustreert (alt‑tekst: “hoe ePub te maken van gescande afbeelding met Aspose OCR en ePub bibliotheken”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

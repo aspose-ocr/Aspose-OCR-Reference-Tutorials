@@ -37,8 +37,6 @@ Dobrá zpráva: tento tutoriál vám ukáže připravené řešení, které **po
 
 To je vše—žádné extra binární soubory, žádné ruční manipulace s modelem. Pojďme na to.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## Krok 1: Importujte třídy Aspose OCR a nastavte prostředí
 
 Začínáme načtením potřebných tříd z knihovny Aspose OCR. Importování všeho najednou udržuje skript přehledný a usnadňuje odhalení chybějících závislostí.

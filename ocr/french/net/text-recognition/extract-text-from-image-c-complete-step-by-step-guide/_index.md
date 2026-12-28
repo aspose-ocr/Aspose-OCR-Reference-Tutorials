@@ -41,8 +41,6 @@ Dans ce tutoriel, nous allons parcourir une solution pratique en utilisant la bi
 
 **Prérequis** – vous avez besoin de .NET 6 ou supérieur, Visual Studio 2022 (ou tout éditeur de votre choix), et d’un fichier image que vous souhaitez traiter. Aucune expérience préalable en OCR n’est requise.
 
-![extract text from image c# example](https://example.com/placeholder.png "extract text from image c# screenshot")
-
 ## Étape 1 : Installer le package NuGet Aspose.OCR
 
 Avant d’écrire du code, la première chose à faire est d’ajouter la bibliothèque Aspose OCR à votre projet. Le package regroupe tous les modèles natifs et vous offre une API C# propre.

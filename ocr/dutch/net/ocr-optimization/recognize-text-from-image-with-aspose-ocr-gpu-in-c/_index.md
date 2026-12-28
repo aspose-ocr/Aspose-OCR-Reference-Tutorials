@@ -199,5 +199,3 @@ Je beschikt nu over een volledige, end‑to‑end oplossing om **tekst uit een a
 Vervolgens kun je **post‑processing** van de OCR‑output verkennen (spell‑checking, regex‑extractie van factuurnummers, enz.) of het resultaat integreren in een database voor doorzoekbare archieven. Als je nieuwsgierig bent naar andere formaten, probeer dan een JPEG of PNG in dezelfde pipeline te voeren – de API is formaat‑agnostisch.
 
 Heb je vragen over GPU‑selectie, taalpakketten, of opschalen naar honderden pagina’s per dag? Laat een reactie achter, en happy coding!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "recognize text from image using Aspose OCR GPU engine")

@@ -301,8 +301,6 @@ namespace ImageToEpubDemo
 
 برمجة سعيدة، ولتكن تحويلات ePub سريعة وخالية من العيوب! 
 
-![Diagram showing the flow from image file → OCR engine → ePub output (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

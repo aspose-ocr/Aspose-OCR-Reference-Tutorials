@@ -233,8 +233,6 @@ mixed-ocr-demo/
 
 記事内にプロジェクト全体の構成を示すことで、読者は IDE にコピーしてすぐに実行できます。
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *画像の代替テキスト:* mixed language OCR example output – 同一画像から抽出された英語とマラヤーラム語のテキストを示す。
 
 ## まとめと次のステップ

@@ -217,8 +217,6 @@ Příklad se zaměřuje na jeden obrázek, ale můžete projít každou stránku
 - **Velikost JSON:** Pokud potřebujete jen text, vynechte vlastnost `Regions`, aby byl payload malý.  
 - **Kontrola verze:** Tento tutoriál byl testován s Aspose.OCR 23.9.0; novější verze zachovávají stejné API, ale vždy si prohlédněte poznámky k vydání kvůli možným breaking changes.
 
-![Ukázkový výstup OCR JSON – aspose ocr example](https://example.com/sample-ocr-json.png "Náhled JSON aspose ocr example")
-
 ## Závěr
 
 Prošli jsme kompletním **aspose ocr example**, který načte obrázek, extrahuje jeho text a zapíše výsledek do JSON souboru pomocí čistého C#. Řešení je samostatné, připravené do produkce a snadno rozšiřitelné—ať už chcete přidat podporu jazyků, upravit prahy důvěry, nebo předat JSON do následné služby.

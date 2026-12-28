@@ -176,8 +176,6 @@ Nyní máte kompletní **c# ocr example**, který nejen zlepšuje přesnost, ale
 
 Níže je rychlý diagram, který ilustruje tok od surového obrázku k vyčištěnému textu.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – diagram předzpracování ukazující kroky deskew a denoise**
 
 ## Často kladené otázky

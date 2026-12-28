@@ -175,8 +175,6 @@ Nu har du ett komplett **c# ocr example** som inte bara förbättrar noggrannhet
 
 Nedan är ett snabbt diagram som illustrerar flödet från rå bild till rensad text.  
 
-![how to improve OCR example – förbehandlingsflödesdiagram](https://example.com/ocr-flowchart.png)
-
 ## Vanliga frågor
 
 **Q: Fungerar detta med JPEG‑ eller PNG‑filer?**  

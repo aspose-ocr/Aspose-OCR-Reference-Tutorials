@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Känn dig fri att ersätta `multilang_page.png` med vilken bild som helst som innehåller text på andra språk—tack vare **auto detect language OCR**, kommer skriptet fortfarande ge dig en rimlig språktagg och motsvarande text.
 
-![Exempel på extrahering av text från bild](https://example.com/ocr-sample.png "Extrahera text från bild")
-
 ## Slutsats
 
 Du vet nu exakt **hur man extraherar OCR‑text** från en bild, hur man aktiverar **auto detect language OCR**, och hur man hanterar **multilingual image OCR**‑scenarier med minimal kod. Genom att skapa en OCR‑motorninstans, slå på automatisk språkdetection och anropa `recognize_image` kan du pålitligt hämta både språkidentifieraren och den råa texten.

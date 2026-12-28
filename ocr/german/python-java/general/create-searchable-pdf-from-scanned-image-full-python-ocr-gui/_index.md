@@ -54,8 +54,6 @@ Vorkenntnisse in OCR sind nicht erforderlich – nur eine funktionierende Python
 
 Unten sehen Sie ein hoch‑level Diagramm der Schritte, die wir implementieren werden.  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt‑Text: Diagramm des Workflows zum Erstellen eines durchsuchbaren PDFs, das Engine‑Initialisierung, Bild‑Laden, OCR‑Erkennung, PDF‑Konvertierung und Dateischreiben zeigt.*
 
 ---

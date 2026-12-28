@@ -258,8 +258,6 @@ Co dál? Zkuste změnit jazyk na francouzštinu, experimentujte s `Region` pro z
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, neváhejte zanechat komentář níže. Šťastné programování! 
 
-![Extrahování textu z obrázku pomocí Aspose OCR v C#](https://example.com/placeholder-image.png "Extrahování textu z obrázku pomocí Aspose OCR v C#")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

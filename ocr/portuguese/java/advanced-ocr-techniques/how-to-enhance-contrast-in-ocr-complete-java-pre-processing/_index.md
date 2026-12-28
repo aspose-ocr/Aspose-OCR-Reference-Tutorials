@@ -153,8 +153,6 @@ Se o resultado ainda parecer borrado, considere ajustar os parâmetros do `Contr
 
 Ver para crer. Abaixo está uma ilustração placeholder que compara o arquivo original com a versão processada. O texto alternativo menciona explicitamente a palavra‑chave principal para SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Se você executar o código na sua própria imagem, notará o mesmo aumento dramático na legibilidade.*
 
 ---

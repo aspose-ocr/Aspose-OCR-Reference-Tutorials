@@ -246,5 +246,3 @@ namespace TiffOcrDemo
 ---
 
 *祝编码愉快！如果遇到任何奇怪的问题，欢迎在下方留言，我会尽力帮助你微调 OCR 流程。* 
-
-![使用 Aspose OCR 从 TIFF 提取文本](https://example.com/images/extract-text-from-tiff.png "使用 Aspose OCR 从 TIFF 提取文本")

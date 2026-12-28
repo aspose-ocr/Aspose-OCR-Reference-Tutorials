@@ -174,8 +174,6 @@ Absoluut. Plaats de laad‑ en herkenningslogica in een `foreach (var file in Di
 
 ## Visueel overzicht
 
-![Diagram dat offline OCR‑stroom toont – tekst uit afbeelding extraheren → afbeelding voor OCR laden → tekst uit png herkennen → tekst output](https://example.com/ocr-flow.png "Workflow voor tekst uit afbeelding extraheren")
-
 *De illustratie benadrukt de vier belangrijkste fasen die in deze gids worden behandeld.*
 
 ## Conclusie

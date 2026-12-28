@@ -194,5 +194,3 @@ Masz teraz klarowne, kompleksowe rozwiązanie **jak wykonać OCR** w C# i **wyod
 Co dalej? Spróbuj zamienić model angielski na inny język, poeksperymentuj z różnymi formatami obrazów lub zintegrować ładunek JSON z indeksem wyszukiwania. Niebo jest granicą, a dzięki tym elementom budulcowym jesteś gotów podjąć każde wyzwanie związane z ekstrakcją tekstu.
 
 Miłego kodowania i niech wyniki OCR będą zawsze precyzyjne! 
-
-![Diagram ilustrujący, jak wykonać OCR w C# przy użyciu biblioteki Aspose OCR](https://example.com/ocr-diagram.png)

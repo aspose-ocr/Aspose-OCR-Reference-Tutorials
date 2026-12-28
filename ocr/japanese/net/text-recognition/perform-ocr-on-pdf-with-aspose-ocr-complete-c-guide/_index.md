@@ -162,8 +162,6 @@ Console.WriteLine("Searchable PDF created.");
 
 ---
 
-![検索可能 PDF を作成する OCR 変換フローを示す図](https://example.com/ocr-flow.png "PDF で OCR を実行するフローダイアグラム")
-
 *画像代替テキスト: PDF で OCR を実行するフローダイアグラム。スキャン PDF が検索可能 PDF に変換される様子を示しています。*
 
 ---

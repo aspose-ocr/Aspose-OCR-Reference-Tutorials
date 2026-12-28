@@ -248,6 +248,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 ---
 
-![從 TIFF 提取文字的 OCR 流程圖](https://example.com/placeholder-image.png "使用 Python 從 TIFF 提取文字")
-
 *Image alt text: 從 TIFF 提取文字的 OCR 流程圖*

@@ -190,8 +190,6 @@ Falls Sie den Rohtext ebenfalls benötigen – etwa für Indexierung, Analysen o
 
 Unten finden Sie ein einfaches Flussdiagramm, das jeden Schritt dem entsprechenden Code‑Block zuordnet. Es hilft Ihnen, zu visualisieren, wie das Eingabe‑PDF durch Vorverarbeitung, OCR und schließlich zur durchsuchbaren Datei wird.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
 *Alt‑Text enthält das Haupt‑Keyword, um die Bild‑SEO zu erfüllen.*
 
 ---

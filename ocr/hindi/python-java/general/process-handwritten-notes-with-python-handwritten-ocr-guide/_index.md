@@ -39,8 +39,6 @@ url: /hi/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![हस्तलिखित नोट्स प्रोसेस उदाहरण](https://example.com/handwritten-notes.png "हस्तलिखित नोट्स प्रोसेस")
-
 *Alt text: हस्तलिखित नोट्स प्रोसेस – OCR के लिए तैयार हस्तलिखित टेक्स्ट दिखाने वाली सैंपल इमेज.*
 
 ## हस्तलिखित नोट्स प्रोसेस करें: OCR इंजन सेटअप

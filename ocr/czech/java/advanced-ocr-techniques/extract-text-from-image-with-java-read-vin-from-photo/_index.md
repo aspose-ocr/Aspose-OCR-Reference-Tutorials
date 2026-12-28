@@ -265,7 +265,6 @@ Co dál? Zkuste integrovat tento úryvek do microservisu Spring Boot nebo předa
 
 Šťastné programování a ať je vaše OCR vždy krystalicky čisté!
 
-![extrahovat text z obrázku příklad](https://example.com/ocr-demo.png "extrahovat text z obrázku příklad")
 [extrahovat text z obrázku příklad](https://example.com/ocr-demo.png "extrahovat text z obrázku příklad")
 
 ---

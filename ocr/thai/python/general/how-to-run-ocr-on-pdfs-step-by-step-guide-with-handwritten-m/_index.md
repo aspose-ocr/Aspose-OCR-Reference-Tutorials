@@ -45,8 +45,6 @@ url: /th/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 หากคุณเคยลองใช้เครื่องมือ OCR ธรรมดาและได้ผลลัพธ์เป็นตัวอักษรไร้สาระบนบันทึกลายมือ, ธง “handwritten OCR mode” คือสิ่งที่เปลี่ยนเกมที่คุณขาด  
 และด้วยโมเดล Hugging Face, คุณจะได้รับการปรับแต่งระดับมืออาชีพโดยไม่ต้องออกจากสภาพแวดล้อม Python ของคุณ  
 
-![แผนผังการทำงานของการรัน OCR](https://example.com/ocr-workflow.png "how to run OCR")
-
 *ข้อความแทนภาพ: แผนผังการทำงานของการรัน OCR*
 
 ## ขั้นตอน 1: ติดตั้งแพคเกจที่จำเป็น

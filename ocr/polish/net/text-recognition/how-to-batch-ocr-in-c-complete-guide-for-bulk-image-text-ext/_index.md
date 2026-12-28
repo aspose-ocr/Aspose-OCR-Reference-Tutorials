@@ -40,8 +40,6 @@ W tym przewodniku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia pr
 
 **Wymagania wstępne** – Potrzebujesz .NET 6+ (lub .NET Framework 4.7.2+), Visual Studio 2022 lub dowolnego ulubionego IDE oraz ważnej licencji Aspose.OCR (bezpłatna wersja próbna działa w demonstracjach). Nie są wymagane żadne inne biblioteki zewnętrzne.
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## Krok 1: Zainstaluj Aspose.OCR i utwórz nowy projekt konsolowy
 
 Aby rozpocząć, dodaj pakiet NuGet Aspose.OCR do swojego projektu:

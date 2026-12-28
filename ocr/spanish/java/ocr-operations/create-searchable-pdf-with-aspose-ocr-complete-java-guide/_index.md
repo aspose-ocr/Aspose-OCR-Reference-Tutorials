@@ -250,8 +250,6 @@ Ahora puedes automatizar el procesamiento de recibos, archivar contratos escanea
 
 ¿Tienes más preguntas sobre **aspose ocr pdf** o quieres profundizar en la personalización de PDFs? ¡Deja un comentario y feliz codificación!  
 
-![ejemplo de pdf buscable creado](https://example.com/images/create-searchable-pdf.png "Captura de pantalla que muestra un PDF buscable generado por Aspose OCR")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

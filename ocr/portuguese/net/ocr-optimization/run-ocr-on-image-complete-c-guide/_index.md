@@ -79,8 +79,6 @@ Nenhum serviço externo é necessário — apenas uma biblioteca local e uma ima
 
 Se você não tem uma GPU, o código simplesmente retornará ao modo CPU — sem problemas.
 
-![Saída de exemplo de execução de OCR em imagem](https://example.com/ocr-output.png "Execução de OCR em imagem – saída de console de exemplo")
-
 *Texto alternativo: Saída de exemplo de execução de OCR em imagem mostrando o texto reconhecido do recibo.*
 
 ## Etapa 1: Executar OCR em Imagem – Configurando o Motor

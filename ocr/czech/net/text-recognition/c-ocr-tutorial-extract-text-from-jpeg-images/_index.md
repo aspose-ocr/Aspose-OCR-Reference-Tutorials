@@ -37,8 +37,6 @@ V tomto průvodci vám poskytneme kompletní, připravené řešení. Naučíte 
 
 To je vše. Pokud už máte Visual Studio, otevřete nový konzolový projekt a můžete kopírovat‑vkládat.
 
-![c# OCR tutorial příklad zobrazující zpracování obrázku účtenky being processed](https://example.com/placeholder.jpg "c# OCR tutorial příklad")
-
 *(Alt text: c# OCR tutorial – snímek obrazovky OCR engine zpracovávajícího obrázek účtenky)*
 
 ## Krok 1 – Vytvoření a konfigurace OCR enginu (c# OCR tutorial foundation)

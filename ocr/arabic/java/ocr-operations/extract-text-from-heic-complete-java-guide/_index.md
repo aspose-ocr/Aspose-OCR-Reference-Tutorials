@@ -25,8 +25,6 @@ url: /ar/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 
 في هذا الدرس سنوضح لك أيضًا كيفية **تحويل HEIC إلى نص** في خط أنابيب واحد ونظيف، بحيث يمكنك إدراج الشيفرة في أي مشروع Java والبدء في استخراج السلاسل النصية من تلك الصور عالية الكفاءة اليوم.
 
-![مثال استخراج النص من HEIC](https://example.com/placeholder.png "مثال استخراج النص من HEIC")
-
 ## ما ستتعلمه
 
 - كيفية إعداد Aspose OCR في مشروع Maven/Gradle.  

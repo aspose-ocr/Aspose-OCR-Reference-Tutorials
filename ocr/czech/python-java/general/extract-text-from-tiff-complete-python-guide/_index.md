@@ -250,6 +250,4 @@ Máte otázky ohledně škálování, licencování nebo integrace s cloudovým 
 
 ---
 
-![Diagram ukazující tok OCR od TIFF souboru k extrahovanému textu](https://example.com/placeholder-image.png "Extrahování textu z TIFF pomocí Pythonu")
-
 *Image alt text: Diagram ukazující tok OCR od TIFF souboru k extrahovanému textu*

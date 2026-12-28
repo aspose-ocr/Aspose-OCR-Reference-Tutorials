@@ -233,8 +233,6 @@ Vad blir nästa steg? Prova att lägga till språkpaket, experimentera med olika
 
 Har du fler frågor om GPU‑accelerated OCR eller behöver hjälp med att finjustera inställningarna? Lämna en kommentar, och lycka till med kodandet! 
 
-![Hur man aktiverar GPU i Java OCR‑exempel](https://example.com/images/gpu-ocr-java.png "Hur man aktiverar GPU i Java OCR")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

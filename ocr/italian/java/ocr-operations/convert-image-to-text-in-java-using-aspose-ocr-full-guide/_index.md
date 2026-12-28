@@ -216,8 +216,6 @@ Cosa fare dopo? Prova a fornire al motore OCR dei PDF, sperimenta le impostazion
 
 Hai domande o un'immagine difficile che si rifiuta di collaborare? Lascia un commento qui sotto, e buona programmazione! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

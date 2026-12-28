@@ -201,7 +201,6 @@ Si deseas ver la imagen limpia antes del OCR, puedes exportarla:
                  .save("cleaned_form.png");
 ```
 
-![ejemplo de cómo enderezar una imagen](https://example.com/cleaned_form.png "Resultado de cómo enderezar una imagen usando Aspose OCR")
 [ejemplo de cómo enderezar una imagen](https://example.com/cleaned_form.png "Resultado de cómo enderezar una imagen usando Aspose OCR")
 
 El **texto alternativo** incluye la palabra clave principal, cumpliendo con el requisito SEO y ayudando a los lectores de pantalla.

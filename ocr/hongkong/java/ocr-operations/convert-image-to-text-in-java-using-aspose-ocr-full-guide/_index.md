@@ -213,8 +213,6 @@ System.out.println("Text saved to " + outputPath);
 
 有任何問題或遇到難以辨識的圖像嗎？在下方留言，我們會盡力協助，祝編程愉快！ 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本教學示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。

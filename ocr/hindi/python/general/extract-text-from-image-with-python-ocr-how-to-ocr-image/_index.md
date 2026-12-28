@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Note:** `print` कॉल आधुनिक Python में डिफ़ॉल्ट रूप से UTF‑8 एन्कोडिंग इस्तेमाल करता है, इसलिए अधिकांश टर्मिनलों में आपको स्पेशल कैरेक्टर्स सही दिखेंगे। अगर आउटपुट गड़बड़ दिखे, तो अपना कंसोल UTF‑8 पर सेट करें या स्ट्रिंग को `encoding='utf-8'` के साथ फ़ाइल में लिखें।
 

@@ -211,8 +211,6 @@ Total          $5.85
 
 ---
 
-![Aspose OCR Java Example diagram showing flow from image input → GPU‑accelerated OCR → text output](https://example.com/images/aspose-ocr-java-example-diagram.png "Aspose OCR Java Example आरेख जो छवि इनपुट → GPU‑त्वरित OCR → टेक्स्ट आउटपुट के प्रवाह को दर्शाता है")
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।

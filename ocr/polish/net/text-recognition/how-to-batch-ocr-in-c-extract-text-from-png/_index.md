@@ -85,8 +85,6 @@ var imagePaths = new List<string>
 
 Zastąp `YOUR_DIRECTORY` rzeczywistą ścieżką do folderu. Jeśli masz dynamiczny zestaw, możesz także użyć `Directory.GetFiles(@\"YOUR_DIRECTORY\", \"*.png\")` i wprowadzić wynik do listy. Kluczowe jest to, że **ekstrahowanie tekstu z PNG** to po prostu podanie właściwych nazw plików do kolejki.
 
-![Diagram przepływu OCR wsadowego](https://example.com/placeholder.png "Diagram ilustrujący, jak wykonać OCR wsadowo na kolekcji plików PNG")
-
 *Tekst alternatywny obrazu: diagram przepływu OCR wsadowego*
 
 ## Samouczek C# OCR – Konfiguracja kolejki rozpoznawania

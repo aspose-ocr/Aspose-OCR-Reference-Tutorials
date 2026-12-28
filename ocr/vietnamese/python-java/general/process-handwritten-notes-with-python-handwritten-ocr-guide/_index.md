@@ -37,7 +37,6 @@ Chúng tôi sẽ hướng dẫn từng bước—nhập thư viện Aspose OCR, 
 
 *Yêu cầu trước*: Python 3.8+ đã được cài đặt, giấy phép Aspose OCR hợp lệ (hoặc bản dùng thử miễn phí), và một tệp hình ảnh có tên `handwritten_notes.jpg` trong thư mục dự án của bạn.
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
 *Alt text: process handwritten notes – hình ảnh mẫu hiển thị văn bản viết tay đã sẵn sàng cho OCR.*
 
 ## Xử lý Ghi chú viết tay: Cài đặt Engine OCR

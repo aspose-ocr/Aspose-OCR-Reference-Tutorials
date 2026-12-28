@@ -148,8 +148,6 @@ Total: $123.45
 
 아래는 전처리 파이프라인을 간단히 보여주는 그림입니다. 코드를 실행하는 데 필수는 아니지만 흐름을 이해하는 데 도움이 됩니다.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: preprocess image OCR pipeline showing deskew, denoise, contrast boost, and adaptive binarization steps.*
 
 ---

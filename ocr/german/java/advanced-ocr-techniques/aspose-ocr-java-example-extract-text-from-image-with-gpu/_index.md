@@ -193,8 +193,6 @@ Ab hier können Sie gern mit verschiedenen `GpuEngineOptions`‑Werten experimen
 
 Haben Sie Fragen oder benötigen Hilfe beim Anpassen der Speichereinstellungen für Ihre spezifische Hardware? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
 
-![Aspose OCR Java Beispiel Diagramm, das den Ablauf von Bildeingabe → GPU‑beschleunigtes OCR → Textausgabe zeigt](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example Diagramm")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

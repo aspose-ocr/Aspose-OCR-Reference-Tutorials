@@ -40,8 +40,6 @@ url: /th/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 เท่านี้เอง ไม่ต้อง SDK เพิ่มเติม ไม่ต้องคีย์คลาวด์—แค่สองแพ็กเกจ NuGet และรูปภาพหนึ่งรูป
 
-![load image for ocr example](https://example.com/ocr-load.png "ตัวอย่างการโหลดรูปภาพสำหรับ OCR")
-
 *ข้อความแทน: ตัวอย่างการโหลดรูปภาพสำหรับ OCR แสดงภาพใบเสร็จที่กำลังประมวลผล*
 
 ## ขั้นตอน 1: โหลดรูปภาพสำหรับ OCR

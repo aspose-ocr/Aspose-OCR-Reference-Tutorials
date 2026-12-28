@@ -182,8 +182,6 @@ Als je een fout krijgt zoals *401 Unauthorized*, controleer dan of je API‑sleu
 
 ## Visueel overzicht
 
-![Diagram showing the flow from image file → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt‑tekst:* *convert image to json‑stroomdiagram dat de stappen in deze tutorial illustreert.*
 
 ## Samenvatting

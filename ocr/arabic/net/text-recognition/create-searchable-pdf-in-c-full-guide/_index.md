@@ -37,8 +37,6 @@ url: /ar/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 لا توجد متطلبات مسبقة معقدة—فقط .NET 6 (أو أحدث) ورخصة Aspose OCR (الإصدار التجريبي المجاني يكفي للاختبار). لنبدأ.
 
-![إنشاء مثال PDF قابل للبحث](https://example.com/image.png "إنشاء مثال PDF قابل للبحث")
-
 ## المتطلبات المسبقة
 
 | المتطلب | لماذا هو مهم |

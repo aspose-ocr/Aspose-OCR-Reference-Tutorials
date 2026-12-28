@@ -136,8 +136,6 @@ Thank you for your business!
 
 Se il testo appare confuso, ricontrolla la risoluzione della scansione originale (300 dpi è una buona base) e considera di regolare l'intensità del `DenoiseFilter`.
 
-![esempio di preprocessare l'immagine per OCR](https://example.com/images/preprocess-ocr.png "esempio di preprocessare l'immagine per OCR")
-
 *L'immagine sopra illustra una vista prima‑e‑dopo di una pagina scansionata dopo l'applicazione dei tre filtri.*
 
 ## Suggerimenti aggiuntivi per rimuovere il rumore dai file di scansione

@@ -70,8 +70,6 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu—ağır bağımlılıklar, GPU sihri yok, sadece saf Python.
 
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
-
 *Alt metin: görüntülerden metin çıkarma demosu ekran görüntüsü*
 
 ## Adım 1 – OCR Motorunu Kurun (Anahtar Kelime Eylemde)

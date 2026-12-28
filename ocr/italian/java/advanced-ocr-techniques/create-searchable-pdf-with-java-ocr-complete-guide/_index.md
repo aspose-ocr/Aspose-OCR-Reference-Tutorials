@@ -63,8 +63,6 @@ Prima di immergerci, assicurati di avere:
 
 Se qualcosa ti è poco familiare, non preoccuparti – i passaggi seguenti includono i comandi esatti per metterti subito in funzione.
 
-![Create searchable PDF using Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Create searchable PDF using Aspose OCR Java")
-
 ## Passo 1: Configura il Progetto e **Create Searchable PDF** – Inizializzazione del Progetto
 
 Per prima cosa, crea un progetto Maven. Apri un terminale ed esegui:

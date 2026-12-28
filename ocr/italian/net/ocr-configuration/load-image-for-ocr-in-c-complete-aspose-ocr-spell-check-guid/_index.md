@@ -41,8 +41,6 @@ Ecco la questione: la soluzione è in realtà piuttosto semplice una volta capit
 
 Tutto qui. Nessun SDK aggiuntivo, nessuna chiave cloud—solo i due pacchetti NuGet e un’immagine.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Testo alternativo: esempio di caricamento immagine per OCR che mostra una foto di una ricevuta in fase di elaborazione.*
 
 ## Passo 1: Carica immagine per OCR

@@ -187,8 +187,6 @@ Was kommt als Nächstes? Probieren Sie, die Whitelist auf Kleinbuchstaben umzust
 
 Haben Sie Fragen oder ein kniffliges Bild, das sich weigert zu kooperieren? Hinterlassen Sie einen Kommentar unten, und happy coding! 
 
-![Diagramm, das die Schritte zur Durchführung von OCR auf Bild mit Python veranschaulicht](https://example.com/ocr-flow.png "Diagramm, das zeigt, wie man OCR auf Bild mit einer Python‑OCR‑Engine durchführt")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -80,8 +80,6 @@ public class PreprocessDemo {
 > 
 > **Tip profesional:** Jika Anda menangani dokumen yang mungkin terbalik, aktifkan flag `setAutoRotate` pada `DeskewFilter` (tersedia pada rilis Aspose yang lebih baru). Ia secara otomatis membalik 180° bila diperlukan.
 
-![Diagram yang menunjukkan sebelum dan sesudah rotasi – cara meluruskan gambar](https://example.com/deskew-diagram.png "contoh cara meluruskan gambar")
-
 *Teks alt gambar: contoh cara meluruskan gambar*
 
 ---

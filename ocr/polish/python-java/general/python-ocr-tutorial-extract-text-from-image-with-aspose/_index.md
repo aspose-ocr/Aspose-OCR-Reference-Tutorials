@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Uruchomienie skryptu powinno wyświetlić zawartość paragonu w konsoli oraz utworzyć plik `receipt_output.txt` z tymi samymi danymi.
 
-![Samouczek OCR w Pythonie – przykładowy wynik paragonu](https://example.com/receipt_output.png "przykład samouczka OCR w Pythonie")
-
 *Image alt text:* **samouczek OCR w Pythonie – przykładowy wynik paragonu**
 
 ## Podsumowanie i dalsze kroki

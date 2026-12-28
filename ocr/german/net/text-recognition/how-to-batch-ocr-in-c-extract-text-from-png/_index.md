@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Ersetzen Sie `YOUR_DIRECTORY` durch den tatsächlichen Ordnerpfad. Wenn Sie ein dynamisches Set haben, können Sie auch `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` verwenden und das Ergebnis in die Liste einfügen. Der entscheidende Punkt ist, dass **extract text from PNG** nur bedeutet, die richtigen Dateinamen in die Warteschlange zu geben.
 
-![Ablaufdiagramm für stapelweise OCR](https://example.com/placeholder.png "Diagramm, das den Ablauf der stapelweisen OCR einer Sammlung von PNG‑Dateien veranschaulicht")
-
 *Bild‑Alt‑Text: Diagramm zum Ablauf der stapelweisen OCR*
 
 ## C# OCR‑Tutorial – Konfiguration der Erkennungswarteschlange

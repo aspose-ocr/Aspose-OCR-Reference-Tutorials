@@ -220,8 +220,6 @@ class JsonResultDemo
 
 Berikut diagram singkat yang memvisualisasikan alur data dari file gambar → OCR engine → output JSON → penyimpanan. Ini membantu Anda melihat di mana setiap langkah cocok dalam pipeline yang lebih besar.
 
-![Diagram alur melakukan OCR pada gambar](https://example.com/ocr-workflow.png "Diagram alur melakukan OCR pada gambar")
-
 *Alt text: Diagram yang menunjukkan cara melakukan OCR pada gambar menggunakan Aspose OCR, mengonversi ke JSON dan menyimpan ke file.*
 
 ## Memperluas Contoh

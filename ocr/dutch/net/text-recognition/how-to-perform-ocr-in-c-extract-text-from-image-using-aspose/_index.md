@@ -191,5 +191,3 @@ Je hebt nu een duidelijke, end‑to‑end oplossing voor **hoe OCR uit te voeren
 Wat is het volgende? Probeer het Engelse model te vervangen door een andere taal, experimenteer met verschillende afbeeldingsformaten, of integreer de JSON‑payload in een zoekindex. De mogelijkheden zijn eindeloos, en met deze bouwblokken ben je klaar om elke tekst‑extractie‑uitdaging aan te gaan die op je pad komt.
 
 Veel plezier met coderen, en moge je OCR‑resultaten altijd accuraat zijn! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

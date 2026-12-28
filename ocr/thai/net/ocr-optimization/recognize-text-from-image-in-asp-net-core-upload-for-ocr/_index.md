@@ -61,8 +61,6 @@ url: /th/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-f
 
 **Prerequisites**: .NET 6 หรือใหม่กว่า, Visual Studio 2022 (หรือ VS Code), และใบอนุญาต Aspose.OCR (เวอร์ชันทดลองฟรีใช้สำหรับการทดสอบ) หากคุณมีทั้งหมดนี้แล้ว ไปต่อกันเลย
 
-![recognize text from image workflow diagram](https://example.com/ocr-workflow.png "recognize text from image workflow")
-
 ## วิธีจดจำข้อความจากรูปภาพใน ASP.NET Core
 
 หัวใจของโซลูชันอยู่ในคอนโทรลเลอร์เดียว ด้านล่างเป็น **complete, runnable code**; ทุกการนำเข้า, ทุก `using` directive, และทุกการเรียก async ถูกใส่ไว้เพื่อให้คุณคัดลอก‑วางลงในโปรเจกต์ ASP.NET Core Web API ใหม่ได้ทันที

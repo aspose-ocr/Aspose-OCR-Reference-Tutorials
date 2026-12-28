@@ -116,7 +116,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Kép illusztráció**  
-> ![Aspose OCR Java example processing image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt szöveg:* Aspose OCR Java példa, amely párhuzamosan dolgozza fel a TIFF képet.
 

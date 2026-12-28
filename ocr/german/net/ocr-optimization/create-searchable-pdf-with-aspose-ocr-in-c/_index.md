@@ -221,8 +221,6 @@ Dieses Snippet beweist, dass Sie wirklich **PDF in ein durchsuchbares** Format k
 
 ## Bildbeispiel
 
-![Beispiel für durchsuchbare PDF-Ausgabe](https://example.com/images/searchable-pdf.png "Durchsuchbare PDF mit Aspose OCR erstellen")
-
 *Alt‑Text:* **Durchsuchbares PDF**‑Beispiel, das Vorher (gescannt) und Nachher (durchsuchbar) Ansicht zeigt.
 
 ---

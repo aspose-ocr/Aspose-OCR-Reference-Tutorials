@@ -37,8 +37,6 @@ En este tutorial recorreremos todo el proceso: cómo **reconocer texto PDF**, c�
 
 Eso es todo—sin servicios externos, sin herramientas de línea de comandos complicadas. Vamos al grano.
 
-![Ejemplo de PDF buscable creado](https://example.com/create-searchable-pdf.png "ejemplo de PDF buscable creado")
-
 ## Paso 1 – Configura tu proyecto e instala Aspose.OCR
 
 Antes de escribir código, crea un nuevo proyecto de consola y agrega el paquete Aspose.OCR:

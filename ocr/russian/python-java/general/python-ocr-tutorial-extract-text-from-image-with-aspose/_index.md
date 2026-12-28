@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Запуск скрипта должен отобразить содержимое чека в консоли и также создать файл `receipt_output.txt` с теми же данными.
 
-![Python OCR tutorial – пример вывода чека](https://example.com/receipt_output.png "пример из руководства python ocr")
-
 *Текст alt изображения:* **python ocr tutorial – пример вывода чека**
 
 ## Итоги и дальнейшие шаги

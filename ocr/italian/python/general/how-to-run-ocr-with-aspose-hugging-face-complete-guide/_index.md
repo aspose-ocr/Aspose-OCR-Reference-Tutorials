@@ -38,8 +38,6 @@ Buone notizie: questo tutorial ti mostra una soluzione pronta all'uso che **util
 
 Tutto qui—nessun binario extra, nessuna manipolazione manuale del modello. Iniziamo.
 
-![esempio di come eseguire OCR](https://example.com/ocr-demo.png "esempio di come eseguire OCR")
-
 ## Passo 1: Importa le classi Aspose OCR e configura l'ambiente
 
 Iniziamo importando le classi necessarie dalla libreria Aspose OCR. Importare tutto all'inizio mantiene lo script ordinato e facilita l'individuazione di dipendenze mancanti.

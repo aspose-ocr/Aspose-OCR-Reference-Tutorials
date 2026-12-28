@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## ภาพรวมโดยภาพ
 
-![ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้จาก TIFF](https://example.com/images/create-searchable-pdf.png "ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้จาก TIFF")
-
 *ภาพหน้าจอแสดง PDF ที่เปิดใน Acrobat พร้อมแถบค้นหาที่ไฮไลท์ข้อความที่พบ.*
 
 ---

@@ -37,8 +37,6 @@ url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 
 이것만 있으면 됩니다—외부 서비스도 없고 복잡한 명령줄 도구도 필요 없습니다. 바로 시작해봅시다.
 
-![검색 가능한 PDF 예시](https://example.com/create-searchable-pdf.png "검색 가능한 PDF 예시")
-
 ## 1단계 – 프로젝트 설정 및 Aspose.OCR 설치
 
 코드를 작성하기 전에 새 콘솔 프로젝트를 만들고 Aspose.OCR 패키지를 추가합니다:

@@ -213,5 +213,3 @@ We’ve covered **how to use Aspose** to read a multi‑page PDF, run OCR on all
 From here you can experiment with batch processing, language settings, or piping the extracted string into downstream analytics. The pattern scales, and because the code is self‑contained, you can copy‑paste it into any .NET console app or background service.
 
 Got questions about handling encrypted PDFs or integrating with Aspose.PDF for mixed‑content files? Drop a comment, and happy coding! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

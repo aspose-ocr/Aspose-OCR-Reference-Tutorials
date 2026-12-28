@@ -159,8 +159,6 @@ Windows에서는 `C:\Users\you\AppData\Local\ai\models` 와 같은 형태가 나
 
 ## Visual Summary
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Diagram illustrating the process to **list cached AI models** using the AI SDK in Python.
 
 ---

@@ -211,8 +211,6 @@ Měli byste vidět kód jazyka následovaný extrahovaným textem, stejně jako 
 
 ## Vizualizace
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* automatický příklad výstupu rozpoznávání jazyka zobrazující detekovaný kód jazyka a extrahovaný vícejazyčný text.
 
 ---

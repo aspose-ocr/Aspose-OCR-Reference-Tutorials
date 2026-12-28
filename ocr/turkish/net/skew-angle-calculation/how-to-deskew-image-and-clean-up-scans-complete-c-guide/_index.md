@@ -202,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![görüntüyü eğrilikten düzeltme örneği](https://example.com/deskew-demo.png "görüntüyü eğrilikten düzeltme örneği")
-
 *Resim alt metni:* **görüntüyü eğrilikten düzeltme örneği** – AutoDeskewFilter ile düzeltilmiş döndürülmüş bir TIFF’in önce/sonra görüntüsü.
 
 ---

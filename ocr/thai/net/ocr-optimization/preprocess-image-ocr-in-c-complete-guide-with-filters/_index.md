@@ -148,8 +148,6 @@ Total: $123.45
 
 ด้านล่างเป็นภาพสาธิตสั้น ๆ ของ pipeline การเตรียมภาพ แม้ภาพนี้จะไม่จำเป็นต่อการทำงานของโค้ด แต่ช่วยให้เห็นภาพกระบวนการได้ชัดเจน
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *ข้อความแทน: preprocess image OCR pipeline แสดงขั้นตอน deskew, denoise, contrast boost, และ adaptive binarization*
 
 ---

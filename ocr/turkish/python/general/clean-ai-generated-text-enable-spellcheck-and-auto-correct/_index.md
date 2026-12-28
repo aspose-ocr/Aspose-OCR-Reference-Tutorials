@@ -169,8 +169,6 @@ Bu, bellek kullanımını düşük tutar ve aynı **clean ai generated text** ka
 
 Aşağıda ham çıktının temiz metne dönüşüm sürecini gösteren basit bir akış diyagramı yer alıyor.
 
-![clean ai generated text iş akışı](https://example.com/images/clean-ai-text-workflow.png "Ham AI çıktısının spell‑check post‑processor'dan geçerek clean ai generated text haline gelmesini gösteren diyagram")
-
 *Alt metin:* clean ai generated text iş akışı
 
 ## Özet: Neden Önemli

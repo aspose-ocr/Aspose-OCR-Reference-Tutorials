@@ -47,8 +47,6 @@ Külső dokumentációra nincs szükség; minden, amire szükséged van, az alá
 
 Ha ezek megvannak, merüljünk el benne.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## 1. lépés – Kép betöltése OCR‑hez
 
 Az első dolog, amit tenned kell, hogy az OCR motor számára valamit biztosíts a beolvasáshoz. Az Aspose OCR számos formátummal működik, de a PNG gyakori választás képernyőképekhez és beolvasott grafikákhoz.

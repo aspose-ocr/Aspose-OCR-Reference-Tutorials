@@ -212,5 +212,3 @@ class PdfMultiPage
 接下来，你可以尝试批量处理、语言设置，或将提取的字符串输送到下游分析系统。该模式具备良好扩展性，代码自包含，能够直接复制粘贴到任何 .NET 控制台应用或后台服务中。
 
 如果你对处理加密 PDF 或与 Aspose.PDF 结合使用混合内容文件有疑问，欢迎留言交流，祝编码愉快！
-
-![Aspose OCR 工作流图](https://example.com/images/aspose-ocr-workflow.png "展示如何使用 Aspose OCR 从 PDF 提取文本的图示")

@@ -149,8 +149,6 @@ Jeśli przetwarzasz setki notatek w partii, wywołaj `ocr_engine.dispose()` po z
 
 ## Szybkie podsumowanie wizualne
 
-![przykład rozpoznawania odręcznego tekstu](https://example.com/handwritten-note.png "przykład rozpoznawania odręcznego tekstu")
-
 *Powyższy obraz pokazuje typową odręczną notatkę, którą nasz skrypt może przekształcić w zwykły tekst.*
 
 ## Pełny działający przykład (skrypt jednoplikowy)

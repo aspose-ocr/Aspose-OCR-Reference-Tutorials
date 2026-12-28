@@ -259,8 +259,6 @@ Ahora tienes una receta sólida, de extremo a extremo, para **extraer texto de u
 
 Si encuentras algún problema o tienes ideas para mejoras, no dudes en dejar un comentario abajo. ¡Feliz codificación!
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

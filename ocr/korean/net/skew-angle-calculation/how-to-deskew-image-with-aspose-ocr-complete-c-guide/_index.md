@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 아래는 왼쪽에 원본 기울어진 이미지, 오른쪽에 기울기 보정 및 노이즈 감소가 적용된 버전을 보여주는 자리 표시자 일러스트입니다.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – 원본과 처리된 이미지의 시각적 비교.
 
 ## 결론

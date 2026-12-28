@@ -39,8 +39,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess – wie man **PDF�
 
 Das ist alles – keine externen Dienste, keine unübersichtlichen Kommandozeilen‑Tools. Los geht’s.
 
-![Durchsuchbares PDF Beispiel](https://example.com/create-searchable-pdf.png "Durchsuchbares PDF Beispiel")
-
 ## Schritt 1 – Projekt einrichten und Aspose.OCR installieren
 
 Bevor Sie Code schreiben, erstellen Sie ein neues Konsolen‑Projekt und fügen das Aspose.OCR‑Paket hinzu:

@@ -236,6 +236,4 @@ Další kroky? Zkuste vyměnit výchozí model za model pro ručně psaný text,
 
 Šťastné programování a ať je váš seznam modelů vždy aktuální! 
 
-![Snímek obrazovky jak vypsat modely](https://example.com/images/how-to-list-models.png "Jak vypsat modely")
-
 *Text obrázku:* **snímek obrazovky jak vypsat modely** (splňuje požadavek na primární klíčové slovo).

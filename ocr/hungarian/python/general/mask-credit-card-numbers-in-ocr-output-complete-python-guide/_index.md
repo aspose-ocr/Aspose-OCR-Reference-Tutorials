@@ -256,5 +256,3 @@ Most bemutattuk, hogyan **maszkolhatod a hitelkártya-számokat** OCR eredménye
 Készen állsz a következő lépésre? Próbáld meg összekapcsolni ezt a maszkolást egy **adatbázis-beillesztési** rutinnal, amely csak az utolsó négy számjegyet tárolja hivatkozásként, vagy integrálj egy **kötegfeldolgozót**, amely egy egész nyugták mappáját szkennelje éjszaka. Felfedezheted továbbá más **OCR post‑processing** feladatokat is, mint például címstandardizálás vagy nyelvfelismerés – mindegyik ugyanazt a mintát követi, amit itt használtunk.
 
 Van kérdésed a szélső esetekkel, a teljesítménnyel vagy azzal kapcsolatban, hogyan adaptáld a kódot egy másik OCR könyvtárhoz? Írj egy megjegyzést alább, és folytassuk a beszélgetést. Boldog kódolást, és maradj biztonságban!
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Klidně zaměňte `multilang_page.png` za libovolný obrázek, který obsahuje text v jiných jazycích — díky **auto detect language OCR** skript stále poskytne smysluplný jazykový tag a odpovídající text.
 
-![Příklad extrahování textu z obrázku](https://example.com/ocr-sample.png "Extrahování textu z obrázku")
-
 ## Závěr
 
 Nyní přesně víte, **jak extrahovat OCR text** z obrázku, jak povolit **auto detect language OCR** a jak zvládat **vícejazyčné OCR obrázku** scénáře s minimálním množstvím kódu. Vytvořením instance OCR enginu, zapnutím automatické detekce jazyka a voláním `recognize_image` můžete spolehlivě získat jak identifikátor jazyka, tak surový text.

@@ -65,7 +65,6 @@ url: /hi/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ---
 
-![Parallel OCR processing architecture diagram](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
 *Alt text: कई थ्रेड्स द्वारा TIFF इमेज के पेजों को संभालते हुए समानांतर OCR प्रोसेसिंग आर्किटेक्चर का चित्रण।*
 
 ## पूर्वापेक्षाएँ

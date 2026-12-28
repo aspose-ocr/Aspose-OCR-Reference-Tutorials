@@ -63,8 +63,6 @@ Sem serviços externos, sem mágica oculta — apenas código Java puro que voc�
 
 ---
 
-![Diagrama da arquitetura de processamento OCR paralelo](https://example.com/parallel-ocr-diagram.png "Diagrama da arquitetura de processamento OCR paralelo")
-
 *Texto alternativo: Diagrama da arquitetura de processamento OCR paralelo ilustrando múltiplas threads manipulando páginas de uma imagem TIFF.*
 
 ## Pré‑requisitos

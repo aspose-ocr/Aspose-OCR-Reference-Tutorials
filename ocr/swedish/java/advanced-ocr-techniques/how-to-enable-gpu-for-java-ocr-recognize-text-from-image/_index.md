@@ -244,8 +244,6 @@ Prova det, justera bildförbehandlingen och experimentera med batch‑jobb. Himl
 
 ---
 
-![Diagram som visar GPU‑accelererad OCR‑pipeline – hur du aktiverar GPU för Java OCR](https://example.com/images/gpu-ocr-pipeline.png "hur du aktiverar gpu för Java OCR")
-
 [Diagram som visar GPU‑accelererad OCR‑pipeline – hur du aktiverar GPU för Java OCR](https://example.com/images/gpu-ocr-pipeline.png "hur du aktiverar gpu för Java OCR")
 
 ---

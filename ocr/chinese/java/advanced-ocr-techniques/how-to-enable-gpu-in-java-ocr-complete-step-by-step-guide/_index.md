@@ -233,8 +233,6 @@ for (String path : imagePaths) {
 
 如果对 GPU 加速 OCR 还有其他疑问或需要调参帮助，欢迎留言，祝编码愉快！
 
-![在 Java OCR 示例中启用 GPU](https://example.com/images/gpu-ocr-java.png "在 Java OCR 示例中启用 GPU")
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现思路：

@@ -41,8 +41,6 @@ Det är allt. Inga extra bibliotek, inga tunga bildbehandlingsramverk. Aspose.OC
 
 ---
 
-![Diagram som visar OCR-pipelinen – ladda bild, förbehandla, känna igen, output text](https://example.com/ocr-pipeline.png "extrahera text från bild med Aspose OCR")
-
 *Bildtext: extrahera text från bild med Aspose OCR-pipelineillustration.*
 
 ## Steg 1 – Ladda bild för OCR

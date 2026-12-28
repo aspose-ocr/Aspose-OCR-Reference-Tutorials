@@ -199,7 +199,6 @@ Als je de opgeschoonde afbeelding vóór OCR wilt zien, kun je deze exporteren:
                  .save("cleaned_form.png");
 ```
 
-![voorbeeld van hoe een afbeelding rechtzetten](https://example.com/cleaned_form.png "Resultaat van hoe een afbeelding rechtzetten met Aspose OCR")
 [voorbeeld van hoe een afbeelding rechtzetten](https://example.com/cleaned_form.png "Resultaat van hoe een afbeelding rechtzetten met Aspose OCR")
 
 De **alt‑tekst** bevat het primaire zoekwoord, voldoet aan de SEO‑vereiste en helpt schermlezers.

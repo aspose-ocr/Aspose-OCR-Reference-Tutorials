@@ -82,8 +82,6 @@ Falls du keine GPU hast, fällt der Code einfach in den CPU‑Modus zurück – 
 
 ---
 
-![Beispielausgabe der OCR auf Bild](https://example.com/ocr-output.png "Beispielausgabe der OCR auf Bild – Konsolenausgabe")
-
 *Alt‑Text: Beispielausgabe der OCR auf Bild, die den erkannten Kassenbon‑Text zeigt.*
 
 ---

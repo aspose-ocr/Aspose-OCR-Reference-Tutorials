@@ -257,8 +257,6 @@ Extract Text from Image
 
 問題があったり改善案があれば、遠慮なくコメントを残してください。ハッピーコーディング！
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。

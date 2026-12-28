@@ -110,7 +110,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Minh họa hình ảnh**  
-> ![Aspose OCR Java example processing image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt text:* Ví dụ Aspose OCR Java hiển thị xử lý song song của một hình ảnh TIFF.
 

@@ -227,5 +227,3 @@ Vous disposez maintenant d’une base solide pour les tâches de **reconnaître 
 Des questions ou une image récalcitrante ? Laissez un commentaire, et nous résoudrons le problème ensemble. Bon codage, et profitez de transformer les images en texte recherchable !  
 
 ---
-
-![tutoriel c# ocr extrayant du texte arabe d'une image](https://example.com/placeholder-image.jpg "tutoriel c# ocr – extraire du texte arabe d'une image")

@@ -170,8 +170,6 @@ This keeps memory usage low and still delivers the same **clean ai generated tex
 
 Below is a simple flow diagram illustrating the process from raw output to cleaned text.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram, amely bemutatja, hogyan halad a nyers AI kimenet a helyesírás-ellenőrző post‑processzoron keresztül, hogy clean ai generated text legyen")
-
 *Alt szöveg:* clean ai generated text workflow
 
 ## Összefoglalás: Miért fontos ez

@@ -198,8 +198,6 @@ class Program
 
 ---
 
-![Διάγραμμα που δείχνει τη ροή από σκαναρισμένη εικόνα → μηχανή OCR → PDF/A‑2b με ενσωματωμένες γραμματοσειρές](https://example.com/flow-diagram.png "ροή εργασίας create searchable pdf")
-
 *Image alt text: create searchable pdf workflow diagram illustrating OCR, font embedding, and PDF/A‑2b output.*
 
 ---

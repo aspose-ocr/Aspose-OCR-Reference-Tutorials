@@ -228,8 +228,6 @@ Je zou de teken‑aantallen moeten zien en de gegenereerde `.txt`‑bestanden na
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR met GPU")
-
 *Afbeeldings‑alt‑tekst: **Batch PDF OCR met GPU** verwerkingsdiagram dat PDF → GPU OCR → Tekst‑output toont.*
 
 ---

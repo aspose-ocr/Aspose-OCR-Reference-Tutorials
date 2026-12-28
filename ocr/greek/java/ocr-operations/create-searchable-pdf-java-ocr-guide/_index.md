@@ -237,5 +237,3 @@ From here you might explore:
 Give it a try, tweak the settings to match your hardware, and let the searchable PDFs do the heavy lifting for you. Happy coding!  
 
 ---
-
-![Διάγραμμα δημιουργίας αναζητήσιμου PDF](https://example.com/images/create-searchable-pdf.png "Παράδειγμα δημιουργίας αναζητήσιμου PDF"){: alt="διάγραμμα ροής δημιουργίας αναζητήσιμου PDF"}

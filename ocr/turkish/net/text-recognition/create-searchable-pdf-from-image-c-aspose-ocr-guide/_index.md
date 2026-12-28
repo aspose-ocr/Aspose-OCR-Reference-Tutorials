@@ -216,8 +216,6 @@ Bu ayarlamalar, **extract text from image**'in farklı senaryolarda güvenilir �
 
 ## Görsel Sonuç
 
-![Aspose OCR ile oluşturulan aranabilir PDF – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Yukarıdaki ekran görüntüsü, görüntünün görüldüğü ancak metin katmanının aranabilir olduğu bir PDF'i gösterir.*
 
 ## Sonuç

@@ -39,8 +39,6 @@ I den här handledningen visar vi exakt hur du **detekterar bildspråk** *och* e
 
 Det är allt. Om du redan har dessa delar kan du hoppa rakt in i koden.
 
-![detektera bildspråk med Aspose OCR i C#](https://example.com/aspose-ocr-demo.png "detektera bildspråk med Aspose OCR i C#")
-
 ## Steg 1: Konfigurera OCR‑motorn (detektera bildspråk)
 
 Att skapa en instans av OCR‑motorn är det första du gör. Tänk på motorn som hjärnan som tittar på pixlarna, bestämmer språket och sedan läser tecknen.

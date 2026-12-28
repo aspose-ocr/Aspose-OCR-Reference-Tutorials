@@ -41,8 +41,6 @@ In diesem Tutorial führen wir Sie durch eine saubere, End‑to‑End‑Lösung 
 
 Wenn Sie das alles haben, können wir den „Was‑wenn‑ich‑es‑nicht‑habe“-Teil überspringen und gleich loslegen.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## Schritt 1 – Aspose.OCR über NuGet installieren
 
 Fügen Sie zunächst die Aspose OCR‑Bibliothek zu Ihrem Projekt hinzu. Öffnen Sie ein Terminal im Ordner Ihrer Lösung und führen Sie aus:

@@ -209,8 +209,6 @@ Har du frågor eller behöver hjälp med att justera minnesinställningarna för
 
 ---
 
-![Aspose OCR Java-exempel diagram som visar flödet från bildinmatning → GPU‑accelererad OCR → textutdata](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

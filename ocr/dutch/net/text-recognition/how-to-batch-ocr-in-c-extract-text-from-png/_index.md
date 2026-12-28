@@ -86,8 +86,6 @@ var imagePaths = new List<string>
 
 Vervang `YOUR_DIRECTORY` door het daadwerkelijke mappad. Als je een dynamische set hebt, kun je ook `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` gebruiken en het resultaat in de lijst stoppen. Het belangrijkste is dat **tekst extraheren uit PNG** gewoon neerkomt op het aanleveren van de juiste bestandsnamen aan de wachtrij.
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Afbeeldingsalt‑tekst: diagram van batch‑OCR‑workflow*
 
 ## C# OCR tutorial – De herkenningswachtrij configureren

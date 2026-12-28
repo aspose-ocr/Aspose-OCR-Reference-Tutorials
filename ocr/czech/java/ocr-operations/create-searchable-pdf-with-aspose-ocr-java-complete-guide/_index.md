@@ -200,8 +200,6 @@ Uložte to jako `SearchablePdfDemo.java`, upravte cesty k souborům, zkompilujte
 
 ## Vizualizace
 
-![Vytvoření prohledávatelného PDF příklad – Java kód převádějící skenovaný obrázek na prohledávatelné PDF](https://example.com/create-searchable-pdf.png)
-
 *Alt text obrázku: “Vytvoření prohledávatelného PDF Java příklad ukazující workflow OCR enginu.”*
 
 ## Závěr

@@ -220,8 +220,6 @@ Bây giờ bạn đã nắm vững nền tảng, hãy mở rộng quy trình: th
 
 Nếu gặp khó khăn, để lại bình luận bên dưới—chúc bạn OCR vui vẻ!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ví dụ về OCR region of interest")
-
 ## Bạn nên học gì tiếp theo?
 
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

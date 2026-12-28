@@ -163,8 +163,6 @@ The `Binary` property holds the raw PDF bytes. You could also stream them direct
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *Image alt text: Perform OCR on PDF flow diagram illustrating how a scanned PDF is turned into a searchable PDF.*
 
 ---

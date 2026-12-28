@@ -251,8 +251,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 質問や改善点があればコメントで教えてください。ハッピーコーディング！
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。

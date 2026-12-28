@@ -39,8 +39,6 @@ W tym samouczku przeprowadzimy Cię przez czyste, kompleksowe rozwiązanie wykor
 
 Jeśli masz te elementy, możemy pominąć część „co‑jeśli‑nie‑mam‑tego” i od razu przejść do działania.
 
-![Diagram pobierania modelu językowego OCR](https://example.com/ocr-download-diagram.png "Ilustracja automatycznego pobierania modelu językowego OCR")
-
 ## Krok 1 – Zainstaluj Aspose.OCR przez NuGet
 
 Najpierw dodaj bibliotekę Aspose OCR do swojego projektu. Otwórz terminal w folderze rozwiązania i uruchom:

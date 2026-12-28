@@ -76,8 +76,6 @@ Bạn sẽ thấy cách cấu hình mô hình AI, bật tải xuống tự độ
 
 Bạn sẽ hoàn thành với một ứng dụng console có thể chạy được, in ra văn bản OCR đã được sửa trên console.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Sơ đồ cho thấy cách chạy bộ xử lý hậu xử lý kiểm tra chính tả trên kết quả OCR bằng Aspose OCR"}
-
 ## Bước 1: Cài đặt các gói NuGet cần thiết
 
 Mở thư mục dự án của bạn trong terminal và thực thi:

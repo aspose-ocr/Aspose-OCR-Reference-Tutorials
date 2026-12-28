@@ -39,8 +39,6 @@ Dans ce tutoriel, nous parcourrons l'ensemble du processus — comment **recogni
 
 C’est tout — pas de services externes, pas d'outils en ligne de commande compliqués. Plongeons‑y.
 
-![Exemple de PDF consultable](https://example.com/create-searchable-pdf.png "exemple de pdf consultable")
-
 ## Étape 1 – Configurer votre projet et installer Aspose.OCR
 
 Avant d'écrire du code, créez un nouveau projet console et ajoutez le package Aspose.OCR :

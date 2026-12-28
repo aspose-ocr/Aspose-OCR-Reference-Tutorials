@@ -46,8 +46,6 @@ Ebben az útmutatóban pontosan megmutatjuk, hogyan **kép szövegének kinyeré
 
 Nem szükséges további könyvtár – az Aspose végzi a nehéz munkát.
 
-![Kép szövegének kinyerése példa](https://example.com/ocr-result.png "Képernyőkép, amely a kinyert szöveget mutatja – kinyerés képből")
-
 ## 1. lépés – Aspose.OCR telepítése és a projekt beállítása
 
 Mielőtt **létrehozhatnánk az OCR motort**, a könyvtárnak elérhetőnek kell lennie.

@@ -198,7 +198,6 @@ Jika Anda ingin melihat gambar yang telah dibersihkan sebelum OCR, Anda dapat me
                  .save("cleaned_form.png");
 ```
 
-![contoh cara mengoreksi kemiringan gambar](https://example.com/cleaned_form.png "Hasil cara mengoreksi kemiringan gambar menggunakan Aspose OCR")
 [contoh cara mengoreksi kemiringan gambar](https://example.com/cleaned_form.png "Hasil cara mengoreksi kemiringan gambar menggunakan Aspose OCR")
 
 **Teks alt** mencakup kata kunci utama, memenuhi persyaratan SEO dan membantu pembaca layar.

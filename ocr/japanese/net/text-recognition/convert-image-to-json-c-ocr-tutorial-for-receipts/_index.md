@@ -178,8 +178,6 @@ Custom JSON output:
 
 ## ビジュアル概要
 
-![Diagram showing the flow from image file → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *convert image to json flow diagram illustrating the steps covered in this tutorial.*
 
 ## まとめ

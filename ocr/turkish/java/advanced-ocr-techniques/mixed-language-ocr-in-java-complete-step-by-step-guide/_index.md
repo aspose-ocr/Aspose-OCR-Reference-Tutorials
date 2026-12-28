@@ -233,8 +233,6 @@ mixed-ocr-demo/
 
 Makaledeki tüm proje yapısının bulunması, okuyucuların yapıyı IDE'lerine kopyalayıp anında çalıştırmasını kolaylaştırır.
 
-![karışık dil OCR örnek çıktısı](https://example.com/assets/mixed-ocr-output.png "karışık dil OCR örnek çıktısı")
-
 *Görsel alt metni:* karışık dil OCR örnek çıktısı – aynı resimden çıkarılan İngilizce ve Malayalam metni gösterir.
 
 ## Özet & Sonraki Adımlar

@@ -242,5 +242,3 @@ Aspose.OCR 只能处理图像，但你可以结合 Aspose.PDF 将每页 PDF 栅�
 准备好下一步了吗？尝试将一批扫描发票输入同一流水线，实验不同语言包，或将 JSON 输出集成到可搜索的数据库中。前路无限，而你刚写的代码正是起飞的助推器。
 
 如果本指南对你有帮助，欢迎分享给团队成员、给仓库加星，或在评论区留下你的 OCR 成功案例。祝编码愉快！
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

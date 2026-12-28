@@ -36,8 +36,6 @@ Než se pustíme do kódu, ujistěte se, že máte:
 
 Žádné další systémové závislosti nejsou potřeba; Aspose OCR obsahuje vše, co je nutné.
 
-![Diagram zobrazující asynchronní OCR tok – extrahování textu z obrázku v Pythonu](https://example.com/async-ocr-diagram.png "asynchronní OCR tok – extrahování textu z obrázku v Pythonu")
-
 ## Krok 1 – Nastavení asynchronní pomocné funkce  
 
 Jádrem řešení je `async` funkce, která načte obrázek, spustí OCR a pak čeká na výsledek. Udržení funkce asynchronní znamená, že můžete spouštět další korutiny (např. stahování dalších souborů), zatímco OCR engine pracuje na pozadí.

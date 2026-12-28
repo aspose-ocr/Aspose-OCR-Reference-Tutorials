@@ -168,8 +168,6 @@ Detta håller minnesanvändningen låg och levererar fortfarande samma **clean a
 
 Nedan är ett enkelt flödesdiagram som illustrerar processen från rå output till rengjord text.
 
-![arbetsflöde för ren AI-genererad text](https://example.com/images/clean-ai-text-workflow.png "Diagram som visar hur rå AI-output passerar genom stavningskontroll‑post‑processorn för att bli ren AI-genererad text")
-
 *Alt text:* arbetsflöde för ren AI-genererad text
 
 ## Sammanfattning: Varför detta är viktigt

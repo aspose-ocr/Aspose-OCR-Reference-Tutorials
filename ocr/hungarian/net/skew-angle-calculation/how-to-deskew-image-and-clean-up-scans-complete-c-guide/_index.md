@@ -192,8 +192,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![hogyan egyenesítsünk képet példa](https://example.com/deskew-demo.png "hogyan egyenesítsünk képet példa")
-
 *Kép alternatív szövege:* **hogyan egyenesítsünk képet példa** – egy elfordult TIFF előtte/utána állapotát mutatja, amelyet az AutoDeskewFilter korrigált.
 
 ## Összegzés

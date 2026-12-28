@@ -39,8 +39,6 @@ Bu öğreticide, .NET için Aspose.OCR kütüphanesini kullanarak görüntü dil
 
 Hepsi bu. Bu bileşenlere zaten sahipseniz, doğrudan koda geçebilirsiniz.
 
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
-
 ## Adım 1: OCR Motorunu Kurun (görüntü dilini algıla)
 
 Bir OCR motoru örneği oluşturmak yapmanız gereken ilk şeydir. Motoru, piksellere bakıp dili belirleyen ve ardından karakterleri okuyan bir beyin olarak düşünün.

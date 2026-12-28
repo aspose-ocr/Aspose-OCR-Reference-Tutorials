@@ -269,8 +269,6 @@ if __name__ == "__main__":
 
 ---
 
-![recognize text from png example](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *ภาพแสดงหน้าต่างเทอร์มินัลที่สคริปต์พิมพ์ข้อความที่สกัดจากไฟล์ PNG*
 
 ## คุณควรเรียนรู้อะไรต่อไป?

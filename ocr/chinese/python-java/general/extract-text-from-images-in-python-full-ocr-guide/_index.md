@@ -68,8 +68,6 @@ url: /zh/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 
 就是这么简单——没有繁重的依赖，没有 GPU 魔法，纯粹的 Python。
 
-![从图像中提取文本示例](https://example.com/ocr-demo.png "显示从图像中提取文本输出的截图")
-
 *Alt text: 从图像中提取文本演示截图*
 
 ## 第一步 – 设置 OCR 引擎（关键字示例）

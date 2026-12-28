@@ -199,8 +199,6 @@ Voer het uit en je ziet onmiddellijk zowel de lijst van gecachte modellen **als*
 
 ## Visueel overzicht
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt‑tekst:* *list cached models – console‑output die namen van gecachte modellen en het pad van de cache‑directory toont.*
 
 ## Conclusie

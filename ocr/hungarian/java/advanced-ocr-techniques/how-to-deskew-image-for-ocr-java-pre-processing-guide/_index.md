@@ -79,8 +79,6 @@ public class PreprocessDemo {
 > 
 > **Pro tipp:** Ha olyan dokumentumokkal dolgozol, amelyek fejjel lefelé is lehetnek, engedélyezd a `setAutoRotate` flag-et a `DeskewFilter`‑n (újabb Aspose kiadásokban elérhető). Automatikusan 180°‑ot fordít, ha szükséges.
 
-![Diagram showing before and after rotation – how to deskew image example](https://example.com/deskew-diagram.png "hogyan korrigáljuk a kép dőlését példa")
-
 *Image alt text: hogyan korrigáljuk a kép dőlését példa*
 
 ---

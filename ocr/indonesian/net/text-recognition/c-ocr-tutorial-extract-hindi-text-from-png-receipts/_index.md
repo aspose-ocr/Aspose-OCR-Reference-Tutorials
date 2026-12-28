@@ -196,8 +196,6 @@ if (amountMatch.Success)
 
 ## Ilustrasi Gambar
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *The screenshot shows a Hindi receipt before and after OCR conversion.*
 
 *Tangkap layar menunjukkan resi Hindi sebelum dan sesudah konversi OCR.*

@@ -198,5 +198,3 @@ Artık C# içinde **how to OCR PDF** için tam, uçtan uca bir çözümünüz va
 Sonraki adımlar? Bu iş akışını bir belge yönetim sistemiyle zincirlemeyi deneyin veya farklı dillerle (ör. `engine.Language = OcrLanguage.French;`) deney yapın. Ayrıca bir klasördeki birden fazla dosyayı toplu işleme keşfedebilirsiniz—her seferinde yeni bir `engine` örneğiyle adımları döngüye alarak.
 
 Kodlamaktan keyif alın ve PDF'leriniz her zaman aranabilir olsun! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

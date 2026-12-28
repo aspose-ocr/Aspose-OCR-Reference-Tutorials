@@ -301,8 +301,6 @@ Bir sonraki adıma hazır mısınız? **Aspose OCR C#** ile HTML veya DOCX çık
 
 İyi kodlamalar, ve ePub dönüşümleriniz hızlı ve kusursuz olsun!
 
-![Diagram showing the flow from image file → OCR engine → ePub output (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

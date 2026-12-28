@@ -227,8 +227,6 @@ dotnet run
 
 ---
 
-![배치 PDF OCR GPU 처리 다이어그램](https://example.com/image.png "GPU를 이용한 배치 PDF OCR")
-
 *이미지 대체 텍스트: **GPU를 이용한 배치 PDF OCR** 처리 다이어그램으로 PDF → GPU OCR → 텍스트 출력 흐름을 보여줍니다.*
 
 ---

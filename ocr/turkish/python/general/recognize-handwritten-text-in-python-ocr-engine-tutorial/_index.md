@@ -149,8 +149,6 @@ Yüzlerce notu toplu olarak işliyorsanız, işiniz bittiğinde `ocr_engine.disp
 
 ## Hızlı Görsel Özet
 
-![el yazısı metni tanıma örneği](https://example.com/handwritten-note.png "el yazısı metni tanıma örneği")
-
 *Yukarıdaki görüntü, betiğimizin düz metne dönüştürebileceği tipik bir el yazısı notu göstermektedir.*
 
 ## Tam Çalışan Örnek (Tek‑Dosya Betiği)

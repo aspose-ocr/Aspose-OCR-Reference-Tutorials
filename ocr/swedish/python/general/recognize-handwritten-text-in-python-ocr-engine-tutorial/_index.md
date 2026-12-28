@@ -146,8 +146,6 @@ Om du bearbetar hundratals anteckningar i ett batch, anropa `ocr_engine.dispose(
 
 ## Snabb visuell återblick
 
-![exempel på att känna igen handskriven text](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *Bilden ovan visar en typisk handskriven anteckning som vårt skript kan omvandla till vanlig text.*
 
 ## Fullt fungerande exempel (en‑filsskript)

@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 ด้านล่างเป็นภาพตัวอย่างที่แสดงภาพเอียงต้นฉบับทางซ้ายและเวอร์ชันที่แก้เอียงและลดสัญญาณรบกวนทางขวา.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – การเปรียบเทียบภาพต้นฉบับกับภาพที่ผ่านการประมวลผล
 
 ## สรุป

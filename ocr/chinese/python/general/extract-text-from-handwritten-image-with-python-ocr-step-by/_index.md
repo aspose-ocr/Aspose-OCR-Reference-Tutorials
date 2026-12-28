@@ -30,8 +30,6 @@ url: /zh/python/general/extract-text-from-handwritten-image-with-python-ocr-step
 
 是否曾好奇 **如何识别手机拍摄的手写文字**？你并不孤单。在许多项目中——无论是数字化课堂笔记还是从签名表单中提取数据——你都需要 **快速、轻松地从手写图像中提取文本**。
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## 您需要准备的内容
 
 在开始之前，请确保具备以下条件：

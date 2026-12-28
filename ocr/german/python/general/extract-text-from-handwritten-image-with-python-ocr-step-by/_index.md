@@ -35,8 +35,6 @@ Haben Sie sich schon einmal gefragt, **wie man handgeschriebenen Text** in einem
 
 In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, sofort ausführbares Beispiel, das Ihnen genau zeigt, **wie man ein handgeschriebenes Foto in Text umwandelt** mithilfe einer populären Python‑OCR‑Bibliothek. Keine vagen Verweise, sondern konkreter Code, Erklärungen und Tipps, die Sie noch heute copy‑pasten können.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## Was Sie benötigen
 
 Bevor wir starten, stellen Sie sicher, dass Sie Folgendes haben:

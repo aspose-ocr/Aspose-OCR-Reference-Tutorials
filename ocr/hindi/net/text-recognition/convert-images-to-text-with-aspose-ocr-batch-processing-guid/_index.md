@@ -59,8 +59,6 @@ url: /hi/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-proce
 
 इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड समाधान के माध्यम से चलेंगे जो Aspose OCR के `BatchRecognizer` का उपयोग करके **बैच OCR प्रोसेसिंग** करता है, प्रोग्रेस इवेंट्स से जुड़ता है, और अंत में हर इमेज के लिए **पहली पंक्ति का टेक्स्ट आउटपुट** करता है। कोई फालतू बातें नहीं, सिर्फ वह कोड जो आप आज ही एक कंसोल ऐप में डालकर चला सकते हैं।
 
-> ![convert images to text using Aspose OCR](https://example.com/convert-images-to-text.png "Illustration of converting images to text with Aspose OCR")
-
 ## आप क्या सीखेंगे
 
 - C# प्रोजेक्ट में Aspose OCR इंजन को सेटअप करने का तरीका।  

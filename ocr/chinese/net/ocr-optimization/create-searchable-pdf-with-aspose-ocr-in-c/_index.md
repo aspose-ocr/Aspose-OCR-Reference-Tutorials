@@ -221,8 +221,6 @@ else
 
 ## 示例图片
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *替代文字:* **create searchable pdf** 示例，展示了扫描前（原始）和扫描后（可搜索）视图。
 
 ---

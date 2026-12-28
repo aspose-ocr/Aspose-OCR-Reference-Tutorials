@@ -213,5 +213,3 @@ Probrali jsme **how to use Aspose** pro čtení vícestránkového PDF, spuště
 Odtud můžete experimentovat s dávkovým zpracováním, nastavením jazyků nebo předáváním extrahovaného řetězce do downstream analytiky. Vzor je škálovatelný a protože kód je samostatný, můžete jej zkopírovat do libovolné .NET konzolové aplikace nebo background služby.
 
 Máte otázky ohledně zpracování šifrovaných PDF nebo integrace s Aspose.PDF pro soubory s kombinovaným obsahem? Zanechte komentář a šťastné programování! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram ukazující, jak použít Aspose OCR k extrakci textu z PDF")

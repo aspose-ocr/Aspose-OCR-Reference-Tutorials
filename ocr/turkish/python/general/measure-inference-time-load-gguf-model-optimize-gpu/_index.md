@@ -54,8 +54,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![inference süresini ölçme diyagramı](https://example.com/measure-inference-time.png){alt="inference süresini ölçme diyagramı"}
-
 ## Adım 1: GGUF Modelini Yükle – HuggingFace Modelini Yapılandır
 
 İlk olarak, Aspose AI'nin modeli nereden alacağını ve nasıl işleyeceğini belirten uygun bir yapılandırma nesnesine ihtiyacınız var. İşte **GGUF modelini yüklediğimiz** ve **huggingface model** parametrelerini yapılandırdığımız yer.

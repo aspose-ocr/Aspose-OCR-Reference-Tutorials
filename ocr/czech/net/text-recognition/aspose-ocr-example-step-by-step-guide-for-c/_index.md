@@ -82,8 +82,6 @@ Na vysoké úrovni proces vypadá takto:
 
 Níže je diagram, který vizualizuje tok.  
 
-![diagram pracovního postupu aspose ocr example](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Image alt text: diagram pracovního postupu aspose ocr example ukazující vytvoření enginu, načtení obrázku, rozpoznání, konverzi do JSON a uložení souboru.*
 
 ## Step 1 – Create the OCR Engine (Primary Setup)

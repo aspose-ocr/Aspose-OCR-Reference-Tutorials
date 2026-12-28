@@ -38,8 +38,6 @@ Tại sao lại quan trọng? Bởi vì điểm tin cậy cho phép bạn tự �
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "trích xuất văn bản từ pdf")
-
 *Văn bản thay thế hình ảnh: “trích xuất văn bản từ pdf bằng công cụ Aspose OCR trong Python”*
 
 ## Bước 1 – Cài đặt và Nhập Aspose OCR

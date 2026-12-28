@@ -227,8 +227,6 @@ dotnet run
 
 ---
 
-![Схема обработки пакетного OCR PDF с GPU](https://example.com/image.png "Пакетный OCR PDF с GPU")
-
 *Image alt text: **Схема обработки пакетного OCR PDF с GPU**.*
 
 ---

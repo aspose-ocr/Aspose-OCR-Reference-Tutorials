@@ -136,8 +136,6 @@ If the text looks garbled, double‑check the original scan’s resolution (300�
 
 ---
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *The picture above illustrates a before‑and‑after view of a scanned page after applying the three filters.*
 
 ## Additional Tips to Remove Noise from Scan Files

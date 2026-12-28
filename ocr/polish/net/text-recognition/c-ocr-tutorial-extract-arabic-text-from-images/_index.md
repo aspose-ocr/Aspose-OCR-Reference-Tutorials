@@ -206,5 +206,3 @@ Masz teraz solidne podstawy do zadań **rozpoznawania tekstu na obrazie** — ni
 - Eksperymentuj z wstępnym przetwarzaniem (kontrast, binaryzacja) przy użyciu `System.Drawing` lub `ImageSharp`, aby zwiększyć dokładność przy szumnych skanach.  
 
 Masz pytania lub trudny obraz, który nie chce współpracować? Dodaj komentarz, a wspólnie rozwiążemy problem. Szczęśliwego kodowania i miłego przekształcania obrazów w przeszukiwalny tekst!  
-
-![c# ocr tutorial wyodrębniający arabski tekst z obrazu](https://example.com/placeholder-image.jpg "c# ocr tutorial – wyodrębnianie arabskiego tekstu z obrazu")

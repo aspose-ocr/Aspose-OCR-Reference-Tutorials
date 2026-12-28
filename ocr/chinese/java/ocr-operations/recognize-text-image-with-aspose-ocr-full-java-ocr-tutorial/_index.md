@@ -52,8 +52,6 @@ url: /zh/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 
 就这些——无需额外的本地二进制文件或复杂的配置文件。
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "recognize text image using Aspose OCR Java")
-
 *Image alt text: recognize text image using Aspose OCR Java*
 
 ## 为什么这个 java ocr 示例重要

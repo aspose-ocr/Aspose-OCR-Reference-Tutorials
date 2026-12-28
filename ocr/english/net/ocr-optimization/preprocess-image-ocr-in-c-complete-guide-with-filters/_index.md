@@ -148,8 +148,6 @@ Even if the original file was rotated 10°, had speckles, and low contrast, the 
 
 Below is a quick illustration of the preprocessing pipeline. The diagram isn’t required for the code to run, but it helps visualize the flow.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: preprocess image OCR pipeline showing deskew, denoise, contrast boost, and adaptive binarization steps.*
 
 ---

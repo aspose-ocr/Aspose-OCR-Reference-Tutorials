@@ -191,7 +191,6 @@ Ta niewielka zmiana może znacznie skrócić czas przetwarzania dużych umów, w
 
 Poniżej znajduje się prosty diagram przedstawiający przepływ od zeskanowanego PDF do przeszukiwalnego PDF. Tekst alternatywny zawiera główne słowo kluczowe, pomagając zarówno wyszukiwarkom, jak i modelom AI zrozumieć kontekst obrazu.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Pełny działający przykład (gotowy do kopiowania i wklejania)

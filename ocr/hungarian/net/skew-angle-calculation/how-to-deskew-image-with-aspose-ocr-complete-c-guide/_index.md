@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Az alábbi helyőrző illusztráció a bal oldalon az eredeti ferde képet, a jobb oldalon pedig a dőléskorrekcióval és zajcsökkentéssel ellátott változatot mutatja.
 
-![Hogyan korrigáljuk a kép dőlését – előtte és utána](https://example.com/deskew-before-after.png "hogyan korrigáljuk a kép dőlését példa")
-
 *Alt szöveg:* hogyan korrigáljuk a kép dőlését – vizuális összehasonlítás az eredeti és a feldolgozott kép között.
 
 ## Következtetés

@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje **h
 
 Žádné extra OCR modely, žádné externí API—pouze Aspose OCR a několik řádků C#.
 
-![jak zlepšit OCR příklad](https://example.com/placeholder.png "jak zlepšit OCR příklad – vlastní slovník v akci")
-
 *Alternativní text obrázku: “jak zlepšit OCR příklad ukazující použití vlastního slovníku v Aspose OCR.”*
 
 ## Krok 1 – Nastavení projektu a import Aspose OCR

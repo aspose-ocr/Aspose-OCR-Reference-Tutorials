@@ -250,8 +250,6 @@ Artık makbuz işleme, taranmış sözleşmeleri arşivleme ya da gömülü meti
 
 **aspose ocr pdf** hakkında daha fazla sorunuz varsa ya da PDF özelleştirme üzerine derinlemesine bir inceleme görmek istiyorsanız yorum bırakın, iyi kodlamalar!  
 
-![aranabilir pdf örneği](https://example.com/images/create-searchable-pdf.png "Aspose OCR tarafından oluşturulan aranabilir PDF'yi gösteren ekran görüntüsü")
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

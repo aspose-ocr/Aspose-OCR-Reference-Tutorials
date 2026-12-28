@@ -36,8 +36,6 @@ Ever wondered **how to batch OCR** a whole folder of pictures without writing a 
 
 **Prerequisites** – .NET 6+（または .NET Framework 4.7.2+）、Visual Studio 2022 もしくはお好みの IDE、そして有効な Aspose.OCR ライセンス（デモ用の無料トライアルで可）が必要です。その他のサードパーティ ライブラリは不要です。
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## ステップ 1: Aspose.OCR をインストールし、新しいコンソール プロジェクトを作成する
 
 To start, add the Aspose.OCR NuGet package to your project:

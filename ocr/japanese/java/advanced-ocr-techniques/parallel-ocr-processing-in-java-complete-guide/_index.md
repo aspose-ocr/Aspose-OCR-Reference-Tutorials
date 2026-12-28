@@ -63,8 +63,6 @@ url: /ja/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ---
 
-![Parallel OCR processing architecture diagram "Parallel OCR processing architecture diagram"](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
-
 *Alt text: Parallel OCR processing アーキテクチャ図（複数のスレッドが TIFF 画像のページを処理する様子）*
 
 ## 前提条件

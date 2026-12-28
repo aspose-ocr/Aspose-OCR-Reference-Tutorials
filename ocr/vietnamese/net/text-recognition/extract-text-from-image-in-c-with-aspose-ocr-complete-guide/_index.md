@@ -260,8 +260,6 @@ Tiếp theo bạn muốn làm gì? Hãy thử đổi ngôn ngữ sang tiếng Ph
 
 Nếu gặp khó khăn hoặc có ý tưởng cải tiến, đừng ngần ngại để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ! 
 
-![Trích xuất văn bản từ ảnh bằng Aspose OCR trong C#](https://example.com/placeholder-image.png "Trích xuất văn bản từ ảnh bằng Aspose OCR trong C#")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

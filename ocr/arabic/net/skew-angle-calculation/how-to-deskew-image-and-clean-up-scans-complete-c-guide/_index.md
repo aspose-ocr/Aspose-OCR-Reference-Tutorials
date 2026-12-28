@@ -202,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![مثال على تصحيح ميل الصورة](https://example.com/deskew-demo.png "مثال على تصحيح ميل الصورة")
-
 *نص بديل للصورة:* **مثال على تصحيح ميل الصورة** – يُظهر قبل/بعد لملف TIFF مائل تم تصحيحه بواسطة AutoDeskewFilter.
 
 ---

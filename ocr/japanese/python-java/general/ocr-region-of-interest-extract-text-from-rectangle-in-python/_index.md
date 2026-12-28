@@ -218,8 +218,6 @@ ROI がずれていると `Amount: 1245.6S` のように余計な文字が混入
 
 問題があればコメントで教えてください—Happy OCRing!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

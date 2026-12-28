@@ -31,8 +31,6 @@ Bu öğreticide, Aspose OCR AI Python SDK'sını kullanarak **OCR'ı nasıl düz
 
 > **Pro ipucu:** Yalnızca birkaç kelimeyi temizlemeniz gerekiyorsa, hızlı model genellikle hem zamanınızı hem de GPU belleğinizi tasarruf ettirir. Ağır modeli toplu işleme için saklayın.
 
-![Aspose OCR AI modelleri kullanarak OCR hatalarını nasıl düzelteceğinizi gösteren iş akışı diyagramı](https://example.com/ocr-correction-workflow.png "Aspose AI modelleri kullanarak OCR hatalarını nasıl düzelteceğinizi gösteren diyagram")
-
 ## Öğrenecekleriniz
 
 - **Aspose OCR AI**'yi yeni bir Python ortamında nasıl kuracağınızı.  

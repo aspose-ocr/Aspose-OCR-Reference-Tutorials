@@ -41,8 +41,6 @@ In deze tutorial lopen we een praktische voorbeeld door dat precies laat zien **
 
 Geen extra OCR‑modellen, geen externe API’s—alleen Aspose OCR en een paar regels C#.
 
-![hoe OCR te verbeteren voorbeeld](https://example.com/placeholder.png "hoe OCR te verbeteren voorbeeld – aangepast woordenboek in actie")
-
 *Afbeeldingsalt‑tekst: “hoe OCR te verbeteren voorbeeld toont gebruik van aangepast woordenboek in Aspose OCR.”*
 
 ## Stap 1 – Zet het project op en importeer Aspose OCR

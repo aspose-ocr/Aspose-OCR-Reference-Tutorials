@@ -83,8 +83,6 @@ Yüksek seviyede süreç şu şekilde görünür:
 
 Aşağıda akışı görselleştiren bir diyagram yer alıyor.  
 
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Image alt text: aspose ocr example workflow showing engine creation, image loading, recognition, JSON conversion, and file saving.*
 
 ## Step 1 – Create the OCR Engine (Primary Setup)

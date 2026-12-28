@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Remplacez `YOUR_DIRECTORY` par le chemin réel du dossier. Si vous avez un ensemble dynamique, vous pouvez également utiliser `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` et alimenter la liste avec le résultat. L’essentiel est que **extraire du texte à partir de PNG** ne consiste qu’à fournir les bons noms de fichiers à la file.
 
-![Flux d'OCR par lots](https://example.com/placeholder.png "Diagramme illustrant comment faire de l'OCR par lots sur une collection de fichiers PNG")
-
 *Texte alternatif de l'image : diagramme du flux d'OCR par lots*
 
 ## Tutoriel OCR C# – Configurer la file de reconnaissance

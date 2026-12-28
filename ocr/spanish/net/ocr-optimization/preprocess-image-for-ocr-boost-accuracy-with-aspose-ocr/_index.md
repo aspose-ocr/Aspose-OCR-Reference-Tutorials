@@ -136,8 +136,6 @@ Thank you for your business!
 
 Si el texto se ve desordenado, verifica la resolución del escaneo original (300 dpi es una buena base) y considera ajustar la intensidad del `DenoiseFilter`.
 
-![ejemplo de preprocess image for OCR](https://example.com/images/preprocess-ocr.png "ejemplo de preprocess image for OCR")
-
 *La imagen anterior ilustra una vista antes y después de una página escaneada después de aplicar los tres filtros.*
 
 ## Consejos Adicionales para Remove Noise from Scan Files

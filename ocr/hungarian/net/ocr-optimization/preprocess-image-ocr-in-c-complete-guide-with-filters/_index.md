@@ -150,8 +150,6 @@ Még ha az eredeti fájl 10°‑kal el volt fordítva, foltokkal és alacsony ko
 
 Az alábbi gyors ábra a előfeldolgozó csővezetéket mutatja. A diagram a kód futtatásához nem szükséges, de segít a folyamat vizualizálásában.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR csővezeték")
-
 *Alt szöveg: preprocess image OCR csővezeték, amely a deskew, denoise, contrast boost és adaptive binarization lépéseket mutatja.*
 
 ---

@@ -193,8 +193,6 @@ public static class CyrillicOcrDemo
 
 `CyrillicOcrDemo.RecognizeCyrillic();` को `Main()` से चलाएँ और आपको निकाले गए Cyrillic कैरेक्टर्स कंसोल में प्रिंट होते दिखेंगे।
 
-![इमेज से टेक्स्ट निकालने का उदाहरण](https://example.com/ocr-screenshot.png "Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालने का स्क्रीनशॉट")
-
 *Image alt text: “Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालने का स्क्रीनशॉट”* – यह प्राइमरी कीवर्ड के लिए इमेज‑alt आवश्यकता को पूरा करता है।
 
 ## सामान्य किनारे के मामलों को संभालना

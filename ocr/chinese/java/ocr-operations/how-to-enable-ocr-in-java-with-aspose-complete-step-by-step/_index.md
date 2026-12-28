@@ -204,5 +204,3 @@ Hello World
 准备好下一步了吗？尝试处理整个 PNG 文件夹，实验不同的语言包，或将 OCR 输出导入搜索索引。一旦掌握基础，想象空间无限。
 
 有问题或遇到困难？留下评论，让我们一起排查。祝编码愉快！  
-
-![如何启用 OCR 插图](https://example.com/placeholder-image.png "在 Java 中使用 Aspose 启用 OCR")

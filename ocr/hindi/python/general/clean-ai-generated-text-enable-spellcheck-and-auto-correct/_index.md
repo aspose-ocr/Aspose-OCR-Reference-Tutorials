@@ -168,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 नीचे एक सरल फ्लो डायग्राम है जो रॉ आउटपुट से क्लीन टेक्स्ट तक की प्रक्रिया को दर्शाता है।
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text वर्कफ़्लो
 
 ## पुनरावलोकन: क्यों यह महत्वपूर्ण है

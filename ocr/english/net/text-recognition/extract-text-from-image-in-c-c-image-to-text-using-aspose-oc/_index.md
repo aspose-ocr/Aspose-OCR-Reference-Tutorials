@@ -45,8 +45,6 @@ No external documentation is required; everything you need is in the code snippe
 
 If you’ve got those, let’s dive in.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## Step 1 – Load the Image for OCR
 
 The first thing you have to do is give the OCR engine something to read. Aspose OCR works with a variety of formats, but PNG is a common choice for screenshots and scanned graphics.

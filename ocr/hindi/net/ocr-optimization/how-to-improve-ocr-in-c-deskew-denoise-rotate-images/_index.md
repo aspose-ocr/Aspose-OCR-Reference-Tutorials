@@ -176,8 +176,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 नीचे एक त्वरित डायग्राम है जो कच्ची इमेज से साफ़‑अप टेक्स्ट तक के फ्लो को दर्शाता है।  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## Frequently Asked Questions

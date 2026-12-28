@@ -220,8 +220,6 @@ else
 
 ## ตัวอย่างรูปภาพ
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt text:* **create searchable pdf** ตัวอย่างที่แสดงก่อน (สแกน) และหลัง (ค้นหาได้) view.
 
 ---

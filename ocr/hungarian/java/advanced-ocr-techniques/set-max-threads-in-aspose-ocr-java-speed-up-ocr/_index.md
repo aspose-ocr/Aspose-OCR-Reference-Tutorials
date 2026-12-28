@@ -179,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Vizuális áttekintés
 
-![max szálak beállítása az Aspose OCR Java-ban](https://example.com/images/set-max-threads.png "max szálak beállítása az Aspose OCR Java-ban")
-
 *A képernyőkép a `ProcessingSettings` panelt mutatja, ahol a szálak számát állíthatod és a csempézést kapcsolhatod be vagy ki.*
 
 ---

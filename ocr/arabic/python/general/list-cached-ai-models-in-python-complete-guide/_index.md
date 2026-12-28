@@ -159,8 +159,6 @@ Model cache directory: /home/you/.cache/ai/models
 
 ## ملخص بصري
 
-![مخطط يوضح كيفية سرد نماذج الذكاء الاصطناعي المخزنة، استرجاع أسمائها، وتحديد موقع دليل الذاكرة المؤقتة](https://example.com/images/list-cached-ai-models.png)
-
 *نص بديل:* مخطط يوضح العملية لـ **list cached AI models** باستخدام AI SDK في بايثون.
 
 ## معالجة الحالات الحدية والمشكلات الشائعة

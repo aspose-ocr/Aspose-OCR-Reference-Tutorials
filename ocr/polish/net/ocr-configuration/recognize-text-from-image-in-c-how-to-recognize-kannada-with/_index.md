@@ -193,8 +193,6 @@ Możesz także wyświetlić wyniki pewności, przeglądając `result.Confidence`
 
 Poniżej znajduje się szybki zrzut ekranu wyjścia konsoli, którego możesz się spodziewać po udanym uruchomieniu.
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *Obraz pokazuje konsolę wypisującą rozpoznany ciąg znaków w języku Kannada.*
 
 ## Zakończenie

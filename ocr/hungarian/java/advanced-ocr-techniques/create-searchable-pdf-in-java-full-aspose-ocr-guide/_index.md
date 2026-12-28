@@ -190,8 +190,6 @@ Ha a nyers szövegre is szükséged van – indexelés, analitika vagy egyszerű
 
 Az alábbi egyszerű folyamatábra minden lépést a megfelelő kódrészlethez kapcsol, segít megérteni, hogyan halad a bemeneti PDF az előfeldolgozáson, az OCR‑en, és végül kereshető dokumentummá alakul.
 
-![Kereshető PDF folyamatábra](https://example.com/flow-diagram.png "Kereshető PDF folyamatábra")
-
 *Az alt szöveg tartalmazza a fő kulcsszót a kép SEO‑optimalizálás érdekében.*
 
 ---

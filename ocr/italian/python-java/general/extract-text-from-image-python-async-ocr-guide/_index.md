@@ -36,8 +36,6 @@ Prima di immergerci, assicurati di avere:
 
 Non sono richieste dipendenze di sistema aggiuntive; Aspose OCR include tutto il necessario.
 
-![Diagramma che mostra il flusso OCR asincrono – estrarre testo da immagine python](https://example.com/async-ocr-diagram.png "flusso OCR asincrono – estrarre testo da immagine python")
-
 ## Passo 1 – Configurare la funzione di supporto asincrona  
 
 Il cuore della soluzione è una funzione `async` che carica un'immagine, avvia l'OCR e poi attende il risultato. Mantenere la funzione asincrona significa che puoi eseguire altre coroutine (ad esempio, scaricare altri file) mentre il motore OCR lavora in background.

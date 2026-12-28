@@ -271,8 +271,6 @@ Haben Sie Fragen zum Umgang mit farbigen Hintergründen oder mehrsprachigen Doku
 
 ---
 
-![Beispiel für Text aus PNG erkennen](https://example.com/ocr-png-screenshot.png "Text aus PNG erkennen")
-
 *Das Bild zeigt ein Terminalfenster, in dem das Skript den aus einer PNG‑Datei extrahierten Text ausgibt.*
 
 ## Was sollten Sie als Nächstes lernen?

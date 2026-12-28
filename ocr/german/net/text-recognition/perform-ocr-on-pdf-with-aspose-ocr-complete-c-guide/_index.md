@@ -165,8 +165,6 @@ Die Eigenschaft `Binary` enthält die rohen PDF‑Bytes. Sie könnten sie auch d
 
 ---
 
-![Diagramm, das den OCR‑Konvertierungsablauf zur Erstellung eines durchsuchbaren PDFs zeigt](https://example.com/ocr-flow.png "OCR‑in‑PDF‑Ablaufdiagramm")
-
 *Bild‑Alt‑Text: OCR‑in‑PDF‑Ablaufdiagramm, das illustriert, wie ein gescanntes PDF in ein durchsuchbares PDF umgewandelt wird.*
 
 ---

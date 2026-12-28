@@ -214,5 +214,3 @@ This **c# ocr tutorial** shows you how to:
 - Optionally write a searchable PDF (**image to pdf ocr**).  
 
 All of that is achievable with just a handful of lines, a free Aspose.OCR trial, and the code above. Give it a spin, tweak the language list, and you’ll have a production‑ready OCR pipeline in minutes.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

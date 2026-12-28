@@ -25,8 +25,6 @@ HEIC 파일을 JPEG 또는 PNG로 먼저 변환하지 않고 **HEIC에서 텍스
 
 이 튜토리얼에서는 **HEIC를 텍스트로 변환**하는 방법도 하나의 깔끔한 파이프라인으로 보여드릴 것이며, 코드를 어떤 Java 프로젝트에든 삽입하여 오늘 바로 고효율 이미지에서 문자열을 추출할 수 있습니다.
 
-![extract text from heic example](https://example.com/placeholder.png "extract text from heic example")
-
 ## 배울 내용
 
 - Maven/Gradle 프로젝트에서 Aspose OCR 설정 방법.  

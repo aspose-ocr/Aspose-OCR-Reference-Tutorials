@@ -66,8 +66,6 @@ url: /vi/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 
 Nếu bạn cần **lấy văn bản OCR** từ tài liệu đã quét và tự hỏi **cách sử dụng OCR** trong dự án Java, bạn đã đến đúng nơi. Dù bạn đang tự động hoá xử lý hoá đơn, trích xuất dữ liệu từ biên lai đa ngôn ngữ, hay chuyển đổi biểu mẫu viết tay thành văn bản có thể tìm kiếm, bước đầu tiên là biến hình ảnh thành các ký tự có thể chỉnh sửa. Hướng dẫn này sẽ đi qua một **java OCR example** được xây dựng bằng Aspose OCR cho Java, cho bạn thấy cách **load image OCR**, cấu hình cài đặt ngôn ngữ, và **extract text scanned image** chỉ với vài dòng mã.
 
-![Lưu đồ cho thấy cách lấy văn bản OCR từ hình ảnh bằng Aspose OCR Java](https://example.com/ocr-flowchart.png "Lưu đồ quy trình lấy văn bản OCR")
-
 ## Câu trả lời nhanh
 - **Thư viện nào phù hợp nhất cho Java OCR?** Aspose OCR for Java cung cấp độ chính xác cao, hỗ trợ đa ngôn ngữ ngay từ đầu.  
 - **Cần bao nhiêu dòng mã?** Khoảng 10 dòng để tải hình ảnh, chạy engine và in kết quả.  

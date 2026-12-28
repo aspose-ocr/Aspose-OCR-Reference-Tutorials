@@ -40,8 +40,6 @@ Ebben az útmutatóban egy gyakorlati példán keresztül végigvezetünk, amely
 - Egy minta kép (pl. `medical_form.png`), amely domain‑specifikus terminológiát tartalmaz
 - Visual Studio, VS Code, vagy bármely kedvelt szerkesztő
 
-![hogyan javítsuk az OCR példát](https://example.com/placeholder.png "hogyan javítsuk az OCR példát – egyedi szótár akcióban")
-
 *Kép alternatív szöveg: “hogyan javítsuk az OCR példát, amely az egyedi szótár használatát mutatja az Aspose OCR-ben.”*
 
 ## 1. lépés – A projekt beállítása és az Aspose OCR importálása

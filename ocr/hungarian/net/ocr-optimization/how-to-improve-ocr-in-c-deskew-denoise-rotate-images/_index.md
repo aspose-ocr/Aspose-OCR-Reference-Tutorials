@@ -177,8 +177,6 @@ Most már van egy teljes **c# ocr example**, amely nem csak a pontosságot javí
 
 Az alábbi gyors diagram szemlélteti a folyamatot a nyers képtől a megtisztított szövegig.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – előfeldolgozási folyamatábra, amely a kiegyenesítést és a zajcsökkentést mutatja**
 
 ## Gyakran Ismételt Kérdések

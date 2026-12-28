@@ -55,8 +55,6 @@ Voor we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen extra native binaries of complexe configuratiebestanden.
 
-![Diagram dat de OCR-pijplijn voor het herkennen van tekst in een afbeelding toont met Aspose OCR Java](https://example.com/ocr-pipeline.png "tekst in afbeelding herkennen met Aspose OCR Java")
-
 *Afbeeldingsalt‑tekst: tekst in afbeelding herkennen met Aspose OCR Java*
 
 ## Why this java ocr example matters

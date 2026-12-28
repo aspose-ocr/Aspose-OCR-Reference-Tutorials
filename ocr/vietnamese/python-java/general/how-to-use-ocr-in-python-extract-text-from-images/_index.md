@@ -71,8 +71,6 @@ pip install aspose-ocr-python-java
 
 Có sẵn các yêu cầu trên sẽ giúp quá trình diễn ra suôn sẻ và tránh các lỗi “module not found” bất ngờ sau này.
 
-![Quy trình sử dụng OCR trong Python](https://example.com/ocr-workflow.png "Cách sử dụng OCR trong Python – minh họa từng bước")
-
 *Văn bản thay thế hình ảnh: Sơ đồ mô tả cách sử dụng OCR trong Python để trích xuất văn bản từ một hình ảnh.*
 
 ## Bước 1: Áp Dụng Giấy Phép Aspose OCR của Bạn (Cần Thiết Một Lần cho Mỗi Ứng Dụng)

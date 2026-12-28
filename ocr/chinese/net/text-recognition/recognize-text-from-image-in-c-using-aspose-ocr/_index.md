@@ -214,8 +214,6 @@ dotnet run
 
 ## 额外示意图
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt text:* *recognize text from image flow diagram illustrating how a PNG is processed through a custom ONNX model using Aspose OCR.*
 
 ---

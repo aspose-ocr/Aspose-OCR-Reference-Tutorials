@@ -62,8 +62,6 @@ url: /th/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ไม่มีบริการภายนอก, ไม่มีเวทมนตร์ที่ซ่อนอยู่—เพียงโค้ด Java แท้ ๆ ที่คุณสามารถรันได้ทันที
 
-![แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนาน](https://example.com/parallel-ocr-diagram.png "แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนาน")
-
 *Alt text: แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนานที่แสดงให้เห็นหลายเธรดจัดการหน้าของภาพ TIFF.*
 
 ## ข้อกำหนดเบื้องต้น

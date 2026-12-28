@@ -257,5 +257,3 @@ Właśnie pokazaliśmy, jak **maskować numery kart kredytowych** w wynikach OCR
 Gotowy na kolejny krok? Spróbuj połączyć tę maskę z **rutiną wstawiania do bazy danych**, która przechowuje tylko ostatnie cztery cyfry w celach referencyjnych, lub zintegrować **procesor wsadowy**, który skanuje cały folder paragonów przez noc. Możesz także zbadać inne zadania **OCR post‑processing**, takie jak standaryzacja adresów czy wykrywanie języka — każde z nich podąża tym samym schematem, którego użyliśmy tutaj.
 
 Masz pytania dotyczące przypadków brzegowych, wydajności lub adaptacji kodu do innej biblioteki OCR? Zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania i bądź bezpieczny!  
-
-![Diagram ilustrujący, jak maskowanie numerów kart kredytowych działa w potoku OCR](https://example.com/images/ocr-mask-flow.png "Diagram przepływu maskowania w post‑processing OCR")

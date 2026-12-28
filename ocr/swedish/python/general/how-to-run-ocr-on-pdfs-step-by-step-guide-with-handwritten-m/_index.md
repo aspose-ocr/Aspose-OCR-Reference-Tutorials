@@ -46,8 +46,6 @@ Vi går igenom allt du behöver: från att installera Aspose OCR Cloud SDK, till
 
 Om du någonsin har provat en vanlig OCR‑motor och fått nonsens på handskrivna anteckningar, är flaggan “handwritten OCR mode” den spelväxlare du saknat. Och tack vare Hugging Face‑modellen får du också en professionell polering utan att lämna ditt Python‑miljö.
 
-![hur man kör OCR-diagram](https://example.com/ocr-workflow.png "hur man kör OCR")
-
 *Bildtext: hur man kör OCR‑arbetsflödesdiagram*
 
 ## Steg 1: Installera nödvändiga paket

@@ -171,8 +171,6 @@ Orijinal görüntü gürültülü ise, ön‑işleme hattı olmadan yapılan ça
 
 ## Görsel özet
 
-![İşleme öncesi gürültüyü gösteren örnek giriş görüntüsü – görüntü gürültüsünü azaltma örneği](https://example.com/images/noisy-scan.png "görüntü gürültüsünü azalt")
-
 [İşleme öncesi gürültüyü gösteren örnek giriş görüntüsü – görüntü gürültüsünü azaltma örneği](https://example.com/images/noisy-scan.png "görüntü gürültüsünü azalt")
 
 Yukarıdaki alt metin **ana anahtar kelimeyi** içerir, SEO'yu karşılar ve aynı zamanda erişilebilirlik için görüntüyü tanımlar.

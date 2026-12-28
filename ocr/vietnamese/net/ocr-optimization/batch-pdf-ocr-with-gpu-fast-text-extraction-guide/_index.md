@@ -219,8 +219,6 @@ dotnet run
 
 Bạn sẽ thấy số ký tự và các tệp `.txt` được tạo xuất hiện bên cạnh mỗi PDF.
 
-![Sơ đồ xử lý Batch PDF OCR với GPU](https://example.com/image.png "Batch PDF OCR với GPU")
-
 *Văn bản thay thế hình ảnh: **Batch PDF OCR with GPU** sơ đồ xử lý cho thấy PDF → GPU OCR → Đầu ra văn bản.*
 
 ## Các Bước Tiếp Theo & Chủ Đề Liên Quan

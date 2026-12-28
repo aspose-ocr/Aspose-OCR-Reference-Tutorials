@@ -41,8 +41,6 @@ url: /ru/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![пример выполнения OCR](https://example.com/ocr-demo.png "как выполнить OCR в Python — отображённый распознанный текст")  
-
 *Текст alt изображения: как выполнить OCR в Python — пример вывода*  
 
 ## Шаг 1 — Активировать пробную лицензию (путь к файлу не нужен)  

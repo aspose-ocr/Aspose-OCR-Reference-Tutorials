@@ -273,7 +273,6 @@ Co dalej? Spróbuj zintegrować ten fragment z mikroserwisem Spring Boot lub prz
 
 Miłego kodowania i niech Twój OCR zawsze będzie krystalicznie czysty! 
 
-![przykład wyodrębniania tekstu z obrazu](https://example.com/ocr-demo.png "przykład wyodrębniania tekstu z obrazu")
 [przykład wyodrębniania tekstu z obrazu](https://example.com/ocr-demo.png "przykład wyodrębniania tekstu z obrazu")
 
 ---

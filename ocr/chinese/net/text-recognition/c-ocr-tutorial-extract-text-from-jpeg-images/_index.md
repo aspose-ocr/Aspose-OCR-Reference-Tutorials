@@ -35,8 +35,6 @@ url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 就这些。如果你已经安装了 Visual Studio，打开一个新的控制台项目，即可复制粘贴代码。
 
-![c# OCR 教程示例，显示收据图像的处理过程](https://example.com/placeholder.jpg "c# OCR 教程示例")
-
 *(Alt text: c# OCR 教程 – OCR 引擎处理收据图像的截图)*
 
 ## 第一步 – 创建并配置 OCR 引擎（c# OCR 教程基础）

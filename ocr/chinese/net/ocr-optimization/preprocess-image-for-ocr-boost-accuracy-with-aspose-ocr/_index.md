@@ -134,8 +134,6 @@ Thank you for your business!
 
 ---
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *上图展示了在应用三种滤镜前后扫描页面的对比效果。*
 
 ## 进一步去除扫描文件噪声的技巧

@@ -60,8 +60,6 @@ Ti sei mai chiesto come **convertire immagini in testo** senza aprire manualment
 
 In questo tutorial percorreremo una soluzione pratica, end‑to‑end, che utilizza `BatchRecognizer` di Aspose OCR per eseguire **elaborazione OCR batch**, collegarsi agli eventi di avanzamento e, infine, **restituire il testo della prima riga** per ogni immagine. Niente fronzoli, solo il codice che puoi inserire in un'app console e eseguire subito.
 
-> ![convertire immagini in testo usando Aspose OCR](https://example.com/convert-images-to-text.png "Illustrazione della conversione di immagini in testo con Aspose OCR")
-
 ## Cosa Imparerai
 
 - Come configurare un motore Aspose OCR in un progetto C#.

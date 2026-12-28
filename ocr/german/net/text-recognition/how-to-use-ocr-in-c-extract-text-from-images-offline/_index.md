@@ -234,5 +234,3 @@ Nehmen Sie den obigen Code, passen Sie Ihre eigenen Bildpfade an und beginnen Si
 Viel Spaß beim Coden und experimentieren – OCR ist überraschend nachsichtig, sobald die Engine korrekt eingerichtet ist!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

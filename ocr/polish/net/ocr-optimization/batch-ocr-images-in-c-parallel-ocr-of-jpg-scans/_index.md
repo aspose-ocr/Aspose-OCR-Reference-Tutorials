@@ -210,5 +210,3 @@ Właśnie przedstawiliśmy czysty przepływ pracy **batch OCR images**, który *
 Gotowy na kolejny krok? Spróbuj zamienić język na francuski, dodać konwersję PDF‑na‑obraz lub zapisać tekst OCR w bazie danych. Wzorzec pozostaje ten sam: inicjalizuj raz, podaj listę i pozwól Aspose wykonać ciężką pracę równolegle.
 
 Masz pytania lub chcesz podzielić się własnymi modyfikacjami? Dodaj komentarz poniżej i powodzenia w kodowaniu! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

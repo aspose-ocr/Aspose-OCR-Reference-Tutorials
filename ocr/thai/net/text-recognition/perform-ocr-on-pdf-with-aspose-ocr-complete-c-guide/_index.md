@@ -161,8 +161,6 @@ Console.WriteLine("Searchable PDF created.");
 
 คุณสมบัติ `Binary` เก็บไบต์ PDF ดิบ คุณยังสามารถสตรีมโดยตรงไปยังการตอบสนองเว็บได้หากคุณกำลังสร้าง API
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *ข้อความแทนภาพ: แผนภาพแสดงกระบวนการแปลง OCR เพื่อสร้าง PDF ที่ค้นหาได้*
 
 ---

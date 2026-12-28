@@ -216,8 +216,6 @@ Penyesuaian ini memastikan bahwa **extract text from image** berfungsi secara an
 
 ## Hasil Visual
 
-![PDF yang dapat dicari dibuat dengan Aspose OCR – buat PDF yang dapat dicari](https://example.com/images/searchable-pdf.png)
-
 *Cuplikan layar di atas menunjukkan PDF di mana gambar terlihat, tetapi lapisan teks dapat dicari.*
 
 ## Kesimpulan

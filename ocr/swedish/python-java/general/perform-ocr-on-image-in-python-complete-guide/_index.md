@@ -185,8 +185,6 @@ Vad blir nästa steg? Prova att byta vitlistan till gemena bokstäver, experimen
 
 Har du frågor eller en märklig bild som vägrar samarbeta? Lägg en kommentar nedan, och lycka till med kodandet! 
 
-![Diagram som illustrerar stegen för att utföra OCR på bild med Python](https://example.com/ocr-flow.png "Diagram som visar hur man utför OCR på bild med en Python OCR-motor")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.

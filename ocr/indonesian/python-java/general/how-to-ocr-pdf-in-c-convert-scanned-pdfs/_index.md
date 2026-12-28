@@ -198,5 +198,3 @@ Anda kini memiliki solusi lengkap end‑to‑end untuk **cara OCR PDF** di C#. D
 Langkah selanjutnya? Coba rangkai alur kerja ini dengan sistem manajemen dokumen, atau bereksperimen dengan bahasa lain (`engine.Language = OcrLanguage.French;`). Anda juga dapat menjelajahi pemrosesan batch banyak file dalam sebuah folder—cukup lakukan perulangan langkah-langkah dengan instance `engine` baru setiap kali.  
 
 Selamat coding, semoga PDF Anda selalu dapat dicari! 
-
-![Contoh Cara OCR PDF menampilkan file input dan output](https://example.com/ocr-pdf-demo.png "cara OCR PDF")

@@ -164,8 +164,6 @@ Properti `Binary` menyimpan byte PDF mentah. Anda juga dapat langsung mengalirka
 
 ---
 
-![Diagram yang menunjukkan alur konversi OCR untuk membuat PDF yang dapat dicari](https://example.com/ocr-flow.png "Diagram alur Lakukan OCR pada PDF")
-
 *Teks alt gambar: Diagram alur Lakukan OCR pada PDF yang menggambarkan bagaimana PDF yang dipindai diubah menjadi PDF yang dapat dicari.*
 
 ---

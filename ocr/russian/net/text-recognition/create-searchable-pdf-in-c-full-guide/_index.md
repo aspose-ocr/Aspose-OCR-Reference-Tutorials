@@ -38,8 +38,6 @@ url: /ru/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 Никаких сложных предварительных условий — только .NET 6 (или новее) и лицензия Aspose OCR (бесплатная пробная версия подходит для тестов). Поехали.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Предварительные требования
 
 | Требование | Почему это важно |

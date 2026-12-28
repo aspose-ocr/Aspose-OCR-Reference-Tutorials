@@ -216,5 +216,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 我們已完整示範一個 C# 主控台應用程式，能 **啟用 Aspose.OCR 的 GPU 加速**、**載入圖像供 OCR 使用**、**選取 GPU 裝置**，最終透過 **從圖像辨識文字** 來 **從收據提取文字**。程式碼已可直接執行，概念說明清晰，且您已掌握擴充至批次處理或更深入資料抽取的明確路徑。
 
 試著使用您自己的收據執行一次，調整語言設定，您將看到效能的提升。若遇到任何問題，歡迎留言——祝編程愉快！ 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

@@ -40,8 +40,6 @@ Here’s the thing: the solution is actually pretty straightforward once you und
 
 That’s it. No extra SDKs, no cloud keys—just the two NuGet packages and a picture.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: load image for ocr example showing a receipt picture being processed.*
 
 ## Step 1: Load Image for OCR

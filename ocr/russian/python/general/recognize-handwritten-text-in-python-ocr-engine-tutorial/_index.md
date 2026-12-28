@@ -149,8 +149,6 @@ Meeting notes:
 
 ## Краткий визуальный обзор
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *На изображении показана типичная рукописная заметка, которую наш скрипт может превратить в обычный текст.*
 
 ## Полный рабочий пример (одностраничный скрипт)

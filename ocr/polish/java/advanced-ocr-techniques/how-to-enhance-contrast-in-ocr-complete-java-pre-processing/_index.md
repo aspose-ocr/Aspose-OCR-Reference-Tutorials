@@ -154,8 +154,6 @@ Jeśli wynik nadal jest nieczytelny, rozważ dostosowanie parametrów `ContrastE
 
 Widok to wiara. Poniżej znajduje się ilustracja zastępcza, porównująca oryginalny plik z wersją po przetworzeniu. Tekst alternatywny wyraźnie zawiera główne słowo kluczowe dla SEO.
 
-![Diagram pokazujący jak zwiększyć kontrast w przetwarzaniu OCR – oryginalny vs. ulepszony obraz](https://example.com/contrast-demo.png "Jak zwiększyć kontrast w przetwarzaniu OCR")
-
 *Jeśli uruchomisz kod na własnym obrazie, zauważysz tę samą dramatyczną poprawę czytelności.*
 
 ---

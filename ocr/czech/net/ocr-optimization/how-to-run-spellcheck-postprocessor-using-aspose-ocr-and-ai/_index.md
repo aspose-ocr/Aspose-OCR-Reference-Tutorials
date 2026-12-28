@@ -76,8 +76,6 @@ Uvidíte, jak nakonfigurovat AI model, povolit automatické stahování a získa
 
 Na konci budete mít spustitelnou konzolovou aplikaci, která vypíše opravený OCR text do konzole.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram ukazující, jak spustit postprocesor kontroly pravopisu na výsledcích OCR pomocí Aspose OCR"}
-
 ## Krok 1: Nainstalujte požadované NuGet balíčky
 
 Otevřete složku projektu v terminálu a spusťte:

@@ -241,5 +241,3 @@ Od tego miejsca możesz eksplorować:
 - Skalowanie rozwiązania przy użyciu systemu kolejek do przetwarzania wsadowego tysięcy obrazów.
 
 Wypróbuj to, dostosuj parametry i pozwól AI wykonać ciężką pracę w Twoich projektach OCR. Szczęśliwego kodowania!  
-
-![Diagram przedstawiający silnik OCR przyjmujący obraz, następnie przekazujący surowe wyniki do post‑procesora AI, ostatecznie wyjściowy poprawiony tekst – jak uruchomić OCR z Aspose i post‑przetworzyć](https://example.com/ocr-postprocess-diagram.png)

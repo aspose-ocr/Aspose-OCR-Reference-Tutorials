@@ -211,8 +211,6 @@ Anda akan melihat kode bahasa diikuti oleh teks yang diekstrak, persis seperti c
 
 ## Gambaran Visual
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* contoh output deteksi bahasa otomatis yang menampilkan kode bahasa dan teks multibahasa yang diekstrak.
 
 ---

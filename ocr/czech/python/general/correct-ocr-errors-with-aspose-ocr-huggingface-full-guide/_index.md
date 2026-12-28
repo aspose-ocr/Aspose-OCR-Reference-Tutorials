@@ -139,8 +139,6 @@ ai_processor.free_resources()
 
 Pokud plánujete zpracovávat složku obrázků, zabalte celý tok do smyčky `for` a po každém souboru zavolejte `free_resources()`, abyste se vyhnuli únikům paměti.
 
-![Diagram toku opravy chyb OCR](https://example.com/diagram.png "Diagram ukazující pipeline opravy chyb OCR od načtení obrázku po AI post‑processing")
-
 *Text obrázku: „Přehled pipeline opravy chyb OCR“*
 
 ## Často kladené otázky a okrajové případy

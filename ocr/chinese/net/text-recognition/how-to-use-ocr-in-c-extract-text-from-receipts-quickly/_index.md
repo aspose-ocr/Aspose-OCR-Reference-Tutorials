@@ -46,8 +46,6 @@ url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-qui
 
 如果你已经准备好这些，太好了 – 让我们开始吧。
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## 步骤 1：安装 Aspose.OCR 并创建新项目
 
 首先，你需要实际完成繁重工作的库。在项目文件夹中打开终端并运行：

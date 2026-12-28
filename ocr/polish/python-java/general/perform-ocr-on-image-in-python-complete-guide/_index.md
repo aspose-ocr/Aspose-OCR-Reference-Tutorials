@@ -187,8 +187,6 @@ Co dalej? Spróbuj zamienić whitelist na małe litery, eksperymentuj z różnym
 
 Masz pytania lub nietypowy obraz, który odmawia współpracy? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

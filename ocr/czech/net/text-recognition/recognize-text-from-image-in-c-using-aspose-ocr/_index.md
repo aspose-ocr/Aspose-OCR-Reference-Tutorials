@@ -216,8 +216,6 @@ Měli byste vidět rozpoznaný text vytištěný do konzole, což potvrzuje, že
 
 ## Bonus: Vizuální pomůcka
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt text:* *diagram ukazující tok od PNG → Vlastní ONNX model → Aspose OCR engine → Výstup do konzole.*
 
 ---

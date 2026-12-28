@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![Mã C# để tạo PDF/A từ hình ảnh đã quét bằng Aspose OCR](https://example.com/placeholder-image.png "Mã C# để tạo PDF/A từ hình ảnh đã quét bằng Aspose OCR")
-
 ### Kết Quả Mong Đợi
 
 Chạy chương trình sẽ in ra một dòng xác nhận, và tệp `archived-document.pdf` tạo ra:

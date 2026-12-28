@@ -50,8 +50,6 @@ Pada akhir tutorial Anda akan memiliki program mandiri yang mengekstrak teks dar
 
 Jika Anda sudah memiliki semua itu, bagus – mari kita mulai.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Langkah 1: Instal Aspose.OCR dan Buat Proyek Baru
 
 Hal pertama yang harus dilakukan: Anda memerlukan pustaka yang benar‑benar melakukan pekerjaan berat. Buka terminal di folder proyek Anda dan jalankan:

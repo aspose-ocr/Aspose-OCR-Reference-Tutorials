@@ -38,8 +38,6 @@ Pythonで**手書きメモを処理**する必要がある場合、このガイ�
 
 ---
 
-![手書きメモの処理例](https://example.com/handwritten-notes.png "手書きメモの処理")
-
 *Alt text: 手書きメモの処理 – OCR 用に準備された手書きテキストを示すサンプル画像です。*
 
 ## Process Handwritten Notes: Setting Up the OCR Engine

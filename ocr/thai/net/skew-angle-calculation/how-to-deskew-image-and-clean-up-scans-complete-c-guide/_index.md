@@ -201,8 +201,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![ตัวอย่างการแก้ไขการเอียงของภาพ](https://example.com/deskew-demo.png "ตัวอย่างการแก้ไขการเอียงของภาพ")
-
 *ข้อความแทนภาพ:* **ตัวอย่างการแก้ไขการเอียงของภาพ** – แสดงภาพก่อน/หลังของ TIFF ที่หมุนแล้วถูกแก้ไขโดย AutoDeskewFilter
 
 ---

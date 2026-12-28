@@ -242,5 +242,3 @@ Da qui potresti esplorare:
 - Scalare la soluzione con un sistema di code per l'elaborazione batch di migliaia di immagini.
 
 Provalo, modifica i parametri e lascia che l'AI faccia il lavoro pesante per i tuoi progetti OCR. Buon coding!  
-
-![Diagramma che illustra il motore OCR che alimenta un'immagine, poi passa i risultati grezzi al post‑processore AI, infine produce il testo corretto – come eseguire OCR con Aspose e post‑processare](https://example.com/ocr-postprocess-diagram.png)

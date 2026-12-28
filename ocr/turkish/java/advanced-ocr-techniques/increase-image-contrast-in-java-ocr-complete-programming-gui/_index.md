@@ -90,8 +90,6 @@ Bu öğreticide, Aspose OCR for Java kullanarak pratik, uçtan uca bir örnek ü
 
 Eğer bunlara sahipseniz, başlayalım.
 
-![görüntü kontrastını artır Java OCR örneği](https://example.com/ocr-contrast.png "görüntü kontrastını artır")
-
 *Görsel alt metni: görüntü kontrastını artır Java OCR örneği*
 
 ---

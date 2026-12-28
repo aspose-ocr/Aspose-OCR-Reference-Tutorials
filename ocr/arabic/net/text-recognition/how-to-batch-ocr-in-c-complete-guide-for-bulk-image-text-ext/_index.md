@@ -39,8 +39,6 @@ url: /ar/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 
 **المتطلبات المسبقة** – تحتاج إلى .NET 6+ (أو .NET Framework 4.7.2+)، Visual Studio 2022 أو أي بيئة تطوير تفضلها، ورخصة صالحة لـ Aspose.OCR (الإصدار التجريبي المجاني يكفي للعرض). لا توجد مكتبات طرف ثالث أخرى مطلوبة.
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## الخطوة 1: تثبيت Aspose.OCR وإنشاء مشروع Console جديد
 
 للبدء، أضف حزمة Aspose.OCR من NuGet إلى مشروعك:

@@ -90,8 +90,6 @@ W tym samouczku przeprowadzimy praktyczny, kompleksowy przykład z użyciem Aspo
 
 Jeśli masz te elementy, zanurzmy się.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "zwiększanie kontrastu obrazu")
-
 *Tekst alternatywny obrazu: przykład zwiększania kontrastu obrazu Java OCR*
 
 ---

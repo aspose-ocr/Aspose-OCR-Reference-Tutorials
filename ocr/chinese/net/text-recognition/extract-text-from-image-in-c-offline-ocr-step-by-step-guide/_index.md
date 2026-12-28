@@ -172,8 +172,6 @@ image = image.ConvertToGrayscale();
 
 ## 可视化概览
 
-![Diagram showing offline OCR flow – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *该示意图突出展示了本指南覆盖的四个主要阶段。*
 
 ## 结论

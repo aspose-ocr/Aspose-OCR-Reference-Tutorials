@@ -61,8 +61,6 @@ url: /ru/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 
 И всё — без дополнительных DLL, без внешних сервисов, только чистый C#.
 
-![пример распознавания текста с изображения](https://example.com/ocr-screenshot.png "пример распознавания текста с изображения")
-
 *(Скриншот показывает вывод консоли после распознавания образца JPG.)*
 
 ## Шаг 1: Установите Aspose OCR через NuGet

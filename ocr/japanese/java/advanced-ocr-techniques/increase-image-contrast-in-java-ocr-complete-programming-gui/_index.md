@@ -86,8 +86,6 @@ url: /ja/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 これらが揃っていれば、さっそく始めましょう。
 
-![画像コントラストを上げる Java OCR の例](https://example.com/ocr-contrast.png "画像コントラストを上げる")
-
 *画像の代替テキスト: 画像コントラストを上げる Java OCR の例*
 
 ---

@@ -210,5 +210,3 @@ Chúng ta vừa trình diễn một quy trình **batch OCR images** sạch sẽ,
 Sẵn sàng cho bước tiếp theo? Hãy thử đổi ngôn ngữ sang tiếng Pháp, thêm chuyển đổi PDF‑to‑image, hoặc lưu văn bản OCR vào cơ sở dữ liệu. Mô hình vẫn giữ nguyên: khởi tạo một lần, đưa vào danh sách, và để Aspose thực hiện công việc nặng trong chế độ song song.
 
 Có câu hỏi hoặc muốn chia sẻ cách tùy biến của bạn? Để lại bình luận bên dưới, và chúc bạn lập trình vui! 
-
-![Luồng xử lý batch OCR hình ảnh](https://example.com/placeholder.png "Sơ đồ minh họa quy trình batch OCR hình ảnh")

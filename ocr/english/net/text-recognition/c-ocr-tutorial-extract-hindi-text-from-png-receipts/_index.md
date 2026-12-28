@@ -198,8 +198,6 @@ This tiny snippet shows how to turn raw OCR output into structured data—perfec
 
 ## Image Illustration
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *The screenshot shows a Hindi receipt before and after OCR conversion.*
 
 ---

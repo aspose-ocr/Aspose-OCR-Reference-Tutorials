@@ -59,8 +59,6 @@ Pernah bertanya-tanya bagaimana cara **mengonversi gambar ke teks** tanpa harus 
 
 Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end yang menggunakan `BatchRecognizer` Aspose OCR untuk melakukan **pemrosesan OCR batch**, mengaitkan ke acara kemajuan, dan akhirnya **mengeluarkan teks baris pertama** untuk setiap gambar. Tanpa basa‑basi, hanya kode yang dapat Anda masukkan ke aplikasi konsol dan jalankan hari ini.
 
-> ![mengonversi gambar ke teks menggunakan Aspose OCR](https://example.com/convert-images-to-text.png "Ilustrasi mengonversi gambar ke teks dengan Aspose OCR")
-
 ## Apa yang Akan Anda Pelajari
 
 - Cara menyiapkan mesin Aspose OCR dalam proyek C#.

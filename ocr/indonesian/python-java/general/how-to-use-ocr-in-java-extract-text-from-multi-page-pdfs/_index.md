@@ -48,8 +48,6 @@ Itu saja—tidak ada mesin OCR tambahan, tidak ada binary native, hanya satu JAR
 
 ---
 
-![contoh cara menggunakan ocr](https://example.com/ocr-demo.png "Cara menggunakan OCR di Java – gambaran visual prosesnya")
-
 *Teks alt gambar: cara menggunakan OCR di Java – gambaran visual pemuatan, pengenalan, dan output teks.*
 
 ---

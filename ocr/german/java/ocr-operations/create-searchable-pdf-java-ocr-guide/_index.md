@@ -236,5 +236,3 @@ Von hier aus können Sie weitergehen:
 Probieren Sie es aus, passen Sie die Einstellungen an Ihre Hardware an und lassen Sie die durchsuchbaren PDFs die schwere Arbeit übernehmen. Viel Spaß beim Coden!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="Workflow‑Diagramm für durchsuchbares PDF"}

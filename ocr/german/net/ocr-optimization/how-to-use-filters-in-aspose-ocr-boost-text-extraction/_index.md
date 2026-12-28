@@ -163,8 +163,6 @@ Sollten Sie etwas sehr Ähnliches sehen, mit minimalen Rechtschreibfehlern. Ohne
 
 ## Visuelle Zusammenfassung
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt‑Text: Screenshot der OCR‑Engine‑Ausgabe, der den extrahierten Text nach Anwendung der Filter zeigt.*
 
 ---

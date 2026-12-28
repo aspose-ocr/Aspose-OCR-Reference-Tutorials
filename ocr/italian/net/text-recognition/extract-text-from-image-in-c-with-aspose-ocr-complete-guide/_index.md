@@ -245,8 +245,6 @@ Cosa fare dopo? Prova a cambiare la lingua in francese, sperimenta con `Region` 
 
 Se incontri problemi o hai idee per miglioramenti, sentiti libero di lasciare un commento qui sotto. Buon coding! 
 
-![Estrai testo da immagine usando Aspose OCR in C#](https://example.com/placeholder-image.png "Estrai testo da immagine usando Aspose OCR in C#")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi nei tuoi progetti.

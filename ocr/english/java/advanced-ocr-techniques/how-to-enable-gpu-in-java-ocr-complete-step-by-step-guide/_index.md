@@ -234,8 +234,6 @@ What’s next? Try adding language packs, experiment with different image format
 
 Got more questions about GPU‑accelerated OCR or need help tweaking the settings? Drop a comment, and happy coding! 
 
-![How to enable GPU in Java OCR example](https://example.com/images/gpu-ocr-java.png "How to enable GPU in Java OCR")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

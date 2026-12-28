@@ -162,8 +162,6 @@ Buna çok yakın bir sonuç görmelisiniz; hatalar minimum düzeydedir. Filtrele
 
 ## Görsel Özet
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt metin: Filtreler uygulandıktan sonra çıkarılan metni gösteren OCR motoru çıktısının ekran görüntüsü.*
 
 ---

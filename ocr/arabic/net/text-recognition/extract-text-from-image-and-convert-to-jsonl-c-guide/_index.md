@@ -44,8 +44,6 @@ url: /ar/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 
 لا إعدادات معقدة، لا خدمات خارجية، فقط عدد قليل من حزم NuGet.
 
-![استخراج النص من الصورة باستخدام C# مع Aspose OCR](https://example.com/assets/ocr-sample.png)
-
 *Alt text: استخراج النص من الصورة باستخدام C# مع Aspose OCR*
 
 ## الخطوة 1: تحميل الصورة التي تريد معالجتها  

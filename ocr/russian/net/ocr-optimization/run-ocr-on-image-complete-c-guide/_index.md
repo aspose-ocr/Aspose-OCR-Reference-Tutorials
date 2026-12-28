@@ -81,8 +81,6 @@ url: /ru/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 Если у вас нет GPU, код просто переключится в режим CPU — без проблем.
 
-![Пример вывода OCR на изображении](https://example.com/ocr-output.png "Запуск OCR на изображении – пример вывода в консоль")
-
 *Alt text: Пример вывода OCR на изображении, показывающий распознанный текст чека.*
 
 ---

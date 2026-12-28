@@ -218,8 +218,6 @@ class JsonResultDemo
 
 Παρακάτω υπάρχει ένα γρήγορο διάγραμμα που οπτικοποιεί τη ροή δεδομένων από το αρχείο εικόνας → OCR engine → JSON output → αποθήκευση. Σας βοηθά να δείτε πού εντάσσεται κάθε βήμα σε μια μεγαλύτερη αλυσίδα.
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Alt text: Διάγραμμα που δείχνει πώς να εκτελέσετε OCR σε εικόνα χρησιμοποιώντας το Aspose OCR, μετατρέποντας σε JSON και αποθηκεύοντας σε αρχείο.*
 
 ## Επέκταση του Παραδείγματος

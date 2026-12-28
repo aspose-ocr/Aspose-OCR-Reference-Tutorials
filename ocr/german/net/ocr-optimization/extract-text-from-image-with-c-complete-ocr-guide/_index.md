@@ -41,8 +41,6 @@ Das war's. Keine zusätzlichen Bibliotheken, keine schweren Bildverarbeitungs‑
 
 ---
 
-![Diagramm, das die OCR-Pipeline zeigt – Bild laden, Vorverarbeiten, Erkennen, Text ausgeben](https://example.com/ocr-pipeline.png "Text aus Bild extrahieren mit Aspose OCR")
-
 *Bild‑Alt‑Text: Text aus Bild extrahieren mit Aspose OCR‑Pipeline‑Illustration.*
 
 ## Schritt 1 – Bild für OCR laden

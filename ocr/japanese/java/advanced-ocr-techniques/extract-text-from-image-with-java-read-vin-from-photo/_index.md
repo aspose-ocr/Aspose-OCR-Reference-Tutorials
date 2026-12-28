@@ -256,7 +256,6 @@ A: はい。`OcrResult` オブジェクトには `getConfidence()` メソッド�
 
 コーディングを楽しんで、OCR が常にクリアでありますように！ 
 
-![画像からテキストを抽出する例](https://example.com/ocr-demo.png "画像からテキストを抽出する例")
 [画像からテキストを抽出する例](https://example.com/ocr-demo.png "画像からテキストを抽出する例")
 
 ---

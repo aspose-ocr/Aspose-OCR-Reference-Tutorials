@@ -208,5 +208,3 @@ class BatchDemo
 พร้อมก้าวต่อไปหรือยัง? ลองสลับภาษาเป็น French, เพิ่มการแปลง PDF‑to‑image, หรือเก็บข้อความ OCR ลงฐานข้อมูล. แพทเทิร์นยังคงเหมือนเดิม: เริ่มต้นครั้งเดียว, ป้อนรายการ, แล้วให้ Aspose ทำงานหนักแบบขนาน.
 
 มีคำถามหรืออยากแชร์การปรับแต่งของคุณ? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

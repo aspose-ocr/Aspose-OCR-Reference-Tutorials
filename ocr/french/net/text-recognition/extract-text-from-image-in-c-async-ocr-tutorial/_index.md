@@ -47,8 +47,6 @@ Dans ce tutoriel, nous vous montrerons exactement comment **extraire du texte à
 
 Aucune bibliothèque supplémentaire n'est requise—Aspose gère le travail lourd.
 
-![Exemple d'extraction de texte à partir d'une image](https://example.com/ocr-result.png "Capture d'écran montrant le texte extrait – extraire du texte à partir d'une image")
-
 ## Étape 1 – Installer Aspose.OCR et configurer le projet
 
 Avant de pouvoir **créer le moteur OCR**, la bibliothèque doit être disponible.

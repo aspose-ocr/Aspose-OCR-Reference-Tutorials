@@ -25,8 +25,6 @@ Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z plików HEIC** bez najp
 
 W tym samouczku pokażemy także, jak **przekształcić HEIC na tekst** w jednym, czystym potoku, abyś mógł wkleić kod do dowolnego projektu Java i od razu zacząć wyciągać ciągi znaków z tych wysokowydajnych obrazów.
 
-![przykład wyodrębniania tekstu z heic](https://example.com/placeholder.png "przykład wyodrębniania tekstu z heic")
-
 ## Czego się nauczysz
 
 - Jak skonfigurować Aspose OCR w projekcie Maven/Gradle.  

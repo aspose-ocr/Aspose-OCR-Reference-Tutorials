@@ -215,5 +215,3 @@ Sie haben jetzt ein **complete aspose ocr java example**, das zeigt, wie man **c
 Was kommt als Nächstes? Versuchen Sie, den Sprachcode zu `"en"` für Englisch zu ändern, experimentieren Sie mit verschiedenen Bildformaten oder kombinieren Sie Aspose OCR mit einer PDF‑Bibliothek, um Text direkt aus gescannten Dokumenten zu extrahieren. Der Himmel ist die Grenze, und mit dieser Grundlage sind Sie bereit, robuste, produktionsreife OCR‑Pipelines in Java zu bauen.
 
 Haben Sie Fragen oder ein kniffliges Bild, das nicht mitmacht? Hinterlassen Sie unten einen Kommentar — happy coding!  
-
-![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

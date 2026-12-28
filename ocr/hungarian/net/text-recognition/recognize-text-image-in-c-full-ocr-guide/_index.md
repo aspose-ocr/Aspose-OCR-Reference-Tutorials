@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![szövegfelismerő kép példa](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alternatív szöveg:* **recognize text image** output from a C# OCR console application.
 
 ---

@@ -195,5 +195,3 @@ Du vet nu **how to run OCR** på vilken bild som helst, från att ladda bilden t
 Redo för nästa utmaning? Prova att integrera **extract text from image** i en sökbar databas, eller experimentera med egna efterbehandlingsregler anpassade för din domän. Himlen är gränsen, och med rätt pipeline ser du sällan ett stavfel smita igenom igen.
 
 Happy coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

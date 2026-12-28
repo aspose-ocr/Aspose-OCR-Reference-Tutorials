@@ -45,8 +45,6 @@ url: /zh/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 如果你曾尝试过普通的 OCR 引擎，却在手写笔记上得到乱码，那么 “handwritten OCR mode” 标志就是你一直缺少的改变游戏规则的功能。借助 Hugging Face 模型，你还能在不离开 Python 环境的情况下获得专业级的润色。
 
-![如何运行 OCR 工作流图](https://example.com/ocr-workflow.png "如何运行 OCR")
-
 *图片替代文字：如何运行 OCR 工作流图*
 
 ## 第 1 步：安装必需的包

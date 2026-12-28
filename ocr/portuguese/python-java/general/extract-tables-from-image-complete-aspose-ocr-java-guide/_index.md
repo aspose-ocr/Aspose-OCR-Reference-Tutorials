@@ -238,6 +238,4 @@ Em seguida, tente encadear a saída em um arquivo CSV, enviar as linhas para um 
 
 Tem perguntas sobre como lidar com recibos de baixa resolução ou escalar isso para processamento em lote? Deixe um comentário abaixo e feliz codificação!  
 
-![Exemplo de extração de tabelas de imagem](https://example.com/assets/extract-tables-from-image.png "Extrair tabelas de imagem – saída de exemplo")
-
 ---

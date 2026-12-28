@@ -239,6 +239,4 @@ Hemos cubierto **cómo listar modelos** en Aspose OCR AI, mostrado cómo **obten
 
 ---
 
-![captura de pantalla de cómo listar modelos](https://example.com/images/how-to-list-models.png "Cómo listar modelos")
-
 *Texto alternativo de la imagen:* **captura de pantalla de cómo listar modelos** (cumple con el requisito de palabra clave principal).

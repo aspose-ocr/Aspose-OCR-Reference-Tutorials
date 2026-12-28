@@ -234,6 +234,4 @@ public class TableExtractor {
 
 對於處理低解析度收據或批次處理有任何疑問嗎？在下方留言，我們祝你開發順利！  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

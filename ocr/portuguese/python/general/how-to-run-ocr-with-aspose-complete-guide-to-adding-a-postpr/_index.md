@@ -242,5 +242,3 @@ A partir daqui você pode explorar:
 - Escalar a solução com um sistema de filas para processamento em lote de milhares de imagens.
 
 Teste, ajuste os parâmetros e deixe a IA fazer o trabalho pesado nos seus projetos de OCR. Boa codificação!  
-
-![Diagrama ilustrando o motor OCR recebendo uma imagem, passando os resultados brutos ao pós‑processador de IA e, finalmente, produzindo texto corrigido – como executar OCR com Aspose e pós‑processar](https://example.com/ocr-postprocess-diagram.png)

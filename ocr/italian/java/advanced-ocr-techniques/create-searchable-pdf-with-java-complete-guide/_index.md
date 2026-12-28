@@ -191,7 +191,6 @@ Questa piccola modifica può ridurre drasticamente il tempo di elaborazione per 
 
 Di seguito è riportato un semplice diagramma che mostra il flusso da un PDF scansionato a un PDF ricercabile. Il testo alternativo include la parola chiave principale, aiutando sia i motori di ricerca sia i modelli AI a comprendere il contesto dell'immagine.
 
-![Esempio di creazione PDF ricercabile](https://example.com/images/create-searchable-pdf.png "flusso di lavoro per creare PDF ricercabile")
 [Esempio di creazione PDF ricercabile](https://example.com/images/create-searchable-pdf.png "flusso di lavoro per creare PDF ricercabile")
 
 ## Esempio completo funzionante (pronto per copia‑incolla)

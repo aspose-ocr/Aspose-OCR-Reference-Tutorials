@@ -281,4 +281,3 @@ Med det kompletta kodexemplet ovan kan du omedelbart omvandla vilken läsbar ska
 Nästa steg, försök utöka handledningen: lägg till en innehållsförteckning, bädda in de ursprungliga skanningarna som bilder, eller integrera en språk‑specifik OCR‑modell för flerspråkiga böcker. Himlen är gränsen – lycka till med kodandet!
 
 *Bild som illustrerar arbetsflödet (alt‑text: “hur man skapar epub från skannad bild med Aspose OCR och ePub‑bibliotek”)*
-![hur man skapar epub från skannad bild med Aspose OCR och ePub‑bibliotek](https://example.com/placeholder-image.png)

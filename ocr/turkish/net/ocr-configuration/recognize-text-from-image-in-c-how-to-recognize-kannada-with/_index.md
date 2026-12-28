@@ -191,8 +191,6 @@ Ayrıca `result.Confidence` değerini inceleyerek güven skorlarını görebilir
 
 Aşağıda başarılı bir çalıştırmadan sonra beklemeniz gereken konsol çıktısının hızlı bir görüntüsü yer alıyor.
 
-![görselden metin tanıma çıktısı](https://example.com/ocr-output.png "görselden metin tanıma örneği")
-
 *Görüntü, konsolda tanınan Kannada dizesinin yazdırıldığını gösterir.*
 
 ## Sonuç

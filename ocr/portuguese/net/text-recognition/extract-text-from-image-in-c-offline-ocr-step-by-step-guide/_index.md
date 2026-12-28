@@ -174,8 +174,6 @@ Absolutamente. Envolva a lógica de carregamento e reconhecimento em um loop `fo
 
 ## Visão Geral Visual
 
-![Diagrama mostrando fluxo de OCR offline – extrair texto de imagem → carregar imagem para OCR → reconhecer texto de png → saída de texto](https://example.com/ocr-flow.png "Fluxo de trabalho de extração de texto de imagem")
-
 *A ilustração destaca as quatro etapas principais abordadas neste guia.*
 
 ## Conclusão

@@ -174,8 +174,6 @@ Absolument. Enveloppez la logique de chargement et de reconnaissance dans une bo
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant le flux OCR hors ligne – extraire du texte d'une image → charger l'image pour l'OCR → reconnaître le texte à partir de png → texte de sortie](https://example.com/ocr-flow.png "Flux de travail d'extraction de texte d'image")
-
 *L'illustration met en évidence les quatre étapes principales couvertes dans ce guide.*
 
 ## Conclusion

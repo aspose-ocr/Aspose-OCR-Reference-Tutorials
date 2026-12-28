@@ -52,8 +52,6 @@ Bạn không cần kinh nghiệm trước về OCR—chỉ cần một môi trư
 
 Dưới đây là sơ đồ quy trình cấp cao của các bước chúng ta sẽ thực hiện.  
 
-![Sơ đồ quy trình tạo PDF có thể tìm kiếm](https://example.com/flowchart.png "Sơ đồ quy trình tạo PDF có thể tìm kiếm")
-
 *Alt text: Sơ đồ quy trình tạo PDF có thể tìm kiếm hiển thị việc khởi tạo engine, tải ảnh, nhận dạng OCR, chuyển đổi PDF và ghi file.*
 
 ---

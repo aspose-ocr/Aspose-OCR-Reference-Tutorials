@@ -217,5 +217,3 @@ public class UkrainianExample {
 다음 단계는 언어 코드를 `"en"`으로 바꿔 영어를 시도해 보거나, 다양한 이미지 포맷을 실험해 보거나, Aspose OCR을 PDF 라이브러리와 결합해 스캔된 문서에서 바로 텍스트를 추출하는 것입니다. 이제 이 기반을 바탕으로 Java에서 견고하고 프로덕션 급 OCR 파이프라인을 구축할 준비가 되었습니다.
 
 궁금한 점이나 협조가 필요한 이미지가 있나요? 아래 댓글로 알려 주세요—행복한 코딩 되세요!  
-
-![aspose ocr java example 출력](https://example.com/placeholder.png "콘솔 출력에 우크라이나어 텍스트가 표시된 스크린샷")

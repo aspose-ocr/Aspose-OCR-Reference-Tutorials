@@ -159,8 +159,6 @@ Jeśli wiesz, że większość twojego obciążenia to PDFy, możesz przydzieli�
 
 ## Przegląd wizualny (opcjonalnie)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Diagram ilustruje przepływ od wykrywania plików → tworzenia wsadu → równoległego wykonania → agregacji wyników.*
 
 ## Pełny skrypt, który możesz skopiować i wkleić

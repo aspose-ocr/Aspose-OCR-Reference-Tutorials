@@ -187,8 +187,6 @@ Cosa fare dopo? Prova a sostituire la whitelist con lettere minuscole, speriment
 
 Hai domande o un'immagine ostinata che non collabora? Lascia un commento qui sotto, e buona programmazione! 
 
-![Diagramma che illustra i passaggi per eseguire OCR su immagine usando Python](https://example.com/ocr-flow.png "Diagramma che mostra come eseguire OCR su immagine con un motore OCR Python")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.

@@ -207,8 +207,6 @@ Dovresti vedere il testo riconosciuto stampato nella console, confermando che **
 
 ## Bonus: Supporto visivo
 
-![Diagramma che mostra il flusso da PNG → Modello ONNX personalizzato → Motore OCR Aspose → Output console](https://example.com/ocr-flow.png "diagramma del flusso riconoscere testo da immagine")
-
 *Testo alternativo:* *diagramma del flusso riconoscere testo da immagine che illustra come un PNG viene elaborato tramite un modello ONNX personalizzato usando Aspose OCR.*
 
 ## Conclusione

@@ -46,8 +46,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
 
-![استخراج النص من الصورة باستخدام Aspose OCR في C#](https://example.com/aspsoe-ocr-demo.png "استخراج النص من الصورة باستخدام Aspose OCR")
-
 ## الخطوة 1 – تحميل الصورة للتعرف الضوئي على الأحرف
 
 أول شيء عليك فعله هو إعطاء محرك OCR شيئًا ليقرأه. يعمل Aspose OCR مع مجموعة متنوعة من الصيغ، لكن PNG هو اختيار شائع للقطات الشاشة والرسومات الممسوحة ضوئيًا.

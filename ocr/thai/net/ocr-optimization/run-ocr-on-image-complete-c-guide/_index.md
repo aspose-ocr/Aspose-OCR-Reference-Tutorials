@@ -81,8 +81,6 @@ url: /th/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 ---
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
-
 *Alt text: Run OCR on image example output showing recognized receipt text.*
 
 ---

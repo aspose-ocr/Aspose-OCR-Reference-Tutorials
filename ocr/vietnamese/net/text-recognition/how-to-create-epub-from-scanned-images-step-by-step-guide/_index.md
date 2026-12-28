@@ -282,4 +282,3 @@ Tiếp theo, hãy thử mở rộng hướng dẫn: thêm mục lục, nhúng c�
 --- 
 
 *Hình ảnh minh họa quy trình (alt text: “cách tạo epub từ hình ảnh đã quét bằng thư viện Aspose OCR và ePub”)*
-![cách tạo epub từ hình ảnh đã quét bằng thư viện Aspose OCR và ePub](https://example.com/placeholder-image.png)

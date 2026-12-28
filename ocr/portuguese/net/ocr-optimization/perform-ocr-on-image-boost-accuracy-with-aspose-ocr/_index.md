@@ -168,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Abaixo está uma ilustração rápida de antes‑e‑depois (seu resultado real pode variar).
 
-![Resultado da realização de OCR em imagem](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Texto alternativo:* “Realização de OCR em Imagem – comparação da digitalização ruidosa original e da versão pré‑processada pronta para OCR”.
 
 ---

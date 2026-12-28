@@ -175,8 +175,6 @@ Oczywiście. Owiń logikę ładowania i rozpoznawania w pętlę `foreach (var fi
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający przepływ offline OCR – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Przepływ wyodrębniania tekstu z obrazu")
-
 *Ilustracja podkreśla cztery główne etapy omówione w tym przewodniku.*
 
 ## Zakończenie

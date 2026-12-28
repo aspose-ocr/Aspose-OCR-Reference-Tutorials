@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan membahas solusi bersih, end‑to‑end menggunakan 
 
 Jika Anda sudah memiliki semua ini, kita dapat melewati bagian “bagaimana jika saya tidak memilikinya” dan langsung masuk.
 
-![Diagram unduhan model bahasa OCR](https://example.com/ocr-download-diagram.png "Ilustrasi pengunduhan otomatis model bahasa OCR")
-
 ## Langkah 1 – Instal Aspose.OCR via NuGet
 
 Pertama, tambahkan pustaka Aspose OCR ke proyek Anda. Buka terminal di folder solusi Anda dan jalankan:

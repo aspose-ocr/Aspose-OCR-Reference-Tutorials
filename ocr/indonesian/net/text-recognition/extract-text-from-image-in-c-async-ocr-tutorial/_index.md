@@ -46,8 +46,6 @@ Dalam tutorial ini kami akan menunjukkan secara tepat cara **mengekstrak teks da
 
 Tidak ada pustaka tambahan yang diperlukan—Aspose menangani semua pekerjaan berat.
 
-![Contoh ekstrak teks dari gambar](https://example.com/ocr-result.png "Tangkapan layar yang menampilkan teks yang diekstrak – ekstrak teks dari gambar")
-
 ## Langkah 1 – Instal Aspose.OCR dan Siapkan Proyek
 
 Sebelum kita dapat **membuat mesin OCR**, pustaka itu sendiri harus tersedia.

@@ -168,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Hieronder een snelle voor‑en‑na‑illustratie (je daadwerkelijke output kan variëren).
 
-![OCR op afbeelding resultaat](https://example.com/ocr-before-after.png "OCR op afbeelding – voorbewerkt vs origineel")
-
 *Alt‑tekst:* “OCR op afbeelding – vergelijking van originele ruisige scan en voorbewerkte versie klaar voor OCR”.
 
 ---

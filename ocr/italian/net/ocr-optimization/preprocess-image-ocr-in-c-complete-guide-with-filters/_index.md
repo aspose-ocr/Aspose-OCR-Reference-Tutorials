@@ -150,8 +150,6 @@ Anche se il file originale era ruotato di 10°, presentava macchie e basso contr
 
 Di seguito trovi una rapida illustrazione della pipeline di preprocessing. Il diagramma non è necessario per far funzionare il codice, ma aiuta a visualizzare il flusso.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Testo alternativo: pipeline di preprocessamento OCR delle immagini che mostra i passaggi di deskew, denoise, contrast boost e adaptive binarization.*
 
 ---

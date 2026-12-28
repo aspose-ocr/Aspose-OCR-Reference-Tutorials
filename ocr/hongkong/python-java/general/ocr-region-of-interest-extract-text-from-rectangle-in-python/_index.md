@@ -218,8 +218,6 @@ Amount: 1,245.67
 
 若遇到任何問題，歡迎在下方留言——祝 OCR 順利！
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## 接下來該學什麼？
 
 - [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)

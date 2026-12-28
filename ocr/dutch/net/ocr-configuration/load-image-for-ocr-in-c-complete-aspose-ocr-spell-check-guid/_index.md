@@ -40,7 +40,6 @@ Hier is het ding: de oplossing is eigenlijk best eenvoudig zodra je de twee bewe
 
 Dat is alles. Geen extra SDK's, geen cloud‑sleutels—alleen de twee NuGet‑pakketten en een afbeelding.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 *Alt‑tekst: voorbeeld van afbeelding laden voor OCR waarbij een bonafbeelding wordt verwerkt.*
 
 ## Stap 1: Afbeelding laden voor OCR

@@ -60,8 +60,6 @@ Magas szinten a folyamat a következőképpen néz ki:
 
 Az alábbi egyszerű diagram szemlélteti az adatáramlást:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="kép szövegének kinyerése Aspose OCR segítségével C#‑ban"}
-
 *A diagram csak illusztráció; a tényleges munka a kódban történik.*
 
 ## Szöveg kinyerése képből – Alapfogalmak

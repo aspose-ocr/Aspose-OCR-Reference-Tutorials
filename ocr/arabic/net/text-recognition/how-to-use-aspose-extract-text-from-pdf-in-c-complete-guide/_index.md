@@ -211,5 +211,3 @@ class PdfMultiPage
 من هنا يمكنك تجربة المعالجة على دفعات، إعدادات اللغة، أو تمرير السلسلة المستخرجة إلى تحليلات لاحقة. النمط قابل للتوسع، وبما أن الكود مستقل، يمكنك نسخه ولصقه في أي تطبيق .NET Console أو خدمة خلفية.
 
 هل لديك أسئلة حول التعامل مع ملفات PDF المشفرة أو دمج Aspose.PDF للملفات ذات المحتوى المختلط؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة!
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

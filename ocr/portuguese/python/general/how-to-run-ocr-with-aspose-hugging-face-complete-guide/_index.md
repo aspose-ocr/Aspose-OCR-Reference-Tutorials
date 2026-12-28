@@ -37,8 +37,6 @@ Boa notícia: este tutorial mostra uma solução pronta‑para‑usar que **usa 
 
 É isso—sem binários extras, sem ajustes manuais de modelo. Vamos mergulhar.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## Etapa 1: Importar Classes do Aspose OCR & Configurar o Ambiente
 
 Começamos importando as classes necessárias da biblioteca Aspose OCR. Importar tudo de uma vez mantém o script organizado e facilita a identificação de dependências ausentes.

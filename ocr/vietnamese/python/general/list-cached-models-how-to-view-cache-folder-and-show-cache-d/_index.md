@@ -200,8 +200,6 @@ Chạy nó và bạn sẽ ngay lập tức thấy cả danh sách các mô hình
 
 ## Tổng quan trực quan
 
-![ảnh chụp màn hình list cached models](https://example.com/images/list-cached-models.png "list cached models – đầu ra console hiển thị các mô hình và đường dẫn bộ nhớ đệm")
-
 *Văn bản thay thế:* *list cached models – đầu ra console hiển thị tên các mô hình đã lưu trong bộ nhớ đệm và đường dẫn thư mục bộ nhớ đệm.*
 
 ## Kết luận

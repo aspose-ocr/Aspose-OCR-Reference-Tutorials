@@ -41,8 +41,6 @@ url: /hi/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 कोई अतिरिक्त OCR मॉडल नहीं, कोई बाहरी API नहीं—सिर्फ Aspose OCR और कुछ ही लाइनें C# की।
 
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – कस्टम डिक्शनरी कार्रवाई में")
-
 *छवि वैकल्पिक पाठ: “how to improve OCR example showing custom dictionary usage in Aspose OCR.”*
 
 ## चरण 1 – प्रोजेक्ट सेट अप करें और Aspose OCR इम्पोर्ट करें

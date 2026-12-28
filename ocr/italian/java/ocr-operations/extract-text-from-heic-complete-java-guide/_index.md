@@ -25,8 +25,6 @@ Ti sei mai chiesto come **estrarre testo da HEIC** senza prima convertirli in JP
 
 In questo tutorial ti mostreremo anche come **convertire HEIC in testo** in un'unica pipeline pulita, così potrai inserire il codice in qualsiasi progetto Java e iniziare a estrarre stringhe da quelle immagini ad alta efficienza oggi.
 
-![esempio di estrazione testo da heic](https://example.com/placeholder.png "esempio di estrazione testo da heic")
-
 ## Cosa imparerai
 
 - Come configurare Aspose OCR in un progetto Maven/Gradle.  

@@ -225,4 +225,3 @@ Bon codage, et que vos pipelines OCR soient toujours précis !
 --- 
 
 *Illustration d’image (optionnelle)*  
-![exemple de reconnaissance de texte arabe](https://example.com/arabic-ocr.png "Capture d’écran montrant l’OCR arabe en action")

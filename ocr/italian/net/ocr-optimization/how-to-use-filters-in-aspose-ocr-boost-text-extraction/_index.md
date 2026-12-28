@@ -167,8 +167,6 @@ Dovresti vedere qualcosa di molto vicino a quello, con errori di ortografia mini
 
 ## Riepilogo visivo
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Testo alternativo: Screenshot dell'output del motore OCR che mostra il testo estratto dopo l'applicazione dei filtri.*
 
 ---

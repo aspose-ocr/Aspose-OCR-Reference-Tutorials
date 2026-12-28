@@ -151,8 +151,6 @@ Ha egy mappában lévő képeket szeretnél feldolgozni, csomagold be a teljes f
 
 ---
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagram showing the correct OCR errors pipeline from loading image to AI post‑processing")
-
 *Image alt text: "Correct OCR errors pipeline overview"*
 
 ---

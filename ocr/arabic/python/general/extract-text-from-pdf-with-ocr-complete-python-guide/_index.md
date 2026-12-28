@@ -37,8 +37,6 @@ url: /ar/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 
 ---
 
-![استخراج النص من PDF باستخدام Aspose OCR](https://example.com/placeholder-image.jpg "استخراج النص من pdf")
-
 *نص بديل للصورة: “استخراج النص من pdf باستخدام محرك Aspose OCR في بايثون”*
 
 ## الخطوة 1 – تثبيت واستيراد Aspose OCR

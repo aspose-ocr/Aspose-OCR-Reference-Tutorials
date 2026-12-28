@@ -202,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image example")
-
 *Image alt text:* **how to deskew image example** – shows a before/after of a rotated TIFF corrected by AutoDeskewFilter.
 
 ---

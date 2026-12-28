@@ -32,8 +32,6 @@ Dans ce tutoriel, nous allons parcourir une solution complète et exécutable qu
 
 > **Astuce :** Si vous n’avez besoin de nettoyer que quelques mots, le modèle rapide vous fera gagner du temps et de la mémoire GPU. Réservez le modèle lourd pour le traitement en masse.
 
-![Diagramme du flux de travail illustrant comment corriger l'OCR à l'aide des modèles Aspose OCR AI](https://example.com/ocr-correction-workflow.png "Diagramme montrant comment corriger l'OCR à l'aide des modèles Aspose AI")
-
 ## Ce que vous allez apprendre
 
 - Comment configurer **Aspose OCR AI** dans un nouvel environnement Python.  

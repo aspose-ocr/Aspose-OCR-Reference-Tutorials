@@ -213,8 +213,6 @@ class JsonResultDemo
 
 以下是一張快速示意圖，說明影像檔 → OCR 引擎 → JSON 輸出 → 儲存 的資料流向，讓你了解每個步驟在整體管線中的位置。
 
-![執行影像 OCR 工作流程圖](https://example.com/ocr-workflow.png "執行影像 OCR")
-
 *Alt text: 示意圖說明如何使用 Aspose OCR 對影像執行 OCR，將結果轉為 JSON 並儲存至檔案。*
 
 ## 延伸範例

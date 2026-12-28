@@ -213,8 +213,6 @@ Van kérdésed, vagy segítségre van szükséged a memória beállítások fino
 
 ---
 
-![Aspose OCR Java Example diagram showing flow from image input → GPU‑accelerated OCR → text output](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## Mit érdemes következőként megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

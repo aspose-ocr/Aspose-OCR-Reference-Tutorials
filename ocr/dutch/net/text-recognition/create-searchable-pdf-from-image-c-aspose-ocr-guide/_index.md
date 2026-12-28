@@ -216,8 +216,6 @@ Deze aanpassingen zorgen ervoor dat **tekst uit afbeelding** betrouwbaar werkt i
 
 ## Visueel resultaat
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *De bovenstaande screenshot toont een PDF waarin de afbeelding zichtbaar is, maar de tekstlaag doorzoekbaar is.*
 
 ## Conclusie

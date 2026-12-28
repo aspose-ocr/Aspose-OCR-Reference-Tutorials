@@ -52,8 +52,6 @@ url: /th/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 
 ด้านล่างเป็นแผนผังระดับสูงของขั้นตอนที่เราจะทำ  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt text: Create searchable PDF workflow diagram showing engine init, image load, OCR recognition, PDF conversion, and file write.*
 
 ---

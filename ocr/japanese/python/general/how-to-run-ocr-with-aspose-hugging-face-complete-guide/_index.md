@@ -35,8 +35,6 @@ url: /ja/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 
 以上です—余計なバイナリや手動でのモデル設定は不要です。さっそく始めましょう。
 
-![OCR 実行例](https://example.com/ocr-demo.png "OCR 実行例")
-
 ## 手順 1: Aspose OCR クラスをインポートし環境を設定
 
 まず Aspose OCR ライブラリから必要なクラスを取得します。最初にすべてインポートしておくと、スクリプトがすっきりし、依存関係の抜けもすぐに分かります。

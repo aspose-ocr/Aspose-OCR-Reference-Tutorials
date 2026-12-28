@@ -283,4 +283,3 @@ Als Nächstes können Sie das Tutorial erweitern: ein Inhaltsverzeichnis hinzuf�
 --- 
 
 *Image illustrating the workflow (alt text: “wie man epub aus gescanntem Bild mit Aspose OCR und ePub Bibliotheken erstellt”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

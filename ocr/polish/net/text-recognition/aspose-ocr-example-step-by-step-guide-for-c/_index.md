@@ -81,8 +81,6 @@ Na wysokim poziomie proces wygląda następująco:
 
 Below is a diagram that visualizes the flow.  
 
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Image alt text: przepływ przykładu aspose ocr pokazujący tworzenie silnika, ładowanie obrazu, rozpoznawanie, konwersję do JSON i zapisywanie pliku.*
 
 ## Krok 1 – Utwórz silnik OCR (Podstawowa konfiguracja)

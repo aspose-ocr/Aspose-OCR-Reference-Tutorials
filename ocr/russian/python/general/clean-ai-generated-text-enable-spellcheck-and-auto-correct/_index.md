@@ -168,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 Ниже простая блок‑схема, иллюстрирующая процесс от сырого вывода до очищенного текста.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Диаграмма, показывающая, как сырой вывод AI проходит через post‑processor проверки орфографии и превращается в clean ai generated text")
-
 *Alt text:* рабочий процесс clean ai generated text
 
 ## Recap: Why This Matters

@@ -37,8 +37,6 @@ url: /ko/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 
 그게 전부입니다. 위 항목들을 이미 갖추었다면 바로 코드로 넘어가세요.
 
-![Aspose OCR을 사용한 C# 이미지 언어 감지](https://example.com/aspose-ocr-demo.png "Aspose OCR을 사용한 C# 이미지 언어 감지")
-
 ## 1단계: OCR 엔진 설정 (이미지 언어 감지)
 
 OCR 엔진 인스턴스를 만드는 것이 가장 먼저 해야 할 일입니다. 엔진을 픽셀을 보고 언어를 결정한 뒤 문자를 읽는 두뇌라고 생각하면 됩니다.

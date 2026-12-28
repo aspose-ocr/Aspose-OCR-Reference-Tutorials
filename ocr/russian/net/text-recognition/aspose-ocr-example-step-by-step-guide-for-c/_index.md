@@ -81,8 +81,6 @@ url: /ru/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 Ниже представлена диаграмма, визуализирующая поток.  
 
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Текст альтернативного изображения: aspose ocr example workflow, показывающий создание движка, загрузку изображения, распознавание, преобразование в JSON и сохранение файла.*
 
 ## Шаг 1 – Создание OCR‑движка (Основная настройка)

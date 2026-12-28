@@ -83,8 +83,6 @@ var imagePaths = new List<string>
 
 将 `YOUR_DIRECTORY` 替换为实际的文件夹路径。如果你的文件集合是动态的，也可以使用 `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` 并将结果填入列表。关键是 **extract text from PNG** 只需把正确的文件名喂给队列即可。
 
-![如何批量 OCR 工作流](https://example.com/placeholder.png "展示如何对一组 PNG 文件进行批量 OCR 的示意图")
-
 *图片替代文字：如何批量 OCR 工作流图示*
 
 ## C# OCR 教程 – 配置识别队列

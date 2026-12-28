@@ -65,8 +65,6 @@ Tidak ada layanan eksternal, tidak ada sihir tersembunyi—hanya kode Java murni
 
 ---
 
-![Diagram arsitektur pemrosesan OCR paralel](https://example.com/parallel-ocr-diagram.png "Diagram arsitektur pemrosesan OCR paralel")
-
 *Teks alternatif: Diagram arsitektur pemrosesan OCR paralel yang menggambarkan beberapa thread menangani halaman-halaman gambar TIFF.*
 
 ## Prasyarat

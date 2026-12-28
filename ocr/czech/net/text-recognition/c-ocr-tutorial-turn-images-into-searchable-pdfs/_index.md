@@ -219,5 +219,3 @@ Tento **c# ocr tutorial** vám ukáže, jak:
 - Volitelně vytvořit prohledávatelné PDF (**image to pdf ocr**).
 
 Vše je možné dosáhnout jen několika řádky kódu, bezplatnou zkušební verzí Aspose.OCR a výše uvedeným kódem. Vyzkoušejte to, upravte seznam jazyků a budete mít produkčně připravený OCR pipeline během minut.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

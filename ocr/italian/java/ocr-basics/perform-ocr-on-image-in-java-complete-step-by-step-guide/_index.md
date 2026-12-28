@@ -306,8 +306,6 @@ Prossimamente potresti esplorare:
 
 Sentiti libero di sperimentare, modificare i parametri e condividere i tuoi risultati. Buona programmazione, e che le tue immagini si trasformino sempre in testo pulito e ricercabile!
 
-![Diagramma che mostra il flusso di lavoro OCR per eseguire OCR su immagine](https://example.com/ocr-workflow.png "esempio di eseguire OCR su immagine")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑per‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.

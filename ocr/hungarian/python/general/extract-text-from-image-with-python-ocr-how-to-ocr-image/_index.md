@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Kép példa:*  
-![Kép szövegének kinyerése – minta kimenet](https://example.com/ocr-output.png "Kép szövegének kinyerése – minta kimenet")
 
 > **Megjegyzés:** A `print` hívás alapértelmezés szerint UTF‑8 kódolást használ a modern Pythonban, így a speciális karaktereknek a legtöbb terminálban helyesen kell megjelenniük. Ha torz kimenetet látsz, állítsd a konzolt UTF‑8-ra, vagy írd a sztringet fájlba `encoding='utf-8'` paraméterrel.
 

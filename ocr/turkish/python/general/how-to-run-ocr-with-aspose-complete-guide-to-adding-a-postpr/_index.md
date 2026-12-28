@@ -242,5 +242,3 @@ Buradan ilerleyerek:
 - Binlerce görüntünün toplu işlenmesi için bir kuyruk sistemiyle çözümü ölçeklendirebilirsiniz.
 
 Deneyin, parametreleri ayarlayın ve AI’nın OCR projelerinizdeki ağır işi üstlenmesine izin verin. İyi kodlamalar!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

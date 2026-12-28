@@ -268,7 +268,6 @@ Vad blir nästa steg? Prova att integrera detta kodsnutt i en Spring Boot‑mikr
 
 Lycklig kodning, och må din OCR alltid vara kristallklar! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

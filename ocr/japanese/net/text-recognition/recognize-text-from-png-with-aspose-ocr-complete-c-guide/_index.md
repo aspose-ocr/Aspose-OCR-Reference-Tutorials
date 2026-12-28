@@ -202,7 +202,6 @@ Thank you for your purchase!
 空文字列が出力された場合は、画像に **認識可能なテキスト** が含まれているか（コントラストがはっきりしているか、ぼやけたサインの写真ではないか）を再確認してください。Aspose OCR は高品質なスキャン（300 dpi 以上）で最も効果を発揮します。
 
 > **画像例**  
-> ![recognize text from png example output](https://example.com/ocr-output.png "recognize text from png – console output")
 
 ---
 

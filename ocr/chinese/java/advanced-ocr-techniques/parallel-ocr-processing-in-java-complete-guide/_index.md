@@ -60,8 +60,6 @@ url: /zh/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ---
 
-![并行 OCR 处理架构图](https://example.com/parallel-ocr-diagram.png "并行 OCR 处理架构图")
-
 *Alt text: 并行 OCR 处理架构图，展示多个线程处理 TIFF 图像的各页。*
 
 ## 前提条件

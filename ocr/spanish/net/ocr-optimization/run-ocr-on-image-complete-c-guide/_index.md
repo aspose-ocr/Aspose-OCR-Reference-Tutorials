@@ -81,8 +81,6 @@ Si no tienes una GPU, el código simplemente volverá al modo CPU—no hay probl
 
 ---
 
-![Salida de ejemplo de ejecutar OCR en imagen](https://example.com/ocr-output.png "Ejecutar OCR en imagen – salida de consola de ejemplo")
-
 *Texto alternativo: Salida de ejemplo de ejecutar OCR en imagen mostrando el texto reconocido del recibo.*
 
 ---

@@ -170,8 +170,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα ροής που απεικονίζει τη διαδικασία από ακατέργαστη έξοδο σε καθαρό κείμενο.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Διάγραμμα που δείχνει πώς η ακατέργαστη έξοδος AI περνάει μέσω του post‑processor ορθογραφικού ελέγχου για να γίνει clean ai generated text")
-
 *Alt text:* ροή εργασίας καθαρού κειμένου που παράγεται από AI
 
 ## Σύνοψη: Γιατί Είναι Σημαντικό

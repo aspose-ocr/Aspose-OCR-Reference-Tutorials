@@ -254,7 +254,6 @@ A: 能。`OcrResult` 物件提供 `getConfidence()` 方法，回傳 0~1 之間�
 
 祝程式開發順利，願您的 OCR 永遠清晰如晶！
 
-![從圖像提取文字範例](https://example.com/ocr-demo.png "從圖像提取文字範例")
 [從圖像提取文字範例](https://example.com/ocr-demo.png "從圖像提取文字範例")
 
 ---

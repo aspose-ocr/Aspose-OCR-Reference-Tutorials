@@ -37,8 +37,6 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který ukazu
 
 Žádné složité předpoklady—pouze .NET 6 (nebo novější) a licence Aspose OCR (bezplatná zkušební verze funguje pro testování). Pojďme na to.
 
-![Příklad vytvoření prohledávatelného PDF](https://example.com/image.png "Příklad vytvoření prohledávatelného PDF")
-
 ## Požadavky
 
 | Požadavek | Proč je důležitý |

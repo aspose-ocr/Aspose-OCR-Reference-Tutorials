@@ -38,8 +38,6 @@ V tomto tutoriálu projdeme celý proces – jak **rozpoznat text v PDF**, jak *
 
 To je vše—žádné externí služby, žádné nešikovné nástroje z příkazové řádky. Pojďme na to.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## Krok 1 – Nastavte projekt a nainstalujte Aspose.OCR
 
 Než napíšete jakýkoli kód, vytvořte nový konzolový projekt a přidejte balíček Aspose.OCR:

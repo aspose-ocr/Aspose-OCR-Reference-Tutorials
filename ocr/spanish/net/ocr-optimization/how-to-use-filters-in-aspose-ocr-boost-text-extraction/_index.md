@@ -162,8 +162,6 @@ Deberías ver algo muy parecido, con errores ortográficos mínimos. Sin los fil
 
 ## Resumen visual
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Texto alternativo: Captura de pantalla del motor OCR mostrando el texto extraído después de aplicar filtros.*
 
 ---

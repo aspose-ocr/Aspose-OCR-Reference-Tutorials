@@ -223,4 +223,3 @@ class Program
 ---
 
 *Изображение, иллюстрирующее конвейер предобработки*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

@@ -45,8 +45,6 @@ C’est tout. Aucun moteur OCR supplémentaire, aucune DLL native, juste une seu
 
 Ci‑dessus, nous décomposons le processus en étapes logiques. Chaque étape possède un titre clair, un extrait de code et un court paragraphe « pourquoi » afin que vous compreniez la raison de l’appel.
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image")
-
 ### Étape 1 : Configurer le moteur OCR
 
 Tout d’abord, nous créons une instance de `OcrEngine`. Le bloc `using` garantit une libération correcte des ressources, ce qui libère les ressources natives dès que nous avons fini.

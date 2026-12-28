@@ -37,8 +37,6 @@ url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 이것만 있으면 됩니다. 이미 Visual Studio가 있다면 새 콘솔 프로젝트를 열고 복사‑붙여넣기만 하면 됩니다.
 
-![c# OCR 튜토리얼 예시 – 영수증 이미지 처리 중](https://example.com/placeholder.jpg "c# OCR 튜토리얼 예시")
-
 *(Alt text: c# OCR 튜토리얼 – 영수증 이미지를 처리하는 OCR 엔진 스크린샷)*
 
 ## Step 1 – OCR 엔진 생성 및 구성 (c# OCR 튜토리얼 기본)

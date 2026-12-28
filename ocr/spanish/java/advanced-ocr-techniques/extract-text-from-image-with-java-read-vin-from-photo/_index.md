@@ -258,7 +258,6 @@ En esta guía mostramos cómo **leer el número de identificación del vehículo
 
 ¡Feliz codificación, y que su OCR siempre sea cristalino!
 
-![ejemplo de extracción de texto de imagen](https://example.com/ocr-demo.png "ejemplo de extracción de texto de imagen")
 [ejemplo de extracción de texto de imagen](https://example.com/ocr-demo.png "ejemplo de extracción de texto de imagen")
 
 ---

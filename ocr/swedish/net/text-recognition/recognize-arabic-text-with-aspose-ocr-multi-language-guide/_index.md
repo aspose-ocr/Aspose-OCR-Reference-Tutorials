@@ -227,4 +227,3 @@ Lycka till med kodandet, och må dina OCR‑pipelines alltid vara exakta!
 --- 
 
 *Bildillustration (valfritt)*  
-![exempel på recognize arabic text](https://example.com/arabic-ocr.png "Skärmbild som visar Arabic OCR i aktion")

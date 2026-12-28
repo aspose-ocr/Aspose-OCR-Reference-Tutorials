@@ -154,8 +154,6 @@ Jika hasilnya masih kabur, pertimbangkan menyesuaikan parameter `ContrastEnhance
 
 Seeing is believing. Di bawah ini ilustrasi placeholder yang membandingkan file asli dengan versi yang diproses. Alt‑text secara eksplisit menyebutkan kata kunci utama untuk SEO.
 
-![Diagram yang menunjukkan how to enhance contrast dalam pra‑pemrosesan OCR – gambar asli vs. gambar yang ditingkatkan](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Jika Anda menjalankan kode pada gambar Anda sendiri, Anda akan melihat peningkatan keterbacaan yang dramatis.*
 
 ---

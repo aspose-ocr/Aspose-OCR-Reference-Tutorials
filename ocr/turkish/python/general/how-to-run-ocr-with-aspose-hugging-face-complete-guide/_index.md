@@ -38,8 +38,6 @@ Hiç **OCR çalıştırmanın** taranmış belgeler yığını üzerinde saatler
 
 Hepsi bu—ekstra ikili dosyalar yok, manuel model ayarlamaları yok. Hadi başlayalım.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## Adım 1: Aspose OCR Sınıflarını İçe Aktarın ve Ortamı Hazırlayın
 
 Aspose OCR kütüphanesinden gerekli sınıfları alarak başlıyoruz. Her şeyi baştan içe aktarmak betiği düzenli tutar ve eksik bağımlılıkları fark etmeyi kolaylaştırır.

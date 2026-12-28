@@ -28,8 +28,6 @@ Har du någonsin behövt **skapa sökbar PDF** från en skannad bok men varit os
 
 I den här handledningen går vi igenom ett komplett, körbart exempel som visar hur du **konverterar PDF till sökbar**, **kör OCR på PDF**, och till och med **extraherar text från PDF** med Aspose OCR för .NET. I slutet har du en sökbar PDF lagrad på disk, redo för indexering eller delning.
 
-![Exempel på skapad sökbar PDF](https://example.com/image.png "Exempel på skapad sökbar PDF")
-
 ## Vad du kommer att lära dig
 
 - Hur du **läser in PDF‑fil i C#** med Aspose PDF‑hjälpmedel.  

@@ -48,8 +48,6 @@ Không có dịch vụ bên ngoài, không có công cụ dòng lệnh phức t�
 
 Đó là tất cả. Không cần cấu hình thêm.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
-
 ## Bước 1 – Khởi tạo OCR Engine (ocr engine c#)
 
 Trước khi chúng ta có thể xử lý bất kỳ hình ảnh nào, chúng ta cần một thể hiện của `OcrEngine`. Đối tượng này chứa tất cả các cài đặt OCR và thực hiện các công việc nặng phía sau.

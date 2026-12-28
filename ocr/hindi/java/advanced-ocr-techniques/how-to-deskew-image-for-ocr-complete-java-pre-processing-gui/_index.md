@@ -199,7 +199,6 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![इमेज को डेस्क्यू करने का उदाहरण](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 [इमेज को डेस्क्यू करने का उदाहरण](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 
 **alt text** में मुख्य कीवर्ड शामिल है, जिससे SEO आवश्यकता पूरी होती है और स्क्रीन रीडर्स को मदद मिलती है।

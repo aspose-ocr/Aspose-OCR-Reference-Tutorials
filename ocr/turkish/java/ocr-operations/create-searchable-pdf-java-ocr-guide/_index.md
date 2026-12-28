@@ -236,5 +236,3 @@ Bundan sonra keşfedebilecekleriniz:
 Deneyin, ayarları donanımınıza göre uyarlayın ve aranabilir PDF'lerin yükünü sizin için taşımasına izin verin. Kodlamanın tadını çıkarın!  
 
 ---
-
-![Aranabilir PDF diyagramı](https://example.com/images/create-searchable-pdf.png "Aranabilir PDF örneği"){: alt="aranabilir pdf iş akışı diyagramı"}

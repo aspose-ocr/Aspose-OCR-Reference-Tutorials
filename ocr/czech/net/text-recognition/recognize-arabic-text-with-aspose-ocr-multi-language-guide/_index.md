@@ -227,4 +227,3 @@ Jste připraveni na další krok? Zkuste předávat rozpoznané řetězce do př
 --- 
 
 *Ilustrační obrázek (volitelný)*  
-![příklad rozpoznání arabského textu](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")

@@ -183,8 +183,6 @@ Bây giờ bạn có một helper có thể tái sử dụng, cho phép **set li
 
 ## Tóm tắt bằng hình ảnh
 
-![Sơ đồ cho thấy cách tải giấy phép OCR trong Python và áp dụng giấy phép cập nhật mà không cần khởi động lại](https://example.com/images/load-ocr-license-diagram.png "Quy trình tải giấy phép OCR")
-
 *Alt text:* **Sơ đồ cho thấy cách tải giấy phép OCR trong Python** – hình ảnh mô tả luồng từ lời gọi `set_license` ban đầu đến việc áp dụng giấy phép cập nhật và xác minh tính hợp lệ.
 
 ---

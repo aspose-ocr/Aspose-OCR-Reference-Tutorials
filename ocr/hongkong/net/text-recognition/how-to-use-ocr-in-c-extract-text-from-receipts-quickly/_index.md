@@ -44,8 +44,6 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipt
 
 如果你已備妥上述項目，太好了 – 讓我們開始吧。
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## 步驟 1：安裝 Aspose.OCR 並建立新專案
 
 首先，你需要能真正執行繁重工作的函式庫。於專案資料夾開啟終端機並執行以下指令：

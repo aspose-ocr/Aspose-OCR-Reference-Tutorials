@@ -222,8 +222,6 @@ else
 
 ## Ví dụ hình ảnh
 
-![Ví dụ đầu ra PDF có thể tìm kiếm](https://example.com/images/searchable-pdf.png "Tạo PDF có thể tìm kiếm bằng Aspose OCR")
-
 *Văn bản thay thế:* **ví dụ tạo pdf có thể tìm kiếm** hiển thị trước (đã quét) và sau (có thể tìm kiếm).
 
 ---

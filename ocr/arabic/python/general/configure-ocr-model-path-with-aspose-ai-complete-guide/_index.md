@@ -55,8 +55,6 @@ pip install aspose-ocr-python-net
 
 الآن، لنبدأ.
 
-![تكوين مسار نموذج OCR في Python باستخدام Aspose AI OCR](https://example.com/placeholder-image.png){.align-center width=600 alt="تكوين مسار نموذج OCR في Python باستخدام Aspose AI OCR"}
-
 ## الخطوة 1: استيراد مساعد Aspose AI OCR – إعداد المشهد
 
 أول شيء تقوم به هو جلب فئة `AsposeAI` إلى النطاق. هذه الفئة تغلف إدارة النموذج الثقيلة ومنطق ما بعد المعالجة.

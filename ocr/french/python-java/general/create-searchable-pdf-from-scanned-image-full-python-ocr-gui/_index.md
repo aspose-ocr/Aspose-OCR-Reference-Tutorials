@@ -55,8 +55,6 @@ Aucune expérience préalable avec l’OCR n’est requise — juste un envi
 
 Voici un diagramme de flux de haut niveau des étapes que nous allons implémenter.  
 
-![Diagramme du flux de création d’un PDF consultable](https://example.com/flowchart.png "Diagramme du flux de création d’un PDF consultable")
-
 *Texte alternatif : Diagramme du flux de création d’un PDF consultable montrant l’initialisation du moteur, le chargement de l’image, la reconnaissance OCR, la conversion en PDF et l’écriture du fichier.*
 
 ---

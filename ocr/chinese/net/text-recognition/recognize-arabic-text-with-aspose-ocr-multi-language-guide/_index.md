@@ -201,4 +201,3 @@ class MultiLanguageOcrDemo
 祝编码愉快，愿你的 OCR 流程始终精准！ 
 
 *Image illustration (optional)*  
-![识别阿拉伯文字示例](https://example.com/arabic-ocr.png "展示 Aspose OCR 识别阿拉伯文字的截图")

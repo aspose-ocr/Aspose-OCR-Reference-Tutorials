@@ -300,8 +300,6 @@ namespace ImageToEpubDemo
 
 コーディングを楽しんで、あなたの ePub 変換が迅速かつ完璧になることを願っています！
 
-![画像ファイル → OCR エンジン → ePub 出力 のフローを示す図](https://example.com/convert-image-to-epub-diagram.png)
-
 ## 次に学ぶべきこと
 
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

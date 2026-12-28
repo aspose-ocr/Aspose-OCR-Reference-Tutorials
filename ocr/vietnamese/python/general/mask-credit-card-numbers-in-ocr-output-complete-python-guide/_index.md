@@ -255,5 +255,3 @@ Chúng tôi vừa cho bạn thấy cách **ẩn số thẻ tín dụng** trong k
 Sẵn sàng bước tiếp? Hãy thử kết hợp hàm ẩn này với một quy trình **chèn vào cơ sở dữ liệu** chỉ lưu lại bốn chữ số cuối để tham chiếu, hoặc tích hợp một **batch processor** quét toàn bộ thư mục biên lai qua đêm. Bạn cũng có thể khám phá các tác vụ **OCR post‑processing** khác như chuẩn hoá địa chỉ hoặc phát hiện ngôn ngữ—mỗi tác vụ đều theo cùng một mẫu chúng ta đã dùng ở đây.
 
 Có câu hỏi về các trường hợp biên, hiệu năng, hoặc cách điều chỉnh mã cho thư viện OCR khác? Để lại bình luận bên dưới, và chúng ta sẽ tiếp tục thảo luận. Chúc lập trình vui vẻ và luôn bảo mật!
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

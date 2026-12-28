@@ -228,5 +228,3 @@ Most megtanultad, **hogyan vonjunk ki OCR** szöveget egy képből C#‑ban. Az 
 Készen állsz a következő lépésre? Próbáld meg egy köteg beolvasott számlát betáplálni ugyanabba a folyamatba, kísérletezz különböző nyelvi csomagokkal, vagy integráld a JSON kimenetet egy kereshető adatbázisba. A határ a csillagos ég, és a kód, amit most írtál, a kiindulópont.
 
 Ha hasznosnak találtad ezt az útmutatót, nyugodtan oszd meg a csapattagokkal, csillagozd meg a repót, vagy hagyj egy megjegyzést a saját OCR sikertörténeteiddel. Boldog kódolást! 
-
-![hogyan vonjunk ki OCR példa](https://example.com/ocr-demo.png "hogyan vonjunk ki OCR példa")

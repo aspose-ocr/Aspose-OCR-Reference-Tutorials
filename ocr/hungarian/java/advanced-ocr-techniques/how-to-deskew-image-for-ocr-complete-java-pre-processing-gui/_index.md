@@ -201,7 +201,6 @@ Ha szeretnéd megtekinteni a megtisztított képet az OCR előtt, exportálhatod
                  .save("cleaned_form.png");
 ```
 
-![hogyan korrigáljuk a képet példa](https://example.com/cleaned_form.png "Eredmény a képkorrigálásról Aspose OCR használatával")
 [hogyan korrigáljuk a képet példa](https://example.com/cleaned_form.png "Eredmény a képkorrigálásról Aspose OCR használatával")
 
 Az **alt szöveg** tartalmazza az elsődleges kulcsszót, megfelelve az SEO követelménynek és segítve a képernyőolvasókat.

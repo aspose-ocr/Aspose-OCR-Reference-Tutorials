@@ -243,5 +243,3 @@ Vanaf hier kun je verder gaan met:
 - Het schalen van de oplossing met een queue‑systeem voor batchverwerking van duizenden afbeeldingen.
 
 Probeer het, pas de parameters aan, en laat de AI het zware werk doen voor je OCR‑projecten. Veel programmeerplezier!  
-
-![Diagram dat de OCR‑engine toont die een afbeelding voedt, vervolgens ruwe resultaten doorstuurt naar de AI‑postprocessor, en uiteindelijk gecorrigeerde tekst output – hoe OCR uit te voeren met Aspose en post‑processen](https://example.com/ocr-postprocess-diagram.png)

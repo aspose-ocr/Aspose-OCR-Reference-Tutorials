@@ -217,8 +217,6 @@ class JsonResultDemo
 
 Dưới đây là một sơ đồ nhanh minh họa luồng dữ liệu từ tệp hình ảnh → OCR engine → JSON output → lưu trữ. Nó giúp bạn nhìn thấy mỗi bước nằm ở đâu trong một pipeline lớn hơn.
 
-![Thực hiện OCR trên hình ảnh – sơ đồ quy trình](https://example.com/ocr-workflow.png "Thực hiện OCR trên hình ảnh")
-
 *Alt text: Sơ đồ cho thấy cách thực hiện OCR trên hình ảnh bằng Aspose OCR, chuyển sang JSON và lưu vào tệp.*
 
 ## Mở rộng ví dụ

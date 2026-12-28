@@ -255,8 +255,6 @@ Wypróbuj, zmień DPI, wymień pakiety językowe lub podłącz wyodrębniony tek
 
 Śmiało zostaw komentarz, jeśli napotkasz problemy lub chcesz podzielić się własnymi usprawnieniami. Szczęśliwego kodowania!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

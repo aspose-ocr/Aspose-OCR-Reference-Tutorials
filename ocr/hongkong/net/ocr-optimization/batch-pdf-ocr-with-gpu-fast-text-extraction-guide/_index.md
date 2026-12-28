@@ -225,8 +225,6 @@ dotnet run
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *圖片說明：**使用 GPU 進行批次 PDF OCR** 流程圖，顯示 PDF → GPU OCR → 文字輸出。*
 
 ---

@@ -158,8 +158,6 @@ Op Windows zie je misschien iets als `C:\Users\you\AppData\Local\ai\models`. Het
 
 ## Visueel overzicht
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt‑tekst:* Diagram dat laat zien hoe je gecachte AI-modellen opsomt, hun namen ophaalt en de cache‑directory lokaliseert.
 
 ---

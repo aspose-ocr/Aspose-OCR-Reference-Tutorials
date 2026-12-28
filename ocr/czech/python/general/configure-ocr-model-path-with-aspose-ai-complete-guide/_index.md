@@ -57,8 +57,6 @@ pip install aspose-ocr-python-net
 
 Teď se ponoříme do detailů.
 
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Ukázka kódu v Pythonu zobrazující konfiguraci cesty modelu OCR a registraci post‑processoru"}
-
 ## Krok 1: Importujte pomocníka Aspose AI OCR – Nastavení scény
 
 První věc, kterou uděláte, je přinést třídu `AsposeAI` do rozsahu. Tato třída obaluje těžkou správu modelu a logiku post‑processingu.

@@ -246,5 +246,3 @@ Je hebt zojuist geleerd **hoe je OCR**‑tekst uit een afbeelding kunt extrahere
 Klaar voor de volgende stap? Probeer een batch gescande facturen door dezelfde pipeline te voeren, experimenteer met verschillende taalpakketten, of integreer de JSON‑output in een doorzoekbare database. De mogelijkheden zijn eindeloos, en de code die je net schreef is de lanceerbasis.
 
 Als je deze gids nuttig vond, deel hem dan gerust met teamgenoten, geef de repo een ster, of laat een reactie achter met jouw eigen OCR‑succesverhalen. Happy coding! 
-
-![voorbeeld van hoe OCR te extraheren](https://example.com/ocr-demo.png "voorbeeld van hoe OCR te extraheren")

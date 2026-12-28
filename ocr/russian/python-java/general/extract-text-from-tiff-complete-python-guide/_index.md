@@ -250,6 +250,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 ---
 
-![Диаграмма, показывающая поток OCR от файла TIFF к извлечённому тексту](https://example.com/placeholder-image.png "Извлечение текста из TIFF с помощью Python")
-
 *Image alt text: Extract text from TIFF using Python*

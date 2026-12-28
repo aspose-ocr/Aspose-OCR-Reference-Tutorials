@@ -40,8 +40,6 @@ Die Sache ist die: Die Lösung ist eigentlich ziemlich einfach, sobald man die b
 
 Das war’s. Keine zusätzlichen SDKs, keine Cloud‑Schlüssel – nur die beiden NuGet‑Pakete und ein Bild.
 
-![Beispiel für Bild für OCR laden](https://example.com/ocr-load.png "Beispiel für Bild für OCR laden")
-
 *Alt‑Text: Beispiel für Bild für OCR laden, das ein Quittungsbild verarbeitet.*
 
 ## Schritt 1: Bild für OCR laden

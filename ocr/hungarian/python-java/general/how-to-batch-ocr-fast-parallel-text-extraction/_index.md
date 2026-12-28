@@ -160,8 +160,6 @@ Ha tudod, hogy a munkaterhed túlnyomórészt PDF‑ekből áll, több szálat o
 
 ## Vizuális áttekintés (opcionális)
 
-![hogyan kötegelt OCR munkafolyamat diagram](https://example.com/ocr-workflow.png "hogyan kötegelt OCR munkafolyamat")
-
 *A diagram illusztrálja a folyamatot a fájlok felfedezésétől → köteg létrehozásáig → párhuzamos végrehajtásig → eredmény aggregálásig.*
 
 ## Teljes szkript, amit másolhatsz‑beilleszthetsz

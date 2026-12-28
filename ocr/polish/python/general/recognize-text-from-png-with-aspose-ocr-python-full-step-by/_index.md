@@ -273,8 +273,6 @@ Masz pytania dotyczące obsługi kolorowych teł lub dokumentów wielojęzycznyc
 
 ---
 
-![przykład rozpoznawania tekstu z png](https://example.com/ocr-png-screenshot.png "przykład rozpoznawania tekstu z png")
-
 *Obraz przedstawia okno terminala, w którym skrypt wypisuje wyodrębniony tekst z pliku PNG.*
 
 ## Co powinieneś nauczyć się dalej?

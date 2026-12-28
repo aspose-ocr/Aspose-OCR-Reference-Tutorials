@@ -228,4 +228,3 @@ Miłego kodowania i niech twoje potoki OCR będą zawsze precyzyjne!
 --- 
 
 *Ilustracja (opcjonalna)*  
-![przykład rozpoznawania arabskiego tekstu](https://example.com/arabic-ocr.png "Zrzut ekranu pokazujący OCR arabskiego w akcji")

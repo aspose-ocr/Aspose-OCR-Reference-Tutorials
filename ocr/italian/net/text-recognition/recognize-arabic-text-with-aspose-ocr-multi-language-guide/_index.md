@@ -225,4 +225,3 @@ Buon coding, e che le tue pipeline OCR siano sempre precise!
 --- 
 
 *Image illustration (optional)*  
-![esempio di riconoscimento testo arabo](https://example.com/arabic-ocr.png "Screenshot che mostra OCR arabo in azione")

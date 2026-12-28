@@ -258,7 +258,6 @@ Wat is de volgende stap? Probeer dit fragment te integreren in een Spring Bootâ€
 
 Veel programmeerplezier, en moge je OCR altijd kristalhelder zijn! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

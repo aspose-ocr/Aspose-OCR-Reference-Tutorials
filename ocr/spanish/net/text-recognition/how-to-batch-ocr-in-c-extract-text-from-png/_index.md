@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Reemplaza `YOUR_DIRECTORY` con la ruta real de la carpeta. Si tienes un conjunto dinámico, también podrías usar `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` y alimentar el resultado a la lista. El punto clave es que **extraer texto de PNG** es simplemente cuestión de pasar los nombres de archivo correctos a la cola.
 
-![Diagrama del flujo de OCR por lotes](https://example.com/placeholder.png "Diagrama que ilustra cómo hacer OCR por lotes a una colección de archivos PNG")
-
 *Texto alternativo de la imagen: diagrama del flujo de OCR por lotes*
 
 ## Tutorial de C# OCR – Configurando la cola de reconocimiento

@@ -237,6 +237,4 @@ A: `list_remote()`를 사용해 Aspose가 제공하는 언어별 모델이 있�
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Image alt text:* **모델 목록 스크린샷** (primary keyword 요구 사항을 충족합니다).

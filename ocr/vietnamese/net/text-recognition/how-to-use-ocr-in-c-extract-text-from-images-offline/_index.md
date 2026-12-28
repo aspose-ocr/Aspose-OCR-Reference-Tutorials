@@ -233,5 +233,3 @@ Hãy lấy đoạn mã ở trên, thay đổi đường dẫn ảnh của bạn,
 Chúc lập trình vui vẻ, và đừng ngại thử nghiệm—OCR thực sự linh hoạt khi engine đã được thiết lập đúng cách!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

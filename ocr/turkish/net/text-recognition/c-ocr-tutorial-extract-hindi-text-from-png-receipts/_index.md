@@ -198,8 +198,6 @@ Bu küçük snippet, ham OCR çıktısını yapılandırılmış verilere dönü
 
 ## Görsel Açıklama
 
-![c# ocr tutorial Hindi metni PNG makbuzundan okuma](https://example.com/placeholder-image.png "c# ocr tutorial – png makbuzundan metin okuma")
-
 *Ekran görüntüsü, bir Hintçe makbuzun OCR öncesi ve sonrası halini gösterir.*
 
 ---

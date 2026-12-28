@@ -197,8 +197,6 @@ Každý z těchto nápadů staví na základních konceptech **ocr image to pdf*
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Alternativní text obrázku: diagram pracovního postupu od skenovaného obrázku → OCR engine → PDF/A‑2b s vloženými písmy.*
 
 ---

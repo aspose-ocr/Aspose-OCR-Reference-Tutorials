@@ -42,8 +42,6 @@ In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das genau zei
 
 Keine zusätzlichen OCR‑Modelle, keine externen APIs – nur Aspose OCR und ein paar Zeilen C#.
 
-![Beispiel zur Verbesserung von OCR](https://example.com/placeholder.png "Beispiel zur Verbesserung von OCR – benutzerdefiniertes Wörterbuch in Aktion")
-
 *Bildbeschreibung: „Beispiel zur Verbesserung von OCR, das die Verwendung eines benutzerdefinierten Wörterbuchs in Aspose OCR zeigt.“*
 
 ## Schritt 1 – Projekt einrichten und Aspose OCR importieren

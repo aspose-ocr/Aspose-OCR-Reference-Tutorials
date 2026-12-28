@@ -81,8 +81,6 @@ Pokud nemáte GPU, kód se jednoduše vrátí do režimu CPU – žádný probl�
 
 ---
 
-![Spustit OCR na obrázku – ukázkový výstup v konzoli](https://example.com/ocr-output.png "Spustit OCR na obrázku – ukázkový výstup v konzoli")
-
 *Alt text: Spustit OCR na obrázku – ukázkový výstup v konzoli zobrazující rozpoznaný text z účtenky.*
 
 ---

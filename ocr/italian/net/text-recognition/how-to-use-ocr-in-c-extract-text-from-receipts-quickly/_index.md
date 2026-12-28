@@ -50,8 +50,6 @@ Alla fine avrai un programma autonomo che estrae il testo da qualsiasi ricevuta 
 
 Se li hai già, ottimo – immergiamoci.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Passo 1: Installare Aspose.OCR e creare un nuovo progetto
 
 Prima di tutto: hai bisogno della libreria che esegue effettivamente il lavoro pesante. Apri un terminale nella cartella del tuo progetto e esegui:

@@ -242,8 +242,6 @@ Temiz bir 300 dpi fatura üzerinde kodu çalıştırmak, genellikle belgedeki 
 
 Deneyin, görüntü ön işleme ayarlarını değiştirin ve toplu işler ile deney yapın. GPU hızlandırması ile sağlam bir OCR kütüphanesini birleştirdiğinizde sınır yoktur.
 
-![GPU hızlandırmalı OCR boru hattını gösteren diyagram – Java OCR için GPU nasıl etkinleştirilir](https://example.com/images/gpu-ocr-pipeline.png "Java OCR için GPU nasıl etkinleştirilir")
-
 [GPU hızlandırmalı OCR boru hattını gösteren diyagram – Java OCR için GPU nasıl etkinleştirilir](https://example.com/images/gpu-ocr-pipeline.png "Java OCR için GPU nasıl etkinleştirilir")
 
 ## Sıkça Sorulan Sorular

@@ -219,8 +219,6 @@ Tiếp theo gì? Hãy thử đưa các tệp PDF vào engine OCR, thử nghiệm
 
 Có câu hỏi hoặc hình ảnh khó xử lý? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
-![Sơ đồ hiển thị luồng từ tệp hình ảnh → InputStream → OcrEngine → Đầu ra văn bản – convert image to text](https://example.com/convert-image-to-text-diagram.png "sơ đồ luồng convert image to text")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

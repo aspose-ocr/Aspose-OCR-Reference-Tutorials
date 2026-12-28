@@ -239,6 +239,4 @@ Buon coding, e che la tua lista di modelli sia sempre aggiornata!
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Testo alternativo immagine:* **how to list models screenshot** (soddisfa il requisito della keyword principale).

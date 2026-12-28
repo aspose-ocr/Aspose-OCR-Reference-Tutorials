@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Görsel örneği:*  
-![Görselden metin çıkarma örnek çıktısı](https://example.com/ocr-output.png "Görselden metin çıkarma örnek çıktısı")
 
 > **Not:** `print` çağrısı modern Python’da varsayılan olarak UTF‑8 kodlamasını kullanır, bu yüzden çoğu terminalde özel karakterleri doğru şekilde görmelisiniz. Eğer bozuk çıktı alırsanız, konsolunuzu UTF‑8’e ayarlayın veya dizeyi `encoding='utf-8'` ile bir dosyaya yazın.
 

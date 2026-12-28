@@ -37,8 +37,6 @@ url: /zh/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![how to perform OCR example](https://example.com/ocr-demo.png "how to perform OCR in Python – recognized text displayed")  
-
 *图片替代文字：在 Python 中执行 OCR – 示例输出*  
 
 ## 第一步 – 激活试用许可证（无需文件路径）  

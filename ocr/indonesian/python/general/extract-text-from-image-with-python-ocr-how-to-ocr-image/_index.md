@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Contoh output ekstrak teks dari gambar](https://example.com/ocr-output.png "Contoh output ekstrak teks dari gambar")
 
 > **Catatan:** Pemanggilan `print` menggunakan enkoding UTF‑8 secara default di Python modern, jadi Anda seharusnya melihat karakter khusus dengan benar di sebagian besar terminal. Jika Anda mendapatkan output yang rusak, atur konsol Anda ke UTF‑8 atau tulis string ke file dengan `encoding='utf-8'`.
 

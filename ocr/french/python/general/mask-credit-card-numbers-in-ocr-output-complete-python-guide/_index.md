@@ -241,5 +241,3 @@ Nous venons de vous montrer comment **masquer les numéros de carte de crédit**
 Prêt pour l’étape suivante ? Essayez de coupler ce masque avec une routine **d’insertion en base de données** qui ne conserve que les quatre derniers chiffres à titre de référence, ou intégrez un **processeur par lots** qui analyse un dossier complet de reçus pendant la nuit. Vous pouvez également explorer d’autres tâches de **post‑processing OCR** comme la normalisation d’adresses ou la détection de langue—toutes suivent le même schéma que celui présenté ici.
 
 Des questions sur les cas limites, les performances, ou l’adaptation du code à une autre bibliothèque OCR ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage, et restez sécurisés !  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

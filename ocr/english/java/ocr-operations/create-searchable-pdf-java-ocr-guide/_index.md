@@ -235,5 +235,3 @@ From here you might explore:
 Give it a try, tweak the settings to match your hardware, and let the searchable PDFs do the heavy lifting for you. Happy coding!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}

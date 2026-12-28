@@ -173,8 +173,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 下面是一张快速示意图，展示了从原始图像到清理后文本的流程。
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## 常见问答

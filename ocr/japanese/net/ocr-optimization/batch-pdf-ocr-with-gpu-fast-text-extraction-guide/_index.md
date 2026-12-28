@@ -227,8 +227,6 @@ dotnet run
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *画像の代替テキスト: **Batch PDF OCR with GPU** 処理図（PDF → GPU OCR → テキスト出力）*
 
 ---

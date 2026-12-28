@@ -52,8 +52,6 @@ url: /ar/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 
 هذا كل شيء—لا تحتاج إلى ملفات ثنائية أصلية إضافية أو ملفات إعداد معقدة.
 
-![مخطط يوضح خط أنابيب OCR للتعرف على نص الصورة باستخدام Aspose OCR Java](https://example.com/ocr-pipeline.png "التعرف على نص الصورة باستخدام Aspose OCR Java")
-
 *نص بديل للصورة: التعرف على نص الصورة باستخدام Aspose OCR Java*
 
 ## لماذا يهم هذا المثال java ocr

@@ -164,8 +164,6 @@ Vlastnost `Binary` obsahuje surová PDF data. Můžete je také přímo streamov
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *Alt text obrázku: Diagram ukazující tok OCR konverze pro vytvoření prohledávatelného PDF.*
 
 ---

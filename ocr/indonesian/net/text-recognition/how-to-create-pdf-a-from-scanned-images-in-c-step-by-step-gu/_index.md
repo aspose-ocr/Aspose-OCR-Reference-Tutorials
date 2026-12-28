@@ -139,8 +139,6 @@ class Program
 }
 ```
 
-![Kode C# untuk membuat PDF/A dari gambar yang dipindai menggunakan Aspose OCR](https://example.com/placeholder-image.png "Kode C# untuk membuat PDF/A dari gambar yang dipindai menggunakan Aspose OCR")
-
 ### Output yang Diharapkan
 
 Menjalankan program mencetak baris konfirmasi, dan menghasilkan `archived-document.pdf`:

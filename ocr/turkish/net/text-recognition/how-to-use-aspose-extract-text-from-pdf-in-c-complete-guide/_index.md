@@ -213,5 +213,3 @@ Programı çalıştırın, `book.txt` dosyasını açın ve Aspose kullanarak **
 Buradan, toplu işleme, dil ayarları veya çıkarılan dizeyi sonraki analizlere yönlendirme gibi deneyler yapabilirsiniz. Desen ölçeklenebilir ve kod kendi içinde olduğu için herhangi bir .NET konsol uygulamasına veya arka plan servisine kopyalayıp yapıştırabilirsiniz.
 
 Şifreli PDF'lerle başa çıkma veya karışık içerikli dosyalar için Aspose.PDF entegrasyonu hakkında sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

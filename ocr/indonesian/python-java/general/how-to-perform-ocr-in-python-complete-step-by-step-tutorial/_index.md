@@ -41,8 +41,6 @@ Dalam tutorial ini kami akan menelusuri contoh praktis yang menunjukkan **cara m
 
 ---  
 
-![how to perform OCR example](https://example.com/ocr-demo.png "how to perform OCR in Python – recognized text displayed")  
-
 *Teks alt gambar: cara melakukan OCR di Python – contoh output*  
 
 ## Langkah 1 – Aktifkan Lisensi Percobaan (Tanpa Jalur File)  

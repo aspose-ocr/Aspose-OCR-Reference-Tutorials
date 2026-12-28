@@ -212,5 +212,3 @@ Aspose 웹사이트에서 무료 언어 팩을 다운로드하거나 NuGet 패�
 코딩을 즐기세요, 그리고 자유롭게 실험해 보세요—엔진 설정만 제대로 하면 OCR은 생각보다 관대합니다!
 
 ---
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

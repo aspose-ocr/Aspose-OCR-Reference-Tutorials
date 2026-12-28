@@ -56,8 +56,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-step-by-step-gui
 
 以下示意圖說明資料流向：
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *此圖僅為示意，實際的運算由程式碼完成。*
 
 ## 從圖像中提取文字 – 核心概念

@@ -203,8 +203,6 @@ if __name__ == "__main__":
 
 スクリプトを実行すると、コンソールにレシートの内容が表示され、同じデータを含む `receipt_output.txt` が作成されます。
 
-![Python OCR チュートリアル – サンプルレシート出力](https://example.com/receipt_output.png "python ocr チュートリアル例")
-
 *画像の代替テキスト:* **python ocr tutorial – サンプルレシート出力**
 
 ## まとめと次のステップ

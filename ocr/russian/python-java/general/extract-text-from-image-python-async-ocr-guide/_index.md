@@ -39,8 +39,6 @@ url: /ru/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 Дополнительные системные зависимости не требуются; Aspose OCR включает всё необходимое.
 
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Step 1 – Set Up the Asynchronous Helper Function  
 
 Сердцем решения является `async` функция, которая загружает изображение, запускает OCR и затем ожидает результат. Асинхронность функции позволяет выполнять другие корутины (например, загрузку дополнительных файлов), пока OCR‑движок работает в фоне.

@@ -37,8 +37,6 @@ Trong hướng dẫn này chúng tôi sẽ cung cấp cho bạn một giải ph�
 
 Đó là tất cả. Nếu bạn đã có Visual Studio, mở một dự án console mới và bạn đã sẵn sàng sao chép‑dán.
 
-![ví dụ c# OCR tutorial hiển thị ảnh biên lai đang được xử lý](https://example.com/placeholder.jpg "c# OCR tutorial example")
-
 *(Văn bản thay thế: c# OCR tutorial – screenshot of OCR engine processing a receipt image)*
 
 ## Bước 1 – Tạo và cấu hình OCR Engine (c# OCR tutorial foundation)

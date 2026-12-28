@@ -47,8 +47,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pd
 
 就這樣，無需額外設定。
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
-
 ## 步驟 1 – 初始化 OCR 引擎 (ocr engine c#)
 
 在處理任何影像之前，我們需要一個 `OcrEngine` 實例。此物件負責所有 OCR 設定，並在背後執行繁重的運算。

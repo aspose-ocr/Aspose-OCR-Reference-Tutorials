@@ -40,8 +40,6 @@ Lépésről lépésre végigvezetünk – az Aspose OCR könyvtár importálás�
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt text: kézzel írt jegyzetek – minta kép, amely kézírásos szöveget mutat OCR‑ra kész állapotban.*
 
 ## Kézzel írt jegyzetek feldolgozása: Az OCR motor beállítása

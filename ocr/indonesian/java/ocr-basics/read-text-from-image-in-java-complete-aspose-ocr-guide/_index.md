@@ -154,7 +154,6 @@ Berikut adalah program lengkap yang mencakup penyesuaian opsional, pemrosesan ba
 
 Menjalankan ini akan **mengenali teks dari gambar** file, **mengonversi image to text**, dan akhirnya **melakukan OCR pada PNG** (atau format yang didukung) sambil menulis semuanya ke `ocr-output.txt`.
 
-![membaca teks dari gambar menggunakan Aspose OCR](https://example.com/placeholder-image.png "membaca teks dari gambar menggunakan Aspose OCR")
 [membaca teks dari gambar menggunakan Aspose OCR](https://example.com/placeholder-image.png "membaca teks dari gambar menggunakan Aspose OCR")
 
 *Gambar di atas hanya menggambarkan ide mengekstrak teks dari gambar; pekerjaan OCR sebenarnya terjadi di dalam kode.*

@@ -54,8 +54,6 @@ Nenhuma experiência prévia com OCR é necessária — apenas um ambiente Pytho
 
 Below is a high‑level flowchart of the steps we’ll implement.  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Texto alternativo: Diagrama de fluxo para criar PDF pesquisável mostrando inicialização do motor, carregamento da imagem, reconhecimento OCR, conversão para PDF e gravação do arquivo.*
 
 ---

@@ -218,5 +218,3 @@ Este **c# ocr tutorial** te muestra cómo:
 Todo eso es posible con solo unas cuantas líneas, una prueba gratuita de Aspose.OCR y el código anterior. Pruébalo, ajusta la lista de idiomas y tendrás una canalización OCR lista para producción en minutos.
 
 ---
-
-![imagen de ejemplo del tutorial c# ocr](https://example.com/placeholder-image.jpg "imagen de ejemplo del tutorial c# ocr")

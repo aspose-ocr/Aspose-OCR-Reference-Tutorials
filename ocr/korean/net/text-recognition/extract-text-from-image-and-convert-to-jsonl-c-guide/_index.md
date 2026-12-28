@@ -43,8 +43,6 @@ url: /ko/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 
 설정이 복잡하지 않으며 외부 서비스도 필요 없습니다. NuGet 패키지만 있으면 됩니다.
 
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
-
 *Alt text: Aspose OCR을 사용한 C# 이미지 텍스트 추출*
 
 ## 단계 1: 처리할 이미지 로드  

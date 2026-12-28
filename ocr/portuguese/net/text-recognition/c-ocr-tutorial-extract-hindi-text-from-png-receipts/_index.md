@@ -198,8 +198,6 @@ Este pequeno trecho demonstra como transformar a saída bruta do OCR em dados es
 
 ## Ilustração
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *A captura de tela mostra um recibo em hindi antes e depois da conversão OCR.*
 
 ---

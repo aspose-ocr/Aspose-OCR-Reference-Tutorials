@@ -192,8 +192,6 @@ Bạn cũng có thể dump các điểm tin cậy bằng cách kiểm tra `resul
 
 Dưới đây là một ảnh nhanh về đầu ra console mà bạn nên thấy sau khi chạy thành công.
 
-![đầu ra nhận dạng văn bản từ hình ảnh](https://example.com/ocr-output.png "ví dụ đầu ra nhận dạng văn bản từ hình ảnh")
-
 *Hình ảnh cho thấy console in ra chuỗi Kannada đã được nhận dạng.*
 
 ## Kết luận

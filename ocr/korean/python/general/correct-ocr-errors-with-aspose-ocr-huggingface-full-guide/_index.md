@@ -136,8 +136,6 @@ ai_processor.free_resources()
 
 이미지 폴더를 처리하려면 전체 흐름을 `for` 루프로 감싸고 각 파일 후에 `free_resources()`를 호출하여 메모리 누수를 방지하세요.
 
-![OCR 오류 수정 흐름도](https://example.com/diagram.png "이미지 로드부터 AI 후처리까지 OCR 오류 수정 파이프라인을 보여주는 다이어그램")
-
 *Image alt text: "OCR 오류 수정 파이프라인 개요"*
 
 ## 자주 묻는 질문 및 엣지 케이스

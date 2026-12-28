@@ -213,8 +213,6 @@ Des questions ou besoin d’aide pour ajuster les paramètres de mémoire selon 
 
 ---
 
-![Diagramme d’exemple Aspose OCR Java montrant le flux de l’entrée image → OCR accéléré par GPU → sortie texte](https://example.com/images/aspose-ocr-java-example-diagram.png "diagramme d’exemple aspose ocr java")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

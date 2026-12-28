@@ -172,8 +172,6 @@ Spara, bygg (`dotnet build`) och kör (`dotnet run`). Konsolen kommer att skriva
 
 ## Visuell översikt (valfritt)
 
-![recognize hindi text flow diagram](https://example.com/recognize-hindi-text-diagram.png "Diagram showing the flow of recognizing Hindi text with Aspose OCR")
-
 *Alt text:* *recognize hindi text flow diagram* – bilden illustrerar motorinitialisering, språkinställning, resursnedladdning och textutdragning.
 
 ---

@@ -37,8 +37,6 @@ Varför är detta viktigt? För att förtroendescore låter dig automatiskt filt
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extrahera text från pdf")
-
 *Bildtext: “extrahera text från pdf med Aspose OCR-motor i Python”*
 
 ## Steg 1 – Installera och importera Aspose OCR

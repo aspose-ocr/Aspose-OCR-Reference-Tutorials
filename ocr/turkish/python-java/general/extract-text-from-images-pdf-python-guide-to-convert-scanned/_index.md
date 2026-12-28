@@ -47,8 +47,6 @@ Eğer bir yığın taranmış PDF'ye bakıp “Daha hızlı bir yol olmalı” d
 
 **Önkoşullar**: Python 3.8+, `asyncio` veya `concurrent.futures` hakkında temel bir anlayış ve örnekteki `OcrEngine` sınıfına benzer bir OCR kütüphanesi (ör. Aspose.OCR, Tesseract sarmalayıcısı veya özel bir sarmalayıcı). Ağır bir kurulum gerekmez—kütüphaneyi kurun, hazırsınız.
 
-![görüntülerden pdf metni çıkarma](https://example.com/placeholder.png "OCR çıktısının ekran görüntüsü – extract text from images pdf")
-
 ## Görüntülerden PDF Metni Çıkarma – OCR Motorunu Kurma
 
 İlk olarak, belgelerinizin diliyle yapılandırılmış bir OCR motoru örneğine ihtiyacınız var. Bizim örneğimizde Fransızca kullanacağız, ancak istediğiniz desteklenen herhangi bir dile değiştirebilirsiniz.

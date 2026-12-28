@@ -37,8 +37,6 @@ url: /th/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 
 เท่านี้เอง หากคุณมีทั้งหมดแล้วก็สามารถข้ามไปที่โค้ดได้เลย
 
-![ตรวจจับภาษาของรูปภาพโดยใช้ Aspose OCR ใน C#](https://example.com/aspose-ocr-demo.png "ตรวจจับภาษาของรูปภาพโดยใช้ Aspose OCR ใน C#")
-
 ## ขั้นตอนที่ 1: ตั้งค่า OCR Engine (detect image language)
 
 การสร้างอินสแตนซ์ของ OCR engine คือสิ่งแรกที่ทำ คิดว่า engine คือสมองที่มองพิกเซล, ตัดสินภาษ, แล้วอ่านอักขระ

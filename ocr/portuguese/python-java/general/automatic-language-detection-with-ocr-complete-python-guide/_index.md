@@ -211,8 +211,6 @@ Você deverá ver o código do idioma seguido do texto extraído, exatamente com
 
 ## Visão Visual
 
-![exemplo de saída de detecção automática de idioma](https://example.com/auto-lang-detect.png "detecção automática de idioma")
-
 *Texto alternativo:* exemplo de saída de detecção automática de idioma mostrando o código do idioma detectado e o texto multilíngue extraído.
 
 ---

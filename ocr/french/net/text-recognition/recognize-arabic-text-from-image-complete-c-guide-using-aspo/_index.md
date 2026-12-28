@@ -81,8 +81,6 @@ Dans ce tutoriel, nous vous montrons exactement comment **reconnaître du texte 
 
 Aucune expérience préalable avec l’OCR n’est requise ; il suffit d’une compréhension de base du C# et d’un environnement de développement .NET (Visual Studio, Rider ou la CLI). C’est parti.
 
-![reconnaître du texte arabe à partir d'une image avec Aspose OCR](https://example.com/images/arabic-ocr.png "reconnaître du texte arabe à partir d'une image avec Aspose OCR")
-
 ## Prérequis
 
 | Prérequis | Raison |

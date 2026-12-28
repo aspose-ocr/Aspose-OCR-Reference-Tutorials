@@ -302,8 +302,6 @@ Pronto per il passo successivo? Prova a sperimentare con **Aspose OCR C#** per p
 
 Buona programmazione, e che le tue conversioni ePub siano rapide e impeccabili! 
 
-![Diagram showing the flow from image file → OCR engine → ePub output (alt text: flusso di conversione da immagine a epub)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Cosa dovresti imparare dopo?
 
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

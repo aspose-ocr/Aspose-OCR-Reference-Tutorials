@@ -140,8 +140,6 @@ Orijinal dosya 10° döndürülmüş, lekeli ve düşük kontrastlı olsa bile, 
 
 Aşağıda ön işleme hattının hızlı bir illüstrasyonu yer alıyor. Diyagram kodun çalışması için gerekli değildir, ancak akışı görselleştirmeye yardımcı olur.
 
-![ön işleme görüntü OCR diyagramı](https://example.com/ocr-pipeline.png "ön işleme görüntü OCR boru hattı")
-
 *Alt metin: deskew, denoise, contrast boost ve adaptive binarization adımlarını gösteren ön işleme görüntü OCR boru hattı.*
 
 ## Sık Sorulan Sorular & Dikkat Edilmesi Gerekenler  

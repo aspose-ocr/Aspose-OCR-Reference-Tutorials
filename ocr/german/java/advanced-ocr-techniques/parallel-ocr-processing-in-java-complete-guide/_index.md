@@ -66,8 +66,6 @@ Keine externen Dienste, keine versteckte Magie – nur reiner Java‑Code, den S
 
 ---
 
-![Diagramm der parallel OCR processing Architektur](https://example.com/parallel-ocr-diagram.png "Diagramm der parallel OCR processing Architektur")
-
 *Alt-Text: Diagramm der parallel OCR processing Architektur, das mehrere Threads zeigt, die Seiten eines TIFF‑Bildes verarbeiten.*
 
 ## Voraussetzungen

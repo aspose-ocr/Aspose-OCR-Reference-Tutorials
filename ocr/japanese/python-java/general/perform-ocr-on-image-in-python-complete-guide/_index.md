@@ -183,8 +183,6 @@ Recognized text: SN12345
 
 質問や、うまく認識できない画像があれば下のコメント欄へどうぞ。Happy coding!
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。

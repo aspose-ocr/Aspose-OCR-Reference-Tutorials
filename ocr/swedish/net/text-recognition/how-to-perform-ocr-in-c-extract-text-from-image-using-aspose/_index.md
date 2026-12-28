@@ -191,5 +191,3 @@ Du har nu en klar, end‑to‑end‑lösning för **hur man utför OCR** i C# oc
 Vad blir nästa steg? Prova att byta den engelska modellen mot ett annat språk, experimentera med olika bildformat eller integrera JSON‑payloaden i ett sökindex. Himlen är gränsen, och med dessa byggstenar är du redo att tackla alla text‑extraktionsutmaningar som kommer i din väg.
 
 Lycka till med kodandet, och må dina OCR‑resultat alltid vara korrekta! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

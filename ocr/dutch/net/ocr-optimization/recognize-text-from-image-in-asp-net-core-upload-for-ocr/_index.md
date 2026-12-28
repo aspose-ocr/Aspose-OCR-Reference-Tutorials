@@ -62,8 +62,6 @@ In deze gids lopen we stap voor stap door een compleet, kant‑klaar voorbeeld d
 
 **Prerequisites**: .NET 6 of later, Visual Studio 2022 (of VS Code), en een Aspose.OCR‑licentie (de gratis trial werkt voor testen). Als je dat hebt, laten we beginnen.
 
-![herken tekst uit afbeelding workflow diagram](https://example.com/ocr-workflow.png "herken tekst uit afbeelding workflow")
-
 ## Hoe tekst uit afbeelding te herkennen in ASP.NET Core
 
 Het hart van de oplossing bevindt zich in één enkele controller. Hieronder staat de **complete, uitvoerbare code**; elke import, elke `using`‑directive en elke async‑aanroep is inbegrepen zodat je het rechtstreeks kunt kopiëren en plakken in een nieuw ASP.NET Core Web API‑project.

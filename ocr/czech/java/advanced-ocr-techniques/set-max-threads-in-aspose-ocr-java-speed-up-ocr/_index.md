@@ -179,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Vizuální přehled
 
-![konfigurace nastavení maximálního počtu vláken v Aspose OCR Java](https://example.com/images/set-max-threads.png "konfigurace nastavení maximálního počtu vláken v Aspose OCR Java")
-
 *Screenshot ukazuje panel `ProcessingSettings`, kde můžete upravit počet vláken a přepnout dlaždicování.*
 
 ---

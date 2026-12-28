@@ -139,8 +139,6 @@ Als de tekst er onduidelijk uitziet, controleer dan de resolutie van de originel
 
 ---
 
-![voorbeeld van afbeelding voorbewerken voor OCR](https://example.com/images/preprocess-ocr.png "voorbeeld van afbeelding voorbewerken voor OCR")
-
 *De afbeelding hierboven toont een voor‑en‑na‑weergave van een gescande pagina na het toepassen van de drie filters.*
 
 ## Extra tips om ruis uit scan‑bestanden te verwijderen

@@ -36,8 +36,6 @@ url: /ko/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 추가 시스템 종속성은 필요하지 않습니다; Aspose OCR이 필요한 모든 것을 포함하고 있습니다.
 
-![async OCR 흐름을 보여주는 다이어그램 – 이미지에서 텍스트 추출 python](https://example.com/async-ocr-diagram.png "async OCR 흐름 – 이미지에서 텍스트 추출 python")
-
 ## 1단계 – 비동기 헬퍼 함수 설정  
 
 솔루션의 핵심은 이미지를 로드하고 OCR을 시작한 뒤 결과를 기다리는 `async` 함수입니다. 함수를 비동기로 유지하면 OCR 엔진이 백그라운드에서 작업하는 동안 다른 코루틴(예: 파일 추가 다운로드)을 실행할 수 있습니다.

@@ -41,8 +41,6 @@ url: /ar/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 
 ---
 
-![مخطط يوضح خط أنابيب OCR – تحميل الصورة، ما قبل المعالجة، التعرف، إخراج النص](https://example.com/ocr-pipeline.png "استخراج النص من الصورة باستخدام Aspose OCR")
-
 *نص بديل للصورة: توضيح خط أنابيب Aspose OCR لاستخراج النص من الصورة.*
 
 ## الخطوة 1 – تحميل الصورة للـ OCR

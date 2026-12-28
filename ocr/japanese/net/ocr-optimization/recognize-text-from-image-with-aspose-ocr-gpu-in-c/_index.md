@@ -196,5 +196,3 @@ foreach (var pageResult in pages)
 次のステップとして、OCR 出力の **ポストプロセッシング**（スペルチェック、正規表現による請求書番号抽出など）や、検索可能なアーカイブ用データベースへの格納を検討してみてください。JPEG や PNG など他フォーマットでも同じパイプラインが利用可能です—API はフォーマットに依存しません。
 
 GPU の選択や言語パック、1日数百ページ規模へのスケールアップについて質問があれば、下のコメント欄でお気軽にどうぞ。Happy coding!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "Aspose OCR GPU エンジンを使用した画像からテキストを認識するパイプライン")

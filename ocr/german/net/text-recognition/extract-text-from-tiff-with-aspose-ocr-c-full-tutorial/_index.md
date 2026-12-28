@@ -249,5 +249,3 @@ All diese Erweiterungen knüpfen an die Kernidee an, **Text aus TIFF** effizient
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – ich gebe mein Bestes, um Ihnen zu helfen, die OCR‑Pipeline fein abzustimmen.*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

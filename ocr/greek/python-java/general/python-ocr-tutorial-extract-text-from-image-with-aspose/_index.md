@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Η εκτέλεση του script θα πρέπει να εμφανίσει το περιεχόμενο της απόδειξης στην κονσόλα και επίσης να δημιουργήσει το `receipt_output.txt` με τα ίδια δεδομένα.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *Κείμενο alt εικόνας:* **python ocr tutorial – sample receipt output**
 
 ## Recap & Next Steps

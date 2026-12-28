@@ -37,8 +37,6 @@ Tin tốt: hướng dẫn này sẽ cho bạn một giải pháp đã sẵn sàn
 
 Đó là tất cả—không cần binary bổ sung, không cần can thiệp mô hình thủ công. Hãy bắt đầu.
 
-![how to run OCR example](https://example.com/ocr-demo.png "hướng dẫn chạy OCR")
-
 ## Bước 1: Nhập Các Lớp Aspose OCR & Thiết Lập Môi Trường
 
 Chúng ta bắt đầu bằng cách kéo các lớp cần thiết từ thư viện Aspose OCR. Nhập toàn bộ ở đầu giúp script gọn gàng và dễ phát hiện các phụ thuộc còn thiếu.

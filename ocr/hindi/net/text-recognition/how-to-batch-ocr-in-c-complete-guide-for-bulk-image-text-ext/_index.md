@@ -39,8 +39,6 @@ url: /hi/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 
 **पूर्वापेक्षाएँ** – आपको .NET 6+ (या .NET Framework 4.7.2+), Visual Studio 2022 या कोई भी पसंदीदा IDE, और एक वैध Aspose.OCR लाइसेंस (डेमो के लिए फ्री ट्रायल काम करता है) चाहिए। अन्य कोई थर्ड‑पार्टी लाइब्रेरी आवश्यक नहीं है।
 
-![बैच OCR कैसे करें आरेख](https://example.com/ocr-flow.png "बैच OCR फ़्लो आरेख")
-
 ## चरण 1: Aspose.OCR स्थापित करें और नया कंसोल प्रोजेक्ट बनाएं
 
 शुरू करने के लिए, अपने प्रोजेक्ट में Aspose.OCR NuGet पैकेज जोड़ें:

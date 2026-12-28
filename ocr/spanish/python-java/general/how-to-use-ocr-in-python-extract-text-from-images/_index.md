@@ -71,8 +71,6 @@ pip install aspose-ocr-python-java
 
 Tener estos requisitos previos listos mantendrá el flujo fluido y evitará sorpresas de “módulo no encontrado” más adelante.
 
-![Cómo usar OCR en Python workflow](https://example.com/ocr-workflow.png "Cómo usar OCR en Python – ilustración paso a paso")
-
 *Texto alternativo de la imagen: Diagrama que muestra cómo usar OCR en Python para extraer texto de una imagen.*
 
 ## Paso 1: Aplicar tu licencia Aspose OCR (Requerido una vez por aplicación)

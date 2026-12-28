@@ -190,8 +190,6 @@ Se você também precisar do texto bruto — para indexação, análise ou simpl
 
 Abaixo está um diagrama de fluxo simples que mapeia cada passo ao respectivo bloco de código. Ele ajuda a visualizar como o PDF de entrada percorre pré‑processamento, OCR e, finalmente, se torna um documento pesquisável.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
 *O texto alternativo contém a palavra‑chave principal para atender ao SEO de imagens.*
 
 ---

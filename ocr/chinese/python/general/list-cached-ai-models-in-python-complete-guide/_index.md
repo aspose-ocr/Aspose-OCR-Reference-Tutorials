@@ -157,8 +157,6 @@ Model cache directory: /home/you/.cache/ai/models
 
 ## 可视化概览
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* 使用 AI SDK 在 Python 中 **列出缓存的 AI 模型** 的流程示意图。
 
 ---

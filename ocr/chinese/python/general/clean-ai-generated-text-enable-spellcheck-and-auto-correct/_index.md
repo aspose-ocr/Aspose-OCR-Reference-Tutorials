@@ -164,8 +164,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 下面是一张简易流程图，展示了从原始输出到清理后文本的过程。
 
-![clean ai generated text 工作流](https://example.com/images/clean-ai-text-workflow.png "展示原始 AI 输出如何通过拼写检查后处理器成为 clean ai generated text 的图示")
-
 *替代文本：* clean ai generated text 工作流
 
 ## 回顾：为何这很重要

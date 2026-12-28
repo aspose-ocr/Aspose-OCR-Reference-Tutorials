@@ -41,8 +41,6 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **
 
 ---  
 
-![hogyan végezzünk OCR példát](https://example.com/ocr-demo.png "hogyan végezzünk OCR Pythonban – felismert szöveg megjelenítve")  
-
 *Kép alt szöveg: hogyan végezzünk OCR Pythonban – minta kimenet*  
 
 ## 1. lépés – Próba licenc aktiválása (fájlútvonal nélkül)  

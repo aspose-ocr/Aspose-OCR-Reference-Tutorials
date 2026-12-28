@@ -64,8 +64,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Jika ada yang tidak familiar, jangan panik – langkah-langkah di bawah ini mencakup perintah tepat untuk memulai.
 
-![Buat PDF yang dapat dicari menggunakan Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Buat PDF yang dapat dicari menggunakan Aspose OCR Java")
-
 ## Langkah 1: Siapkan Proyek dan **Create Searchable PDF** – Inisialisasi Proyek
 
 Pertama, buat proyek Maven. Buka terminal dan jalankan:

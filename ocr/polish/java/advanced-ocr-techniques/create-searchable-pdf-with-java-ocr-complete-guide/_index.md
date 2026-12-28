@@ -64,8 +64,6 @@ Zanim zaczniemy, upewnij się, że masz:
 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, nie panikuj – poniższe kroki zawierają dokładne polecenia, które pozwolą Ci szybko rozpocząć pracę.
 
-![Utwórz przeszukiwalny PDF przy użyciu Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Utwórz przeszukiwalny PDF przy użyciu Aspose OCR Java")
-
 ## Krok 1: Konfiguracja projektu i **Utworzenie przeszukiwalnego PDF** – Inicjalizacja projektu
 
 Najpierw utwórz projekt Maven. Otwórz terminal i uruchom:

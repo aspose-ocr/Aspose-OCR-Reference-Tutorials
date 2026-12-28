@@ -196,8 +196,6 @@ Nu je **create searchable pdf** bestanden kunt maken, overweeg deze uitbreidinge
 
 Elk van deze ideeën bouwt voort op de kernconcepten van **ocr image to pdf**, **recognize text from image**, en **embed fonts in pdf**, waardoor je een robuuste document‑automatiseringspipeline krijgt.
 
-![Diagram dat de stroom toont van gescande afbeelding → OCR‑engine → PDF/A‑2b met ingesloten lettertypen](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Afbeeldings‑alt‑tekst: create searchable pdf workflow‑diagram dat OCR, het insluiten van lettertypen en PDF/A‑2b‑output illustreert.*
 
 ### TL;DR

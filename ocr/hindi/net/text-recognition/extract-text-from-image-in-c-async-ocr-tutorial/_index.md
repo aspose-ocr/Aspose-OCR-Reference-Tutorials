@@ -47,8 +47,6 @@ url: /hi/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 कोई अतिरिक्त लाइब्रेरी आवश्यक नहीं—Aspose भारी काम संभालता है।
 
-![इमेज से टेक्स्ट निकालने का उदाहरण](https://example.com/ocr-result.png "स्क्रीनशॉट जिसमें निकाला गया टेक्स्ट दिखाया गया है – इमेज से टेक्स्ट निकालें")
-
 ## चरण 1 – Aspose.OCR इंस्टॉल करें और प्रोजेक्ट सेट अप करें
 
 **create OCR engine** बनाने से पहले लाइब्रेरी उपलब्ध होनी चाहिए।

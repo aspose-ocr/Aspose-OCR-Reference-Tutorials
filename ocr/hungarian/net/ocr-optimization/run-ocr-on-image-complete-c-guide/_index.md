@@ -80,8 +80,6 @@ Nincs szükség külső szolgáltatásokra – csak egy helyi könyvtárra és e
 
 Ha nincs GPU-d, a kód egyszerűen CPU módra vált vissza – semmi gond.
 
-![Run OCR on image példakimenet, amely a felismert számla szöveget mutatja.](https://example.com/ocr-output.png "OCR futtatása képen – minta konzol kimenet")
-
 *Alt szöveg: Run OCR on image példakimenet, amely a felismert számla szöveget mutatja.*
 
 ---

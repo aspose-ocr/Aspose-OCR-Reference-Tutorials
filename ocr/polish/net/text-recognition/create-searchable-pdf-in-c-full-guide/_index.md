@@ -39,8 +39,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 Nie ma skomplikowanych wymagań — wystarczy .NET 6 (lub nowszy) oraz licencja Aspose OCR (bezpłatna wersja próbna działa w testach). Zanurzmy się.
 
-![Przykład tworzenia przeszukiwalnego PDF](https://example.com/image.png "Przykład tworzenia przeszukiwalnego PDF")
-
 ## Wymagania wstępne
 
 | Wymaganie | Dlaczego jest ważne |

@@ -52,8 +52,6 @@ url: /zh-hant/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upl
 
 **先決條件**：.NET 6 或更新版本、Visual Studio 2022（或 VS Code），以及 Aspose.OCR 授權（免費試用版可用於測試）。如果你已具備這些，讓我們開始吧。
 
-![recognize text from image workflow diagram](https://example.com/ocr-workflow.png "recognize text from image workflow")
-
 ## 你將學會的內容
 
 - 一個完整運作的 `OcrController`，可接受 multipart form 上傳。  

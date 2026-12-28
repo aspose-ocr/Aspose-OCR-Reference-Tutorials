@@ -219,4 +219,3 @@ class Program
 ---
 
 *전처리 파이프라인을 보여주는 이미지*  
-![이미지 OCR 전처리 워크플로우](https://example.com/ocr-workflow.png "이미지 OCR 전처리 워크플로우")

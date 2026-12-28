@@ -202,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![exempel på hur man räta upp bild](https://example.com/deskew-demo.png "exempel på hur man räta upp bild")
-
 *Bildens alt‑text:* **exempel på hur man räta upp bild** – visar ett före/efter av en roterad TIFF korrigerad av AutoDeskewFilter.
 
 ---

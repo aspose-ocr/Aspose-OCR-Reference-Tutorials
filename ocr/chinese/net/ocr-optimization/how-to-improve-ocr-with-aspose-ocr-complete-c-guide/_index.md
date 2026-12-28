@@ -38,8 +38,6 @@ url: /zh/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 无需额外的 OCR 模型，也不需要外部 API——只需 Aspose OCR 和几行 C# 代码。
 
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
-
 *图片替代文字：“展示 Aspose OCR 中自定义词典使用的 how to improve OCR 示例。”*
 
 ## 第一步 – 创建项目并导入 Aspose OCR

@@ -246,5 +246,3 @@ Sie haben gerade gelernt, **wie man OCR**‑Text aus einem Bild mit C# extrahier
 Bereit für den nächsten Schritt? Versuchen Sie, einen Stapel gescannter Rechnungen durch dieselbe Pipeline zu leiten, experimentieren Sie mit verschiedenen Sprachpaketen oder integrieren Sie die JSON‑Ausgabe in eine durchsuchbare Datenbank. Der Himmel ist die Grenze, und der Code, den Sie gerade geschrieben haben, ist die Startrampe.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn gerne mit Teamkollegen, geben Sie dem Repository einen Stern oder hinterlassen Sie einen Kommentar mit Ihren eigenen OCR‑Erfolgsgeschichten. Viel Spaß beim Coden!
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

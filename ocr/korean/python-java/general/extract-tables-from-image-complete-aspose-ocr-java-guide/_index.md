@@ -236,6 +236,4 @@ public class TableExtractor {
 
 저해상도 영수증 처리나 배치 처리 확장에 대한 질문이 있나요? 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!  
 
-![이미지에서 표 추출 예시](https://example.com/assets/extract-tables-from-image.png "이미지에서 표 추출 – 샘플 출력")
-
 ---

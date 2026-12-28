@@ -215,8 +215,6 @@ The example focuses on a single image, but you can loop through each page image,
 - **JSON boyutu:** Sadece metne ihtiyacınız varsa, yükü küçültmek için `Regions` özelliğini kaldırın.  
 - **Sürüm kontrolü:** Bu öğretici Aspose.OCR 23.9.0 ile test edilmiştir; daha yeni sürümler aynı API yapısını korur, ancak kırılma değişiklikleri için her zaman sürüm notlarına göz atın.
 
-![Örnek OCR JSON çıktısı – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON önizlemesi")
-
 ## Sonuç
 
 We’ve walked through a complete **aspose ocr example** that reads an image, extracts its text, and writes the result to a JSON file using pure C#. The solution is self‑contained, production‑ready, and easy to extend—whether you want to add language support, tweak confidence thresholds, or feed the JSON into a downstream service.

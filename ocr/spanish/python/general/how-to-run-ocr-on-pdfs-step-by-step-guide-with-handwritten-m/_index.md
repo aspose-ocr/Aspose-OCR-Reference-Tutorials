@@ -44,8 +44,6 @@ Recorreremos todo lo que necesitas: desde instalar el Aspose OCR Cloud SDK, hast
 
 Si alguna vez has probado un motor OCR básico y obtuviste basura en notas manuscritas, la bandera “modo OCR manuscrito” es el cambio de juego que te faltaba. Y gracias al modelo de Hugging Face, también obtendrás un pulido de nivel profesional sin salir de tu entorno Python.
 
-![diagrama del flujo de cómo ejecutar OCR](https://example.com/ocr-workflow.png "diagrama del flujo de cómo ejecutar OCR")
-
 *Image alt text: diagrama del flujo de cómo ejecutar OCR*
 
 ## Paso 1: Instalar paquetes requeridos

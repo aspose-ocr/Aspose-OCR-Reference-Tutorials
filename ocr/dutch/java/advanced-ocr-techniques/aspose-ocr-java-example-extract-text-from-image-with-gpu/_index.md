@@ -212,8 +212,6 @@ Heb je vragen of hulp nodig bij het afstemmen van de geheugeninstellingen voor j
 
 ---
 
-![Aspose OCR Java-voorbeeld diagram dat stroom van afbeelding invoer → GPU‑versnelde OCR → tekstoutput toont](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java voorbeeld diagram")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

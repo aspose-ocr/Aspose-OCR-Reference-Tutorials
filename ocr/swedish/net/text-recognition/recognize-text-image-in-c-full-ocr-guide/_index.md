@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![exempel på recognize text image](https://example.com/ocr-demo.png "Skärmbild av OCR-konsolutdata som visar resultatet av recognize text image")
-
 *Alt text:* **recognize text image**‑utdata från en C# OCR‑konsolapplikation.
 
 ---

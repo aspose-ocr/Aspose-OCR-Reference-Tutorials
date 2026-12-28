@@ -301,8 +301,6 @@ Készen állsz a következő lépésre? Kísérletezz a **Aspose OCR C#**‑vel 
 
 Boldog kódolást, és legyenek az ePub konverzióid gyorsak és hibátlanok! 
 
-![Diagram a képfájl → OCR motor → ePub kimenet folyamatáról (alt text: kép ePub konvertálási munkafolyamat)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Mit érdemes még megtanulni?
 
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

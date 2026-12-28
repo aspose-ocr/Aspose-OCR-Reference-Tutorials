@@ -47,8 +47,6 @@ Al final tendrás un programa autónomo que extrae el texto de cualquier recibo 
 
 Si ya tienes todo eso, genial – vamos a sumergirnos.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Paso 1: Instalar Aspose.OCR y crear un nuevo proyecto
 
 Lo primero es lo primero: necesitas la biblioteca que realmente hace el trabajo pesado. Abre una terminal en la carpeta de tu proyecto y ejecuta:

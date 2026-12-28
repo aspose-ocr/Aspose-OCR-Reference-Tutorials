@@ -47,8 +47,6 @@ url: /zh-hant/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-hand
 
 ---
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *圖片說明：如何執行 OCR 工作流程圖示*
 
 ---

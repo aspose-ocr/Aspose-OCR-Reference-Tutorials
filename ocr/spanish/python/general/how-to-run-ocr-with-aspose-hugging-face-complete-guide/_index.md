@@ -37,8 +37,6 @@ Buenas noticias: este tutorial te muestra una solución lista‑para‑ejecutar 
 
 Eso es todo—sin binarios extra, sin manipulación manual del modelo. Vamos a sumergirnos.
 
-![ejemplo de cómo ejecutar OCR](https://example.com/ocr-demo.png "ejemplo de cómo ejecutar OCR")
-
 ## Paso 1: Importar clases de Aspose OCR y configurar el entorno
 
 Comenzamos obteniendo las clases necesarias de la biblioteca Aspose OCR. Importar todo al inicio mantiene el script ordenado y facilita detectar dependencias faltantes.

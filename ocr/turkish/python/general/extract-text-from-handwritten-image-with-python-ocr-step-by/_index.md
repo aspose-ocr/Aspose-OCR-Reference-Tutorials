@@ -35,8 +35,6 @@ Telefonunuzdan çektiğiniz bir fotoğrafta **el yazısı metni nasıl tanıyaca
 
 Bu öğreticide, popüler bir Python OCR kütüphanesini kullanarak **el yazısı fotoğrafını metne dönüştürmenin** tam olarak nasıl yapılacağını gösteren eksiksiz, çalıştırmaya hazır bir örnek üzerinden adım adım ilerleyeceğiz. Belirsiz referanslar yok, sadece somut kod, açıklamalar ve bugün kopyalayıp yapıştırabileceğiniz ipuçları.
 
-![el yazısı görüntüsünden metin çıkarma](https://example.com/placeholder-handwritten.jpg "el yazısı görüntüsünden metin çıkarma")
-
 ## Gereksinimler
 
 Before we dive in, make sure you have the following:

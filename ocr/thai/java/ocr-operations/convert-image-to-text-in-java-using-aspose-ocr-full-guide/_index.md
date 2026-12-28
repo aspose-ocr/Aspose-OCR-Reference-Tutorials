@@ -215,8 +215,6 @@ System.out.println("Text saved to " + outputPath);
 
 มีคำถามหรือรูปภาพที่ยากต่อการประมวลผล? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.

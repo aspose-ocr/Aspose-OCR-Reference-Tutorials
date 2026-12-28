@@ -149,8 +149,6 @@ Als je honderden notities in één batch verwerkt, roep dan `ocr_engine.dispose(
 
 ## Snelle visuele samenvatting
 
-![voorbeeld handgeschreven tekst herkennen](https://example.com/handwritten-note.png "voorbeeld handgeschreven tekst herkennen")
-
 *De bovenstaande afbeelding toont een typische handgeschreven notitie die ons script kan omzetten naar platte tekst.*
 
 ## Volledig werkend voorbeeld (één‑bestand script)

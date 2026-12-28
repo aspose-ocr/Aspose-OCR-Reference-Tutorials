@@ -56,8 +56,6 @@ url: /zh/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 下面是一张快速示意图，展示数据流向：
 
-![从图像中提取文本（使用 Aspose OCR 在 C# 中）](https://example.com/placeholder-image.png){.align-center alt="从图像中提取文本（使用 Aspose OCR 在 C# 中）"}
-
 *该示意图仅用于说明，实际工作由代码完成。*
 
 ## 从图像中提取文本 – 核心概念

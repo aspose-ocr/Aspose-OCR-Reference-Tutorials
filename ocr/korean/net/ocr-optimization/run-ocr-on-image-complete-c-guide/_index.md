@@ -76,8 +76,6 @@ url: /ko/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 GPU가 없더라도 코드는 자동으로 CPU 모드로 전환됩니다—걱정하지 마세요.
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
-
 *Alt text: 인식된 영수증 텍스트를 보여주는 이미지 OCR 실행 예시 출력.*
 
 ## 1단계: 이미지에서 OCR 실행 – 엔진 설정

@@ -186,5 +186,3 @@ class Program
 欢迎自行实验：更换语言包、输入 PDF 页面，或将代码接入更大的服务。核心模式保持不变——创建引擎、设为离线、选择正确语言、识别并读取输出。
 
 对其他文字或大规模图像处理有疑问吗？欢迎留言，祝编码愉快！  
-
-![如何使用 aspose OCR 示例](https://example.com/placeholder-image.png "如何使用 aspose OCR 示例")

@@ -39,8 +39,6 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk vé
 
 Nincs bonyolult előfeltétel—csak .NET 6 (vagy újabb) és egy Aspose OCR licenc (az ingyenes próba a teszteléshez megfelelő). Merüljünk el benne.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Előfeltételek
 
 | Követelmény | Miért fontos |

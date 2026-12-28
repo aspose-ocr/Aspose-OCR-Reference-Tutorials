@@ -224,8 +224,6 @@ Potongan kode ini membuktikan bahwa Anda benar‑benar **convert pdf to searchab
 
 ## Contoh Gambar
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt text:* **create searchable pdf** contoh yang menampilkan tampilan sebelum (dipindai) dan sesudah (dapat dicari).
 
 ---

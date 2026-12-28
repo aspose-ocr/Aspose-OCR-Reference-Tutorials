@@ -47,8 +47,6 @@ Khi kết thúc, bạn sẽ có một chương trình tự chứa có thể trí
 
 Nếu bạn đã có những thứ này, tuyệt vời – hãy bắt đầu.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Bước 1: Cài đặt Aspose.OCR và Tạo dự án mới
 
 Đầu tiên, bạn cần thư viện thực hiện công việc nặng. Mở terminal trong thư mục dự án và chạy:

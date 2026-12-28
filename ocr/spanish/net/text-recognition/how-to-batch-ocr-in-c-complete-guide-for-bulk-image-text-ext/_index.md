@@ -40,8 +40,6 @@ En esta guía recorreremos un ejemplo completo, listo para ejecutar, que muestra
 
 **Requisitos previos** – Necesitas .NET 6+ (o .NET Framework 4.7.2+), Visual Studio 2022 o cualquier IDE que prefieras, y una licencia válida de Aspose.OCR (la prueba gratuita funciona para demostraciones). No se requieren otras bibliotecas de terceros.
 
-![diagrama de cómo hacer OCR por lotes](https://example.com/ocr-flow.png "diagrama de flujo de cómo hacer OCR por lotes")
-
 ## Paso 1: Instalar Aspose.OCR y crear un nuevo proyecto de consola
 
 Para comenzar, agrega el paquete NuGet Aspose.OCR a tu proyecto:

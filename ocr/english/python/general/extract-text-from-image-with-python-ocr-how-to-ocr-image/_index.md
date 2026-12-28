@@ -158,7 +158,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Note:** The `print` call uses UTF‑8 encoding by default in modern Python, so you should see the special characters correctly in most terminals. If you get garbled output, set your console to UTF‑8 or write the string to a file with `encoding='utf-8'`.
 

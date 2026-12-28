@@ -39,8 +39,6 @@ Perché è importante? Perché i punteggi di confidenza ti permettono di filtrar
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "estrarre testo da pdf")
-
 *Testo alternativo immagine: “estrarre testo da pdf usando il motore OCR di Aspose in Python”*
 
 ## Passo 1 – Installa e importa Aspose OCR

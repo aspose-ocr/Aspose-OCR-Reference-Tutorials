@@ -193,7 +193,6 @@ Nếu bạn muốn xem ảnh đã làm sạch trước khi OCR, bạn có thể 
                  .save("cleaned_form.png");
 ```
 
-![ví dụ cách chỉnh nghiêng ảnh](https://example.com/cleaned_form.png "Kết quả của cách chỉnh nghiêng ảnh bằng Aspose OCR")
 [ví dụ cách chỉnh nghiêng ảnh](https://example.com/cleaned_form.png "Kết quả của cách chỉnh nghiêng ảnh bằng Aspose OCR")
 
 **Văn bản alt** bao gồm từ khóa chính, đáp ứng yêu cầu SEO và hỗ trợ trình đọc màn hình.

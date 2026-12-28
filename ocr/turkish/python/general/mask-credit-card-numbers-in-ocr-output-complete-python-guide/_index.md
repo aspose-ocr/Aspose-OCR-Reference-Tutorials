@@ -256,5 +256,3 @@ AsposeAI’nin post‑processing kancasını, kısa bir regular‑expression rut
 Bir sonraki adıma hazır mısınız? Bu maskeyi yalnızca son dört rakamı saklayan bir **veritabanı ekleme** rutinine bağlamayı deneyin veya bir **toplu işlemci** entegre ederek bir klasördeki tüm fişleri gece boyunca tarayın. Ayrıca adres standartlaştırma veya dil algılama gibi diğer **OCR post‑processing** görevlerini de keşfedebilirsiniz—her biri burada kullandığımız aynı deseni izler.
 
 Kenar durumları, performans veya kodu farklı bir OCR kütüphanesine uyarlama hakkında sorularınız mı var? Aşağıya bir yorum bırakın, sohbeti devam ettirelim. Mutlu kodlamalar ve güvende kalın!  
-
-![OCR işlem hattında kredi kartı numaralarının nasıl maskelendiğini gösteren diyagram](https://example.com/images/ocr-mask-flow.png "OCR post‑processing maskleme akış diyagramı")

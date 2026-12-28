@@ -196,8 +196,6 @@ class Program
 
 ---
 
-![แผนภาพแสดงการไหลจากภาพสแกน → OCR engine → PDF/A‑2b พร้อมฟอนต์ที่ฝัง](https://example.com/flow-diagram.png "workflow สร้าง searchable pdf")
-
 *ข้อความแทนภาพ: แผนภาพ workflow สร้าง searchable pdf แสดง OCR, การฝังฟอนต์, และผลลัพธ์ PDF/A‑2b.*
 
 ---

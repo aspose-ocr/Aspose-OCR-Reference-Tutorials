@@ -267,8 +267,6 @@ if __name__ == "__main__":
 
 ---
 
-![recognize text from png 範例](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *圖片顯示一個終端機視窗，腳本在其中列印出 PNG 檔案的擷取文字。*
 
 ## 接下來該學什麼？

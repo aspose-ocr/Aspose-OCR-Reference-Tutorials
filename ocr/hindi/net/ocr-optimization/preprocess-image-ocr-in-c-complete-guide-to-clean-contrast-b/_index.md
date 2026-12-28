@@ -221,4 +221,3 @@ class Program
 ---
 
 *प्री‑प्रोसेसिंग पाइपलाइन दर्शाने वाली इमेज*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

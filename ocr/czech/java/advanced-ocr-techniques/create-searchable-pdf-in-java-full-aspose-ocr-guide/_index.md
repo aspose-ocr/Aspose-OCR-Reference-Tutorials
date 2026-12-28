@@ -189,8 +189,6 @@ Pokud potřebujete také surový text – pro indexování, analytiku nebo jen p
 
 Níže je jednoduchý diagram toku, který mapuje každý krok na odpovídající úryvek kódu. Pomáhá vám vizualizovat, jak vstupní PDF prochází předzpracováním, OCR a nakonec se stane prohledávatelným dokumentem.
 
-![Diagram toku vytvoření prohledávatelného PDF](https://example.com/flow-diagram.png "Diagram toku vytvoření prohledávatelného PDF")
-
 *Alt text obsahuje hlavní klíčové slovo pro SEO obrázku.*
 
 ---

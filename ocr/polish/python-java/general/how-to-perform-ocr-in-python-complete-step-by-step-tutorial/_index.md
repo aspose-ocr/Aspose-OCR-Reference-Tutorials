@@ -41,8 +41,6 @@ W tym samouczku przeprowadzimy praktyczny przykład, który pokazuje **jak wykon
 
 ---  
 
-![przykład wykonania OCR](https://example.com/ocr-demo.png "jak wykonać OCR w Pythonie – wyświetlony rozpoznany tekst")  
-
 *Tekst alternatywny obrazu: jak wykonać OCR w Pythonie – przykładowy wynik*  
 
 ## Krok 1 – Aktywacja licencji próbnej (bez podawania ścieżki do pliku)  

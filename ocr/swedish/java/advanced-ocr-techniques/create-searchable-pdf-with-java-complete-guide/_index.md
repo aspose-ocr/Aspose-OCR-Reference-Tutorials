@@ -191,7 +191,6 @@ Denna lilla förändring kan minska bearbetningstiden dramatiskt för stora kont
 
 Nedan finns ett enkelt diagram som visar flödet från en skannad PDF till en sökbar PDF. Alt‑texten innehåller huvudnyckelordet, vilket hjälper både sökmotorer och AI‑modeller att förstå bildens kontext.
 
-![Skapa sökbar PDF‑exempel](https://example.com/images/create-searchable-pdf.png "arbetsflöde för att skapa sökbar PDF")
 [Skapa sökbar PDF‑exempel](https://example.com/images/create-searchable-pdf.png "arbetsflöde för att skapa sökbar PDF")
 
 ## Fullt fungerande exempel (klar att kopiera och klistra in)

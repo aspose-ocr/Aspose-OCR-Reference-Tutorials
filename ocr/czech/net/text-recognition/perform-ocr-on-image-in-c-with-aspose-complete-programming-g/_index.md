@@ -217,8 +217,6 @@ class JsonResultDemo
 
 Níže je rychlý diagram, který vizualizuje tok dat od souboru obrázku → OCR engine → JSON výstup → úložiště. Pomáhá vám vidět, kde každý krok zapadá do většího pipeline.
 
-![Diagram pracovního postupu provádění OCR na obrázku](https://example.com/ocr-workflow.png "Provádění OCR na obrázku")
-
 *Alt text: Diagram ukazující, jak provést OCR na obrázku pomocí Aspose OCR, převést na JSON a uložit do souboru.*
 
 ## Rozšíření příkladu

@@ -180,8 +180,6 @@ Tento malý úryvek ukazuje, jak převést surový výstup OCR na strukturovaná
 
 ## Ilustrace obrázku
 
-![c# OCR tutoriál čtení hindského textu z PNG účtenky](https://example.com/placeholder-image.png "c# OCR tutoriál – čtení textu z PNG účtenky")
-
 *Snímek obrazovky ukazuje hindskou účtenku před a po konverzi OCR.*
 
 ## Shrnutí: Co jsme probrali

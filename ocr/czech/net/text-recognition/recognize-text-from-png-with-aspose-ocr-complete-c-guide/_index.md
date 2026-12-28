@@ -198,7 +198,6 @@ Thank you for your purchase!
 Pokud získáte prázdný řetězec, zkontrolujte, že obrázky obsahují **rozpoznatelný text** (jasný kontrast, ne fotografie rozmazaného nápisu). Aspose OCR funguje nejlépe s vysoce kvalitními skeny – např. 300 dpi nebo vyšší.
 
 > **Příklad obrázku**  
-> ![recognize text from png example output](https://example.com/ocr-output.png "recognize text from png – console output")
 
 ## Krok 4: Časté problémy při **extrahování textu ze skenovaných stránek**
 

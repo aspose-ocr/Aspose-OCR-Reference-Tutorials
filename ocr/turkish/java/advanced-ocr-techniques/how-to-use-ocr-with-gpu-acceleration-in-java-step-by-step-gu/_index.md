@@ -165,8 +165,6 @@ Artık **recognize text image** ve **extract text from PNG** konularında uzmanl
 
 OCR, GPU hızlandırma veya Aspose özellikleri hakkında daha fazla sorunuz mu var? Yorum bırakmaktan çekinmeyin veya daha derin özelleştirme seçenekleri için resmi Aspose OCR belgelerini inceleyin. Kodlamanın keyfini çıkarın! 🚀
 
-![ocr kullanım diyagramı](https://example.com/images/ocr-gpu-diagram.png "ocr kullanım diyagramı")
-
 ---
 
 **Son Güncelleme:** 2026-09-18  

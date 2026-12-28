@@ -42,8 +42,6 @@ url: /el/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 Αυτό είναι όλο. Χωρίς επιπλέον SDKs, χωρίς κλειδιά cloud — μόνο τα δύο πακέτα NuGet και μια εικόνα.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Κείμενο alt: παράδειγμα φόρτωσης εικόνας για OCR που δείχνει μια φωτογραφία απόδειξης που επεξεργάζεται.*
 
 ## Βήμα 1: Φόρτωση Εικόνας για OCR

@@ -40,8 +40,6 @@ Aslında çözüm, iki temel bileşeni anladığınızda oldukça basit: ham met
 
 Hepsi bu. Ek SDK, bulut anahtarı vb. yok—sadece iki NuGet paketi ve bir fotoğraf.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt metin: load image for ocr örneği, işlenen bir fiş resmini gösteriyor.*
 
 ## Step 1: Load Image for OCR

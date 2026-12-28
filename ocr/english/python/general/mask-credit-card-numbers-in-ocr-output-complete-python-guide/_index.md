@@ -255,5 +255,3 @@ We’ve just shown you how to **mask credit card numbers** in OCR results using 
 Ready for the next step? Try coupling this mask with a **database insertion** routine that stores only the last four digits for reference, or integrate a **batch processor** that scans an entire folder of receipts overnight.  You might also explore other **OCR post‑processing** tasks like address standardization or language detection—each follows the same pattern we used here.
 
 Got questions about edge cases, performance, or how to adapt the code for a different OCR library? Drop a comment below, and let’s keep the conversation going. Happy coding, and stay secure!  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")

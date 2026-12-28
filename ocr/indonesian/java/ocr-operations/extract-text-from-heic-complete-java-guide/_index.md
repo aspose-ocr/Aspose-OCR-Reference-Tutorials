@@ -25,8 +25,6 @@ Pernah bertanya-tanya bagaimana cara **mengekstrak teks dari HEIC** tanpa harus 
 
 Dalam tutorial ini kami juga akan menunjukkan cara **mengonversi HEIC ke teks** dalam satu alur bersih, sehingga Anda dapat menyalin kode ke proyek Java mana pun dan mulai menarik string dari gambar ber‑efisiensi tinggi tersebut hari ini.
 
-![contoh ekstraksi teks dari heic](https://example.com/placeholder.png "contoh ekstraksi teks dari heic")
-
 ## Apa yang Akan Anda Pelajari
 
 - Cara menyiapkan Aspose OCR dalam proyek Maven/Gradle.  

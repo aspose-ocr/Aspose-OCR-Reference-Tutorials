@@ -38,8 +38,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz—**PDF metnini tanıma*
 
 Hepsi bu—harici hizmetler yok, karmaşık komut satırı araçları yok. Hadi başlayalım.
 
-![Aranabilir PDF oluşturma örneği](https://example.com/create-searchable-pdf.png "aranabilir pdf örneği")
-
 ## Adım 1 – Projenizi Oluşturun ve Aspose.OCR’ı Yükleyin
 
 Kod yazmaya başlamadan önce yeni bir konsol projesi oluşturun ve Aspose.OCR paketini ekleyin:

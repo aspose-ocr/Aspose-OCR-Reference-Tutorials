@@ -168,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Παρακάτω υπάρχει μια γρήγορη εικονογράφηση πριν‑και‑μετά (το πραγματικό σας αποτέλεσμα μπορεί να διαφέρει).
 
-![Perform OCR on Image result](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Alt text:* “Perform OCR on Image – σύγκριση αρχικής θορυβώδους σάρωσης και προεπεξεργασμένης έκδοσης έτοιμης για OCR”.
 
 ---

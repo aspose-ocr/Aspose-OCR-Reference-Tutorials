@@ -243,8 +243,6 @@ public class GpuOcrDemo {
 
 ---
 
-![แผนภาพแสดงกระบวนการ OCR ที่เร่งด้วย GPU – วิธีเปิดใช้งาน GPU สำหรับ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "วิธีเปิดใช้งาน GPU สำหรับ Java OCR")
-
 [แผนภาพแสดงกระบวนการ OCR ที่เร่งด้วย GPU – วิธีเปิดใช้งาน GPU สำหรับ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "วิธีเปิดใช้งาน GPU สำหรับ Java OCR")
 
 ---

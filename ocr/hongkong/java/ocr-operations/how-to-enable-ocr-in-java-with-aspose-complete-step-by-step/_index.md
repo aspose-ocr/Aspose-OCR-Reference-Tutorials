@@ -220,5 +220,3 @@ Hello World
 準備好進一步挑戰了嗎？試著一次處理整個 PNG 資料夾、切換不同語言套件，或將 OCR 輸出導入搜尋索引。掌握基礎後，未來的可能性無限。
 
 有問題或卡關嗎？留下評論，我們一起解決。祝開發順利！
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

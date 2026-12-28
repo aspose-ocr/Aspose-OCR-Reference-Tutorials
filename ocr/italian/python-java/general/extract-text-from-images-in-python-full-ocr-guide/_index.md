@@ -72,8 +72,6 @@ Prima di iniziare, assicurati di avere:
 
 È tutto—nessuna dipendenza pesante, nessuna magia GPU, solo puro Python.
 
-![estrarre testo dalle immagini esempio](https://example.com/ocr-demo.png "Screenshot che mostra l'output dell'estrazione di testo dalle immagini")
-
 *Testo alternativo: screenshot della demo di estrazione testo dalle immagini*
 
 ## Passo 1 – Configura il motore OCR (Parola chiave principale in azione)

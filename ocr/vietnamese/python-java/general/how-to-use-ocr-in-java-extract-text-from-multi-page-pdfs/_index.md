@@ -48,8 +48,6 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 
 ---
 
-![cách sử dụng ocr ví dụ](https://example.com/ocr-demo.png "Cách sử dụng OCR trong Java – tổng quan trực quan quy trình")
-
 *Văn bản thay thế hình ảnh: cách sử dụng OCR trong Java – tổng quan trực quan về việc tải, nhận dạng và xuất văn bản.*
 
 ---

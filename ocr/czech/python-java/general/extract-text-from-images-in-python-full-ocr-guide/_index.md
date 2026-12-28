@@ -71,8 +71,6 @@ Než začneme, ujistěte se, že máte:
 
 A to je vše — žádné těžké závislosti, žádná GPU magie, jen čistý Python.
 
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
-
 *Alt text: ukázka výstupu extrahování textu z obrázků*
 
 ## Krok 1 – Nastavení OCR enginu (Primární klíčové slovo v akci)

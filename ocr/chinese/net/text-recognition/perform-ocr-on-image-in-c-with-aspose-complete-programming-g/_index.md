@@ -217,8 +217,6 @@ class JsonResultDemo
 
 下面是一张快速示意图，展示了从图像文件 → OCR 引擎 → JSON 输出 → 存储的整体数据流。帮助你了解每一步在更大管道中的位置。
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Alt text: Diagram showing how to perform OCR on image using Aspose OCR, converting to JSON and saving to file.*
 
 ## 扩展示例

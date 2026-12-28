@@ -217,4 +217,3 @@ Nästa steg? Prova att byta ut `DenoiseFilter` mot `GaussianBlurFilter` om dina 
 Lycka till med kodningen, och må dina OCR‑resultat vara kristallklara!  
 
 *Bild som illustrerar förbehandlings‑pipeline*  
-![preprocess bild OCR arbetsflöde](https://example.com/ocr-workflow.png "preprocess bild OCR arbetsflöde")

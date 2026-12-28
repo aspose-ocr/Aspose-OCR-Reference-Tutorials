@@ -203,8 +203,6 @@ public class SearchablePdfDemo {
 
 ## Visual overview
 
-![검색 가능한 PDF 예제 – 스캔 이미지를 검색 가능한 PDF로 변환하는 Java 코드](https://example.com/create-searchable-pdf.png)
-
 *이미지 대체 텍스트: “OCR 엔진 워크플로를 보여주는 검색 가능한 PDF Java 예제.”*
 
 ## Conclusion

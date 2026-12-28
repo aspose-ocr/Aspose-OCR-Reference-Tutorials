@@ -197,8 +197,6 @@ if (amountMatch.Success)
 
 ## 画像イラスト
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *スクリーンショットは、OCR 前後のヒンディー語レシートを示しています。*
 
 ---

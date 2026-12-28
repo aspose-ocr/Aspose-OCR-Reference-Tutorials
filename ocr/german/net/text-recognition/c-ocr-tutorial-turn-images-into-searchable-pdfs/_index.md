@@ -217,5 +217,3 @@ Dieses **c# ocr tutorial** zeigt Ihnen, wie Sie:
 - Optional ein durchsuchbares PDF schreiben (**image to pdf ocr**).
 
 All das ist mit nur wenigen Zeilen Code, einer kostenlosen Aspose.OCR‑Testversion und dem obigen Code möglich. Probieren Sie es aus, passen Sie die Sprachliste an, und Sie haben in wenigen Minuten eine produktionsreife OCR‑Pipeline.
-
-![c# ocr tutorial Beispielbild](https://example.com/placeholder-image.jpg "c# ocr tutorial Beispielbild")

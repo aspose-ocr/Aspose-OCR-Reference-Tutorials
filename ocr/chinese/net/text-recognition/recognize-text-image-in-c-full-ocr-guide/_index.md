@@ -195,8 +195,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alt text:* **recognize text image** 输出，来自 C# OCR 控制台应用程序。
 
 ---

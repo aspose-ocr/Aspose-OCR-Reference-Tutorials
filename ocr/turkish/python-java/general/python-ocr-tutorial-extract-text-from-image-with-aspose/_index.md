@@ -201,8 +201,6 @@ if __name__ == "__main__":
 
 Betik çalıştırıldığında, makbuzun içeriği konsolda görüntülenecek ve aynı verileri içeren `receipt_output.txt` dosyası da oluşturulacak.
 
-![Python OCR öğretici – örnek makbuz çıktısı](https://example.com/receipt_output.png "python ocr tutorial örneği")
-
 *Görsel alt metni:* **python ocr tutorial – örnek makbuz çıktısı**
 
 ## Özet ve Sonraki Adımlar

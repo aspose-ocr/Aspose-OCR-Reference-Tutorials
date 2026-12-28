@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Wskazówka:** Jeśli masz do czynienia z dokumentami, które mogą być do góry nogami, włącz flagę `setAutoRotate` w `DeskewFilter` (dostępną w nowszych wersjach Aspose). Automatycznie odwróci obraz o 180°, gdy będzie to potrzebne.
 
-![Diagram pokazujący przed i po obrocie – jak prostować obraz](https://example.com/deskew-diagram.png "przykład jak prostować obraz")
-
 *Tekst alternatywny obrazu: przykład jak prostować obraz*
 
 ---

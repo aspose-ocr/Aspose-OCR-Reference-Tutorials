@@ -62,8 +62,6 @@ url: /zh-hant/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-c
 
 如果以上任一項您不熟悉，別擔心——以下步驟會提供完整指令，讓您快速上手。
 
-![Create searchable PDF using Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Create searchable PDF using Aspose OCR Java")
-
 ## 步驟 1：設定專案與 **建立可搜尋 PDF** – 專案初始化
 
 首先，建立一個 Maven 專案。打開終端機並執行：

@@ -155,8 +155,6 @@ Si le résultat reste flou, envisagez d’ajuster les paramètres du `ContrastEn
 
 Voir, c’est croire. Ci‑dessous se trouve une illustration factice qui compare le fichier original à la version traitée. Le texte alternatif mentionne explicitement le mot‑clé principal pour le SEO.
 
-![Diagramme montrant comment améliorer le contraste dans le pré‑traitement OCR – image originale vs. image améliorée](https://example.com/contrast-demo.png "Comment améliorer le contraste dans le pré‑traitement OCR")
-
 *Si vous exécutez le code sur votre propre image, vous remarquerez la même amélioration spectaculaire de la lisibilité.*
 
 ---

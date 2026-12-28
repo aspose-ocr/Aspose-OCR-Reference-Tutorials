@@ -40,8 +40,6 @@ Vi går igenom varje steg – import av Aspose OCR‑biblioteket, laddning av en
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "processa handskrivna anteckningar")
-
 *Alt‑text: process handwritten notes – exempelbild som visar handskriven text redo för OCR.*
 
 ## Process Handwritten Notes: Setting Up the OCR Engine

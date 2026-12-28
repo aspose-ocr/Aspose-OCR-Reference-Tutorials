@@ -35,8 +35,6 @@ url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 就這樣。如果你已安裝 Visual Studio，只要開一個新的 Console 專案，即可直接複製貼上。
 
-![c# OCR 教學示例，顯示收據影像正在被處理](https://example.com/placeholder.jpg "c# OCR 教學示例")
-
 *(Alt text: c# OCR 教學 – OCR 引擎處理收據影像的螢幕截圖)*
 
 ## 第一步 – 建立並設定 OCR 引擎（c# OCR 教學基礎）

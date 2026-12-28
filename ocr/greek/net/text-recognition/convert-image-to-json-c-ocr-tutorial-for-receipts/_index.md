@@ -182,8 +182,6 @@ Custom JSON output:
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει τη ροή από αρχείο εικόνας → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *convert image to json flow diagram illustrating the steps covered in this tutorial.*
 
 ## Σύνοψη

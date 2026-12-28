@@ -69,8 +69,6 @@ url: /ar/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 
 بدون أدوات GUI ثقيلة، بدون نسخ يدوي—فقط كود نقي يمكنك إدراجه في خط أنابيب CI أو أداة سطح مكتب.
 
-![تحويل PDF إلى نص باستخدام Python OCR](https://example.com/images/convert-pdf-to-text.png "تحويل PDF إلى نص باستخدام Python OCR")
-
 ## المتطلبات المسبقة
 
 قبل أن نبدأ، تأكد من وجود ما يلي:

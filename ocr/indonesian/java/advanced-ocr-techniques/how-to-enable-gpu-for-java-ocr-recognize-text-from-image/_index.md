@@ -245,8 +245,6 @@ Cobalah, sesuaikan pra‑pemrosesan gambar, dan bereksperimen dengan pekerjaan b
 
 ---
 
-![Diagram yang menunjukkan pipeline OCR dipercepat GPU – cara mengaktifkan GPU untuk Java OCR](https://example.com/images/gpu-ocr-pipeline.png "cara mengaktifkan gpu untuk Java OCR")
-
 [Diagram yang menunjukkan pipeline OCR dipercepat GPU – cara mengaktifkan GPU untuk Java OCR](https://example.com/images/gpu-ocr-pipeline.png "cara mengaktifkan gpu untuk Java OCR")
 
 ---

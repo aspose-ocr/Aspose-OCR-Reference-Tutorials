@@ -181,8 +181,6 @@ Agora você tem um helper reutilizável que pode **set license file** com base e
 
 ## Resumo Visual
 
-![Diagrama mostrando como carregar licença OCR em Python e aplicar uma licença atualizada sem reiniciar](https://example.com/images/load-ocr-license-diagram.png "Fluxo de carregamento de licença OCR")
-
 *Texto alternativo:* **Diagrama mostrando como carregar licença OCR em Python** – a imagem descreve o fluxo da chamada inicial `set_license` até a aplicação de uma licença atualizada e a verificação da validade.
 
 ---

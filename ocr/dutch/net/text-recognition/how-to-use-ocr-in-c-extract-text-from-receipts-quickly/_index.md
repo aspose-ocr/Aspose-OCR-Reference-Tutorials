@@ -50,8 +50,6 @@ Aan het einde heb je een zelfstandige applicatie die de tekst uit elke kassabon 
 
 Als je die al hebt, geweldig – laten we beginnen.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Stap 1: Installeer Aspose.OCR en maak een nieuw project
 
 Allereerst: je hebt de bibliotheek nodig die het zware werk doet. Open een terminal in je projectmap en voer uit:

@@ -248,5 +248,3 @@ Todas essas extensões estão ligadas à ideia central de **extrair texto de TIF
 ---
 
 *Feliz codificação! Se você encontrar algum problema, deixe um comentário abaixo – farei o possível para ajudá‑lo a ajustar o pipeline OCR.*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

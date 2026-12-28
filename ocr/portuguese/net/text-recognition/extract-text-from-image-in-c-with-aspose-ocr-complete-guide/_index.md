@@ -243,8 +243,6 @@ O que vem a seguir? Experimente trocar o idioma para francês, experimente `Regi
 
 Se você encontrar algum problema ou tiver ideias de melhorias, sinta‑se à vontade para deixar um comentário abaixo. Feliz codificação!
 
-![Extrair texto de imagem usando Aspose OCR em C#](https://example.com/placeholder-image.png "Extrair texto de imagem usando Aspose OCR em C#")
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

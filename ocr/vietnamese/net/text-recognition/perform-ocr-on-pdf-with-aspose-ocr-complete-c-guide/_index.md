@@ -164,8 +164,6 @@ Thuộc tính `Binary` chứa các byte PDF thô. Bạn cũng có thể stream c
 
 ---
 
-![Sơ đồ mô tả luồng chuyển đổi OCR để tạo PDF có thể tìm kiếm](https://example.com/ocr-flow.png "Sơ đồ luồng thực hiện OCR trên PDF")
-
 *Văn bản thay thế hình ảnh: Sơ đồ luồng thực hiện OCR trên PDF mô tả cách một PDF đã quét được chuyển thành PDF có thể tìm kiếm.*
 
 ---

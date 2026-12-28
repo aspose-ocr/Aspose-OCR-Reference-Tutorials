@@ -63,8 +63,6 @@ Dans ce guide, nous parcourrons un exemple complet, prêt à l’emploi, qui vou
 
 **Prérequis** : .NET 6 ou ultérieur, Visual Studio 2022 (ou VS Code), et une licence Aspose.OCR (l’essai gratuit suffit pour les tests). Si vous avez tout cela, plongeons‑y.
 
-![diagramme du flux de reconnaissance de texte à partir d'une image](https://example.com/ocr-workflow.png "diagramme du flux de reconnaissance de texte à partir d'une image")
-
 ## Comment reconnaître du texte à partir d’une image dans ASP.NET Core
 
 Le cœur de la solution réside dans un seul contrôleur. Ci-dessous se trouve le **code complet et exécutable** ; chaque import, chaque directive `using` et chaque appel asynchrone sont inclus afin que vous puissiez le copier‑coller directement dans un nouveau projet ASP.NET Core Web API.

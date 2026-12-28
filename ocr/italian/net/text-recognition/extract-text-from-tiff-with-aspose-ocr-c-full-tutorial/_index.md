@@ -246,5 +246,3 @@ Tutte queste estensioni si collegano all'idea centrale di **estrarre testo da TI
 ---  
 
 *Buon coding! Se incontri qualche strano comportamento, lascia un commento qui sotto – farò del mio meglio per aiutarti a perfezionare la pipeline OCR.*  
-
-![Estrai testo da TIFF usando Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Estrai testo da TIFF usando Aspose OCR")  

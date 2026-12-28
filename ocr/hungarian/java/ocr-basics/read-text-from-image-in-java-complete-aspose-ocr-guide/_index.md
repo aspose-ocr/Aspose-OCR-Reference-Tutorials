@@ -169,7 +169,6 @@ Below is the complete program that includes optional tweaks, batch processing, a
 
 Running this will **recognize text from picture** files, **convert image to text**, and finally **perform OCR on PNG** (or any supported format) while writing everything into `ocr-output.txt`.
 
-![szöveg olvasása képről Aspose OCR használatával](https://example.com/placeholder-image.png "szöveg olvasása képről Aspose OCR használatával")
 [szöveg olvasása képről Aspose OCR használatával](https://example.com/placeholder-image.png "szöveg olvasása képről Aspose OCR használatával")
 
 *The image above simply illustrates the idea of extracting text from a picture; the actual OCR work happens in code.*

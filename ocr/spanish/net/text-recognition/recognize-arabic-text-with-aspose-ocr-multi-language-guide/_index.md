@@ -227,4 +227,3 @@ Acabas de aprender a **reconocer texto árabe** y **extraer texto Urdu** usando 
 --- 
 
 *Ilustración de imagen (opcional)*  
-![recognize arabic text example](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")

@@ -306,8 +306,6 @@ A continuación, podrías explorar:
 
 Siéntete libre de experimentar, ajustar los parámetros y compartir tus hallazgos. ¡Feliz codificación, y que tus imágenes siempre se conviertan en texto limpio y buscable!
 
-![Diagrama que muestra el flujo de trabajo OCR para perform OCR on image](https://example.com/ocr-workflow.png "ejemplo de perform OCR on image")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

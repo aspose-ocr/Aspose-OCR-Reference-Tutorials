@@ -37,8 +37,6 @@ Neste tutorial, percorreremos um exemplo completo e executável que mostra como 
 
 Sem pré-requisitos complicados—apenas .NET 6 (ou superior) e uma licença Aspose OCR (a versão de avaliação gratuita funciona para testes). Vamos mergulhar.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Pré-requisitos
 
 | Requisito | Por que é importante |

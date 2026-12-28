@@ -35,8 +35,6 @@ url: /th/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 
 ทำไมเรื่องนี้สำคัญ? เพราะคะแนนความเชื่อมั่นช่วยให้คุณกรองผลลัพธ์คุณภาพต่ำโดยอัตโนมัติ และข้อความที่มีโครงสร้างให้ข้อมูลระดับหน้า, บล็อก, บรรทัด, และคำ—เหมาะอย่างยิ่งสำหรับการวิเคราะห์ต่อเนื่องหรือการสร้างดัชนีที่ค้นหาได้  
 
-![สกัดข้อความจาก PDF ด้วย Aspose OCR](https://example.com/placeholder-image.jpg "สกัดข้อความจาก pdf")
-
 *Image alt text: “สกัดข้อความจาก PDF ด้วย Aspose OCR engine in Python”*
 
 ## ขั้นตอนที่ 1 – ติดตั้งและนำเข้า Aspose OCR

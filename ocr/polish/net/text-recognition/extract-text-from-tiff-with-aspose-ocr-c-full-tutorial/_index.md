@@ -249,5 +249,3 @@ Wszystkie te rozszerzenia opierają się na głównej idei **wyodrębniania teks
 ---
 
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej – postaram się pomóc w dopracowaniu Twojej linii OCR.* 
-
-![Wyodrębnianie tekstu z TIFF przy użyciu Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Wyodrębnianie tekstu z TIFF przy użyciu Aspose OCR")

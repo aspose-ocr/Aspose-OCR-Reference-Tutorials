@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![ejemplo de reconocer texto en una imagen](https://example.com/ocr-demo.png "Captura de pantalla de la salida de la consola OCR mostrando el resultado de reconocer texto en una imagen")
-
 *Texto alternativo:* **reconocer texto en una imagen** salida de una aplicación de consola OCR en C#.
 
 ---

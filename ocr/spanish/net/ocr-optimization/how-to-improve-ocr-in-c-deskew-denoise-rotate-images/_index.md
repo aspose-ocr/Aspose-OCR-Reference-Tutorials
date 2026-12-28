@@ -176,8 +176,6 @@ Ahora tienes un **c# ocr example** completo que no solo mejora la precisión sin
 
 A continuación hay un diagrama rápido que ilustra el flujo desde la imagen cruda hasta el texto limpio.  
 
-![ejemplo de cómo mejorar OCR – diagrama de flujo de preprocesamiento](https://example.com/ocr-flowchart.png)
-
 *Texto alternativo*: **ejemplo de cómo mejorar OCR – diagrama de flujo de preprocesamiento que muestra los pasos de enderezado y eliminación de ruido**
 
 ## Preguntas frecuentes

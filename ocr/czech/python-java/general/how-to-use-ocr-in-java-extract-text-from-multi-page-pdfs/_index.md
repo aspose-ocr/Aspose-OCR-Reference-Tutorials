@@ -47,8 +47,6 @@ To je vše — žádné další OCR enginy, žádné nativní binárky, jen 
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "How to use OCR in Java – visual overview of the process")
-
 *Alt text obrázku: jak používat OCR v Javě – vizuální přehled načítání, rozpoznávání a výstupu textu.*
 
 ---

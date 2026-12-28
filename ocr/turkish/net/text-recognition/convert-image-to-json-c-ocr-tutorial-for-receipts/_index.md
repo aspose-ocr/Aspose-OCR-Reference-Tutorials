@@ -181,8 +181,6 @@ Eğer *401 Unauthorized* gibi bir hata alırsanız, API anahtarınızın geçerl
 
 ## Görsel Genel Bakış
 
-![Diagram showing the flow from image file → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt metin:* *convert image to json akış diyagramı, bu öğreticide ele alınan adımları gösterir.*
 
 ## Özet

@@ -140,8 +140,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### Várt kimenet
 
 Program futtatása egy megerősítő sort ír ki, és a keletkezett `archived-document.pdf`:

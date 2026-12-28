@@ -169,8 +169,6 @@ class LanguageModuleExample
 
 ## 可视化概览（可选）
 
-![识别印地语文本流程图](https://example.com/recognize-hindi-text-diagram.png "展示使用 Aspose OCR 识别印地语文本流程的图示")
-
 *Alt text:* *识别印地语文本流程图* – 该图示说明了引擎初始化、语言设置、资源下载以及文本提取的过程。
 
 ---

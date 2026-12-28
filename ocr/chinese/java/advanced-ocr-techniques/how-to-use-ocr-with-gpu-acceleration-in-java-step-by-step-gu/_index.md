@@ -164,8 +164,6 @@ A: 是的——免费试用可用于开发和测试，付费许可证可去除�
 
 如对 OCR、GPU 加速或 Aspose 功能有更多疑问，欢迎留言或查阅官方 Aspose OCR 文档获取更深入的自定义选项。祝编码愉快！ 🚀
 
-![如何使用 OCR 的示意图](https://example.com/images/ocr-gpu-diagram.png "如何使用 OCR 的示意图")
-
 ---
 
 **最后更新：** 2026-09-18  

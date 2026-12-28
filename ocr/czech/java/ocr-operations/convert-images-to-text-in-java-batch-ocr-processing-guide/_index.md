@@ -59,8 +59,6 @@ url: /cs/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing
 
 Pokud jste někdy potřebovali **extrahovat text z png** souborů, ale nebyli jste si jisti, jak operaci rozšířit mimo několik obrázků, jste na správném místě. Mnoho vývojářů začíná s jedním voláním OCR na obrázek a rychle narazí na výkonnostní limity, když složka naroste na desítky nebo stovky souborů. S Aspose OCR pro Javu můžete vytvořit robustní dávkový OCR pipeline, který prochází adresář, filtruje jen typy obrázků, o které vám jde, spouští rozpoznávání paralelně a vrací výsledky ve stejném pořadí jako zdrojové soubory. Na konci tohoto průvodce budete mít připravený Java úryvek, který spolehlivě a efektivně zvládne **dávkové zpracování OCR**.
 
-![Příklad převodu obrázků na text](https://example.com/convert-images-to-text.png "Snímek obrazovky výstupu Java konzole zobrazujícího převedený text z PNG souborů")
-
 ## Rychlé odpovědi
 - **Jaká knihovna zpracovává OCR?** Aspose OCR pro Javu.
 - **Mohu zpracovávat PNG a JPG společně?** Ano – ukázka filtruje oba typy souborů.

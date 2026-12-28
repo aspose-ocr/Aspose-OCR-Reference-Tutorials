@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Görsel Genel Bakış
 
-![TIFF'ten aranabilir PDF oluşturma örneği](https://example.com/images/create-searchable-pdf.png "TIFF'ten aranabilir PDF oluşturma örneği")
-
 *Ekran görüntüsü, Acrobat'ta açılan PDF'i, arama çubuğunda bulunan metni vurgulayarak gösterir.*
 
 ---

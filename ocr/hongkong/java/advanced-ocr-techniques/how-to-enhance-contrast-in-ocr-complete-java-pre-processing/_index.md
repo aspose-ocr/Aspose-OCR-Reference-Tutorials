@@ -150,8 +150,6 @@ Thank you for your business!
 
 眼見為實。下方示意圖比較原始檔案與處理後的版本，alt 文字已明確包含主要關鍵字以利 SEO。
 
-![示意圖：如何提升 OCR 前置處理中的對比度 – 原始 vs. 強化後影像](https://example.com/contrast-demo.png "如何提升 OCR 前置處理中的對比度")
-
 *如果你在自己的影像上執行程式碼，將會看到同樣顯著的可讀性提升。*
 
 ---

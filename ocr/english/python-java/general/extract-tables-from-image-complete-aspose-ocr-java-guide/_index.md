@@ -238,6 +238,4 @@ Next, try chaining the output into a CSV file, push the rows into a relational d
 
 Got questions about handling low‑resolution receipts or scaling this to batch processing? Drop a comment below, and happy coding!  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

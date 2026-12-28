@@ -79,7 +79,6 @@ Không cần dịch vụ bên ngoài — chỉ cần một thư viện cục b�
 
 Nếu bạn không có GPU, mã sẽ tự động chuyển sang chế độ CPU — không sao cả.
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Chạy OCR trên hình ảnh – mẫu đầu ra console")
 *Alt text: Kết quả ví dụ chạy OCR trên hình ảnh hiển thị văn bản biên lai đã được nhận dạng.*
 
 ---

@@ -206,5 +206,3 @@ Aspose kullanarak Java'da **OCR'ı nasıl etkinleştireceğinizi** ele aldık, *
 Bir sonraki adıma hazır mısınız? Tüm bir PNG klasörünü işlemeyi deneyin, farklı dil paketleriyle deney yapın ya da OCR çıktısını bir arama indeksine yönlendirin. Temelleri kavradığınızda sınır yok.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın, birlikte çözümleyelim. Kodlamanın tadını çıkarın!  
-
-![OCR'ı etkinleştirme görseli](https://example.com/placeholder-image.png "Java'da Aspose ile OCR'ı nasıl etkinleştireceğiniz")

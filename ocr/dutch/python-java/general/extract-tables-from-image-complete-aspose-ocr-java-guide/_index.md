@@ -238,6 +238,4 @@ Probeer vervolgens de output te koppelen aan een CSV‑bestand, de rijen in een 
 
 Heb je vragen over het verwerken van bonnen met lage resolutie of het opschalen naar batchverwerking? Laat een reactie achter hieronder, en happy coding!  
 
-![Voorbeeld van tabellen extraheren uit afbeelding](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – voorbeeldoutput")
-
 ---

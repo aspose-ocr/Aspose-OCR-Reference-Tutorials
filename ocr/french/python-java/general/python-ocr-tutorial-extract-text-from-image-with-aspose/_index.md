@@ -203,8 +203,6 @@ if __name__ == "__main__":
 
 L’exécution du script doit afficher le contenu du reçu dans votre console et créer également `receipt_output.txt` avec les mêmes données.
 
-![Tutoriel OCR Python – sortie d’exemple de reçu](https://example.com/receipt_output.png "exemple de tutoriel OCR python")
-
 *Texte alternatif de l’image :* **tutoriel OCR python – sortie d’exemple de reçu**
 
 ## Récapitulatif & étapes suivantes

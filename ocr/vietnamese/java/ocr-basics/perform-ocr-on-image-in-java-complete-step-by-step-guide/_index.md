@@ -306,8 +306,6 @@ Tiếp theo, bạn có thể khám phá:
 
 Hãy thoải mái thử nghiệm, điều chỉnh các tham số và chia sẻ kết quả của bạn. Chúc lập trình vui vẻ, và mong hình ảnh của bạn luôn chuyển thành văn bản sạch sẽ, có thể tìm kiếm!
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

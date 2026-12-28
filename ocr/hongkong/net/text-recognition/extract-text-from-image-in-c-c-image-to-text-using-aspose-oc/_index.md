@@ -43,8 +43,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-
 
 如果你已備妥，讓我們開始吧。
 
-![使用 Aspose OCR 在 C# 中提取圖像文字](https://example.com/aspsoe-ocr-demo.png "使用 Aspose OCR 提取圖像文字")
-
 ## 步驟 1 – 載入圖像以進行 OCR
 
 首先，你必須提供 OCR 引擎可讀取的圖像。Aspose OCR 支援多種格式，但 PNG 是截圖與掃描圖形的常見選擇。

@@ -306,8 +306,6 @@ Sonraki adımda şunları keşfedebilirsiniz:
 
 Denemeler yapmaktan, parametreleri ayarlamaktan ve bulgularınızı paylaşmaktan çekinmeyin. Mutlu kodlamalar, ve görüntüleriniz her zaman temiz, aranabilir metne dönüşsün!
 
-![OCR iş akışını gösteren diyagram – perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image örneği")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbirine yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.

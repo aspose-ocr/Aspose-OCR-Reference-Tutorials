@@ -37,8 +37,6 @@ Gute Neuigkeiten: Dieses Tutorial zeigt Ihnen eine sofort einsatzbereite Lösung
 
 Das war’s – keine zusätzlichen Binärdateien, kein manuelles Modell‑Tuning. Lassen Sie uns loslegen.
 
-![wie man OCR ausführt Beispiel](https://example.com/ocr-demo.png "wie man OCR ausführt Beispiel")
-
 ## Schritt 1: Aspose OCR‑Klassen importieren & Umgebung einrichten
 
 Wir beginnen damit, die notwendigen Klassen aus der Aspose OCR‑Bibliothek zu holen. Alles zu Beginn zu importieren hält das Skript übersichtlich und macht fehlende Abhängigkeiten leicht erkennbar.

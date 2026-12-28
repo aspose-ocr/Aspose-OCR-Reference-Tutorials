@@ -47,8 +47,6 @@ Om du någonsin har stirrat på en hög med skannade PDF‑filer och tänkt, “
 
 **Förutsättningar**: Python 3.8+, en grundläggande förståelse för `asyncio` eller `concurrent.futures`, och ett OCR‑bibliotek som exponerar en `OcrEngine`‑klass liknande den i exemplet (t.ex. Aspose.OCR, Tesseract‑wrapper eller en egen wrapper). Ingen tung installation krävs – installera bara biblioteket så är du redo att köra.
 
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
-
 ## Extrahera text från bild‑PDF – Konfigurera OCR‑motorn
 
 Det första du behöver är en OCR‑motorinstans konfigurerad för språket i dina dokument. I vårt fall använder vi franska, men du kan byta till vilket stödjande språk som helst.

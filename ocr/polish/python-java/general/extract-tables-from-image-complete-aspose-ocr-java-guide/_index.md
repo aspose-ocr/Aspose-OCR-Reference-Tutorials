@@ -238,6 +238,4 @@ Następnie spróbuj połączyć wynik z plikiem CSV, wstawić wiersze do relacyj
 
 Masz pytania dotyczące obsługi paragonów o niskiej rozdzielczości lub skalowania tego rozwiązania do przetwarzania wsadowego? zostaw komentarz poniżej i szczęśliwego kodowania!  
 
-![Wyodrębnianie tabel z obrazu – przykład](https://example.com/assets/extract-tables-from-image.png "Wyodrębnianie tabel z obrazu – przykładowy wynik")
-
 ---

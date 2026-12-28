@@ -203,8 +203,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 以下はプレースホルダーイラストで、左側に元の傾いた画像、右側にデスクューおよびデノイズされた画像を示しています。
 
-![画像のデスクュー – 前後処理の比較](https://example.com/deskew-before-after.png "画像のデスクュー例")
-
 *Alt text:* 画像のデスクュー – 元画像と処理後画像の視覚的比較。
 
 ## 結論

@@ -207,8 +207,6 @@ Bạn sẽ thấy văn bản đã nhận dạng được in ra console, xác nh�
 
 ## Bonus: Hình ảnh minh họa
 
-![Sơ đồ minh họa luồng từ PNG → Mô hình ONNX tùy chỉnh → Engine Aspose OCR → Kết quả Console](https://example.com/ocr-flow.png "sơ đồ luồng nhận dạng văn bản từ hình ảnh")
-
 *Văn bản thay thế:* *sơ đồ luồng nhận dạng văn bản từ hình ảnh mô tả cách một PNG được xử lý qua mô hình ONNX tùy chỉnh bằng Aspose OCR.*
 
 ## Kết luận

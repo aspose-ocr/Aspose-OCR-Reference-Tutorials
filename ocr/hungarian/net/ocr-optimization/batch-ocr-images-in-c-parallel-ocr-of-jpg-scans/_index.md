@@ -210,5 +210,3 @@ Bemutattuk, hogyan lehet egy tiszta **tömeges OCR képek** munkafolyamatot megv
 Készen állsz a következő lépésre? Próbáld ki a nyelv francia változatát, adj hozzá PDF‑kép konvertálást, vagy tárold az OCR‑szöveget egy adatbázisban. A minta ugyanaz marad: egyszer inicializálod, egy listát adsz át, és hagyod, hogy az Aspose a nehéz munkát párhuzamosan végezze.
 
 Van kérdésed, vagy szeretnél saját trükköket megosztani? Írj egy megjegyzést alul, és jó kódolást!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

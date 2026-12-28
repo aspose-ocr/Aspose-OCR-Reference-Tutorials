@@ -40,8 +40,6 @@ Hiç **C#'ta PDF OCR nasıl yapılır** diye merak ettiniz mi, taranmış bir s�
 
 Ek bir kütüphane gerekmez; Aspose PDF ayrıştırmasını ve OCR'ı arka planda halleder.
 
-![Taralı bir PDF'nin düz metne dönüştürülmesini gösteren diyagram – OCR pdf süreci illüstrasyonu](https://example.com/ocr-pdf-diagram.png "ocr pdf diyagramı")
-
 ## Adım 1: OCR Motorunu Başlatma — Dil ve Seçenekleri Ayarlama  
 
 İlk yaptığımız şey bir `OcrEngine` örneği oluşturmak ve ona hangi dili araması gerektiğini söylemek. İngilizce en yaygın dil, ancak Aspose onlarca dili destekliyor; ihtiyacınıza göre `OcrLanguage.English` yerine başka bir dil koymanız yeterli.

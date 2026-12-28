@@ -38,8 +38,6 @@ A boa notícia é que o Aspose OCR para Java torna **reconhecer texto de PDF** m
 
 É só isso. Sem motores de OCR pesados, sem binários nativos, apenas Java puro.
 
-![Diagrama do processo OCR reconhecendo texto PDF](https://example.com/ocr-flow.png "Diagrama do processo OCR reconhecendo texto PDF")
-
 *Texto alternativo da imagem: diagrama mostrando como o Aspose OCR reconhece texto de PDF a partir de páginas escaneadas.*
 
 ## Implementação passo a passo

@@ -250,8 +250,6 @@ Nu kun je automatisch bonverwerking automatiseren, gescande contracten archivere
 
 Heb je meer vragen over **aspose ocr pdf** of wil je een diepere duik in PDF‑customisatie? Laat een reactie achter, en happy coding!  
 
-![create searchable pdf example](https://example.com/images/create-searchable-pdf.png "Schermafbeelding die een searchable PDF toont die door Aspose OCR is gegenereerd")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

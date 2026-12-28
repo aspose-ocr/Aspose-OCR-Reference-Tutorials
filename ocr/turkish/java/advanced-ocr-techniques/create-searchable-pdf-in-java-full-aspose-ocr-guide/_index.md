@@ -190,8 +190,6 @@ Eğer ham metne de ihtiyacınız varsa—indeksleme, analiz veya sadece bir web 
 
 Aşağıda, her adımı ilgili kod bloğuna eşleyen basit bir akış diyagramı bulunuyor. Giriş PDF'inin ön‑işleme, OCR ve sonunda aranabilir bir belgeye dönüşümünü görselleştirmenize yardımcı olur.
 
-![Aranabilir PDF akış diyagramı](https://example.com/flow-diagram.png "Aranabilir PDF akış diyagramı")
-
 *Alt metin, görüntü SEO'sunu karşılamak için anahtar kelimeyi içerir.*
 
 ## Yaygın Sorular ve Kenar Durumları

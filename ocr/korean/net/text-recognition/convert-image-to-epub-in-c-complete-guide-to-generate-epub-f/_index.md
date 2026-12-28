@@ -39,8 +39,6 @@ url: /ko/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-gener
 
 > **Pro tip:** 각 이미지는 5 MB 이하로 유지하세요; Aspose OCR은 더 큰 파일도 처리할 수 있지만 메모리 사용량이 급격히 증가합니다.
 
-![Aspose OCR을 사용하여 이미지를 ePub으로 변환하는 워크플로우 다이어그램](https://example.com/workflow.png "Aspose OCR을 사용한 이미지 → ePub 변환 워크플로우")
-
 *Alt text: Aspose OCR을 사용한 이미지 → ePub 변환 워크플로우*
 
 ## Step 1 – OCR 엔진 설정 (왜 중요한가)

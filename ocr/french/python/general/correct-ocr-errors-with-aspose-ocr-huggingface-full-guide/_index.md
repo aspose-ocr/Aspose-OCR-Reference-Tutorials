@@ -148,8 +148,6 @@ ai_processor.free_resources()
 
 Si vous prévoyez de traiter un dossier d'images, encapsulez tout le flux dans une boucle `for` et appelez `free_resources()` après chaque fichier pour éviter les fuites de mémoire.
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagramme montrant le pipeline de correction des erreurs d'OCR depuis le chargement de l'image jusqu'au post‑traitement IA")
-
 *Image alt text: "Aperçu du pipeline de correction des erreurs d'OCR"*
 
 ---

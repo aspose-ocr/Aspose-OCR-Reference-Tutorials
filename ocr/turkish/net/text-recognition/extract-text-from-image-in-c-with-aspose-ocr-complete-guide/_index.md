@@ -261,8 +261,6 @@ Sırada ne var? Dili Fransızcaya değiştirin, taranmış bir formun belirli bi
 
 Herhangi bir sorunla karşılaşırsanız ya da geliştirme fikirleriniz varsa, aşağıya yorum bırakın. Mutlu kodlamalar! 
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve bunları genişleten konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.

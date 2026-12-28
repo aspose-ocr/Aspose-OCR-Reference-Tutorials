@@ -190,8 +190,6 @@ Jeśli potrzebujesz także surowego tekstu — do indeksowania, analiz lub po pr
 
 Poniżej znajduje się prosty diagram przepływu, który mapuje każdy krok do odpowiadającego mu bloku kodu. Pomaga zwizualizować, jak wejściowy PDF przechodzi przez wstępną obróbkę, OCR i ostatecznie staje się przeszukiwalnym dokumentem.
 
-![Diagram przepływu tworzenia przeszukiwalnego PDF](https://example.com/flow-diagram.png "Diagram przepływu tworzenia przeszukiwalnego PDF")
-
 *Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO obrazu.*
 
 ---

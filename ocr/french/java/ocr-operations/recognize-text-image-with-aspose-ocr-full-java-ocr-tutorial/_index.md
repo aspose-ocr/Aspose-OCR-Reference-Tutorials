@@ -54,8 +54,6 @@ Before we dive, make sure you have:
 
 That’s it—no extra native binaries or complex configuration files.
 
-![Diagramme montrant le pipeline OCR pour reconnaître le texte d'image avec Aspose OCR Java](https://example.com/ocr-pipeline.png "reconnaître le texte d'image avec Aspose OCR Java")
-
 *Texte alternatif de l'image : reconnaître le texte d'image avec Aspose OCR Java*
 
 ## Pourquoi cet exemple java ocr est important

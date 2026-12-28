@@ -83,8 +83,6 @@ var imagePaths = new List<string>
 
 將 `YOUR_DIRECTORY` 替換成實際的資料夾路徑。如果你的檔案集合是動態的，也可以使用 `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")`，再把結果填入清單。重點是 **extract text from PNG** 只要把正確的檔名送入佇列即可。
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Image alt text: how to batch OCR workflow diagram*
 
 ## C# OCR tutorial – 設定辨識佇列

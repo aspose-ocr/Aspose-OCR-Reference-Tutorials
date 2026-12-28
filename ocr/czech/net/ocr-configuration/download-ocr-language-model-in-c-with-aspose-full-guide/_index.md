@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme čistým, end‑to‑end řešením pomocí Aspose�
 
 Pokud máte vše výše, můžeme přeskočit část „co dělat, když to nemám“ a rovnou se pustit do akce.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## Krok 1 – Instalace Aspose.OCR přes NuGet
 
 Nejprve přidejte knihovnu Aspose OCR do svého projektu. Otevřete terminál ve složce řešení a spusťte:

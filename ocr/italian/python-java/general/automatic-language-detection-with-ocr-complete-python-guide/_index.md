@@ -211,8 +211,6 @@ Dovresti vedere il codice della lingua seguito dal testo estratto, proprio come 
 
 ## Panoramica Visiva
 
-![output di esempio del rilevamento automatico della lingua](https://example.com/auto-lang-detect.png "rilevamento automatico della lingua")
-
 *Alt text:* output di esempio del rilevamento automatico della lingua che mostra il codice della lingua rilevata e il testo multilingue estratto.
 
 ---

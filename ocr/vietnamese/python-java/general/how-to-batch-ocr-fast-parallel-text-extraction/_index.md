@@ -158,8 +158,6 @@ Nếu bạn biết phần lớn khối lượng công việc là PDF, bạn có 
 
 ## Visual Overview (optional)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Biểu đồ minh họa luồng từ việc khám phá tệp → tạo batch → thực thi song song → tổng hợp kết quả.*
 
 ## Full Script You Can Copy‑Paste

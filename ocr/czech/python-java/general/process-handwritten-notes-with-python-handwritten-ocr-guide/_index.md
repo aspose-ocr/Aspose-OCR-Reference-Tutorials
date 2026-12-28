@@ -40,8 +40,6 @@ Provedeme vás každým krokem — import knihovny Aspose OCR, načtení JPG
 
 ---
 
-![Příklad zpracování ručně psaných poznámek](https://example.com/handwritten-notes.png "zpracování ručně psaných poznámek")
-
 *Alt text: proces ručně psaných poznámek – ukázkový obrázek zobrazující ručně psaný text připravený pro OCR.*
 
 ## Zpracování ručně psaných poznámek: Nastavení OCR enginu

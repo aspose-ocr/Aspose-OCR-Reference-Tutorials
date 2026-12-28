@@ -271,7 +271,6 @@ Cosa fare dopo? Prova a integrare questo snippet in un microservizio Spring Boot
 
 Buona programmazione, e che il tuo OCR sia sempre cristallino!
 
-![estrai testo da immagine esempio](https://example.com/ocr-demo.png "estrai testo da immagine esempio")
 [estrai testo da immagine esempio](https://example.com/ocr-demo.png "estrai testo da immagine esempio")
 
 ---

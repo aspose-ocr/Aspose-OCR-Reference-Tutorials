@@ -245,5 +245,3 @@ Você acabou de aprender **como extrair texto OCR** de uma imagem usando C#. Ao 
 Pronto para o próximo passo? Experimente alimentar um lote de faturas escaneadas no mesmo pipeline, teste diferentes pacotes de idioma ou integre a saída JSON em um banco de dados pesquisável. O céu é o limite, e o código que você acabou de escrever é a plataforma de lançamento.
 
 Se este guia foi útil, sinta‑se à vontade para compartilhá‑lo com colegas, dar uma estrela ao repositório ou deixar um comentário com suas próprias histórias de sucesso com OCR. Boa codificação! 
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

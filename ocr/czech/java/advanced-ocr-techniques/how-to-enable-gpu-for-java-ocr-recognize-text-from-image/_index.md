@@ -244,8 +244,6 @@ Vyzkoušejte to, dolaďte předzpracování obrázku a experimentujte s dávkov�
 
 ---
 
-![Diagram ukazující OCR pipeline akcelerovanou GPU – jak povolit GPU pro Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak povolit gpu pro Java OCR")
-
 [Diagram ukazující OCR pipeline akcelerovanou GPU – jak povolit GPU pro Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak povolit gpu pro Java OCR")
 
 ---

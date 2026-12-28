@@ -239,6 +239,4 @@ Chúc bạn lập trình vui vẻ, và hy vọng danh sách mô hình của bạ
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Văn bản thay thế hình ảnh:* **cảnh chụp màn hình cách liệt kê mô hình** (đáp ứng yêu cầu từ khóa chính).

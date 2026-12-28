@@ -223,4 +223,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *ภาพประกอบ (ตัวเลือก)*
-![ตัวอย่างการรับรู้ข้อความอารบิก](https://example.com/arabic-ocr.png "ภาพหน้าจอแสดงการทำงานของ OCR ภาษาอารบิก")

@@ -218,8 +218,6 @@ Acabas de aprender cómo **convertir imagen a texto** en Java usando Aspose OCR,
 
 ¿Tienes preguntas o una imagen complicada que se niega a cooperar? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Diagrama que muestra el flujo desde archivo de imagen → InputStream → OcrEngine → Salida de texto – convertir imagen a texto](https://example.com/convert-image-to-text-diagram.png "diagrama de flujo convertir imagen a texto")
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

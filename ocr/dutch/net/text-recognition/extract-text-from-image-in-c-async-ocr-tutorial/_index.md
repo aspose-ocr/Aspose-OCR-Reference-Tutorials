@@ -47,8 +47,6 @@ In deze tutorial laten we je precies zien hoe je **tekst uit een afbeelding** ku
 
 Er zijn geen extra bibliotheken nodig—Aspose doet het zware werk.
 
-![Voorbeeld van tekst uit afbeelding extraheren](https://example.com/ocr-result.png "Schermafbeelding die geëxtraheerde tekst toont – tekst uit afbeelding extraheren")
-
 ## Stap 1 – Installeer Aspose.OCR en zet het project op
 
 Voordat we **OCR‑engine kunnen maken**, moet de bibliotheek beschikbaar zijn.

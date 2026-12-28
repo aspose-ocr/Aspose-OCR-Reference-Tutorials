@@ -38,8 +38,6 @@ url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c
 
 不需要額外的 OCR 模型，也不需外部 API——只要 Aspose OCR 與少量 C# 程式碼即可。
 
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
-
 *圖片說明：「how to improve OCR example 顯示在 Aspose OCR 中使用自訂字典的範例。」*
 
 ## 步驟 1 – 建立專案並匯入 Aspose OCR

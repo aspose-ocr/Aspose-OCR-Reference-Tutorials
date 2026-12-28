@@ -42,8 +42,6 @@ Geen externe tools, geen handmatig kopiëren‑plakken, slechts een paar regels 
 
 > **Pro tip:** Houd je afbeeldingen onder de 5 MB per stuk; Aspose OCR kan grotere bestanden aan, maar het geheugenverbruik stijgt snel.
 
-![Workflow‑diagram voor afbeelding naar ePub converteren met Aspose OCR](https://example.com/workflow.png "Workflow voor afbeelding naar ePub converteren met Aspose OCR")
-
 *Alt‑tekst: Workflow voor afbeelding naar ePub converteren met Aspose OCR*
 
 ## Stap 1 – OCR‑engine instellen (Waarom het belangrijk is)

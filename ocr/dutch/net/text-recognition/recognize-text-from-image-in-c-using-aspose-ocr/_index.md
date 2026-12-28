@@ -217,8 +217,6 @@ Je zou de herkende tekst in de console moeten zien verschijnen, wat bevestigt da
 
 ## Bonus: Visuele hulp
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt‑tekst:* *herken tekst uit afbeelding stroomdiagram dat illustreert hoe een PNG wordt verwerkt via een aangepast ONNX‑model met Aspose OCR.*
 
 ---

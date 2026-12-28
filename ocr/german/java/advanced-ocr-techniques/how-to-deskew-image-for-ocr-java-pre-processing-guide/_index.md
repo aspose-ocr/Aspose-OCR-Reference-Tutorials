@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Pro‑Tipp:** Wenn Sie Dokumente haben, die möglicherweise verkehrt herum sind, aktivieren Sie das `setAutoRotate`‑Flag beim `DeskewFilter` (in neueren Aspose‑Versionen verfügbar). Es dreht das Bild bei Bedarf automatisch um 180°.
 
-![Diagramm, das Vorher‑ und Nachher‑Drehung zeigt – wie man Bild entneigt](https://example.com/deskew-diagram.png "Beispiel für Bild entneigen")
-
 *Bild‑Alt‑Text: Beispiel für Bild entneigen*
 
 ---

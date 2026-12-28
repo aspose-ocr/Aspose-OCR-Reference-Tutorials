@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C#-kod för att skapa PDF/A från skannad bild med Aspose OCR](https://example.com/placeholder-image.png "C#-kod för att skapa PDF/A från skannad bild med Aspose OCR")
-
 ### Förväntat resultat
 
 När programmet körs skrivs en bekräftelsesats ut, och den resulterande `archived-document.pdf`:

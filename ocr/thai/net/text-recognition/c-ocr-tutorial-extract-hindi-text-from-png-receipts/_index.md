@@ -180,8 +180,6 @@ if (amountMatch.Success)
 
 ## Image Illustration
 
-![c# ocr tutorial อ่านข้อความภาษาฮินดีจาก PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – อ่านข้อความจาก png receipt")
-
 *ภาพหน้าจอแสดงใบเสร็จภาษาฮินดีก่อนและหลังการแปลง OCR.*
 
 ## สรุป: สิ่งที่เราได้ครอบคลุม

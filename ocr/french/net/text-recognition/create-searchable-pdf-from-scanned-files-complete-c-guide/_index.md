@@ -255,8 +255,6 @@ Testez‑le, ajustez le DPI, changez les packs de langues, ou canalisez le texte
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés ou si vous souhaitez partager vos propres améliorations. Bon codage !  
 
-![Créer un diagramme de flux PDF consultable](https://example.com/images/searchable-pdf-flow.png "Créer un diagramme de flux PDF consultable")
-
 ## Que devez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

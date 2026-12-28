@@ -279,4 +279,3 @@ Aspose ePub 遵循 EPUB 3.2 规范，已被大多数现代阅读器支持。�
 --- 
 
 *Image illustrating the workflow (alt text: “使用 Aspose OCR 和 ePub 库从扫描图像创建 epub 的工作流”)*
-![使用 Aspose OCR 和 ePub 库从扫描图像创建 epub 的工作流](https://example.com/placeholder-image.png)

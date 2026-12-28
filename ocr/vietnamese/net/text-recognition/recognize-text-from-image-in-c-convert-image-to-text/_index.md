@@ -60,8 +60,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ việc cài đặt gói NuGet đến
 
 Chỉ vậy—không cần DLL bổ sung, không dịch vụ bên ngoài, chỉ C# thuần.
 
-![recognize text from image example](https://example.com/ocr-screenshot.png "recognize text from image example")
-
 *(Ảnh chụp màn hình hiển thị đầu ra console sau khi nhận dạng một JPG mẫu.)*
 
 ## Bước 1: Cài đặt Aspose  OCR qua NuGet

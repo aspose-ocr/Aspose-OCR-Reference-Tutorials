@@ -199,8 +199,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![如何去倾斜图像示例](https://example.com/deskew-demo.png "如何去倾斜图像示例")
-
 *图片替代文字：* **如何去倾斜图像示例** – 展示了使用 AutoDeskewFilter 将倾斜的 TIFF 校正前后的对比。
 
 ---

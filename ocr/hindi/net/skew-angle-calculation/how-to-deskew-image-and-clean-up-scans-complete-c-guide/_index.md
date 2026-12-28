@@ -189,8 +189,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![इमेज को डेस्क्यू करने का उदाहरण](https://example.com/deskew-demo.png "इमेज को डेस्क्यू करने का उदाहरण")
-
 *इमेज वैकल्पिक टेक्स्ट:* **इमेज को डेस्क्यू करने का उदाहरण** – दिखाता है एक घुमा हुआ TIFF जिसे AutoDeskewFilter द्वारा ठीक किया गया है।
 
 ## निष्कर्ष

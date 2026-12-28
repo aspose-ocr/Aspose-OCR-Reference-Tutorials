@@ -49,8 +49,6 @@ Sonunda, bir klasöre bıraktığınız herhangi bir makbuzdan metni çıkaran, 
 
 Bu öğelere sahipseniz, harika – hemen başlayalım.
 
-![OCR nasıl kullanılır örneği](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Adım 1: Aspose.OCR'ı Kurun ve Yeni Bir Proje Oluşturun
 
 İlk iş: gerçekten ağır işi yapan kütüphaneye ihtiyacınız var. Proje klasörünüzde bir terminal açın ve şu komutu çalıştırın:

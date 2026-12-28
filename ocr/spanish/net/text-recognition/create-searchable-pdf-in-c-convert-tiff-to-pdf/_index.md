@@ -48,8 +48,6 @@ Sin servicios externos, sin herramientas complicadas de línea de comandos, solo
 
 Eso es todo. No se requiere configuración adicional.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Ejemplo de creación de PDF buscable"}
-
 ## Paso 1 – Inicializar el OCR Engine (ocr engine c#)
 
 Antes de poder procesar cualquier imagen necesitamos una instancia de `OcrEngine`. Este objeto contiene todas las configuraciones de OCR y realiza el trabajo pesado en segundo plano.

@@ -46,8 +46,6 @@ Trong tutorial này chúng tôi sẽ chỉ cho bạn cách **trích xuất văn 
 
 Không cần thư viện bổ sung—Aspose đã xử lý phần nặng.
 
-![Ví dụ trích xuất văn bản từ hình ảnh](https://example.com/ocr-result.png "Ảnh chụp màn hình hiển thị văn bản đã trích xuất – trích xuất văn bản từ hình ảnh")
-
 ## Bước 1 – Cài đặt Aspose.OCR và Thiết lập Dự án
 
 Trước khi chúng ta có thể **create OCR engine**, thư viện cần phải có sẵn.

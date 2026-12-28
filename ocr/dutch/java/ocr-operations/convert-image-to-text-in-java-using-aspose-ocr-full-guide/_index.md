@@ -218,8 +218,6 @@ Wat nu? Probeer de OCR‑engine te voeden met PDF’s, experimenteer met taalins
 
 Heb je vragen of een lastige afbeelding die niet wil meewerken? Laat een reactie achter hieronder, en happy coding! 
 
-![Diagram dat de stroom van afbeeldingsbestand → InputStream → OcrEngine → Tekstoutput laat zien – afbeelding naar tekst converteren](https://example.com/convert-image-to-text-diagram.png "diagram van afbeelding naar tekst stroom")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

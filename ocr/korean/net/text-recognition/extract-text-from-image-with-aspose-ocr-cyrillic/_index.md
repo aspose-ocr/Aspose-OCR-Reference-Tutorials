@@ -191,8 +191,6 @@ public static class CyrillicOcrDemo
 
 `Main()`에서 `CyrillicOcrDemo.RecognizeCyrillic();`를 호출하면 콘솔에 추출된 Cyrillic 문자가 출력됩니다.
 
-![이미지에서 텍스트 추출 예시](https://example.com/ocr-screenshot.png "Aspose OCR를 사용하여 이미지에서 텍스트를 추출하는 스크린샷")
-
 *이미지 alt 텍스트: “Aspose OCR를 사용하여 이미지에서 텍스트를 추출하는 스크린샷”* – 이는 주요 키워드에 대한 이미지‑alt 요구 사항을 충족합니다.
 
 ## 일반적인 엣지 케이스 처리

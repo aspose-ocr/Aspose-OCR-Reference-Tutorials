@@ -231,8 +231,6 @@ mixed-ocr-demo/
 
 Ter todo o layout do projeto no artigo facilita para os leitores copiar a estrutura em sua IDE e executá‑lo instantaneamente.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Texto alternativo da imagem:* mixed language OCR example output – mostra texto em English e Malayalam extraído da mesma imagem.
 
 ## Recapitulação & Próximos Passos

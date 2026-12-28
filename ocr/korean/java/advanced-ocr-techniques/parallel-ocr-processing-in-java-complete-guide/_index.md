@@ -64,8 +64,6 @@ url: /ko/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ---
 
-![TIFF 이미지의 여러 페이지를 처리하는 다중 스레드 구조를 보여주는 병렬 OCR 처리 아키텍처 다이어그램](https://example.com/parallel-ocr-diagram.png "병렬 OCR 처리 아키텍처 다이어그램")
-
 *Alt text: TIFF 이미지의 여러 페이지를 처리하는 다중 스레드 구조를 보여주는 병렬 OCR 처리 아키텍처 다이어그램.*
 
 ## 사전 요구 사항

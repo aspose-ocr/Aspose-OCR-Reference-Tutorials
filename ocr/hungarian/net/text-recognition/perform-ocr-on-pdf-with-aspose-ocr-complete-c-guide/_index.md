@@ -161,8 +161,6 @@ Console.WriteLine("Searchable PDF created.");
 
 A `Binary` tulajdonság a nyers PDF bájtokat tartalmazza. API-t építve közvetlenül is streamelheted őket egy webválaszba.
 
-![Diagram, amely bemutatja az OCR átalakítási folyamatot a kereshető PDF létrehozásához](https://example.com/ocr-flow.png "OCR végrehajtása PDF-en folyamatábra")
-
 *Kép alt szöveg: OCR végrehajtása PDF-en folyamatábra, amely bemutatja, hogyan alakul egy beolvasott PDF kereshető PDF‑é.*
 
 ---

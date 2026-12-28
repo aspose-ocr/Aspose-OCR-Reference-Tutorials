@@ -71,8 +71,6 @@ Ebben a bemutatóban egy gyakorlati megoldáson keresztül mutatjuk be, amely ne
 
 Nincs nehéz GUI eszköz, nincs kézi másolás – csak tiszta kód, amelyet beilleszthetsz egy CI pipeline‑ba vagy asztali segédprogramba.
 
-![PDF konvertálása szöveggé Python OCR‑rel](https://example.com/images/convert-pdf-to-text.png "PDF konvertálása szöveggé Python OCR‑rel")
-
 ## Előfeltételek
 
 Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:

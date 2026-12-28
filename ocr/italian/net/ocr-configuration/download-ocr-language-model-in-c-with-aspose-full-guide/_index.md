@@ -41,8 +41,6 @@ In questo tutorial percorreremo una soluzione pulita, end‑to‑end, usando Asp
 
 Se hai tutto questo, possiamo saltare la parte “cosa‑fare‑se‑non‑li‑ho” e immergerci subito.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustrazione del download automatico del modello linguistico OCR")
-
 ## Passo 1 – Installa Aspose.OCR via NuGet
 
 Per prima cosa, aggiungi la libreria Aspose OCR al tuo progetto. Apri un terminale nella cartella della soluzione ed esegui:

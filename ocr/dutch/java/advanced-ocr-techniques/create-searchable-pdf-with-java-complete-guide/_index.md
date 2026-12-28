@@ -191,7 +191,6 @@ Deze kleine wijziging kan de verwerkingstijd drastisch verkorten voor grote cont
 
 Hieronder staat een eenvoudig diagram dat de stroom van een gescande PDF naar een doorzoekbare PDF toont. De alt‑tekst bevat het primaire zoekwoord, wat zowel zoekmachines als AI‑modellen helpt de context van de afbeelding te begrijpen.
 
-![Voorbeeld van doorzoekbare PDF maken](https://example.com/images/create-searchable-pdf.png "workflow voor doorzoekbare pdf maken")
 [Voorbeeld van doorzoekbare PDF maken](https://example.com/images/create-searchable-pdf.png "workflow voor doorzoekbare pdf maken")
 
 ## Volledig werkend voorbeeld (klaar om te kopiëren‑plakken)

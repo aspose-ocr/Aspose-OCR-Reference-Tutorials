@@ -225,5 +225,3 @@ Bây giờ bạn có nền tảng vững chắc cho các nhiệm vụ **recogniz
 - Thử nghiệm tiền xử lý (độ tương phản, nhị phân) bằng `System.Drawing` hoặc `ImageSharp` để cải thiện độ chính xác trên các bản quét nhiễu.
 
 Có câu hỏi hoặc hình ảnh khó xử lý? Để lại bình luận, chúng tôi sẽ cùng bạn khắc phục. Chúc lập trình vui vẻ, và tận hưởng việc biến hình ảnh thành văn bản có thể tìm kiếm!
-
-![hướng dẫn c# ocr trích xuất văn bản tiếng Ả Rập từ hình ảnh](https://example.com/placeholder-image.jpg "hướng dẫn c# ocr – trích xuất văn bản tiếng Ả Rập từ hình ảnh")

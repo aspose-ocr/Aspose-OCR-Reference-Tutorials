@@ -165,8 +165,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 下面是一张前后对比示意图（实际输出可能有所不同）。
 
-![对图像执行 OCR 结果](https://example.com/ocr-before-after.png "对图像执行 OCR – 预处理前后对比")
-
 *Alt text:* “Perform OCR on Image – 原始噪声扫描与预处理后准备进行 OCR 的版本对比”。
 
 ---

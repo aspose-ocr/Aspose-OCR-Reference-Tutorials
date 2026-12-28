@@ -196,5 +196,3 @@ Sie wissen jetzt **wie man OCR** auf jedes Bild anwendet – vom Laden des Bilde
 Bereit für die nächste Herausforderung? Versuchen Sie, **extract text from image** in eine durchsuchbare Datenbank zu integrieren, oder experimentieren Sie mit eigenen Nachbearbeitungsregeln, die speziell auf Ihr Fachgebiet zugeschnitten sind. Der Himmel ist die Grenze, und mit der richtigen Pipeline wird kaum noch ein Tippfehler durchrutschen.
 
 Viel Spaß beim Coden! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

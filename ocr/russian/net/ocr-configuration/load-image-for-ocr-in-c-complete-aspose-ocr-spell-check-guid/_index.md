@@ -42,8 +42,6 @@ url: /ru/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 И всё. Никаких дополнительных SDK, никаких облачных ключей — только два NuGet‑пакета и картинка.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: load image for ocr example showing a receipt picture being processed.*
 
 ## Шаг 1: Загрузка изображения для OCR

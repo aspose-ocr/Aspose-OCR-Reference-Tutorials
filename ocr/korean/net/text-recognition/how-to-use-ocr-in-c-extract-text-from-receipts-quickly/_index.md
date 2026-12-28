@@ -48,8 +48,6 @@ url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-qui
 
 이미 준비가 되었다면, 좋습니다 – 바로 시작해봅시다.
 
-![OCR 사용 예시](https://example.com/ocr-receipt.png "OCR 사용 예시")
-
 ## 단계 1: Aspose.OCR 설치 및 새 프로젝트 만들기
 
 먼저 해야 할 일은 실제로 무거운 작업을 수행하는 라이브러리를 확보하는 것입니다. 프로젝트 폴더에서 터미널을 열고 다음을 실행하세요:

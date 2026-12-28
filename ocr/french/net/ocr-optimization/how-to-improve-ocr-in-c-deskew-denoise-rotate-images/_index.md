@@ -177,8 +177,6 @@ Vous avez maintenant un **c# ocr example** complet qui non seulement améliore l
 
 Voici un diagramme rapide illustrant le flux de l'image brute au texte nettoyé.  
 
-![exemple d'amélioration OCR – organigramme de prétraitement](https://example.com/ocr-flowchart.png)
-
 *Texte alternatif* : **exemple d'amélioration OCR – organigramme de prétraitement montrant les étapes de redressement et de débruitage**
 
 ## Questions fréquentes

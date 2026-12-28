@@ -55,8 +55,6 @@ url: /ar/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 
 فيما يلي مخطط تدفق عالي المستوى للخطوات التي سننفذها.  
 
-![مخطط سير عمل إنشاء PDF قابل للبحث](https://example.com/flowchart.png "مخطط سير عمل إنشاء PDF قابل للبحث")
-
 *نص بديل: مخطط سير عمل إنشاء PDF قابل للبحث يُظهر تهيئة المحرك، تحميل الصورة، التعرف الضوئي على الأحرف، تحويل إلى PDF، وكتابة الملف.*
 
 ---

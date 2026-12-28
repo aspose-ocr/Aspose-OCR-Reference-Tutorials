@@ -34,8 +34,6 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 Keine zusätzlichen Systemabhängigkeiten sind erforderlich; Aspose OCR bündelt alles, was Sie benötigen.
 
-![Diagramm, das den async OCR‑Fluss zeigt – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Schritt 1 – Asynchrone Hilfsfunktion einrichten  
 
 Der Kern der Lösung ist eine `async`‑Funktion, die ein Bild lädt, OCR startet und dann auf das Ergebnis wartet. Die asynchrone Implementierung ermöglicht es Ihnen, andere Coroutinen (z. B. das Herunterladen weiterer Dateien) auszuführen, während die OCR‑Engine im Hintergrund arbeitet.

@@ -53,8 +53,6 @@ Geen voorafgaande ervaring met OCR vereist—alleen een werkende Python 3‑om
 
 Hieronder staat een high‑level stroomdiagram van de stappen die we gaan implementeren.  
 
-![Maak doorzoekbare PDF workflow diagram](https://example.com/flowchart.png "Maak doorzoekbare PDF workflow diagram")
-
 *Alt‑tekst: Maak doorzoekbare PDF workflow diagram dat engine‑initialisatie, afbeelding‑laden, OCR‑herkenning, PDF‑conversie en bestands‑schrijven toont.*
 
 ---

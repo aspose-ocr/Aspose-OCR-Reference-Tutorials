@@ -256,8 +256,6 @@ Mi a következő? Próbáld meg az OCR kimenetet egy természetes nyelvi csővez
 
 Van kérdésed a színes háttér vagy a többnyelvű dokumentumok kezelésével kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
 
-![szöveg felismerése png példával](https://example.com/ocr-png-screenshot.png "szöveg felismerése png")
-
 *A kép egy terminálablakot mutat, ahol a szkript kiírja egy PNG fájlból kinyert szöveget.*
 
 ## Mit érdemes még megtanulni?

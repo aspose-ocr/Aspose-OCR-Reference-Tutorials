@@ -283,4 +283,3 @@ Ora prova a estendere il tutorial: aggiungi un indice, incorpora le scansioni or
 --- 
 
 *Immagine che illustra il flusso di lavoro (testo alternativo: “come creare epub da immagine scannerizzata usando le librerie Aspose OCR e ePub”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

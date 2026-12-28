@@ -237,5 +237,3 @@ Od tego momentu możesz rozważyć:
 Wypróbuj, dopasuj ustawienia do swojego sprzętu i pozwól przeszukiwalnym PDF‑om wykonać ciężką pracę za Ciebie. Szczęśliwego kodowania!  
 
 ---
-
-![Utworzenie przeszukiwalnego PDF diagram](https://example.com/images/create-searchable-pdf.png "Utworzenie przeszukiwalnego PDF przykład"){: alt="diagram przepływu tworzenia przeszukiwalnego pdf"}

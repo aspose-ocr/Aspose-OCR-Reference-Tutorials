@@ -224,5 +224,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 关于扩展、错误处理或与 Azure Functions 集成有疑问？在评论区留言或在 GitHub 上联系我。祝编码愉快，愿您的 OCR 始终清晰！
 
 ---
-
-![OCR JSON 输出截图 – recognize image text 示例](https://example.com/ocr-example.png "recognize image text 示例")

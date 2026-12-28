@@ -39,8 +39,6 @@ In diesem Tutorial zeigen wir Ihnen genau, wie Sie die Bildsprache **erkennen** 
 
 Das war’s. Wenn Sie diese Bausteine bereits haben, können Sie direkt zum Code springen.
 
-![Bildsprache mit Aspose OCR in C# erkennen](https://example.com/aspose-ocr-demo.png "Bildsprache mit Aspose OCR in C# erkennen")
-
 ## Schritt 1: OCR‑Engine einrichten (Bildsprache erkennen)
 
 Eine Instanz der OCR‑Engine zu erstellen ist das Erste, was Sie tun. Denken Sie an die Engine als das Gehirn, das die Pixel analysiert, die Sprache entscheidet und dann die Zeichen liest.

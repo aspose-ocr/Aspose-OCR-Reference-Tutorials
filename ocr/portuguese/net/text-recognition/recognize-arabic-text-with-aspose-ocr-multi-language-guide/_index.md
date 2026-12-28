@@ -227,4 +227,3 @@ Feliz codificação, e que seus pipelines de OCR sejam sempre precisos!
 --- 
 
 *Ilustração de imagem (opcional)*  
-![recognize arabic text example](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")

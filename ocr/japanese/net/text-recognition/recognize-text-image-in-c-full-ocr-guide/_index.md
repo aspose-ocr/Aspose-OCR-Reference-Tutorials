@@ -196,8 +196,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "OCR コンソール出力のスクリーンショット – recognize text image の結果を表示")
-
 *Alt text:* **recognize text image** の結果を示す C# OCR コンソールアプリケーションの出力例。
 
 ---

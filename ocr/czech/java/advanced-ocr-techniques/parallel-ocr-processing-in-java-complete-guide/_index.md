@@ -61,8 +61,6 @@ Dobrá zpráva? S Aspose OCR můžete spustit více vláken, nasytit OCR engine 
 
 Žádné externí služby, žádná skrytá magie — jen čistý Java kód, který můžete spustit ještě dnes.
 
-![Diagram of parallel OCR processing architecture](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
-
 *Alt text: Diagram architektury paralelního zpracování OCR, zobrazující více vláken zpracovávajících stránky TIFF obrázku.*
 
 ## Požadavky

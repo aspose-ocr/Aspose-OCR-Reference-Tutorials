@@ -31,8 +31,6 @@ url: /ar/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 
 > **نصيحة احترافية:** إذا كنت تحتاج فقط إلى تنظيف عدد قليل من الكلمات، فإن النموذج السريع عادةً ما يوفر لك الوقت وذاكرة GPU. احفظ النموذج الثقيل للمعالجة الضخمة.
 
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
-
 ## ما ستتعلمه
 
 - كيفية إعداد **Aspose OCR AI** في بيئة بايثون جديدة.  

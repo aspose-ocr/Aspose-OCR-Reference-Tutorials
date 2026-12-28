@@ -162,8 +162,6 @@ Console.WriteLine("Searchable PDF created.");
 
 ---
 
-![展示 OCR 转换流程以创建可搜索 PDF 的示意图](https://example.com/ocr-flow.png "执行 OCR 于 PDF 的流程图")
-
 *图片替代文字：执行 OCR 于 PDF 的流程图，说明如何将扫描的 PDF 转换为可搜索的 PDF。*
 
 ---

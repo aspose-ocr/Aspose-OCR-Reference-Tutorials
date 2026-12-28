@@ -44,8 +44,6 @@ A jó hír? Az Aspose OCR‑val **szöveget nyerhetsz ki képből**, és néh�
 
 Nincs nehéz beállítás, nincs külső szolgáltatás, csak néhány NuGet csomag.
 
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
-
 *Alt szöveg: szöveg kinyerése képből C#‑vel az Aspose OCR használatával*
 
 ## 1. lépés: A feldolgozni kívánt kép betöltése  

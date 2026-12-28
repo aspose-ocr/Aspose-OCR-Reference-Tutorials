@@ -37,8 +37,6 @@ url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-complete-python-guid
 
 ---
 
-![使用 Aspose OCR 引擎在 Python 中提取 PDF 文字](https://example.com/placeholder-image.jpg "提取 PDF 文字")
-
 *Image alt text: “使用 Aspose OCR 引擎在 Python 中提取 PDF 文字”*
 
 ## 步驟 1 – 安裝與匯入 Aspose OCR

@@ -44,8 +44,6 @@ Stel je voor dat je een gescande overeenkomst ontvangt — een 12‑pagina T
 
 Dat is alles—geen extra OCR‑engines, geen native binaries, alleen één JAR en een licentie.
 
-![voorbeeld van OCR gebruiken](https://example.com/ocr-demo.png "Hoe OCR te gebruiken in Java – visueel overzicht van het proces")
-
 *Afbeeldingsalt‑tekst: hoe OCR te gebruiken in Java – visueel overzicht van het laden, herkennen en outputten van tekst.*
 
 ## Stap 1: OCR‑engine instellen – **Hoe OCR te gebruiken** correct

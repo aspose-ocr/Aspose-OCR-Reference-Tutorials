@@ -40,8 +40,6 @@ url: /ar/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![كيفية تنفيذ OCR في بايثون – مثال على النتيجة](https://example.com/ocr-demo.png "كيفية تنفيذ OCR في بايثون – النص المعترف به معروض")  
-
 *نص بديل للصورة: كيفية تنفيذ OCR في بايثون – مثال على النتيجة*  
 
 ## الخطوة 1 – تفعيل ترخيص تجريبي (بدون مسار ملف)  

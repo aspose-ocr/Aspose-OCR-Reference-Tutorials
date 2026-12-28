@@ -23,8 +23,6 @@ url: /zh-hant/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 
 在本教學中，我們亦會示範如何在單一、簡潔的流程中 **將 HEIC 轉換為文字**，讓你可以把程式碼直接放入任何 Java 專案，立即開始從這些高效能影像中擷取字串。
 
-![從 HEIC 提取文字範例](https://example.com/placeholder.png "從 HEIC 提取文字範例")
-
 ## 你將學會
 
 - 如何在 Maven/Gradle 專案中設定 Aspose OCR。

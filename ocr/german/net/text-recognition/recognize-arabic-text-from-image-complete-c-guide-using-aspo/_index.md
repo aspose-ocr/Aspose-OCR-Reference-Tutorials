@@ -79,8 +79,6 @@ In diesem Tutorial zeigen wir Ihnen genau, wie Sie **arabischen Text aus Bild er
 
 Vorkenntnisse in OCR sind nicht erforderlich; ein grundlegendes Verständnis von C# und einer .NET‑Entwicklungsumgebung (Visual Studio, Rider oder die CLI) genügt. Lassen Sie uns loslegen.
 
-![arabischen Text aus Bild mit Aspose OCR](https://example.com/images/arabic-ocr.png "arabischen Text aus Bild mit Aspose OCR")
-
 ## Voraussetzungen
 
 | Anforderung | Grund |

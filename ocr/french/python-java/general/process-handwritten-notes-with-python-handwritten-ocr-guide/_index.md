@@ -40,8 +40,6 @@ Nous passerons en revue chaque étape — importation de la bibliothèque As
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Texte alternatif : process handwritten notes – image d’exemple montrant du texte manuscrit prêt pour l’OCR.*
 
 ## Traiter les notes manuscrites : configuration du moteur OCR

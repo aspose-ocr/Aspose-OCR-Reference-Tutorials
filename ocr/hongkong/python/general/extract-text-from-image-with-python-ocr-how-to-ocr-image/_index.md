@@ -156,7 +156,6 @@ print(recognized_text)
 ```
 
 *圖像範例：*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **注意：** 在現代 Python 中，`print` 會預設使用 UTF‑8 編碼，因此大多數終端機應能正確顯示特殊字元。如果出現亂碼，請將控制台設定為 UTF‑8，或使用 `encoding='utf-8'` 將字串寫入檔案。
 

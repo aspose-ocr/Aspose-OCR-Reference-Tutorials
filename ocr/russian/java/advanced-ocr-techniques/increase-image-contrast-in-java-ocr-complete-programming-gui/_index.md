@@ -89,8 +89,6 @@ url: /ru/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 Если всё это у вас есть, давайте начнём.
 
-![пример увеличения контрастности изображения Java OCR](https://example.com/ocr-contrast.png "увеличение контрастности")
-
 *Текст alt изображения: пример увеличения контрастности изображения Java OCR*
 
 ---

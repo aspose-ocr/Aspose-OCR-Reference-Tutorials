@@ -196,5 +196,3 @@ namespace OcrPdfDemo
 下一步？尝试将此工作流与文档管理系统串联，或尝试不同语言（`engine.Language = OcrLanguage.French;`）。你也可以探索对文件夹中的多个文件进行批处理——只需在每次循环中使用新的 `engine` 实例即可。
 
 祝编码愉快，愿你的 PDF 永远可搜索！ 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

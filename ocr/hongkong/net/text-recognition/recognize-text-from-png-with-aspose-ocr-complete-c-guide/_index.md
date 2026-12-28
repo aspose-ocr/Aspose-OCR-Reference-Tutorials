@@ -202,7 +202,6 @@ Thank you for your purchase!
 如果得到空字串，請再次確認影像中確實包含 **recognizable text**（對比度清晰，非模糊標誌的照片）。Aspose OCR 在高品質掃描（建議 300 dpi 以上）下表現最佳。
 
 > **圖片範例**  
-> ![從 PNG 識別文字範例輸出](https://example.com/ocr-output.png "從 PNG 識別文字 – 主控台輸出")
 
 ---
 

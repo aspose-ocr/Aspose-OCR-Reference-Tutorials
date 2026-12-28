@@ -190,8 +190,6 @@ Si también necesitas el texto bruto—para indexación, análisis o simplemente
 
 A continuación se muestra un diagrama de flujo sencillo que asigna cada paso al bloque de código correspondiente. Te ayuda a visualizar cómo el PDF de entrada pasa por el pre‑procesamiento, OCR y finalmente se convierte en un documento buscable.
 
-![Diagrama de flujo para crear PDF buscable](https://example.com/flow-diagram.png "Diagrama de flujo para crear PDF buscable")
-
 *El texto alternativo contiene la palabra clave principal para satisfacer el SEO de la imagen.*
 
 ---

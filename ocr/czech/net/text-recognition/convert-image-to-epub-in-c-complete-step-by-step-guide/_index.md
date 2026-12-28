@@ -301,8 +301,6 @@ Jste připraveni na další krok? Vyzkoušejte **Aspose OCR C#** pro generován�
 
 Šťastné kódování a ať jsou vaše ePub konverze rychlé a bezchybné! 
 
-![Diagram ukazující tok od souboru obrázku → OCR engine → ePub výstup (alt text: převod obrázku na epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Co byste se měli naučit dál?
 
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -160,8 +160,6 @@ Trên Windows bạn có thể thấy một thứ gì đó như `C:\Users\you\App
 
 ## Tóm tắt trực quan
 
-![Sơ đồ cho thấy cách liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm, lấy tên của chúng và xác định vị trí thư mục bộ nhớ đệm](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Sơ đồ minh họa quy trình **liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm** bằng AI SDK trong Python.
 
 ## Xử lý các trường hợp biên và những bẫy thường gặp

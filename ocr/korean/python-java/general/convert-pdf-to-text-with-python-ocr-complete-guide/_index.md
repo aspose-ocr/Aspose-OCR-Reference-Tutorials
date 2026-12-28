@@ -69,8 +69,6 @@ PDF를 **텍스트로 변환**하는 방법이 궁금하셨나요? 스캔한 계
 
 GUI 도구 없이, 수동 복사 없이—CI 파이프라인이나 데스크톱 유틸리티에 바로 넣을 수 있는 순수 코드만 제공합니다.
 
-![Python OCR으로 PDF를 텍스트로 변환](https://example.com/images/convert-pdf-to-text.png "Python OCR으로 PDF를 텍스트로 변환")
-
 ## 사전 요구 사항
 
 | Requirement | Why it matters |

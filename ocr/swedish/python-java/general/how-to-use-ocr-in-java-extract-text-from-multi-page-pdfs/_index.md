@@ -44,8 +44,6 @@ Föreställ dig att du får ett skannat kontrakt — en 12‑sidig TIFF i en
 
 Det är allt—inga extra OCR‑motorer, inga inhemska binärer, bara en enda JAR och en licens.
 
-![exempel på hur man använder OCR](https://example.com/ocr-demo.png "Hur man använder OCR i Java – visuell översikt av processen")
-
 *Bildtext: hur man använder OCR i Java – visuell översikt av inläsning, igenkänning och utskrift av text.*
 
 ---

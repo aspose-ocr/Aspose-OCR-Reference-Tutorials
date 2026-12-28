@@ -41,8 +41,6 @@ Hepsi bu. Ekstra kütüphane yok, ağır görüntü işleme çerçeveleri yok. A
 
 ---
 
-![OCR işlem hattını gösteren diyagram – görüntüyü yükle, ön işle, tanı, metni çıktı al](https://example.com/ocr-pipeline.png "Aspose OCR kullanarak görüntüden metin çıkarma")
-
 *Görsel alt metni: Aspose OCR işlem hattı illüstrasyonu kullanarak görüntüden metin çıkarma.*
 
 ## 1. Adım – OCR için Görüntüyü Yükleme

@@ -232,5 +232,3 @@ Take the code above, swap in your own image paths, and start building features l
 Happy coding, and feel free to experiment—OCR is surprisingly forgiving once the engine is set up correctly!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

@@ -201,8 +201,6 @@ if __name__ == "__main__":
 
 스크립트를 실행하면 콘솔에 영수증 내용이 표시되고, 동일한 데이터가 `receipt_output.txt` 로도 생성됩니다.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *Image alt text:* **python ocr tutorial – sample receipt output** → **python ocr tutorial – 샘플 영수증 출력**
 
 ## Recap & Next Steps

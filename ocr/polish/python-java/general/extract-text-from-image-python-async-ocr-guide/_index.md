@@ -35,8 +35,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 
 Nie są wymagane dodatkowe zależności systemowe; Aspose OCR zawiera wszystko, czego potrzebujesz.
 
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Krok 1 – Przygotowanie asynchronicznej funkcji pomocniczej  
 
 Sednem rozwiązania jest funkcja `async`, która ładuje obraz, uruchamia OCR, a następnie oczekuje na wynik. Utrzymanie funkcji w trybie asynchronicznym oznacza, że możesz uruchamiać inne korutyny (np. pobieranie kolejnych plików), podczas gdy silnik OCR pracuje w tle.

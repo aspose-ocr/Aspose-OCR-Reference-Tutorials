@@ -69,8 +69,6 @@ Nenhuma documentação externa necessária—tudo que você precisa está aqui, 
 
 É isso—sem dependências pesadas, sem magia de GPU, apenas Python puro.
 
-![exemplo de extração de texto de imagens](https://example.com/ocr-demo.png "Captura de tela mostrando a saída da extração de texto de imagens")
-
 *Texto alternativo: captura de tela da demonstração de extração de texto de imagens*
 
 ## Etapa 1 – Configurar o Motor OCR (Palavra‑chave Principal em Ação)

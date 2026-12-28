@@ -203,5 +203,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 - 使用 `System.Drawing` 或 `ImageSharp` 進行前處理（對比度、二值化），提升噪點掃描的辨識精度。  
 
 有任何問題或遇到難以辨識的影像嗎？留下評論，我們一起排除故障。祝開發愉快，盡情將圖片轉換成可搜尋的文字！  
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")

@@ -260,8 +260,6 @@ Wat nu? Probeer de taal te wijzigen naar Frans, experimenteer met `Region` om je
 
 Als je ergens tegenaan loopt of ideeën hebt voor verbeteringen, laat dan gerust een reactie achter. Veel programmeerplezier! 
 
-![Tekst uit afbeelding extraheren met Aspose OCR in C#](https://example.com/placeholder-image.png "Tekst uit afbeelding extraheren met Aspose OCR in C#")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

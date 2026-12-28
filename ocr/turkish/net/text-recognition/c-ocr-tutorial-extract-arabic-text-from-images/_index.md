@@ -227,5 +227,3 @@ Artık **recognize image text** görevleri için sağlam bir temele sahipsiniz�
 Sorularınız mı var ya da işbirliği yapmayan zor bir görüntünüz mü var? Bir yorum bırakın, birlikte sorun giderelim. Mutlu kodlamalar, ve resimleri aranabilir metne dönüştürmenin tadını çıkarın!  
 
 ---
-
-![c# ocr tutorial Arapça metni resimden çıkarma](https://example.com/placeholder-image.jpg "c# ocr tutorial – arapça metni görüntüden çıkarma")

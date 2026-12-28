@@ -77,8 +77,6 @@ V tomto tutoriálu vám přesně ukážeme, jak **recognize arabic text from ima
 
 Předchozí zkušenost s OCR není vyžadována; stačí základní znalost C# a vývojové prostředí .NET (Visual Studio, Rider nebo CLI). Pojďme na to.
 
-![rozpoznat arabský text z obrázku pomocí Aspose OCR](https://example.com/images/arabic-ocr.png "rozpoznat arabský text z obrázku pomocí Aspose OCR")
-
 ## Požadavky
 
 | Požadavek | Důvod |

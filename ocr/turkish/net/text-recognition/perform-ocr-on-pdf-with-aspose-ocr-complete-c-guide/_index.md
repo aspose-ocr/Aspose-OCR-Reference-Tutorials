@@ -165,7 +165,6 @@ Console.WriteLine("Searchable PDF created.");
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
 *Görsel alt metni: PDF üzerinde OCR akış diyagramı, taranmış bir PDF'nin aranabilir PDF'ye nasıl dönüştüğünü gösterir.*
 
 ---

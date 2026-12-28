@@ -39,8 +39,6 @@ url: /el/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 
 ---
 
-![Εξαγωγή κειμένου από PDF χρησιμοποιώντας Aspose OCR](https://example.com/placeholder-image.jpg "εξαγωγή κειμένου από pdf")
-
 *Κείμενο εναλλακτικής εικόνας: “εξαγωγή κειμένου από pdf χρησιμοποιώντας τη μηχανή Aspose OCR σε Python”*
 
 ## Βήμα 1 – Εγκατάσταση και Εισαγωγή του Aspose OCR

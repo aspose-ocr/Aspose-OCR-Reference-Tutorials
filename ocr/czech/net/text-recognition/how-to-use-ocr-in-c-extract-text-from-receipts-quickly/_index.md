@@ -47,8 +47,6 @@ Na konci budete mít samostatný program, který extrahuje text z jakékoli úč
 
 Pokud už to máte, skvělé – pojďme na to.
 
-![příklad použití OCR](https://example.com/ocr-receipt.png "příklad použití OCR")
-
 ## Krok 1: Instalace Aspose.OCR a vytvoření nového projektu
 
 Nejprve potřebujete knihovnu, která skutečně odlehčí těžkou práci. Otevřete terminál ve složce projektu a spusťte:

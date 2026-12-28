@@ -214,5 +214,3 @@ Chúng ta đã đề cập **how to use Aspose** để đọc một PDF đa tran
 Từ đây bạn có thể thử nghiệm xử lý theo lô, cài đặt ngôn ngữ, hoặc truyền chuỗi đã trích xuất vào các phân tích downstream. Mẫu này có thể mở rộng, và vì mã tự chứa, bạn có thể copy‑paste nó vào bất kỳ ứng dụng console .NET hoặc dịch vụ nền nào.
 
 Có câu hỏi về việc xử lý PDF được mã hoá hoặc tích hợp với Aspose.PDF cho các tệp nội dung hỗn hợp? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

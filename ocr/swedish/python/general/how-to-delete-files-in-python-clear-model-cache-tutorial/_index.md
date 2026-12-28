@@ -30,8 +30,6 @@ Har du någonsin funderat **hur man tar bort filer** som du inte längre behöve
 
 I den här guiden visar vi en kort, färdig‑att‑köra‑lösning som inte bara lär dig **hur man tar bort filer** utan också förklarar **clear model cache**, **list directory files python**, **filter files by extension** och **delete file python** på ett säkert, plattformsoberoende sätt. I slutet har du ett end‑to‑end‑script du kan slänga in i vilket projekt som helst, plus några tips för att hantera kantfall.
 
-![illustration för hur man tar bort filer](https://example.com/clear-cache.png "hur man tar bort filer i Python")
-
 ## How to Delete Files in Python – Clear Model Cache
 
 ### Vad handledningen täcker

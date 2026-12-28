@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Menjalankan skrip akan menampilkan isi kwitansi di konsol Anda dan juga membuat `receipt_output.txt` dengan data yang sama.
 
-![tutorial ocr python – contoh output kwitansi](https://example.com/receipt_output.png "contoh tutorial ocr python")
-
 *Teks alt gambar:* **tutorial ocr python – contoh output kwitansi**
 
 ## Ringkasan & Langkah Selanjutnya

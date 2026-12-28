@@ -30,8 +30,6 @@ Ti sei mai chiesto **come eliminare file** di cui non hai più bisogno, soprattu
 
 In questa guida ti mostreremo una soluzione concisa, pronta‑all’uso, che non solo insegna **come eliminare file**, ma spiega anche **clear model cache**, **list directory files python**, **filter files by extension** e **delete file python** in modo sicuro e multipiattaforma. Alla fine avrai uno script monoriga da inserire in qualsiasi progetto, più una serie di consigli per gestire i casi limite.
 
-![illustrazione di come eliminare file](https://example.com/clear-cache.png "come eliminare file in Python")
-
 ## Come eliminare file in Python – svuotare la cache del modello
 
 ### Cosa copre il tutorial

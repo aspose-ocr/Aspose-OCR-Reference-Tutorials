@@ -40,8 +40,6 @@ Bu rehberde, Aspose.OCR kullanarak **toplu OCR nasıl yapılır**, **görüntül
 
 **Önkoşullar** – .NET 6+ (veya .NET Framework 4.7.2+), Visual Studio 2022 veya tercih ettiğiniz herhangi bir IDE ve geçerli bir Aspose.OCR lisansı (deneme sürümü demo için yeterlidir) gerekir. Başka üçüncü‑taraf kütüphane gerekmez.
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## Adım 1: Aspose.OCR’u Yükleyin ve Yeni Bir Konsol Projesi Oluşturun
 
 Başlamak için Aspose.OCR NuGet paketini projenize ekleyin:

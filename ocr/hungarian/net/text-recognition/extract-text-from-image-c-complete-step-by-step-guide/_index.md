@@ -41,8 +41,6 @@ Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, az Aspos
 
 **Prerequisites** – szükséged van .NET 6 vagy újabbra, Visual Studio 2022‑re (vagy bármely kedvelt szerkesztőre), valamint egy feldolgozni kívánt képfájlra. Korábbi OCR tapasztalat nem szükséges.
 
-![extract text from image c# example](https://example.com/placeholder.png "extract text from image c# screenshot")
-
 ## 1. lépés: Az Aspose.OCR NuGet csomag telepítése
 
 Mielőtt bármilyen kódot írnánk, az első teendő az Aspose OCR könyvtár hozzáadása a projektedhez. A csomag tartalmazza az összes natív modellt, és egy tiszta C# API‑t biztosít.

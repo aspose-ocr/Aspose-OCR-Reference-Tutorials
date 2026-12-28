@@ -189,7 +189,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 
 ด้านล่างเป็นแผนภาพง่าย ๆ ที่แสดงกระบวนการจาก PDF ที่สแกนไปยัง PDF ที่ค้นหาได้. ข้อความ alt มีคีย์เวิร์ดหลัก, ช่วยทั้งเครื่องมือค้นหาและโมเดล AI เข้าใจบริบทของภาพ.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## ตัวอย่างทำงานเต็มรูปแบบ (พร้อมคัดลอก‑วาง)

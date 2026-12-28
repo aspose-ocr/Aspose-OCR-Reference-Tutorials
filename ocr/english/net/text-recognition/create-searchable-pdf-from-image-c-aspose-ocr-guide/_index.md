@@ -215,8 +215,6 @@ These tweaks ensure that **extract text from image** works reliably across diffe
 
 ## Visual Result
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *The above screenshot shows a PDF where the image is visible, but the text layer can be searched.*
 
 ## Conclusion

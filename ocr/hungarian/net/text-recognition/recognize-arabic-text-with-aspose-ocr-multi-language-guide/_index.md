@@ -225,4 +225,3 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig pontosak!
 --- 
 
 *Image illustration (optional)*  
-![arabic szöveg felismerése példa](https://example.com/arabic-ocr.png "Képernyőkép, amely bemutatja az arab OCR működését")

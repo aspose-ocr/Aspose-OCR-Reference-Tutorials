@@ -254,5 +254,3 @@ Vi har just visat hur du **maskerar kreditkortsnummer** i OCR‑resultat med Asp
 Redo för nästa steg? Prova att kombinera denna mask med en **databasinsättnings**‑rutin som bara lagrar de sista fyra siffrorna för referens, eller integrera en **batch‑processor** som skannar en hel mapp med kvitton över natten. Du kan också utforska andra **OCR post‑processing**‑uppgifter som adressstandardisering eller språkdetection—varje följer samma mönster som vi använde här.
 
 Har du frågor om kantfall, prestanda eller hur du anpassar koden för ett annat OCR‑bibliotek? Lämna en kommentar nedan, så fortsätter vi samtalet. Lycka till med kodandet, och håll dig säker!  
-
-![Diagram som visar hur maskering av kreditkortsnummer fungerar i en OCR‑pipeline](https://example.com/images/ocr-mask-flow.png "Diagram av OCR efterbehandlings‑maskeringsflöde")

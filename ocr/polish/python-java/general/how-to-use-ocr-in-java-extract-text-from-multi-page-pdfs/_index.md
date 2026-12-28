@@ -44,8 +44,6 @@ Wyobraź sobie, że otrzymujesz zeskanowaną umowę — 12‑stronicowy plik
 
 To wszystko — bez dodatkowych silników OCR, bez natywnych binarek, tylko jeden plik JAR i licencja.
 
-![przykład użycia OCR](https://example.com/ocr-demo.png "Jak używać OCR w Javie – wizualny przegląd procesu")
-
 *Tekst alternatywny obrazu: jak używać OCR w Javie – wizualny przegląd ładowania, rozpoznawania i wyprowadzania tekstu.*
 
 ## Krok 1: Konfiguracja silnika OCR – **Jak używać OCR** poprawnie

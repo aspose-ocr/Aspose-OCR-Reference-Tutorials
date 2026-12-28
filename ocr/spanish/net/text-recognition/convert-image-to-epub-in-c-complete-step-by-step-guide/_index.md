@@ -302,8 +302,6 @@ Acabamos de **convertir imagen a ePub** usando una aplicación de consola C# con
 
 ¡Feliz codificación, y que tus conversiones a ePub sean rápidas y perfectas! 
 
-![Diagrama que muestra el flujo desde el archivo de imagen → motor OCR → salida ePub (texto alternativo: flujo de conversión de imagen a epub)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -44,8 +44,6 @@ Bonne nouvelle : avec Aspose OCR, vous pouvez **extraire du texte d'une imag
 
 Pas d'installation lourde, pas de services externes, seulement quelques packages NuGet.
 
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
-
 *Texte alternatif : extraire du texte d'une image avec C# et Aspose OCR*
 
 ## Étape 1 : Charger l'image à traiter  

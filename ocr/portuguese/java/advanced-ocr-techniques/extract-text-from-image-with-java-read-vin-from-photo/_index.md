@@ -270,7 +270,6 @@ Qual o próximo passo? Experimente integrar este trecho em um microserviço Spri
 
 Feliz codificação, e que seu OCR esteja sempre cristalino!
 
-![exemplo de extração de texto de imagem](https://example.com/ocr-demo.png "exemplo de extração de texto de imagem")
 [exemplo de extração de texto de imagem](https://example.com/ocr-demo.png "exemplo de extração de texto de imagem")
 
 ---

@@ -237,5 +237,3 @@ Från detta kan du utforska:
 - Använda de sökbara PDF‑erna i en full‑text‑sökmotor som Elasticsearch.
 
 Prova det, justera inställningarna så de passar din hårdvara, och låt de sökbara PDF‑erna göra det tunga arbetet åt dig. Lycka till med kodandet!
-
-![Skapa sökbar PDF-diagram](https://example.com/images/create-searchable-pdf.png "Exempel på skapa sökbar PDF"){: alt="arbetsflöde för skapa sökbar pdf"}

@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Het uitvoeren van het script moet de inhoud van de bon in je console tonen en tevens `receipt_output.txt` aanmaken met dezelfde gegevens.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "voorbeeld van python ocr tutorial")
-
 *Afbeeldings‑alt‑tekst:* **Python OCR‑tutorial – voorbeeld van kassabonoutput**
 
 ## Samenvatting & Volgende stappen

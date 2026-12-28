@@ -234,5 +234,3 @@ Prendi il codice sopra, sostituisci i percorsi delle tue immagini e inizia a cos
 Buona programmazione, e sentiti libero di sperimentare—OCR è sorprendentemente indulgente una volta che il motore è configurato correttamente!
 
 --- 
-
-![Diagramma che mostra il flusso di lavoro OCR offline – come utilizzare OCR in un ambiente sicuro](https://example.com/ocr-workflow.png "diagramma di come utilizzare OCR")

@@ -175,8 +175,6 @@ public class ParallelOcrDemo {
 
 ## 可视化概览
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *截图展示了 `ProcessingSettings` 面板，你可以在此调节线程数并切换分块功能。*
 
 ---

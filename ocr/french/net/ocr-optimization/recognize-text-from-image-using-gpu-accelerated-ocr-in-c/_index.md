@@ -219,5 +219,3 @@ Vous savez maintenant comment **reconnaître du texte à partir d’une image** 
 Et après ? Essayez de chaîner ce code avec un générateur de PDF pour créer des PDF recherchables, ou alimentez les chaînes extraites dans un pipeline de traitement du langage naturel. Vous pouvez également expérimenter avec `GpuMode.Auto` pour rendre votre application adaptable aux environnements sans GPU.
 
 Bon codage, et que vos traitements OCR soient ultra‑rapides ! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

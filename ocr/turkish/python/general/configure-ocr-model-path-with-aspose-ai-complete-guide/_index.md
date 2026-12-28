@@ -56,8 +56,6 @@ pip install aspose-ocr-python-net
 
 Şimdi başlayalım.
 
-![Python kod parçacığı, OCR model yolu yapılandırmasını ve post‑processor kaydını gösteriyor](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR kullanarak Python’da OCR model yolunu yapılandırma"}
-
 ## Adım 1: Aspose AI OCR Yardımcısını İçe Aktarın – Sahneyi Hazırlama
 
 İlk yapmanız gereken `AsposeAI` sınıfını kapsamınıza getirmektir. Bu sınıf, ağır model yönetimi ve post‑processing mantığını sarar.

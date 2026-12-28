@@ -55,8 +55,6 @@ Wcześniejsze doświadczenie z OCR nie jest wymagane — wystarczy działające 
 
 Below is a high‑level flowchart of the steps we’ll implement.  
 
-![Diagram przepływu tworzenia przeszukiwalnego PDF](https://example.com/flowchart.png "Diagram przepływu tworzenia przeszukiwalnego PDF")
-
 *Tekst alternatywny: Diagram przepływu tworzenia przeszukiwalnego PDF pokazujący inicjalizację silnika, wczytywanie obrazu, rozpoznawanie OCR, konwersję do PDF i zapis pliku.*
 
 ---

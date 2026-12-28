@@ -282,4 +282,3 @@ Em seguida, experimente ampliar o tutorial: adicione um índice, incorpore as di
 --- 
 
 *Imagem ilustrando o fluxo de trabalho (texto alternativo: “como criar epub a partir de imagem escaneada usando Aspose OCR e bibliotecas ePub”)*  
-![como criar epub a partir de imagem escaneada usando Aspose OCR e bibliotecas ePub](https://example.com/placeholder-image.png)

@@ -270,8 +270,6 @@ Got questions about handling colored backgrounds or multi‑language documents? 
 
 ---
 
-![recognize text from png example](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *Image shows a terminal window where the script prints the extracted text from a PNG file.*
 
 ## What Should You Learn Next?

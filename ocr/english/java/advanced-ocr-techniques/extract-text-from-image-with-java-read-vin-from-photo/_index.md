@@ -274,7 +274,6 @@ What’s next? Try integrating this snippet into a Spring Boot microservice, or 
 
 Happy coding, and may your OCR always be crystal‑clear! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

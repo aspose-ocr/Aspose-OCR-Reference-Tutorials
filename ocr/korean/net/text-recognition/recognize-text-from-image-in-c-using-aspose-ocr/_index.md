@@ -215,8 +215,6 @@ dotnet run
 
 ## 보너스: 시각 자료
 
-![PNG → 맞춤 ONNX 모델 → Aspose OCR 엔진 → 콘솔 출력 흐름을 보여주는 다이어그램](https://example.com/ocr-flow.png "이미지에서 텍스트 인식 흐름 다이어그램")
-
 *Alt text:* *이미지에서 텍스트 인식 흐름 다이어그램은 PNG가 맞춤 ONNX 모델을 통해 Aspose OCR로 처리되는 과정을 보여줍니다.*
 
 ---

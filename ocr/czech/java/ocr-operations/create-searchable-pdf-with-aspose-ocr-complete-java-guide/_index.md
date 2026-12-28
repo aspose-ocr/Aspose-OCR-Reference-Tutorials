@@ -251,8 +251,6 @@ Nyní můžete automatizovat zpracování účtenek, archivovat skenované smlou
 
 Máte další otázky ohledně **aspose ocr pdf** nebo chcete podrobnější pohled na přizpůsobení PDF? Zanechte komentář a šťastné programování!  
 
-![příklad vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "Snímek obrazovky ukazující prohledávatelný PDF vygenerovaný pomocí Aspose OCR")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.

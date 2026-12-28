@@ -45,8 +45,6 @@ url: /ru/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 
 Никакой громоздкой настройки, никаких внешних сервисов, только несколько NuGet‑пакетов.
 
-![Извлечение текста из изображения с помощью C#](https://example.com/assets/ocr-sample.png)
-
 *Alt text: извлечение текста из изображения с помощью C# и Aspose OCR*
 
 ## Шаг 1: Загрузите изображение, которое хотите обработать  

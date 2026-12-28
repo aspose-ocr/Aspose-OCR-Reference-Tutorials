@@ -41,8 +41,6 @@ Tidak ada alat eksternal, tidak ada penyalinan‑tempel manual, hanya beberapa b
 
 > **Pro tip:** Simpan gambar Anda di bawah 5 MB masing‑masing; Aspose OCR dapat menangani file yang lebih besar, tetapi penggunaan memori akan meningkat dengan cepat.
 
-![Workflow diagram for convert image to ePub using Aspose OCR](https://example.com/workflow.png "Workflow for convert image to ePub using Aspose OCR")
-
 *Alt text: Workflow for convert image to ePub using Aspose OCR*
 
 ## Langkah 1 – Siapkan Mesin OCR (Mengapa Ini Penting)

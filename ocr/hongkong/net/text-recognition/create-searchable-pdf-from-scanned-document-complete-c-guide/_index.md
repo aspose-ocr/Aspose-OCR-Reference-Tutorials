@@ -35,8 +35,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-document-c
 
 就這樣——不需要外部服務，也不需要繁雜的指令列工具。讓我們開始吧。
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## 步驟 1 – 設定專案並安裝 Aspose.OCR
 
 Before writing any code, create a new console project and add the Aspose.OCR package:

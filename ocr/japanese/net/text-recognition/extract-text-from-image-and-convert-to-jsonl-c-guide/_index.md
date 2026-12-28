@@ -42,8 +42,6 @@ url: /ja/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 
 重いセットアップや外部サービスは不要です。NuGet パッケージを数個入れるだけです。
 
-![Aspose OCRを使用したC#での画像からテキスト抽出](https://example.com/assets/ocr-sample.png)
-
 *Alt text: Aspose OCRを使用したC#での画像からテキスト抽出*
 
 ## 手順 1: 処理したい画像を読み込む  

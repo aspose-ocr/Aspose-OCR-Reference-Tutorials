@@ -189,5 +189,3 @@ You now know **how to use Aspose** to perform OCR in C#, from initializing the e
 Feel free to experiment: swap the language pack, feed a PDF page, or hook the code into a larger service. The core pattern stays the same—create the engine, set it offline, pick the right language, recognize, and read the output.
 
 Got questions about handling other scripts or scaling this to hundreds of images? Drop a comment, and happy coding!  
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")

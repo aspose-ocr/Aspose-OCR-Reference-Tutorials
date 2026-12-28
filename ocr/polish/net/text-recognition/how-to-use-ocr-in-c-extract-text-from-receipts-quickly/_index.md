@@ -49,8 +49,6 @@ Po zakończeniu będziesz mieć samodzielny program, który wyodrębnia tekst z 
 
 Jeśli już je masz, świetnie – zanurzmy się.
 
-![przykład użycia OCR](https://example.com/ocr-receipt.png "przykład użycia OCR")
-
 ## Krok 1: Zainstaluj Aspose.OCR i utwórz nowy projekt
 
 Na początek potrzebujesz biblioteki, która naprawdę wykonuje ciężką pracę. Otwórz terminal w folderze projektu i uruchom:

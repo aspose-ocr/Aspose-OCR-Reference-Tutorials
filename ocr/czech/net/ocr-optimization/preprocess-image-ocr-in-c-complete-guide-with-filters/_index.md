@@ -137,8 +137,6 @@ I když byl původní soubor otočen o 10°, měl skvrny a nízký kontrast, fil
 
 Níže je rychlá ilustrace pipeline předzpracování. Diagram není nutný pro spuštění kódu, ale pomáhá vizualizovat tok.
 
-![pipeline předzpracování OCR](https://example.com/ocr-pipeline.png "pipeline předzpracování OCR")
-
 *Alt text: pipeline předzpracování OCR ukazující kroky deskew, denoise, zvýšení kontrastu a adaptivní binarizaci.*
 
 ## Časté otázky a úskalí  

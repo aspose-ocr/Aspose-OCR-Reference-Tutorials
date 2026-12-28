@@ -268,8 +268,6 @@ Tiếp theo? Hãy thử đưa đầu ra OCR vào một pipeline xử lý ngôn n
 
 Bạn có câu hỏi về xử lý nền màu hoặc tài liệu đa ngôn ngữ? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui!
 
-![ví dụ nhận dạng văn bản từ png](https://example.com/ocr-png-screenshot.png "nhận dạng văn bản từ png")
-
 *Hình ảnh hiển thị cửa sổ terminal nơi script in ra văn bản đã trích xuất từ một tệp PNG.*
 
 ## Bạn nên học gì tiếp theo?

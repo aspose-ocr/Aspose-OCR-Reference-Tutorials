@@ -191,8 +191,6 @@ Můžete také vypsat skóre důvěry tím, že prozkoumáte `result.Confidence`
 
 Níže je rychlý snímek výstupu konzole, který byste měli očekávat po úspěšném spuštění.
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *Obrázek ukazuje, jak konzole vypisuje rozpoznaný řetězec v Kannada.*
 
 ## Závěr

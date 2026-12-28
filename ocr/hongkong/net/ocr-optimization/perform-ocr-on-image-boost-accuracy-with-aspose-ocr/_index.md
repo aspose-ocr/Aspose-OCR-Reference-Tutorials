@@ -164,8 +164,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 以下示意前後對比（實際輸出可能有所不同）。
 
-![執行 OCR 圖像結果](https://example.com/ocr-before-after.png "執行 OCR 圖像 – 前處理前後比較")
-
 *Alt text:* 「執行 OCR 圖像 – 原始噪點掃描與前處理後可供 OCR 使用的版本比較」。
 
 ---

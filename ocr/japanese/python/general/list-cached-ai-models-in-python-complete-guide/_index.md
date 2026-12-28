@@ -156,8 +156,6 @@ Windows では `C:\Users\you\AppData\Local\ai\models` のような表示にな�
 
 ## ビジュアルサマリー
 
-![キャッシュされたAIモデルを一覧表示し、名前を取得し、キャッシュディレクトリを特定するプロセスを示す図](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Python の AI SDK を使用して **キャッシュされたAIモデルを一覧表示** するプロセスを示す図
 
 ---

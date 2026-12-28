@@ -48,8 +48,6 @@ Nessun servizio esterno, nessuno strumento da riga di comando complicato—solo 
 
 Tutto qui. Nessuna configurazione aggiuntiva richiesta.
 
-![Esempio di creazione PDF ricercabile](https://example.com/create-searchable-pdf.png){: .align-center alt="Esempio di creazione PDF ricercabile"}
-
 ## Passo 1 – Inizializza il motore OCR (ocr engine c#)
 
 Prima di poter elaborare qualsiasi immagine abbiamo bisogno di un'istanza di `OcrEngine`. Questo oggetto contiene tutte le impostazioni OCR e gestisce il lavoro pesante dietro le quinte.

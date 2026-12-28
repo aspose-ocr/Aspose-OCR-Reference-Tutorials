@@ -59,8 +59,6 @@ url: /vi/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing
 
 Nếu bạn từng cần **trích xuất văn bản từ png** nhưng không chắc cách mở rộng quy mô vượt qua một vài hình ảnh, bạn đang ở đúng nơi. Nhiều nhà phát triển bắt đầu với một lời gọi OCR cho một ảnh duy nhất và nhanh chóng gặp giới hạn hiệu năng khi thư mục tăng lên hàng chục hoặc hàng trăm tệp. Với Aspose OCR cho Java, bạn có thể tạo một quy trình OCR hàng loạt mạnh mẽ, duyệt qua thư mục, lọc chỉ các loại ảnh bạn quan tâm, thực hiện nhận dạng song song và trả về kết quả theo cùng thứ tự với các tệp nguồn. Khi kết thúc hướng dẫn này, bạn sẽ có một đoạn mã Java sẵn sàng sử dụng, xử lý **xử lý OCR hàng loạt** một cách đáng tin cậy và hiệu quả.
 
-![Ví dụ chuyển ảnh thành văn bản](https://example.com/convert-images-to-text.png "Ảnh chụp màn hình đầu ra console Java hiển thị văn bản đã chuyển đổi từ các tệp PNG")
-
 ## Câu trả lời nhanh
 - **Thư viện nào xử lý OCR?** Aspose OCR for Java.
 - **Tôi có thể xử lý PNG và JPG cùng lúc không?** Có – mẫu lọc cả hai phần mở rộng.

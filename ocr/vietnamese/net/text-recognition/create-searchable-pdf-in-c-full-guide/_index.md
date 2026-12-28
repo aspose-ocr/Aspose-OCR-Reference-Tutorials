@@ -38,8 +38,6 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có th�
 
 Không cần yêu cầu phức tạp—chỉ cần .NET 6 (hoặc mới hơn) và giấy phép Aspose OCR (bản dùng thử miễn phí đủ cho việc thử nghiệm). Hãy bắt đầu.
 
-![Ví dụ tạo PDF có thể tìm kiếm](https://example.com/image.png "Ví dụ tạo PDF có thể tìm kiếm")
-
 ## Yêu cầu trước
 
 | Yêu cầu | Lý do quan trọng |

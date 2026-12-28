@@ -207,5 +207,3 @@ Többoldalas beolvasások esetén a kimenet egyetlen karakterlánc lesz, ahol a 
 Készen állsz a következő lépésre? Próbáld meg feldolgozni egy egész PNG mappát, kísérletezz különböző nyelvi csomagokkal, vagy irányítsd az OCR kimenetet egy kereső indexbe. A lehetőségek határtalanok, ha már elsajátítottad az alapokat.
 
 Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!  
-
-![hogyan engedélyezzük az OCR illusztráció](https://example.com/placeholder-image.png "hogyan engedélyezzük az OCR-t Java-ban az Aspose-szal")

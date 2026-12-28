@@ -157,8 +157,6 @@ public class ParallelOcrDemo {
 
 ## 視覺概覽
 
-![在 Aspose OCR Java 中設定最大執行緒的配置](https://example.com/images/set-max-threads.png "在 Aspose OCR Java 中設定最大執行緒的配置")
-
 *此截圖顯示 `ProcessingSettings` 面板，你可以在此調整執行緒數量並切換平鋪。*
 
 ## 常見問題與邊緣案例

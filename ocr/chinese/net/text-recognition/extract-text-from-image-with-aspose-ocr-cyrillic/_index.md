@@ -191,8 +191,6 @@ public static class CyrillicOcrDemo
 
 在 `Main()` 中调用 `CyrillicOcrDemo.RecognizeCyrillic();`，即可在控制台看到提取出的西里尔字符。
 
-![从图像中提取文本示例](https://example.com/ocr-screenshot.png "显示使用 Aspose OCR 从图像中提取文本的截图")
-
 *图片说明：“显示使用 Aspose OCR 从图像中提取文本的截图”* —— 这满足了主要关键词的图片 alt 要求。
 
 ## 处理常见边缘情况

@@ -205,8 +205,6 @@ Powinieneś zobaczyć rozpoznany tekst wypisany w konsoli, co potwierdza, że **
 
 ## Bonus: Pomoc wizualna
 
-![Diagram przedstawiający przepływ od PNG → własny model ONNX → silnik Aspose OCR → wyjście konsoli](https://example.com/ocr-flow.png "diagram przepływu rozpoznawania tekstu z obrazu")
-
 *Alt text:* *diagram przepływu rozpoznawania tekstu z obrazu ilustrujący, jak PNG jest przetwarzany przez własny model ONNX przy użyciu Aspose OCR.*
 
 ## Zakończenie

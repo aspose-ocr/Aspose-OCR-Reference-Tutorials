@@ -197,7 +197,6 @@ OCR 전에 정리된 이미지를 보고 싶다면 내보낼 수 있습니다:
                  .save("cleaned_form.png");
 ```
 
-![이미지 기울기 보정 예시](https://example.com/cleaned_form.png "Aspose OCR을 사용한 이미지 기울기 보정 결과")
 [이미지 기울기 보정 예시](https://example.com/cleaned_form.png "Aspose OCR을 사용한 이미지 기울기 보정 결과")
 
 **alt 텍스트**에 주요 키워드가 포함되어 SEO 요구 사항을 충족하고 스크린 리더에 도움이 됩니다.

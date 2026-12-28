@@ -189,8 +189,6 @@ class Program
 
 下面是成功运行后控制台输出的快速截图示例。
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *图片展示了控制台打印出的卡纳达字符串。*
 
 ## 结论

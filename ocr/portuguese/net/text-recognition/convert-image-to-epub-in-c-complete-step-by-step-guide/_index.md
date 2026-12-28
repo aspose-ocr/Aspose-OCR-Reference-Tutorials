@@ -301,8 +301,6 @@ Pronto para o próximo passo? Experimente produzir saídas HTML ou DOCX com **As
 
 Bom código, e que suas conversões para ePub sejam rápidas e impecáveis! 
 
-![Diagram showing the flow from image file → OCR engine → ePub output (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## O Que Você Deve Aprender a Seguir?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

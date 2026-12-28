@@ -37,8 +37,6 @@ Dalam panduan ini kami akan memberi Anda solusi lengkap yang siap dijalankan. An
 
 Itu saja. Jika Anda sudah memiliki Visual Studio, buka proyek konsol baru dan Anda siap menyalin‑tempel.
 
-![contoh tutorial c# OCR yang menampilkan gambar struk yang diproses](https://example.com/placeholder.jpg "contoh tutorial c# OCR")
-
 *(Teks alternatif: c# OCR tutorial – tangkapan layar mesin OCR memproses gambar struk)*
 
 ## Langkah 1 – Buat dan Konfigurasikan OCR Engine (dasar tutorial c# OCR)

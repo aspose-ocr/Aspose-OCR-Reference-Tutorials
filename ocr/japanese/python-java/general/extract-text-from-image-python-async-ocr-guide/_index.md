@@ -34,8 +34,6 @@ url: /ja/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 追加のシステム依存関係は不要です。Aspose OCR が必要なものはすべてバンドルしています。
 
-![非同期 OCR フローを示す図 – 画像からテキストを抽出する Python](https://example.com/async-ocr-diagram.png "非同期 OCR フロー – 画像からテキストを抽出する Python")
-
 ## 手順 1 – 非同期ヘルパー関数のセットアップ  
 
 このソリューションの核心は、画像を読み込み OCR を開始し、結果を待機する `async` 関数です。関数を非同期に保つことで、OCR エンジンがバックグラウンドで動作している間に他のコルーチン（例: さらにファイルをダウンロード）を実行できます。

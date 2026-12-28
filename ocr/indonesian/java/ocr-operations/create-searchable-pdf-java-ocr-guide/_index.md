@@ -237,5 +237,3 @@ Dari sini Anda dapat mengeksplorasi:
 Cobalah, sesuaikan pengaturan dengan hardware Anda, dan biarkan PDF yang dapat dicari melakukan pekerjaan berat untuk Anda. Selamat coding!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}

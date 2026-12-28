@@ -49,8 +49,6 @@ url: /ar/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 ---
 
-![مخطط سير عمل تشغيل OCR](https://example.com/ocr-workflow.png "مخطط سير عمل تشغيل OCR")
-
 *نص بديل للصورة: مخطط سير عمل تشغيل OCR*
 
 ---

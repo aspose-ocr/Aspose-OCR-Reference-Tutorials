@@ -218,8 +218,6 @@ Vad blir nästa steg? Prova att låta OCR‑motorn arbeta med PDF‑filer, exper
 
 Har du frågor eller en knepig bild som vägrar samarbeta? Lämna en kommentar nedan, och lycka till med kodandet! 
 
-![Diagram som visar flödet från bildfil → InputStream → OcrEngine → Textutdata – konvertera bild till text](https://example.com/convert-image-to-text-diagram.png "flödesdiagram för konvertera bild till text")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.

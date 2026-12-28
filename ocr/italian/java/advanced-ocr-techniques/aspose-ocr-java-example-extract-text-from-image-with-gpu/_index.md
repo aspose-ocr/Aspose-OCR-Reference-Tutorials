@@ -194,8 +194,6 @@ Da qui, sentiti libero di sperimentare con diversi valori di `GpuEngineOptions`,
 
 Hai domande o hai bisogno di aiuto per regolare le impostazioni di memoria per il tuo hardware specifico? Lascia un commento qui sotto, e buona programmazione!
 
-![Diagramma esempio Aspose OCR Java che mostra il flusso da input immagine → OCR accelerato GPU → output testo](https://example.com/images/aspose-ocr-java-example-diagram.png "diagramma esempio aspose ocr java")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.

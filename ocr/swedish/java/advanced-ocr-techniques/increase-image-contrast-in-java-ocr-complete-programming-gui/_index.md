@@ -89,8 +89,6 @@ I den här handledningen går vi igenom ett praktiskt, end‑to‑end‑exempel 
 
 Om du har det, låt oss dyka in.
 
-![exempel på ökad bildkontrast Java OCR](https://example.com/ocr-contrast.png "öka bildkontrast")
-
 *Bildens alt‑text: exempel på ökad bildkontrast Java OCR*
 
 ---

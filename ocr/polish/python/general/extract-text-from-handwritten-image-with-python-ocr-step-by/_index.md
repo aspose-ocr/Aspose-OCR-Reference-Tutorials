@@ -36,8 +36,6 @@ Zastanawiałeś się kiedyś **jak rozpoznać odręczny tekst** na zdjęciu zrob
 
 W tym tutorialu przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokaże dokładnie, jak **przekształcić zdjęcie odręczne w tekst** przy użyciu popularnej biblioteki Python OCR. Bez niejasnych odniesień, tylko konkretny kod, wyjaśnienia i wskazówki, które możesz skopiować i wkleić już dziś.
 
-![wyodrębnij tekst z obrazu odręcznego](https://example.com/placeholder-handwritten.jpg "wyodrębnij tekst z obrazu odręcznego")
-
 ## Co będzie potrzebne
 
 Zanim zaczniemy, upewnij się, że masz następujące elementy:

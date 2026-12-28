@@ -242,5 +242,3 @@ Co dalej? Spróbuj zamienić Aspose na inny silnik (Tesseract, Microsoft OCR) i 
 Masz pytania o skalowanie, obsługę błędów lub integrację z Azure Functions? Zostaw komentarz lub napisz do mnie na GitHubie. Szczęśliwego kodowania i niech Twój OCR zawsze będzie wyraźny! 
 
 ---
-
-![Zrzut ekranu wyniku OCR w formacie JSON – przykład rozpoznawania tekstu na obrazie](https://example.com/ocr-example.png "przykład rozpoznawania tekstu na obrazie")

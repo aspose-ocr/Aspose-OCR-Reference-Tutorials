@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visuell översikt
 
-![Skapa sökbar PDF från TIFF‑exempel](https://example.com/images/create-searchable-pdf.png "Skapa sökbar PDF från TIFF‑exempel")
-
 *Skärmbilden visar PDF‑filen öppnad i Acrobat med sökfältet som markerar hittad text.*
 
 ---

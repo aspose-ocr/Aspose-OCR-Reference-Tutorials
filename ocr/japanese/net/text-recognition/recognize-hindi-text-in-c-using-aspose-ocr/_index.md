@@ -169,8 +169,6 @@ class LanguageModuleExample
 
 ## Visual overview (optional)
 
-![ヒンディー語テキスト認識フローダイアグラム](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR を使用したヒンディー語テキスト認識のフローを示す図")
-
 *Alt text:* *ヒンディー語テキスト認識フローダイアグラム* – 画像はエンジンの初期化、言語設定、リソースダウンロード、テキスト抽出を示しています。
 
 ---

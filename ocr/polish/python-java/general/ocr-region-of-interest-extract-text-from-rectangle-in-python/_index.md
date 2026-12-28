@@ -202,8 +202,6 @@ Teraz, gdy opanowałeś podstawy, rozważ rozszerzenie przepływu: dodaj skanowa
 
 Jeśli napotkasz problem, zostaw komentarz poniżej — powodzenia w OCR!
 
-![przykład regionu zainteresowania OCR](https://example.com/ocr_roi_example.png "przykład regionu zainteresowania OCR")
-
 ## Co powinieneś nauczyć się dalej?
 
 - [Jak wyodrębnić tekst z obrazu, przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

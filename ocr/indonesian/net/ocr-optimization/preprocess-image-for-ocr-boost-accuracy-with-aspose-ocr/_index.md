@@ -138,8 +138,6 @@ Jika teks terlihat berantakan, periksa kembali resolusi scan asli (300 dpi ada
 
 ---
 
-![contoh preprocess image for OCR](https://example.com/images/preprocess-ocr.png "contoh preprocess image for OCR")
-
 *Gambar di atas menggambarkan tampilan sebelum‑dan‑sesudah halaman yang dipindai setelah menerapkan tiga filter.*
 
 ## Tips Tambahan untuk Remove Noise from Scan Files

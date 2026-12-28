@@ -31,8 +31,6 @@ Trong hướng dẫn này chúng ta sẽ đi qua một giải pháp hoàn chỉn
 
 > **Pro tip:** Nếu bạn chỉ cần làm sạch một vài từ, mô hình nhanh thường sẽ tiết kiệm cả thời gian và bộ nhớ GPU cho bạn. Hãy để mô hình nặng cho việc xử lý hàng loạt.
 
-![Sơ đồ quy trình minh họa cách sửa lỗi OCR bằng các mô hình Aspose OCR AI](https://example.com/ocr-correction-workflow.png "Sơ đồ cho thấy cách sửa lỗi OCR bằng các mô hình Aspose AI")
-
 ## Những gì bạn sẽ học
 
 - Cách thiết lập **Aspose OCR AI** trong môi trường Python mới.  

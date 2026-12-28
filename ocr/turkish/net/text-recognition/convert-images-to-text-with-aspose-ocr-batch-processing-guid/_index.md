@@ -59,8 +59,6 @@ Her dosyayı manuel olarak açmadan **görselleri metne dönüştürmeyi** hiç 
 
 Bu öğreticide, Aspose OCR’nin `BatchRecognizer` ını kullanarak **toplu OCR işleme** gerçekleştiren, ilerleme olaylarına bağlanan ve sonunda her görsel için **ilk satır metnini** çıktıya veren pratik, uçtan uca bir çözümü adım adım inceleyeceğiz. Gereksiz ayrıntı yok, sadece bugün bir konsol uygulamasına ekleyip çalıştırabileceğiniz kod.
 
-> ![Aspose OCR kullanarak görselleri metne dönüştürme](https://example.com/convert-images-to-text.png "Aspose OCR ile görselleri metne dönüştürmenin illüstrasyonu")
-
 ## Öğrenecekleriniz
 
 - Bir C# projesinde Aspose OCR motorunu nasıl kuracağınızı.  

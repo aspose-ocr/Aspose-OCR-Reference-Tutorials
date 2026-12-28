@@ -58,8 +58,6 @@ Yüksek seviyede süreç şu şekilde:
 
 Aşağıda veri akışını gösteren hızlı bir diyagram var:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Diyagram sadece görseldir; asıl iş kod tarafından yapılır.*
 
 ## Görüntüden Metin Çıkarma – Temel Kavramlar

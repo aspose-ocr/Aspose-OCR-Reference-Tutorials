@@ -82,8 +82,6 @@ url: /hi/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 ---
 
-![इमेज पर OCR चलाने का उदाहरण आउटपुट](https://example.com/ocr-output.png "इमेज पर OCR – सैंपल कंसोल आउटपुट")
-
 *Alt text: इमेज पर OCR चलाने का उदाहरण आउटपुट, जिसमें पहचानी गई रसीद का टेक्स्ट दिखाया गया है।*
 
 ---

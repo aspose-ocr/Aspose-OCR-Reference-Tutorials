@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Silakan ganti `multilang_page.png` dengan gambar apa pun yang berisi teks dalam bahasa lain—berkat **auto detect language OCR**, skrip tetap akan memberikan tag bahasa yang masuk akal serta teks yang bersesuaian.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Conclusion
 
 Anda kini tahu persis **how to extract OCR text** dari gambar, cara mengaktifkan **auto detect language OCR**, dan cara menangani skenario **multilingual image OCR** dengan kode minimal. Dengan membuat OCR engine instance, mengaktifkan deteksi bahasa otomatis, dan memanggil `recognize_image`, Anda dapat secara andal mengambil identifier bahasa serta teks mentah.

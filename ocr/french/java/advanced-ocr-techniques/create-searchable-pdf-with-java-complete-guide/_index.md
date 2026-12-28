@@ -191,7 +191,6 @@ Cette petite modification peut réduire considérablement le temps de traitement
 
 Voici un diagramme simple montrant le flux d’un PDF numérisé vers un PDF recherché. Le texte alternatif inclut le mot‑clé principal, aidant les moteurs de recherche et les modèles d’IA à comprendre le contexte de l’image.
 
-![Exemple de création de PDF recherché](https://example.com/images/create-searchable-pdf.png "flux de travail de création de PDF recherché")
 [Exemple de création de PDF recherché](https://example.com/images/create-searchable-pdf.png "flux de travail de création de PDF recherché")
 
 ## Exemple complet fonctionnel (prêt à copier‑coller)

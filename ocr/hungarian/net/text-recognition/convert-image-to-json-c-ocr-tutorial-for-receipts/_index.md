@@ -182,8 +182,6 @@ Ha olyan hibát kapsz, mint a *401 Unauthorized*, ellenőrizd, hogy az API kulcs
 
 ## Vizuális áttekintés
 
-![Diagram a kép fájlból → OCR kliens → JSON válasz → egyedi feldolgozás → végső JSON kimenet áramlásáról](https://example.com/ocr-flow-diagram.png "kép konvertálása JSON-re")
-
 *Alt szöveg:* *kép konvertálása JSON-re áramlási diagram, amely bemutatja az ebben az oktatóanyagban lefedett lépéseket.*
 
 ## Összefoglalás

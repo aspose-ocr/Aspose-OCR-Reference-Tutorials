@@ -71,8 +71,6 @@ Trước khi bắt đầu, hãy chắc chắn bạn đã có:
 
 Đó là tất cả—không có phụ thuộc nặng, không cần GPU, chỉ cần Python thuần.
 
-![trích xuất văn bản từ hình ảnh ví dụ](https://example.com/ocr-demo.png "Ảnh chụp màn hình hiển thị kết quả trích xuất văn bản từ hình ảnh")
-
 *Alt text: ảnh chụp màn hình demo trích xuất văn bản từ hình ảnh*
 
 ## Bước 1 – Thiết lập Engine OCR (Từ khóa chính trong hành động)

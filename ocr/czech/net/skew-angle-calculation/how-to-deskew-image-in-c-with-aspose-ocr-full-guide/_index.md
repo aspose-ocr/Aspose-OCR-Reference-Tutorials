@@ -47,8 +47,6 @@ To je vše. Žádné další OCR enginy, žádné nativní DLL, jen jediná refe
 
 Níže rozdělíme proces do logických kroků. Každý krok má jasný nadpis, úryvek kódu a krátký odstavec „proč“, abyste pochopili důvod volání.
 
-![příklad jak opravit sklon obrazu](https://example.com/deskew-demo.png "jak opravit sklon obrazu")
-
 ### Krok 1: Nastavení OCR enginu
 
 Nejprve vytvoříme instanci `OcrEngine`. Blok `using` zajišťuje správné uvolnění prostředků, čímž okamžitě uvolní nativní zdroje, jakmile skončíme.

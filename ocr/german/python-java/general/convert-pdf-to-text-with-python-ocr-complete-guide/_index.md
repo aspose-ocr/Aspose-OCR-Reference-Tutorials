@@ -71,8 +71,6 @@ In diesem Tutorial führen wir Sie durch eine praktische Lösung, die nicht nur 
 
 Keine schweren GUI‑Tools, kein manuelles Kopieren – nur reiner Code, den Sie in eine CI‑Pipeline oder ein Desktop‑Dienstprogramm einbinden können.
 
-![PDF zu Text konvertieren mit Python OCR](https://example.com/images/convert-pdf-to-text.png "PDF zu Text konvertieren mit Python OCR")
-
 ## Voraussetzungen
 
 Bevor wir beginnen, stellen Sie sicher, dass Sie folgendes haben:

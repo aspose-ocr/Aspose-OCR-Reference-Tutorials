@@ -90,8 +90,6 @@ In diesem Tutorial führen wir Sie durch ein praktisches End‑to‑End‑Beispi
 
 Wenn Sie das haben, legen wir los.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "Erhöhung des Bildkontrasts")
-
 *Bildbeschreibung: Beispiel für Erhöhung des Bildkontrasts in Java OCR*
 
 ---

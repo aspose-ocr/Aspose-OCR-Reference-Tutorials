@@ -199,8 +199,6 @@ Jalankan dan Anda akan langsung melihat daftar model yang di‑cache **dan** lok
 
 ## Gambaran Visual
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – output konsol yang menampilkan nama model yang di‑cache dan jalur direktori cache.*
 
 ## Kesimpulan

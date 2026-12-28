@@ -40,8 +40,6 @@ url: /hi/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 
 > **पूर्वापेक्षा:** .NET 6.0 या बाद का संस्करण, Visual Studio (या कोई भी C# IDE), और Aspose OCR NuGet पैकेज। पहले से OCR का कोई अनुभव आवश्यक नहीं।
 
-![इमेज पर OCR करने का उदाहरण](https://example.com/placeholder-image.png "इमेज पर OCR करने का उदाहरण")
-
 ## चरण 1: Aspose OCR NuGet पैकेज इंस्टॉल करें
 
 **इमेज पर OCR करने** से पहले आपको अपने प्रोजेक्ट में Aspose OCR लाइब्रेरी जोड़नी होगी। NuGet पैकेज मैनेजर खोलें और चलाएँ:

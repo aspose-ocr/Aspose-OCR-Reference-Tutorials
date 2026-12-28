@@ -45,8 +45,6 @@ url: /ja/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 追加のライブラリは不要です—Aspose が重い処理をすべて担当します。
 
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
-
 ## ステップ 1 – Aspose.OCR のインストールとプロジェクト設定
 
 **create OCR engine** を行う前に、ライブラリ自体が利用可能である必要があります。

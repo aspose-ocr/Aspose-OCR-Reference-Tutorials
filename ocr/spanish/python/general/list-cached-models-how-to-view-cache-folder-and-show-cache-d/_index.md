@@ -199,8 +199,6 @@ Ejecuta el script y verás al instante tanto la lista de modelos en caché **com
 
 ## Visión general visual
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Texto alternativo:* *list cached models – salida de consola que muestra nombres de modelos en caché y la ruta del directorio de caché.*
 
 ## Conclusión

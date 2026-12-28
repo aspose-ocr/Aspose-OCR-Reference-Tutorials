@@ -237,5 +237,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 Попробуйте, подстройте параметры под ваше оборудование, и позвольте поисковым PDF выполнить тяжёлую работу за вас. Приятного кодинга!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="Диаграмма создания поискового PDF"}

@@ -220,5 +220,3 @@ Bu adımların hepsi aynı temele dayanır—**OCR için görüntüyü yükleme*
 Aspose.OCR için **GPU hızlandırmasını etkinleştiren**, **OCR için görüntüyü yükleyen**, **GPU cihazını seçen** ve sonunda **makbuzdan metin çıkaran** tam bir C# konsol uygulamasını adım adım inceledik. Kod çalıştırmaya hazır, kavramlar açıklanmış ve toplu işleme ya da daha derin veri çıkarımı için genişletme yol haritası sunulmuş durumda.
 
 Kendi makbuzlarınızla deneyin, dil ayarlarını ince ayarlayın ve performans artışını izleyin. Herhangi bir sorunla karşılaşırsanız yorum bırakın—iyi kodlamalar! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

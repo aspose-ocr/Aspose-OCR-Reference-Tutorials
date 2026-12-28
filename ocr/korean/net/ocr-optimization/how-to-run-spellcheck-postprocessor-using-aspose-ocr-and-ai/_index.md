@@ -77,8 +77,6 @@ AI 모델 설정, 자동 다운로드 활성화, C# 환경을 떠나지 않고 �
 
 최종적으로 교정된 OCR 텍스트를 콘솔에 출력하는 실행 가능한 콘솔 애플리케이션을 만들 수 있습니다.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Aspose OCR을 사용해 OCR 결과에 spellcheck postprocessor를 실행하는 방법을 보여주는 다이어그램"}
-
 ## Step 1: Install required NuGet packages
 
 터미널에서 프로젝트 폴더를 열고 다음을 실행하세요:

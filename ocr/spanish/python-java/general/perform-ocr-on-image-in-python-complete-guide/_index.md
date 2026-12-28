@@ -187,8 +187,6 @@ Ahora sabes exactamente cómo **realizar OCR en una imagen** archivos en Python,
 
 ¿Tienes preguntas o una imagen curiosa que se niega a cooperar? Deja un comentario abajo, ¡y feliz codificación! 
 
-![Diagrama que ilustra los pasos para realizar OCR en una imagen usando Python](https://example.com/ocr-flow.png "Diagrama que muestra cómo realizar OCR en una imagen con un motor OCR de Python")
-
 ## ¿Qué Deberías Aprender Después?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

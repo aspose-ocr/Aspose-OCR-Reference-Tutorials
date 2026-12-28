@@ -40,8 +40,6 @@ url: /ar/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 لا نماذج OCR إضافية، ولا واجهات برمجة تطبيقات خارجية—فقط Aspose OCR وقليل من أسطر C#.
 
-![مثال على كيفية تحسين OCR](https://example.com/placeholder.png "مثال على كيفية تحسين OCR – القاموس المخصص قيد التنفيذ")
-
 *نص بديل للصورة: “مثال على كيفية تحسين OCR يوضح استخدام القاموس المخصص في Aspose OCR.”*
 
 ## الخطوة 1 – إعداد المشروع واستيراد Aspose OCR

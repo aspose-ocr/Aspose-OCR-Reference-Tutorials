@@ -199,7 +199,6 @@ Thank you for your purchase!
 Nếu bạn nhận được một chuỗi rỗng, hãy kiểm tra lại rằng các hình ảnh chứa **văn bản có thể nhận dạng** (độ tương phản rõ ràng, không phải ảnh chụp của một biển hiệu mờ). Aspose OCR hoạt động tốt nhất với các bản quét chất lượng cao—cân nhắc 300 dpi hoặc cao hơn.
 
 > **Ví dụ hình ảnh**  
-> ![ví dụ đầu ra nhận dạng văn bản từ png](https://example.com/ocr-output.png "nhận dạng văn bản từ png – đầu ra console")
 
 ## Bước 4: Những Rủi ro Thường Gặp Khi **trích xuất văn bản từ các trang đã quét**
 

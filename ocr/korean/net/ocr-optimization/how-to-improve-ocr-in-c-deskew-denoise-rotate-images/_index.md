@@ -174,8 +174,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 아래 다이어그램은 원본 이미지에서 정제된 텍스트까지의 흐름을 간략히 보여줍니다.
 
-![OCR 개선 예제 – 전처리 흐름도](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **OCR 개선 예제 – 전처리 흐름도 (디스큐 및 디노이즈 단계 표시)**
 
 ## 자주 묻는 질문

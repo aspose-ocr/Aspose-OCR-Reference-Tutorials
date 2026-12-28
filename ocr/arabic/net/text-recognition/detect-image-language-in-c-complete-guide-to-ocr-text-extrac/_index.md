@@ -37,8 +37,6 @@ url: /ar/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 
 هذا كل شيء. إذا كان لديك هذه المكوّنات، يمكنك القفز مباشرة إلى الشيفرة.
 
-![اكتشاف لغة الصورة باستخدام Aspose OCR في C#](https://example.com/aspose-ocr-demo.png "اكتشاف لغة الصورة باستخدام Aspose OCR في C#")
-
 ## الخطوة 1: إعداد محرك OCR (اكتشاف لغة الصورة)
 
 إنشاء كائن محرك OCR هو أول ما تقوم به. فكر في المحرك كالعقل الذي سيتفحص البكسلات، يقرر اللغة، ثم يقرأ الأحرف.

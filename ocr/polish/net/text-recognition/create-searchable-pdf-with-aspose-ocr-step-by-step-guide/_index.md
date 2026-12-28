@@ -197,8 +197,6 @@ Każda z tych koncepcji opiera się na podstawowych pojęciach **ocr image to pd
 
 ---
 
-![Diagram przedstawiający przepływ od zeskanowanego obrazu → silnika OCR → PDF/A‑2b z osadzonymi czcionkami](https://example.com/flow-diagram.png "przepływ pracy create searchable pdf")
-
 *Tekst alternatywny obrazu: diagram przepływu create searchable pdf ilustrujący OCR, osadzanie czcionek i wyjście PDF/A‑2b.*
 
 ---

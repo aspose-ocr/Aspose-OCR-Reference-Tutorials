@@ -38,8 +38,6 @@ url: /th/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 
 **ข้อกำหนดเบื้องต้น** – คุณต้องมี .NET 6+ (หรือ .NET Framework 4.7.2+), Visual Studio 2022 หรือ IDE ที่คุณชอบ, และไลเซนส์ Aspose.OCR ที่ถูกต้อง (รุ่นทดลองฟรีใช้ได้สำหรับสาธิต) ไม่ต้องใช้ไลบรารีของบุคคลที่สามอื่นใด
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.OCR และสร้างโปรเจกต์คอนโซลใหม่
 
 เพื่อเริ่มต้น ให้เพิ่มแพ็กเกจ NuGet ของ Aspose.OCR ลงในโปรเจกต์ของคุณ:

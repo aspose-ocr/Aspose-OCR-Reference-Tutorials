@@ -57,8 +57,6 @@ pip install aspose-ocr-python-net
 
 Most merüljünk bele.
 
-![Python kódrészlet, amely az OCR modellútvonal konfigurálását és az utófeldolgozó regisztrációját mutatja](https://example.com/placeholder-image.png){.align-center width=600 alt="OCR modellútvonal konfigurálása Pythonban az Aspose AI OCR használatával"}
-
 ## 1. lépés: Az Aspose AI OCR segéd importálása – A színpad felállítása
 
 Az első dolog, amit csinálsz, hogy a `AsposeAI` osztályt elérhetővé teszed. Ez az osztály a nehéz modellkezelést és az utófeldolgozási logikát csomagolja.

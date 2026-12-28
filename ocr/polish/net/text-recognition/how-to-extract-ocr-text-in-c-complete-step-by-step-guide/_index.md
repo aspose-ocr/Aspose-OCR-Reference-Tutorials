@@ -245,5 +245,3 @@ Właśnie nauczyłeś się **jak wyodrębnić OCR** z obrazu przy użyciu C#. In
 Gotowy na kolejny krok? Spróbuj przetworzyć partię zeskanowanych faktur w tym samym potoku, poeksperymentuj z różnymi pakietami językowymi lub zintegrować wynik JSON z bazą danych umożliwiającą wyszukiwanie. Nie ma granic, a kod, który właśnie napisałeś, jest Twoim startowym pistoletem.
 
 Jeśli ten przewodnik okazał się pomocny, podziel się nim z zespołem, wystaw gwiazdkę repozytorium lub zostaw komentarz z własnymi historiami sukcesu OCR. Szczęśliwego kodowania! 
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

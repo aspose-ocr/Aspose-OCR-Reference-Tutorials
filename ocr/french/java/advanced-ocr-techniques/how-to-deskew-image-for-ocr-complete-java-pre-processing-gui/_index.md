@@ -193,7 +193,6 @@ Si vous souhaitez voir l’image nettoyée avant l’OCR, vous pouvez l’export
                  .save("cleaned_form.png");
 ```
 
-![how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 [how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 
 Le **alt text** inclut le mot‑clé principal, répondant à l’exigence SEO et aidant les lecteurs d’écran.

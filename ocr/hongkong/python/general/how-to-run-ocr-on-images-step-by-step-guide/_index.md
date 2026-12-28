@@ -192,5 +192,3 @@ python ocr_demo.py
 想挑戰更高階的應用嗎？試著把 **extract text from image** 整合到可搜尋的資料庫，或自行設計符合領域需求的後處理規則。只要管好整條管線，錯別字幾乎不會再漏過。
 
 祝開發順利！🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

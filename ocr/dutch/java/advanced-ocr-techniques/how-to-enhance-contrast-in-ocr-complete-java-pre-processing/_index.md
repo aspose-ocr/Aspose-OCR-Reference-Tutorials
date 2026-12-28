@@ -154,8 +154,6 @@ Als het resultaat nog steeds wazig lijkt, overweeg dan de parameters van `Contra
 
 Zien is geloven. Hieronder staat een placeholder‑illustratie die het originele bestand vergelijkt met de verwerkte versie. De alt‑tekst vermeldt expliciet het primaire trefwoord voor SEO.
 
-![Diagram dat laat zien hoe contrast te verbeteren in OCR-preprocessing – origineel vs. verbeterde afbeelding](https://example.com/contrast-demo.png "Hoe contrast te verbeteren in OCR-preprocessing")
-
 *Als je de code op je eigen afbeelding uitvoert, zul je dezelfde dramatische verbetering in leesbaarheid merken.*
 
 ---

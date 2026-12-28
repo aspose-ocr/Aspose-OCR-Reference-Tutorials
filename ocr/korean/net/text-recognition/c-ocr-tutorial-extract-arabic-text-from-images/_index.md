@@ -225,5 +225,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 - `System.Drawing` 또는 `ImageSharp`를 사용한 전처리(대비, 이진화) 실험으로 노이즈가 많은 스캔의 정확도를 높여보세요.
 
 질문이 있거나 인식이 어려운 이미지가 있나요? 댓글을 남겨 주세요. 함께 문제를 해결하겠습니다. 즐거운 코딩 되시고, 사진을 검색 가능한 텍스트로 변환하는 재미를 느껴보세요!  
-
-![c# ocr 튜토리얼 - 이미지에서 아랍어 텍스트 추출](https://example.com/placeholder-image.jpg "c# ocr 튜토리얼 – 이미지에서 아랍어 텍스트 추출")

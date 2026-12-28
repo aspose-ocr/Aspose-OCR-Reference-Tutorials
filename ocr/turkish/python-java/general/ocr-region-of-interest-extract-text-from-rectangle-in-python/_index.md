@@ -220,8 +220,6 @@ Temelleri kavradığınıza göre, iş akışını genişletmeyi düşünün: ba
 
 Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi OCR’lamalar!
 
-![ocr bölgesi örneği](https://example.com/ocr_roi_example.png "ocr bölgesi örneği")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

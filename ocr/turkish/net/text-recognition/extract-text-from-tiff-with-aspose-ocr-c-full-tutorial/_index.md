@@ -246,5 +246,3 @@ A: Kesinlikle. `Console.WriteLine` ifadesini bir `StreamWriter` ile değiştirin
 Bu uzantıların tümü, **TIFF'ten metin çıkarmayı** verimli bir şekilde yapma temel fikrine geri dönerken, yine de **ilk 50 karakteri** hızlı UI ön izlemeleri için almanıza olanak tanır.
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın – OCR hattını ince ayarlamanıza yardımcı olmak için elimden geleni yaparım.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

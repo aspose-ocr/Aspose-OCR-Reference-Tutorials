@@ -306,8 +306,6 @@ További lépések, amiket érdemes felfedezni:
 
 Kísérletezz, finomítsd a paramétereket, és oszd meg az eredményeidet. Boldog kódolást, és legyenek a képeid mindig tiszta, kereshető szöveggé konvertálva!
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## Mit érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.

@@ -248,5 +248,3 @@ Al deze uitbreidingen bouwen voort op het kernidee van **tekst extraheren uit TI
 ---
 
 *Happy coding! Als je tegen vreemde problemen aanloopt, laat dan een reactie achter – ik help je graag de OCR‑pipeline verder te verfijnen.* 
-
-![Tekst extraheren uit TIFF met Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Tekst extraheren uit TIFF met Aspose OCR")

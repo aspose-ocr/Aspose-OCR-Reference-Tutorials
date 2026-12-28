@@ -219,8 +219,6 @@ class JsonResultDemo
 
 Hieronder een snel diagram dat de gegevensstroom visualiseert van afbeeldingsbestand → OCR‑engine → JSON‑output → opslag. Het helpt je te zien waar elke stap in een grotere pijplijn past.
 
-![OCR op afbeelding workflow diagram](https://example.com/ocr-workflow.png "OCR op afbeelding")
-
 *Alt‑tekst: Diagram dat laat zien hoe OCR op afbeelding wordt uitgevoerd met Aspose OCR, converteert naar JSON en opslaat in een bestand.*
 
 ## Het voorbeeld uitbreiden

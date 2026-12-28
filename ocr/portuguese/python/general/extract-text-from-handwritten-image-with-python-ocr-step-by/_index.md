@@ -34,8 +34,6 @@ Já se perguntou **como reconhecer texto manuscrito** em uma foto que você tiro
 
 Neste tutorial vamos percorrer um exemplo completo, pronto‑para‑executar, que mostra exatamente como **converter foto manuscrita em texto** usando uma biblioteca Python OCR popular. Sem referências vagas, apenas código concreto, explicações e dicas que você pode copiar‑colar hoje.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## O Que Você Precisa
 
 Antes de mergulharmos, certifique‑se de que tem o seguinte:

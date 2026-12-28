@@ -222,8 +222,6 @@ class JsonResultDemo
 
 Voici un diagramme rapide qui visualise le flux de données : fichier image → moteur OCR → sortie JSON → stockage. Il vous aide à voir où chaque étape s’insère dans un pipeline plus large.
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Texte alternatif : Diagramme montrant comment **effectuer une OCR sur une image** avec Aspose OCR, convertir en JSON et enregistrer dans un fichier.*
 
 ## Extension de l’exemple

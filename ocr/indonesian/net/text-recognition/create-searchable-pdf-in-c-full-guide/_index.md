@@ -30,8 +30,6 @@ Pernah perlu **membuat PDF yang dapat dicari** dari buku yang dipindai tetapi ti
 
 Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yang menunjukkan cara **mengonversi PDF menjadi dapat dicari**, **menjalankan OCR pada PDF**, dan bahkan **mengekstrak teks dari PDF** menggunakan Aspose OCR untuk .NET. Pada akhir tutorial Anda akan memiliki PDF yang dapat dicari tersimpan di disk, siap untuk diindeks atau dibagikan.
 
-![Contoh PDF yang dapat dicari](https://example.com/image.png "Contoh PDF yang dapat dicari")
-
 ## Prasyarat
 
 | Persyaratan | Mengapa penting |

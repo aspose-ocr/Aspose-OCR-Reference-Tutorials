@@ -219,8 +219,6 @@ Mentsd el `SearchablePdfDemo.java` néven, állítsd be a fájlutakat, fordítsd
 
 ## Vizuális áttekintés
 
-![Create searchable PDF example – Java code converting a scanned image to a searchable PDF](https://example.com/create-searchable-pdf.png)
-
 *Image alt text: “Kereshető PDF Java példa, amely bemutatja az OCR motor munkafolyamatát.”*
 
 ---

@@ -206,5 +206,3 @@ class BatchDemo
 準備好進一步嘗試了嗎？可以改成法文、加入 PDF 轉影像的步驟，或把 OCR 結果寫入資料庫。模式不變：一次初始化、一次提供清單，讓 Aspose 平行完成繁重工作。
 
 有任何問題或想分享自己的調整嗎？歡迎在下方留言，祝開發順利！
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

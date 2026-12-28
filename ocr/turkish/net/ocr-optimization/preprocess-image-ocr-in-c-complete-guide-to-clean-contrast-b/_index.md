@@ -220,4 +220,3 @@ Sonraki adımlar? Görüntüleriniz benekli değil de bulanıksa `DenoiseFilter`
 Kodlamaktan keyif alın, ve OCR sonuçlarınız kristal gibi net olsun!  
 
 *Ön işleme hattını gösteren görsel*  
-![ön işleme görüntü OCR iş akışı](https://example.com/ocr-workflow.png "ön işleme görüntü OCR iş akışı")

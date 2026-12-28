@@ -32,8 +32,6 @@ url: /ja/python/general/extract-text-from-handwritten-image-with-python-ocr-step
 
 このチュートリアルでは、人気の Python OCR ライブラリを使って**手書き写真をテキストに変換**する方法を、実際に動作する完全な例を通して解説します。曖昧な説明はなく、具体的なコード、解説、すぐにコピー＆ペーストできるヒントだけをご提供します。
 
-![手書き画像からテキストを抽出](https://example.com/placeholder-handwritten.jpg "手書き画像からテキストを抽出")
-
 ## 必要なもの
 
 | 要件 | 重要な理由 |

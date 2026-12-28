@@ -223,4 +223,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![識別阿拉伯文字範例](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")

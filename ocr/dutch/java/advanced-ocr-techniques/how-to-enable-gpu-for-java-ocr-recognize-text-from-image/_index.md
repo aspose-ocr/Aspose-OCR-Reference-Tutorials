@@ -244,8 +244,6 @@ Probeer het, pas de beeld‑pre‑processing aan, en experimenteer met batch‑t
 
 ---
 
-![Diagram dat GPU‑versnelde OCR‑pipeline toont – hoe GPU in te schakelen voor Java OCR](https://example.com/images/gpu-ocr-pipeline.png "hoe gpu in te schakelen voor Java OCR")
-
 [Diagram dat GPU‑versnelde OCR‑pipeline toont – hoe GPU in te schakelen voor Java OCR](https://example.com/images/gpu-ocr-pipeline.png "hoe gpu in te schakelen voor Java OCR")
 
 ---

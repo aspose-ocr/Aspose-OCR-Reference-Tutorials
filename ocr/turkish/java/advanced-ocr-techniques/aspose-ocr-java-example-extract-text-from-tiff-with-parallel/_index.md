@@ -112,7 +112,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Görsel açıklama**  
-> ![Aspose OCR Java örneği işleme görüntüsü](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt metin:* Aspose OCR Java örneği, bir TIFF görüntüsünün paralel işlenişini gösteriyor.
 

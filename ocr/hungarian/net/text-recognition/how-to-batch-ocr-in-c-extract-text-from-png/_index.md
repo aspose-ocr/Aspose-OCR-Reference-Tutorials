@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Cseréld le a `YOUR_DIRECTORY`-t a tényleges mappaútvonalra. Ha dinamikus halmazod van, használhatod a `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")`-t is, és az eredményt betáplálhatod a listába. A lényeg, hogy a **szöveg kinyerése PNG-ből** csupán a megfelelő fájlnevek sorba állítását jelenti.
 
-![Hogyan végezzünk kötegelt OCR munkafolyamat](https://example.com/placeholder.png "Diagram, amely bemutatja, hogyan végezzünk kötegelt OCR-t PNG-fájlok gyűjteményén")
-
 *Kép alternatív szöveg: hogyan végezzünk kötegelt OCR munkafolyamat diagram*
 
 ## C# OCR tutorial – A felismerési sor konfigurálása

@@ -218,8 +218,6 @@ Bunu `SearchablePdfDemo.java` olarak kaydedin, dosya yollarını ayarlayın, `ja
 
 ## Görsel genel bakış
 
-![Aranabilir PDF oluşturma örneği – Taranmış bir görüntüyü aranabilir PDF'ye dönüştüren Java kodu](https://example.com/create-searchable-pdf.png)
-
 *Görsel alt metin: “OCR motoru iş akışını gösteren Java örneği ile aranabilir PDF oluşturma.”*
 
 ---

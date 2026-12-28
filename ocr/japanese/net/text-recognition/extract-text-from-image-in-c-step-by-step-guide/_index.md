@@ -56,8 +56,6 @@ url: /ja/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 以下の図はデータフローを簡略化したものです。
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *この図は概念的なものです。実際の処理はコードが担います。*
 
 ## 画像からテキストを抽出 – 基本概念

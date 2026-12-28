@@ -37,8 +37,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — c�
 
 Chỉ vậy thôi — không dịch vụ bên ngoài, không công cụ dòng lệnh rắc rối. Hãy bắt đầu.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## Bước 1 – Thiết lập dự án và cài đặt Aspose.OCR
 
 Trước khi viết bất kỳ mã nào, tạo một dự án console mới và thêm gói Aspose.OCR:

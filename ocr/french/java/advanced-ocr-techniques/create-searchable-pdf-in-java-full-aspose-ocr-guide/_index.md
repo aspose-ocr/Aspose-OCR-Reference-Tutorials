@@ -190,8 +190,6 @@ Si vous avez également besoin du texte brut — pour l'indexation, l'analyse ou
 
 Ci-dessous se trouve un diagramme de flux simple qui associe chaque étape au bloc de code correspondant. Il vous aide à visualiser comment le PDF d'entrée traverse le pré‑traitement, l'OCR, et devient finalement un document consultable.
 
-![Diagramme de flux de création de PDF consultable](https://example.com/flow-diagram.png "Diagramme de flux de création de PDF consultable")
-
 *Le texte alternatif contient le mot‑clé principal pour satisfaire le SEO de l'image.*
 
 ---

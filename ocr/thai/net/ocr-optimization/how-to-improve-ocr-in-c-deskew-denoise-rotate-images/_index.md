@@ -174,8 +174,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงกระบวนการจากภาพดิบไปยังข้อความที่ทำความสะอาดแล้ว.
 
-![how to improve OCR example – แผนภาพการทำ preprocessing แสดงขั้นตอน deskew และ denoise](https://example.com/ocr-flowchart.png)
-
 ## คำถามที่พบบ่อย
 
 **Q: ทำงานกับ JPEG หรือ PNG ได้หรือไม่?**  

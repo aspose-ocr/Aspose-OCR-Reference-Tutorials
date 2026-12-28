@@ -64,8 +64,6 @@ Geen externe services, geen verborgen magie—gewoon pure Java‑code die je van
 
 ---
 
-![Diagram of parallel OCR processing architecture](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
-
 *Alt‑tekst: Diagram van parallel OCR‑verwerkingsarchitectuur dat meerdere threads toont die pagina's van een TIFF‑afbeelding verwerken.*
 
 ## Vereisten

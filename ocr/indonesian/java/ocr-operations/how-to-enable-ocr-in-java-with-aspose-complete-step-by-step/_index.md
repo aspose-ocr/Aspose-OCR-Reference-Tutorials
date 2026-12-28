@@ -207,5 +207,3 @@ Kami telah membahas **bagaimana cara mengaktifkan OCR** di Java menggunakan Aspo
 Siap untuk langkah selanjutnya? Coba proses seluruh folder PNG, bereksperimen dengan paket bahasa yang berbeda, atau alirkan output OCR ke indeks pencarian. Tidak ada batasan setelah Anda menguasai dasar-dasarnya.
 
 Ada pertanyaan atau mengalami masalah? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

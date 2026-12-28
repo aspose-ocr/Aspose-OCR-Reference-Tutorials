@@ -57,8 +57,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **小技巧：** 若出现 *out‑of‑memory* 错误，可降低内存上限或在识别前将大图拆分为小块。
 
-![如何配置 GPU 示意图](https://example.com/placeholder.png "展示 GPU 配置步骤的示意图 – how to configure gpu")
-
 ## 第二步：将 GPU 设置注入 OCR 引擎
 
 有了 `GpuSettings` 实例后，需要将其传递给 `OcrEngine`。这正是 **configure gpu settings** 次要关键词自然出现的地方。

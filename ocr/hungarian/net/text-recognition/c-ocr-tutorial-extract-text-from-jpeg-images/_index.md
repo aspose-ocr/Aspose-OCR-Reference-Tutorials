@@ -37,8 +37,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható megoldást adunk. Megtanu
 
 Ennyi. Ha már van Visual Studio-d, nyiss egy új konzolprojektet, és készen állsz a másolás‑beillesztésre.
 
-![c# OCR tutorial példa, amely egy nyugta képet dolgoz fel](https://example.com/placeholder.jpg "c# OCR tutorial példa")
-
 *(Alt text: c# OCR tutorial – képernyőkép az OCR motor nyugta kép feldolgozásáról)*
 
 ## 1. lépés – OCR motor létrehozása és konfigurálása (c# OCR tutorial alapja)

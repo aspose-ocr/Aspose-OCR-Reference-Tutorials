@@ -161,8 +161,6 @@ Bör du se något mycket likt detta, med minimala stavfel. Utan filtren kan du f
 
 ## Visuell sammanfattning
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt‑text: Skärmdump av OCR‑motorns utdata som visar extraherad text efter att filter har använts.*
 
 ---

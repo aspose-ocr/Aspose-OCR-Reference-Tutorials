@@ -46,8 +46,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 لا توجد مكتبات إضافية مطلوبة—Aspose يتولى الجزء الأكبر من المعالجة.
 
-![مثال لاستخراج النص من الصورة](https://example.com/ocr-result.png "لقطة شاشة تُظهر النص المستخرج – استخراج النص من الصورة")
-
 ## الخطوة 1 – تثبيت Aspose.OCR وإعداد المشروع
 
 قبل أن نتمكن من **إنشاء محرك OCR**، يجب أن تكون المكتبة نفسها متاحة.

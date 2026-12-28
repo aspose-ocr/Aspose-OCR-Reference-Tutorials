@@ -231,8 +231,6 @@ mixed-ocr-demo/
 
 Having the entire project layout in the article makes it easy for readers to copy the structure into their IDE and run it instantly.
 
-![mixed language OCR példakimenet – angol és malajálam szöveg kinyerve ugyanabból a képből](https://example.com/assets/mixed-ocr-output.png "mixed language OCR példakimenet")
-
 *Kép alt szöveg:* mixed language OCR példakimenet – angol és malajálam szöveget mutat, amely ugyanabból a képből lett kinyerve.
 
 ## Összefoglalás és következő lépések

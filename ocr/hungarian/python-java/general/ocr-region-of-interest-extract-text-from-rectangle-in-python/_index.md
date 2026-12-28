@@ -221,8 +221,6 @@ Miután elsajátítottad az alapokat, gondolkodj a munkafolyamat bővítésén: 
 
 Ha elakadsz, írj egy megjegyzést alul – jó OCR‑ozást!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## Mit tanulj meg legközelebb?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

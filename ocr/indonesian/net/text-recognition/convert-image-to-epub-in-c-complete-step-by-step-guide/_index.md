@@ -301,8 +301,6 @@ Siap melangkah ke tahap berikutnya? Cobalah bereksperimen dengan **Aspose OCR C#
 
 Selamat coding, semoga konversi ePub Anda cepat dan bersih! 
 
-![Diagram yang menunjukkan alur dari file gambar → mesin OCR → output ePub (teks alternatif: alur kerja mengonversi gambar ke epub)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

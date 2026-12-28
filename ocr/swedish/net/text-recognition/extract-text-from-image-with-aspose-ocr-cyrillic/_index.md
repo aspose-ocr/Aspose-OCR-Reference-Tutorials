@@ -193,8 +193,6 @@ public static class CyrillicOcrDemo
 
 Kör `CyrillicOcrDemo.RecognizeCyrillic();` från `Main()` så bör du se de extraherade kyrilliska tecknen skrivas ut i konsolen.
 
-![Extrahera text från bild exempel](https://example.com/ocr-screenshot.png "Skärmbild som visar extrahera text från bild med Aspose OCR")
-
 *Bild‑alt‑text: “Skärmbild som visar extrahera text från bild med Aspose OCR”* – detta uppfyller alt‑kravet för huvud‑nyckelordet.
 
 ## Hantera vanliga edge‑cases

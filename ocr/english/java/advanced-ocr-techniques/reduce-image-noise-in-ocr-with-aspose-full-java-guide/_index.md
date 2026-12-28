@@ -179,8 +179,6 @@ If the original image was noisy, you’ll notice far fewer garbled characters co
 
 ## Visual summary  
 
-![Sample input image showing noise before processing – reduce image noise example](https://example.com/images/noisy-scan.png "reduce image noise")
-
 [Sample input image showing noise before processing – reduce image noise example](https://example.com/images/noisy-scan.png "reduce image noise")
 
 The alt text above contains the **primary keyword**, satisfying SEO while also describing the image for accessibility.

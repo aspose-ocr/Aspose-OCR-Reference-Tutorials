@@ -68,8 +68,6 @@ url: /ja/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 
 以上です—重い依存関係も GPU も不要で、純粋な Python だけです。
 
-![画像からテキストを抽出する例](https://example.com/ocr-demo.png "画像からテキストを抽出する出力のスクリーンショット")
-
 *Alt text: 画像からテキストを抽出するデモスクリーンショット*
 
 ## Step 1 – OCR エンジンのセットアップ（Primary Keyword in Action）

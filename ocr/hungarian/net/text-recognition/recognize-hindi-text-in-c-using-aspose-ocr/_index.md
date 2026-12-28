@@ -173,8 +173,6 @@ Mentsd, építsd (`dotnet build`), és futtasd (`dotnet run`). A konzol kiírja 
 
 ## Vizuális áttekintés (opcionális)
 
-![recognize hindi text flow diagram](https://example.com/recognize-hindi-text-diagram.png "Diagram showing the flow of recognizing Hindi text with Aspose OCR")
-
 *Alt text:* *recognize hindi text flow diagram* – a kép bemutatja a motor inicializálását, a nyelv beállítását, az erőforrás letöltését és a szöveg kinyerését.
 
 ---

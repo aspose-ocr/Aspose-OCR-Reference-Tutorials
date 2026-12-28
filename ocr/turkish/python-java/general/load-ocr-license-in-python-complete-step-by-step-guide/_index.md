@@ -163,8 +163,6 @@ load_license_from_path(user_selected_path)
 
 ## Görsel Özet
 
-![Python'da OCR lisansını nasıl yükleyeceğinizi ve yeniden başlatmadan güncellenmiş bir lisansı nasıl uygulayacağınızı gösteren diyagram](https://example.com/images/load-ocr-license-diagram.png "Load OCR license workflow")
-
 *Alt metin:* **Python'da OCR lisansını nasıl yükleyeceğinizi gösteren diyagram** – görüntü, ilk `set_license` çağrısından güncellenmiş lisansı uygulamaya ve geçerliliği doğrulamaya kadar olan akışı özetler.
 
 ## Sonuç

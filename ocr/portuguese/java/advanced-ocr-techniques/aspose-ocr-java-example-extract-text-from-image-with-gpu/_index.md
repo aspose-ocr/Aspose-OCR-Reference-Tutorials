@@ -212,8 +212,6 @@ Têm dúvidas ou precisam de ajuda para ajustar as configurações de memória p
 
 ---
 
-![Aspose OCR Java Example diagram showing flow from image input → GPU‑accelerated OCR → text output](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.

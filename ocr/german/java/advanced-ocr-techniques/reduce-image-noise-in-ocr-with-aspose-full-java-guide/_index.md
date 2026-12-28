@@ -172,8 +172,6 @@ Wenn das Originalbild verrauscht war, werden Sie deutlich weniger fehlerhafte Ze
 
 ## Visuelle Zusammenfassung
 
-![Beispiel‑Eingabebild, das Rauschen vor der Verarbeitung zeigt – Beispiel zur Rauschreduzierung](https://example.com/images/noisy-scan.png "Rauschreduzierung")
-
 [Beispiel‑Eingabebild, das Rauschen vor der Verarbeitung zeigt – Beispiel zur Rauschreduzierung](https://example.com/images/noisy-scan.png "Rauschreduzierung")
 
 Der obige Alt‑Text enthält das **primäre Schlüsselwort**, erfüllt SEO‑Anforderungen und beschreibt das Bild gleichzeitig für die Barrierefreiheit.

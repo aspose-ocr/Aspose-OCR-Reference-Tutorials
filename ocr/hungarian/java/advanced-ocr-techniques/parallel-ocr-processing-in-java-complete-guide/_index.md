@@ -65,8 +65,6 @@ Nincsenek külső szolgáltatások, nincs rejtett varázslat – csak tiszta Jav
 
 ---
 
-![Párhuzamos OCR feldolgozási architektúra diagram](https://example.com/parallel-ocr-diagram.png "Párhuzamos OCR feldolgozási architektúra diagram")
-
 *Alt text: Párhuzamos OCR feldolgozási architektúra diagram, amely több szálat mutat, amelyek egy TIFF kép oldalait kezelik.*
 
 ## Előkövetelmények

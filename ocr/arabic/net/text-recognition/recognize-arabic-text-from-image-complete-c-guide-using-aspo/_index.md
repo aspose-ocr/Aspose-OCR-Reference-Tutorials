@@ -77,8 +77,6 @@ url: /ar/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 
 لا تحتاج إلى خبرة سابقة في OCR؛ فقط فهم أساسي لـ C# وبيئة تطوير .NET (Visual Studio، Rider، أو سطر الأوامر). لنبدأ.
 
-![recognize arabic text from image using Aspose OCR](https://example.com/images/arabic-ocr.png "recognize arabic text from image using Aspose OCR")
-
 ## المتطلبات المسبقة
 
 | المتطلب | السبب |

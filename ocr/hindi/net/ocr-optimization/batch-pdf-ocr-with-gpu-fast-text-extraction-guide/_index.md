@@ -216,7 +216,6 @@ dotnet run
 
 आपको प्रत्येक PDF के बगल में कैरेक्टर काउंट और जेनरेटेड `.txt` फ़ाइलें दिखाई देंगी।
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "GPU के साथ बैच PDF OCR") 
 *Image alt text: **GPU के साथ बैच PDF OCR** प्रोसेसिंग डायग्राम जिसमें PDF → GPU OCR → टेक्स्ट आउटपुट दिखाया गया है।*
 
 ## Next Steps & Related Topics

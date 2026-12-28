@@ -40,8 +40,6 @@ Harici araçlar yok, manuel kopyala‑yapıştır yok, sadece birkaç satır C#.
 
 > **Pro tip:** Görüntülerinizi her birini 5 MB'nin altında tutun; Aspose OCR daha büyük dosyaları işleyebilir, ancak bellek kullanımı hızla artar.
 
-![Aspose OCR kullanarak görüntüyü ePub'a dönüştürme iş akışı diyagramı](https://example.com/workflow.png "Workflow for convert image to ePub using Aspose OCR")
-
 *Alt metin: Aspose OCR kullanarak görüntüyü ePub'a dönüştürme iş akışı*
 
 ## Adım 1 – OCR Motorunu Kurma (Neden Önemli?)

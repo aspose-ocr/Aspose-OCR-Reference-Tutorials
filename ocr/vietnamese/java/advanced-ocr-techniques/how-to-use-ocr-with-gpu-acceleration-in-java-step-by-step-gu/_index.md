@@ -168,8 +168,6 @@ Giờ bạn đã thành thạo **nhận dạng ảnh văn bản** và **trích x
 
 Có thêm câu hỏi về OCR, tăng tốc GPU, hay các tính năng của Aspose? Hãy để lại bình luận hoặc khám phá tài liệu chính thức của Aspose OCR để tùy chỉnh sâu hơn. Chúc bạn lập trình vui! 🚀
 
-![how to use ocr diagram](https://example.com/images/ocr-gpu-diagram.png "sơ đồ cách sử dụng ocr diagram")
-
 ---
 
 **Cập nhật lần cuối:** 2026-09-18  

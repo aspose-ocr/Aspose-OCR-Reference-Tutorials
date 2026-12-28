@@ -70,8 +70,6 @@ Innan vi börjar, se till att du har:
 
 Det är allt – inga tunga beroenden, ingen GPU‑magik, bara ren Python.
 
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
-
 *Alt text: demonstrationsskärmbild för extrahera text från bilder*
 
 ## Steg 1 – Ställ in OCR‑motorn (Primärt nyckelord i handling)

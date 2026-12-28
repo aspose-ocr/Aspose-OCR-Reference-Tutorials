@@ -41,8 +41,6 @@ In diesem Tutorial führen wir ein praktisches Beispiel durch, das **wie man OCR
 
 ---  
 
-![Beispiel für OCR durchführen](https://example.com/ocr-demo.png "wie man OCR in Python durchführt – erkannter Text angezeigt")  
-
 *Bild‑Alt‑Text: wie man OCR in Python durchführt – Beispielausgabe*  
 
 ## Schritt 1 – Testlizenz aktivieren (kein Dateipfad erforderlich)  

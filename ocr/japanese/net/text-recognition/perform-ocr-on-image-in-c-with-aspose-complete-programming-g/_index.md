@@ -218,8 +218,6 @@ class JsonResultDemo
 
 以下の図は「画像ファイル → OCR エンジン → JSON 出力 → 保存」のデータフローを視覚化したものです。全体パイプラインの中で各ステップがどこに位置するかを把握しやすくなります。
 
-![画像に OCR を実行するワークフロー図](https://example.com/ocr-workflow.png "画像に OCR を実行する")
-
 *Alt text: Aspose OCR を使用して画像に OCR を実行し、JSON に変換してファイルに保存する流れを示す図。*
 
 ## サンプルの拡張

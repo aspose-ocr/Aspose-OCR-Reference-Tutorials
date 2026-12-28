@@ -154,8 +154,6 @@ Om du vet att det mesta av din arbetsbelastning är PDF‑filer, kan du tilldela
 
 ## Visuell översikt (valfritt)
 
-![diagram över batch OCR arbetsflöde](https://example.com/ocr-workflow.png "batch OCR arbetsflöde")
-
 *Diagrammet illustrerar flödet från filupptäckt → batch‑skapande → parallell körning → resultat‑aggregering.*
 
 ## Fullt skript du kan kopiera‑klistra in

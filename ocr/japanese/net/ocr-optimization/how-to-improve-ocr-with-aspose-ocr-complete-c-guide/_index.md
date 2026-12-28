@@ -39,8 +39,6 @@ url: /ja/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 追加のOCRモデルや外部APIは不要です—Aspose OCR と数行のC#だけです。
 
-![OCR改善例](https://example.com/placeholder.png "OCR改善例 – カスタム辞書の実演")
-
 *画像の代替テキスト: “Aspose OCRでカスタム辞書の使用例を示す OCR改善例”。*
 
 ## Step 1 – プロジェクトのセットアップと Aspose OCR のインポート

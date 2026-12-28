@@ -211,8 +211,6 @@ Got questions or need help tweaking the memory settings for your specific hardwa
 
 ---
 
-![Aspose OCR Java Örneği diyagramı, görüntü girişi → GPU‑hızlandırmalı OCR → metin çıktısı akışını gösterir](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

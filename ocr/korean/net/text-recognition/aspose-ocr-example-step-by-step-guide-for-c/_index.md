@@ -82,8 +82,6 @@ url: /ko/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 아래 다이어그램은 흐름을 시각화한 것입니다.  
 
-![aspose ocr 예제 워크플로](https://example.com/ocr-workflow.png "aspose ocr 예제 워크플로")
-
 *이미지 대체 텍스트: aspose ocr 예제 워크플로 – 엔진 생성, 이미지 로드, 인식, JSON 변환, 파일 저장을 보여줍니다.*
 
 ## Step 1 – Create the OCR Engine (Primary Setup)

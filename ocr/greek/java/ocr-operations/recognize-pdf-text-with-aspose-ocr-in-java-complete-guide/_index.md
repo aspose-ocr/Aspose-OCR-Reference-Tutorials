@@ -38,8 +38,6 @@ url: /el/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 
 Αυτό είναι όλο. Χωρίς βαριές μηχανές OCR, χωρίς εγγενή binaries, μόνο καθαρή Java.
 
-![Διάγραμμα της διαδικασίας OCR που αναγνωρίζει κείμενο pdf](https://example.com/ocr-flow.png "Διάγραμμα της διαδικασίας OCR που αναγνωρίζει κείμενο pdf")
-
 *Image alt text: διάγραμμα που δείχνει πώς το Aspose OCR αναγνωρίζει κείμενο pdf από σαρωμένες σελίδες.*
 
 ## Step‑by‑Step Implementation

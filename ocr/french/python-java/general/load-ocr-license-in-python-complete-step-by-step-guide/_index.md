@@ -181,8 +181,6 @@ Vous disposez maintenant d’un utilitaire réutilisable qui peut **définir le 
 
 ## Résumé visuel
 
-![Diagramme montrant comment charger la licence OCR en Python et appliquer une licence mise à jour sans redémarrage](https://example.com/images/load-ocr-license-diagram.png "Flux de travail de chargement de la licence OCR")
-
 *Texte alternatif :* **Diagramme montrant comment charger la licence OCR en Python** – l’image décrit le flux depuis l’appel initial `set_license` jusqu’à l’application d’une licence mise à jour et la vérification de la validité.
 
 ---

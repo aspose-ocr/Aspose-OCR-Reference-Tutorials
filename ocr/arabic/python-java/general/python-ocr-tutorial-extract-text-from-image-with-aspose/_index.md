@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 تشغيل السكربت يجب أن يعرض محتويات الإيصال في وحدة التحكم الخاصة بك، كما سيُنشئ ملف `receipt_output.txt` بنفس البيانات.
 
-![Python OCR tutorial – عينة مخرجات الإيصال](https://example.com/receipt_output.png "مثال python ocr tutorial")
-
 *نص بديل للصورة:* **python ocr tutorial – sample receipt output**
 
 ## ملخص وخطوات مستقبلية

@@ -56,8 +56,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="inferenz idő mérés diagram"}
-
 ## 1. lépés: GGUF Modell Betöltése – HuggingFace Modell Konfigurálása
 
 Az első dolog, amire szükséged van, egy megfelelő konfigurációs objektum, amely megmondja az Aspose AI‑nek, honnan töltse le a modellt és hogyan kezelje azt. Itt **load a GGUF model** és **configure huggingface model** paramétereket állítunk be.

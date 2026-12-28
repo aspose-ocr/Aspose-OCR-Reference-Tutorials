@@ -90,8 +90,6 @@ url: /el/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 Αν έχετε αυτά, ας ξεκινήσουμε.
 
-![παράδειγμα αύξησης αντίθεσης εικόνας Java OCR](https://example.com/ocr-contrast.png "αύξηση αντίθεσης")
-
 *Κείμενο alt εικόνας: παράδειγμα αύξησης αντίθεσης εικόνας Java OCR*
 
 ---

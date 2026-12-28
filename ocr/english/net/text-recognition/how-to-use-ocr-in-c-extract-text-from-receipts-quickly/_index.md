@@ -48,8 +48,6 @@ By the end you’ll have a self‑contained program that extracts the text from 
 
 If you already have those, great – let’s dive in.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Step 1: Install Aspose.OCR and Create a New Project
 
 First thing’s first: you need the library that actually does the heavy lifting. Open a terminal in your project folder and run:

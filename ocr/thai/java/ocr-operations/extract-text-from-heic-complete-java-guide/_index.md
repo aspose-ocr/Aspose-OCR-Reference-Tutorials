@@ -24,8 +24,6 @@ url: /th/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 
 ในบทแนะนำนี้เราจะสาธิตวิธี **convert HEIC to text** ในกระบวนการเดียวที่สะอาดตา เพื่อให้คุณสามารถนำโค้ดไปใส่ในโปรเจค Java ใดก็ได้และเริ่มดึงข้อความจากภาพที่มีประสิทธิภาพสูงเหล่านั้นได้ทันที
 
-![extract text from heic example](https://example.com/placeholder.png "extract text from heic example")
-
 ## สิ่งที่คุณจะได้เรียนรู้
 
 - วิธีตั้งค่า Aspose OCR ในโปรเจค Maven/Gradle  

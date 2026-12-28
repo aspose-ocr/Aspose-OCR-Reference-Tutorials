@@ -189,8 +189,6 @@ If you also need the raw text—for indexing, analytics, or simply displaying on
 
 Below is a simple flow diagram that maps each step to the corresponding code block. It helps you visualize how the input PDF travels through preprocessing, OCR, and finally becomes a searchable document.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
 *Alt text contains the primary keyword to satisfy image SEO.*
 
 ---

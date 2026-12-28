@@ -60,8 +60,6 @@ Gondolkodtál már azon, hogyan **konvertálhatod a képeket szöveggé** anélk
 
 Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldáson vezetünk végig, amely az Aspose OCR `BatchRecognizer`‑jét használja **kötegelt OCR feldolgozás** végrehajtásához, csatlakozik a folyamatjelző eseményekhez, és végül **kibocsátja az első sor szövegét** minden képnél. Nincs felesleges részlet, csak a kód, amelyet beilleszthetsz egy konzolalkalmazásba, és ma futtathatsz.
 
-> ![képek szöveggé konvertálása Aspose OCR-rel](https://example.com/convert-images-to-text.png "Illusztráció a képek szöveggé konvertálásáról Aspose OCR-rel")
-
 ## Mit fogsz megtanulni
 
 - **Hogyan állíts be egy Aspose OCR motorot egy C# projektben.**

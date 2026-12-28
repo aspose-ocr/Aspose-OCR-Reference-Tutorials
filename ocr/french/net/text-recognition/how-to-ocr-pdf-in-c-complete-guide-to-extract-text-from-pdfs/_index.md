@@ -41,8 +41,6 @@ Vous vous êtes déjà demandé **comment faire de l'OCR sur un PDF en C#** lors
 
 Aucune bibliothèque supplémentaire n'est requise ; Aspose gère à la fois l'analyse PDF et l'OCR en interne.  
 
-![Diagramme montrant comment un PDF numérisé est transformé en texte brut – illustration du processus de comment faire de l'OCR sur un PDF](https://example.com/ocr-pdf-diagram.png "diagramme comment faire de l'OCR sur un PDF")
-
 ## Étape 1 : Initialiser le moteur OCR — Définir la langue et les options  
 
 La première chose que nous faisons est de créer une instance `OcrEngine` et de lui indiquer la langue à rechercher. L'anglais est la plus courante, mais Aspose prend en charge des dizaines de langues ; il suffit de remplacer `OcrLanguage.English` par celle dont vous avez besoin.

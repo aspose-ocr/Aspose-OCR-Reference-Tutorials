@@ -39,8 +39,6 @@ Dalam panduan ini kami akan menelusuri contoh lengkap yang siap dijalankan yang 
 
 **Prasyarat** – Anda memerlukan .NET 6+ (atau .NET Framework 4.7.2+), Visual Studio 2022 atau IDE pilihan Anda, dan lisensi Aspose.OCR yang valid (versi percobaan gratis cukup untuk demo). Tidak ada pustaka pihak ketiga lain yang diperlukan.
 
-![diagram batch OCR](https://example.com/ocr-flow.png "diagram alur batch OCR")
-
 ## Langkah 1: Instal Aspose.OCR dan Buat Proyek Konsol Baru
 
 Untuk memulai, tambahkan paket NuGet Aspose.OCR ke proyek Anda:

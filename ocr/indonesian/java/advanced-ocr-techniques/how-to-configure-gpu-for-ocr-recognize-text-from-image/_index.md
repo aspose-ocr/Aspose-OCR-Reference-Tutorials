@@ -59,8 +59,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** Jika Anda mengalami error *out‑of‑memory*, turunkan batas memori atau bagi gambar besar menjadi ubin‑ubin sebelum melakukan pengenalan.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
-
 ## Langkah 2: Menyuntikkan Pengaturan GPU ke dalam Engine OCR
 
 Setelah kita memiliki instance `GpuSettings`, kita perlu menyerahkannya ke `OcrEngine`. Di sinilah kata kunci sekunder **configure gpu settings** secara alami cocok.

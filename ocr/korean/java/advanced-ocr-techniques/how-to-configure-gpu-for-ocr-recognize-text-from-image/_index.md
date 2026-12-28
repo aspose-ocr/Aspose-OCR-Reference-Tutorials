@@ -58,8 +58,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **프로 팁:** *out‑of‑memory* 오류가 발생하면 메모리 제한을 낮추거나 큰 이미지를 타일로 나누어 인식하세요.
 
-![GPU를 구성하는 방법 다이어그램](https://example.com/placeholder.png "GPU 구성 단계 – how to configure gpu")
-
 ## Step 2: GPU 설정을 OCR 엔진에 주입하기
 
 `GpuSettings` 인스턴스를 만든 뒤 이제 이를 `OcrEngine`에 전달해야 합니다. 여기서 **configure gpu settings** 라는 보조 키워드가 자연스럽게 들어갑니다.

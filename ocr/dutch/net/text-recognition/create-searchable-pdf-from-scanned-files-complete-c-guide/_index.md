@@ -252,5 +252,3 @@ Probeer het, pas de DPI aan, wissel taalpakketten, of pipe de geëxtraheerde tek
 - [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Afbeeldingen naar PDF converteren C# – Meerdere pagina’s OCR‑resultaat opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [PDF‑tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
-
-![Doorzoekbare PDF stroomdiagram](https://example.com/images/searchable-pdf-flow.png "Doorzoekbare PDF stroomdiagram")

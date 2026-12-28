@@ -235,8 +235,6 @@ mixed-ocr-demo/
 
 Att ha hela projektstrukturen i artikeln gör det enkelt för läsare att kopiera strukturen till sin IDE och köra den direkt.
 
-![exempel på blandad språk‑OCR‑utdata](https://example.com/assets/mixed-ocr-output.png "exempel på blandad språk‑OCR‑utdata")
-
 *Image alt text:* exempel på blandad språk‑OCR‑utdata – visar engelsk och malayalamtext extraherad från samma bild.
 
 ## Sammanfattning & nästa steg

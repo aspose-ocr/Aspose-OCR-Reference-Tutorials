@@ -83,8 +83,6 @@ Secara umum prosesnya terlihat seperti ini:
 
 Berikut diagram yang memvisualisasikan alur tersebut.  
 
-![alur kerja contoh aspose ocr](https://example.com/ocr-workflow.png "alur kerja contoh aspose ocr")
-
 *Teks alt gambar: alur kerja contoh aspose ocr yang menampilkan pembuatan engine, pemuatan gambar, pengenalan, konversi JSON, dan penyimpanan file.*
 
 ## Langkah 1 – Buat OCR Engine (Pengaturan Utama)

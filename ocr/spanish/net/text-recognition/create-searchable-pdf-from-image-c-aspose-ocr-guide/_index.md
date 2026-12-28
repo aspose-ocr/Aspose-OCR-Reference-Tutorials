@@ -215,8 +215,6 @@ Estos ajustes garantizan que **extraer texto de imagen** funcione de manera fiab
 
 ## Resultado visual
 
-![PDF buscable creado con Aspose OCR – crear PDF buscable](https://example.com/images/searchable-pdf.png)
-
 *La captura de pantalla anterior muestra un PDF donde la imagen es visible, pero la capa de texto se puede buscar.*
 
 ## Conclusión

@@ -196,5 +196,3 @@ Artık Aspose OCR'nun GPU motorunu kullanarak **görüntüden metin tanıma** 
 Sonraki adımda, OCR çıktısını **son‑işleme** (yazım denetimi, fatura numaralarının regex ile çıkarılması vb.) keşfetmek veya sonucu aranabilir arşivler için bir veritabanına entegre etmek isteyebilirsiniz. Diğer formatlarla merak ediyorsanız, aynı boru hattına bir JPEG veya PNG besleyin—API format bağımsızdır.
 
 GPU seçimi, dil paketleri veya bunu günde yüzlerce sayfaya ölçeklendirme hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-![OCR boru hattını gösteren diyagram; yüksek çözünürlüklü bir TIFF GPU motoruna beslenir ve tanınan metin çıktısı üretilir – görüntüden metin tanıma](https://example.com/ocr-pipeline.png "Aspose OCR GPU motoru kullanarak görüntüden metin tanıma")

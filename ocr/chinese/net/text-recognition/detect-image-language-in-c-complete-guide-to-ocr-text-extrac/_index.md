@@ -35,8 +35,6 @@ url: /zh/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 
 就这些。如果你已经准备好上述材料，可以直接进入代码部分。
 
-![使用 Aspose OCR 在 C# 中检测图像语言](https://example.com/aspose-ocr-demo.png "使用 Aspose OCR 在 C# 中检测图像语言")
-
 ## 第一步：设置 OCR 引擎（detect image language）
 
 创建 OCR 引擎实例是第一步。可以把引擎想象成大脑，它会观察像素、判断语言，然后读取字符。

@@ -78,8 +78,6 @@ Neste tutorial vamos mostrar exatamente como **reconhecer texto árabe de imagem
 
 Nenhuma experiência prévia com OCR é necessária; basta um entendimento básico de C# e um ambiente de desenvolvimento .NET (Visual Studio, Rider ou a CLI). Vamos começar.
 
-![reconhecer texto árabe de imagem usando Aspose OCR](https://example.com/images/arabic-ocr.png "reconhecer texto árabe de imagem usando Aspose OCR")
-
 ## Pré‑requisitos
 
 | Requisito | Motivo |

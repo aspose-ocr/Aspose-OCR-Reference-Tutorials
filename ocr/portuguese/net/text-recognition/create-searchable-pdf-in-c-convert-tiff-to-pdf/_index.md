@@ -50,8 +50,6 @@ Sem serviços externos, sem ferramentas de linha de comando complicadas — apen
 
 É só isso. Nenhuma configuração extra necessária.
 
-![Exemplo de PDF pesquisável](https://example.com/create-searchable-pdf.png){: .align-center alt="Exemplo de PDF pesquisável"}
-
 ## Etapa 1 – Inicializar o OCR Engine (ocr engine c#)
 
 Antes de processar qualquer imagem, precisamos de uma instância de `OcrEngine`. Esse objeto contém todas as configurações de OCR e faz o trabalho pesado nos bastidores.

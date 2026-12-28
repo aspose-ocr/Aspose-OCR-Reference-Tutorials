@@ -281,4 +281,3 @@ Dzięki powyższemu kompletnemu przykładowi kodu możesz natychmiast przekszta�
 Następnie spróbuj rozbudować samouczek: dodaj spis treści, osadź oryginalne skany jako obrazy lub zintegrować model OCR specyficzny dla języka w książkach wielojęzycznych. Nie ma ograniczeń — powodzenia w kodowaniu!
 
 *Obraz ilustrujący przepływ pracy (alt text: “jak utworzyć epub ze zeskanowanego obrazu przy użyciu bibliotek Aspose OCR i ePub”)*  
-![jak utworzyć epub ze zeskanowanego obrazu przy użyciu bibliotek Aspose OCR i ePub](https://example.com/placeholder-image.png)

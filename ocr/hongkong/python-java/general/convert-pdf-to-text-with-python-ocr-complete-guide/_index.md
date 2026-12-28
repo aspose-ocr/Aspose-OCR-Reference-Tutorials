@@ -69,8 +69,6 @@ url: /zh-hant/python-java/general/convert-pdf-to-text-with-python-ocr-complete-g
 
 不需要繁雜的 GUI 工具，也不必手動複製——只要純程式碼，就能直接放入 CI 流程或桌面工具中使用。
 
-![使用 Python OCR 轉換 PDF 為文字](https://example.com/images/convert-pdf-to-text.png "使用 Python OCR 轉換 PDF 為文字")
-
 ## 前置需求
 
 在開始之前，請確保你已具備以下條件：

@@ -152,8 +152,6 @@ Console.WriteLine("Searchable PDF created.");
 
 خاصية `Binary` تحتفظ ببايتات PDF الخام. يمكنك أيضًا بثها مباشرةً إلى استجابة ويب إذا كنت تبني API.
 
-![مخطط يوضح تدفق تحويل OCR لإنشاء PDF قابل للبحث](https://example.com/ocr-flow.png "مخطط تدفق إجراء OCR على PDF")
-
 *Image alt text: Perform OCR on PDF flow diagram illustrating how a scanned PDF is turned into a searchable PDF.*
 
 ## حالات الحافة والنصائح العملية

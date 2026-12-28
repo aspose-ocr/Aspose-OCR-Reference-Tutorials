@@ -47,8 +47,6 @@ Si alguna vez has mirado una pila de PDFs escaneados y pensado, “Tiene que hab
 
 **Prerequisitos**: Python 3.8+, un entendimiento básico de `asyncio` o `concurrent.futures`, y una biblioteca OCR que exponga una clase `OcrEngine` similar a la del ejemplo (p. ej., Aspose.OCR, wrapper de Tesseract, o un wrapper personalizado). No se requiere una configuración pesada—simplemente instala la biblioteca y estarás listo.
 
-![extraer texto de PDFs de imágenes](https://example.com/placeholder.png "Captura de pantalla del resultado OCR – extraer texto de PDFs de imágenes")
-
 ## Extraer texto de PDFs de imágenes – Configuración del motor OCR
 
 Lo primero que necesitas es una instancia del motor OCR configurada para el idioma de tus documentos. En nuestro caso usaremos francés, pero puedes cambiarlo por cualquier idioma soportado.

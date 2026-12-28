@@ -190,8 +190,6 @@ public static class CyrillicOcrDemo
 
 Spusťte `CyrillicOcrDemo.RecognizeCyrillic();` z `Main()` a měli byste vidět extrahované cyrilické znaky vytištěné do konzole.
 
-![Příklad extrakce textu z obrázku](https://example.com/ocr-screenshot.png "Snímek obrazovky ukazující extrakci textu z obrázku pomocí Aspose OCR")
-
 *Text alt obrázku: “Snímek obrazovky ukazující extrakci textu z obrázku pomocí Aspose OCR”* – to splňuje požadavek na alt text obrázku pro primární klíčové slovo.
 
 ## Řešení běžných okrajových případů

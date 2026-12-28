@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Nahraďte `YOUR_DIRECTORY` skutečnou cestou ke složce. Pokud máte dynamickou sadu, můžete také použít `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` a výsledek vložit do seznamu. Klíčové je, že **extrahování textu z PNG** je jen otázka předání správných názvů souborů frontě.
 
-![Jak probíhá hromadné OCR workflow](https://example.com/placeholder.png "Diagram znázorňující, jak provádět hromadné OCR kolekce PNG souborů")
-
 *Popisek obrázku: diagram workflow hromadného OCR*
 
 ## C# OCR tutorial — konfigurace fronty rozpoznávání

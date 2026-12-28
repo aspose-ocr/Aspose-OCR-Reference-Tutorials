@@ -193,8 +193,6 @@ Puoi anche visualizzare i punteggi di confidenza ispezionando `result.Confidence
 
 Below is a quick snapshot of the console output you should expect after a successful run.
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *The image shows the console printing the recognized Kannada string.*
 
 ## Conclusion

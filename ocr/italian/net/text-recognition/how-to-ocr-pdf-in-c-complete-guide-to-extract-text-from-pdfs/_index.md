@@ -39,8 +39,6 @@ Ti sei mai chiesto **come fare OCR di PDF in C#** quando hai un contratto scansi
 
 Non sono necessarie librerie aggiuntive; Aspose gestisce sia il parsing del PDF sia l’OCR in background.  
 
-![Diagramma che mostra come un PDF scansionato viene trasformato in testo semplice – illustrazione del processo how to ocr pdf](https://example.com/ocr-pdf-diagram.png "diagramma how to ocr pdf")
-
 ## Passo 1: Inizializzare il motore OCR — Impostare lingua e opzioni  
 
 La prima cosa che facciamo è creare un’istanza di `OcrEngine` e indicargli quale lingua cercare. L’inglese è la più comune, ma Aspose supporta decine di lingue; basta sostituire `OcrLanguage.English` con quella di cui hai bisogno.

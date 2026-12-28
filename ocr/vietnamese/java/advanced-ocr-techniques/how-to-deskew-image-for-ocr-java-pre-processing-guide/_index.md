@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Mẹo chuyên nghiệp:** Nếu bạn làm việc với các tài liệu có thể bị lộn ngược, hãy bật cờ `setAutoRotate` trên `DeskewFilter` (có sẵn trong các phiên bản Aspose mới). Nó sẽ tự động lật 180° khi cần.
 
-![Sơ đồ hiển thị trước và sau khi quay – cách định khử (deskew) hình ảnh](https://example.com/deskew-diagram.png "ví dụ cách định khử (deskew) hình ảnh")
-
 *Văn bản thay thế hình ảnh: ví dụ cách định khử (deskew) hình ảnh*
 
 ---

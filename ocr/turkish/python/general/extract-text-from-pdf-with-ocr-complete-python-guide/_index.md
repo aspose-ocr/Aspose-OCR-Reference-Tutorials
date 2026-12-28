@@ -39,8 +39,6 @@ Bu neden önemli? Çünkü güven puanları düşük‑kaliteli sonuçları otom
 
 ---
 
-![Aspose OCR kullanarak PDF'den metin çıkarma](https://example.com/placeholder-image.jpg "pdf'den metin çıkarma")
-
 *Görsel alt metni: “Python'da Aspose OCR motoru kullanarak pdf'den metin çıkarma”*
 
 ## Adım 1 – Aspose OCR'yi Kurun ve İçe Aktarın

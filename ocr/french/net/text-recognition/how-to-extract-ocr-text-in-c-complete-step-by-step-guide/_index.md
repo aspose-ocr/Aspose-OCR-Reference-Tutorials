@@ -246,5 +246,3 @@ Vous venez d'apprendre **comment extraire du texte OCR** d'une image en utilisan
 Prêt pour l'étape suivante ? Essayez d'alimenter un lot de factures numérisées dans le même pipeline, expérimentez différents packs de langues, ou intégrez la sortie JSON dans une base de données consultable. Le ciel est la limite, et le code que vous venez d'écrire est la rampe de lancement.
 
 Si vous avez trouvé ce guide utile, n'hésitez pas à le partager avec vos collègues, à mettre une étoile au dépôt, ou à laisser un commentaire avec vos propres succès OCR. Bon codage !
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

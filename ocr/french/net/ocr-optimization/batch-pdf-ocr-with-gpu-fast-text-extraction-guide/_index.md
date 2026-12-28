@@ -229,8 +229,6 @@ Vous devriez voir les comptes de caractères et les fichiers `.txt` générés a
 
 ---
 
-![Diagramme de traitement OCR PDF par lot avec GPU](https://example.com/image.png "OCR PDF par lot avec GPU")
-
 *Texte alternatif de l’image : **Diagramme de traitement OCR PDF par lot avec GPU** montrant PDF → OCR GPU → Sortie texte.*
 
 ---

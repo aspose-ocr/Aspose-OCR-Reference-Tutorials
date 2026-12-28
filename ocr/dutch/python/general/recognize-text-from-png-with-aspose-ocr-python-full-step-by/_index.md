@@ -271,8 +271,6 @@ Heb je vragen over het omgaan met gekleurde achtergronden of meertalige document
 
 ---
 
-![recognize text from png example](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *Afbeelding toont een terminalvenster waarin het script de geëxtraheerde tekst van een PNG‑bestand afdrukt.*
 
 ## Wat moet je hierna leren?

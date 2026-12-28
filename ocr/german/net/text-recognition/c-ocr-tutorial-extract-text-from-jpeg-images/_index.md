@@ -37,8 +37,6 @@ In diesem Leitfaden geben wir dir eine komplette, sofort lauffähige Lösung. Du
 
 Das war’s. Wenn du Visual Studio bereits installiert hast, öffne ein neues Konsolen‑Projekt und du kannst sofort den Code einfügen.
 
-![c# OCR tutorial Beispiel, das ein Kassenbon‑Bild verarbeitet](https://example.com/placeholder.jpg "c# OCR tutorial Beispiel")
-
 *(Alt‑Text: c# OCR tutorial – Screenshot der OCR‑Engine, die ein Kassenbon‑Bild verarbeitet)*
 
 ## Schritt 1 – Erstelle und konfiguriere die OCR‑Engine (c# OCR tutorial Grundlagen)

@@ -304,8 +304,6 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 실험하고 파라미터를 조정해 보세요. 여러분의 발견을 공유해 주시면 좋겠습니다. 즐거운 코딩 되시고, 이미지가 언제나 깨끗한 검색 가능한 텍스트로 변환되길 바랍니다! 
 
-![이미지에서 OCR 워크플로우를 보여주는 다이어그램](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하여 보다 깊이 있게 활용할 수 있도록 도와줍니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 유용합니다.

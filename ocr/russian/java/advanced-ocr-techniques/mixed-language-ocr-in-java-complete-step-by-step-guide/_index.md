@@ -236,8 +236,6 @@ mixed-ocr-demo/
 
 Наличие полной структуры проекта в статье упрощает копирование её в IDE и мгновенный запуск.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Image alt text:* mixed language OCR example output – shows English and Malayalam text extracted from the same picture.
 
 ## Итоги и дальнейшие шаги

@@ -220,8 +220,6 @@ Deze snippet bewijst dat je echt **pdf naar doorzoekbaar** formaat converteert, 
 
 ## Voorbeeld afbeelding
 
-![**zoekbare pdf** voorbeeld dat vóór (gescand) en na (zoekbaar) toont](https://example.com/images/searchable-pdf.png "Zoekbare PDF maken met Aspose OCR")
-
 ---
 
 ## Volgende stappen & gerelateerde onderwerpen

@@ -175,8 +175,6 @@ Thank you for your business!
 
 ## 視覺摘要  
 
-![示例輸入圖像，顯示處理前的噪點 – 降低圖像噪點範例](https://example.com/images/noisy-scan.png "降低圖像噪點")
-
 [示例輸入圖像，顯示處理前的噪點 – 降低圖像噪點範例](https://example.com/images/noisy-scan.png "降低圖像噪點")
 
 上述 alt 文字包含 **主要關鍵字**，符合 SEO 要求，同時為無障礙使用者描述圖像。

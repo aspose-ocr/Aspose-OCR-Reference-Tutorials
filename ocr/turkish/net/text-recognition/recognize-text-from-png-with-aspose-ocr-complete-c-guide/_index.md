@@ -199,7 +199,6 @@ Thank you for your purchase!
 Eğer boş bir dize alırsanız, görüntülerin **tanınabilir metin** içerdiğini (net kontrast, bulanık bir işaret fotoğrafı değil) iki kez kontrol edin. Aspose OCR, yüksek kaliteli taramalarla en iyi çalışır—300 dpi veya daha yüksek düşünün.
 
 > **Image example**  
-> ![png'den metin tanıma örnek çıktısı](https://example.com/ocr-output.png "png'den metin tanıma – konsol çıktısı")
 
 ## Adım 4: **Tarama sayfalarından metin çıkarma** sırasında yaygın tuzaklar
 

@@ -49,8 +49,6 @@ That’s it. No extra OCR engines, no native DLLs, just a single NuGet reference
 
 Below we break the process into logical steps. Each step has a clear heading, a code snippet, and a short “why” paragraph so you understand the reasoning behind the call.
 
-![hogyan korrigáljuk a kép dőlését példa](https://example.com/deskew-demo.png "hogyan korrigáljuk a kép dőlését")
-
 ---
 
 ### 1. lépés: Az OCR motor beállítása

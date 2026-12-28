@@ -222,5 +222,3 @@ Chúng tôi đã trình bày **cách bật OCR** trong Java bằng Aspose, minh 
 Sẵn sàng cho bước tiếp theo? Hãy thử xử lý toàn bộ thư mục PNG, thử các gói ngôn ngữ khác nhau, hoặc đưa đầu ra OCR vào chỉ mục tìm kiếm. Khi đã nắm vững nền tảng, khả năng của bạn sẽ không giới hạn.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!  
-
-![hình minh họa cách bật OCR](https://example.com/placeholder-image.png "cách bật OCR trong Java với Aspose")

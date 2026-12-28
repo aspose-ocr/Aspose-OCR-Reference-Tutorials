@@ -159,8 +159,6 @@ W systemie Windows możesz zobaczyć coś takiego `C:\Users\you\AppData\Local\ai
 
 ## Podsumowanie wizualne
 
-![Diagram pokazujący, jak wyświetlić listę zbuforowanych modeli AI, pobrać ich nazwy i zlokalizować katalog pamięci podręcznej](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Diagram ilustrujący proces **wyświetlania listy zbuforowanych modeli AI** przy użyciu AI SDK w Pythonie.
 
 ---

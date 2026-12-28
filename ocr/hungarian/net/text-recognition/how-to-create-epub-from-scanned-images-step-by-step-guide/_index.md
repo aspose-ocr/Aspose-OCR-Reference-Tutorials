@@ -281,4 +281,3 @@ A fenti teljes kódmintával azonnal bármely olvasható beolvasást kereshető 
 Most próbáld meg bővíteni az útmutatót: adj hozzá tartalomjegyzéket, ágyazd be az eredeti beolvasásokat képként, vagy integrálj nyelvspecifikus OCR modellt többnyelvű könyvekhez. A lehetőségek végtelenek – jó kódolást!
 
 *Image illustrating the workflow (alt text: “hogyan készítsünk epub-ot beolvasott képből az Aspose OCR és ePub könyvtárak használatával”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

@@ -268,7 +268,6 @@ Tiếp theo? Hãy thử tích hợp đoạn mã này vào một microservice Spr
 
 Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn rõ nét!
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

@@ -237,5 +237,3 @@ Nous venons de démontrer une méthode propre, de bout en bout, pour **créer de
 Essayez, ajustez les paramètres selon votre matériel, et laissez les PDF recherchables faire le gros du travail pour vous. Bon codage !  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="Diagramme de création de PDF recherchable"}

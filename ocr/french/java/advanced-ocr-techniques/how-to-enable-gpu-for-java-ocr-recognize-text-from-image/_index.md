@@ -247,8 +247,6 @@ Essayez, ajustez le pré‑traitement d’image, et expérimentez avec les trait
 
 ---
 
-![Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "comment activer le gpu pour l'OCR Java")
-
 [Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "comment activer le gpu pour l'OCR Java")
 
 ---

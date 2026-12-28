@@ -53,8 +53,6 @@ pip install aspose-ocr-python-net
 
 现在，让我们开始吧。
 
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="使用 Aspose AI OCR 在 Python 中配置 OCR 模型路径"}
-
 ## 步骤 1：导入 Aspose AI OCR 助手 – 为后续做好准备
 
 首先需要将 `AsposeAI` 类引入作用域。该类封装了繁重的模型管理和后处理逻辑。

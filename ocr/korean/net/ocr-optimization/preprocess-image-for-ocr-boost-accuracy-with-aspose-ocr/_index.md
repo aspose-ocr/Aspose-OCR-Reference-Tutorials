@@ -136,8 +136,6 @@ Thank you for your business!
 
 ---
 
-![OCR용 이미지 전처리 예시](https://example.com/images/preprocess-ocr.png "OCR용 이미지 전처리 예시")
-
 *위 그림은 세 가지 필터 적용 전후의 스캔 페이지를 보여줍니다.*
 
 ## 스캔 파일의 잡음 제거 추가 팁

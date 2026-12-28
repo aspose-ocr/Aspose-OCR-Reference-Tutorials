@@ -198,8 +198,6 @@ if (amountMatch.Success)
 
 ## इमेज इल्युस्ट्रेशन
 
-![c# ocr tutorial PNG रसीद से हिंदी टेक्स्ट पढ़ रहा है](https://example.com/placeholder-image.png "c# ocr tutorial – PNG रसीद से टेक्स्ट पढ़ें")
-
 *स्क्रीनशॉट में OCR कन्वर्ज़न से पहले और बाद की हिंदी रसीद दिखायी गई है।*
 
 ---

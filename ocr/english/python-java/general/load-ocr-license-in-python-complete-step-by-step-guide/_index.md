@@ -181,8 +181,6 @@ Now you have a reusable helper that can **set license file** based on any runtim
 
 ## Visual Summary
 
-![Diagram showing how to load OCR license in Python and apply an updated license without restarting](https://example.com/images/load-ocr-license-diagram.png "Load OCR license workflow")
-
 *Alt text:* **Diagram showing how to load OCR license in Python** – the image outlines the flow from initial `set_license` call to applying an updated license and verifying validity.
 
 ---

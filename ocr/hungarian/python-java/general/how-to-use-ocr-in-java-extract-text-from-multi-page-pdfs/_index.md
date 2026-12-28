@@ -46,8 +46,6 @@ Ennyi – nincs extra OCR motor, nincs natív bináris, csak egy JAR és egy lic
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "Hogyan használjunk OCR-t Java-ban – a betöltés, felismerés és szöveg kimenet vizuális áttekintése")
-
 *Image alt text: hogyan használjunk OCR-t Java-ban – a betöltés, felismerés és szöveg kimenet vizuális áttekintése.*
 
 ---

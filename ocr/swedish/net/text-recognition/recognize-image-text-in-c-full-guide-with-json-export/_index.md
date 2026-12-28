@@ -240,5 +240,3 @@ Vad blir nästa steg? Prova att byta ut Aspose mot en annan motor (Tesseract, Mi
 Har du frågor om skalning, felhantering eller integration med Azure Functions? Lämna en kommentar eller kontakta mig på GitHub. Lycka till med kodandet, och må din OCR alltid vara skarp! 
 
 ---
-
-![Skärmdump av OCR JSON‑utdata – exempel på recognize image text](https://example.com/ocr-example.png "exempel på recognize image text")

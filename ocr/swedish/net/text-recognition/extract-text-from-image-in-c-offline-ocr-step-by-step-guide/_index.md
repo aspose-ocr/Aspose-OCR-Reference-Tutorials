@@ -179,8 +179,6 @@ Absolut. Inslå laddnings‑ och igenkänningslogiken i en `foreach (var file in
 
 ## Visuell översikt
 
-![Diagram som visar offline OCR‑flöde – extrahera text från bild → ladda bild för OCR → känna igen text från png → output‑text](https://example.com/ocr-flow.png "Arbetsflöde för att extrahera text från bild")
-
 *Illustrationen markerar de fyra huvudstegen som behandlas i den här guiden.*
 
 ## Slutsats

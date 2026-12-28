@@ -88,8 +88,6 @@ In this tutorial we’ll walk through a practical, end‑to‑end example using 
 
 If you’ve got those, let’s dive in.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
-
 *Image alt text: increase image contrast Java OCR example*
 
 ---

@@ -242,5 +242,3 @@ Co dál? Zkuste vyměnit Aspose za jiný engine (Tesseract, Microsoft OCR) a por
 Máte otázky ohledně škálování, zpracování chyb nebo integrace s Azure Functions? Zanechte komentář nebo mě kontaktujte na GitHubu. Šťastné kódování a ať je vaše OCR vždy ostrá! 
 
 ---
-
-![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")

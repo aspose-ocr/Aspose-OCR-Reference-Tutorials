@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### अपेक्षित आउटपुट
 
 प्रोग्राम चलाने पर एक पुष्टि संदेश प्रिंट होगा, और उत्पन्न `archived-document.pdf`:

@@ -203,5 +203,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 - `System.Drawing` または `ImageSharp` を使用した前処理（コントラスト、二値化）を試し、ノイズの多いスキャンで精度を向上させます。  
 
 質問や、うまく認識できない画像がありますか？ コメントを残してください。一緒にトラブルシューティングします。コーディングを楽しんで、画像を検索可能なテキストに変換しましょう！  
-
-![c# ocr チュートリアル：画像からアラビア語テキストを抽出](https://example.com/placeholder-image.jpg "c# ocr チュートリアル – 画像からアラビア語テキストを抽出")

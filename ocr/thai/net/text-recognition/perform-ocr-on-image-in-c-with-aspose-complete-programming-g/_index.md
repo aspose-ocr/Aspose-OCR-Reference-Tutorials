@@ -219,8 +219,6 @@ class JsonResultDemo
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงการไหลของข้อมูลจากไฟล์ภาพ → เครื่องยนต์ OCR → ผลลัพธ์ JSON → การจัดเก็บ ช่วยให้คุณเห็นว่าขั้นตอนแต่ละส่วนเข้ากับ pipeline ใหญ่ได้อย่างไร
 
-![แผนภาพการทำ OCR บนรูปภาพ](https://example.com/ocr-workflow.png "ทำ OCR บนรูปภาพ")
-
 *Alt text: แผนภาพแสดงวิธีทำ OCR บนรูปภาพด้วย Aspose OCR, แปลงเป็น JSON และบันทึกลงไฟล์*
 
 ## Extending the Example

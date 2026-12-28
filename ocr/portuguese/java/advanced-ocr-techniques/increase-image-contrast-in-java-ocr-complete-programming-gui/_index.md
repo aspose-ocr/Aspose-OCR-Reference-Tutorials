@@ -89,8 +89,6 @@ Neste tutorial, percorreremos um exemplo prático, de ponta a ponta, usando Aspo
 
 Se você tem esses requisitos, vamos mergulhar.
 
-![exemplo de aumento de contraste de imagem Java OCR](https://example.com/ocr-contrast.png "aumentar contraste da imagem")
-
 *Texto alternativo da imagem: exemplo de aumento de contraste de imagem Java OCR*
 
 ---

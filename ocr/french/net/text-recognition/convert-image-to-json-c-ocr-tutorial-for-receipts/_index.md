@@ -182,8 +182,6 @@ Si vous obtenez une erreur du type *401 Unauthorized*, vérifiez que votre clé 
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant le flux du fichier image → client OCR → réponse JSON → parsing personnalisé → sortie JSON finale](https://example.com/ocr-flow-diagram.png "convertir image en json")
-
 *Texte alternatif :* *diagramme du flux convertir image en json illustrant les étapes couvertes dans ce tutoriel.*
 
 ## Récapitulatif

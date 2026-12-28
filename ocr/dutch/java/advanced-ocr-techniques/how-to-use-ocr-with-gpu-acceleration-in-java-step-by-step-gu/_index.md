@@ -168,8 +168,6 @@ Nu je **tekstafbeelding herkennen** en **tekst uit PNG extraheren** onder de kni
 
 Heb je meer vragen over OCR, GPU‑versnelling of Aspose‑functies? Laat gerust een reactie achter of bekijk de officiële Aspose OCR‑documentatie voor diepere aanpassingsopties. Veel programmeerplezier! 🚀
 
-![hoe ocr te gebruiken diagram](https://example.com/images/ocr-gpu-diagram.png "hoe ocr te gebruiken diagram")
-
 ---
 
 **Laatst bijgewerkt:** 2026-09-18  

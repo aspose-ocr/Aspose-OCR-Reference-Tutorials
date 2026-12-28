@@ -166,8 +166,6 @@ This keeps memory usage low and still delivers the same **clean ai generated tex
 
 Below is a simple flow diagram illustrating the process from raw output to cleaned text.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text workflow
 
 ## Recap: Why This Matters

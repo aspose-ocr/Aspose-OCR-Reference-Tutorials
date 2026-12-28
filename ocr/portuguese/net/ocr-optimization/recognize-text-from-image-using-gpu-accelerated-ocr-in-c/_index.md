@@ -217,5 +217,3 @@ Agora você sabe como **reconhecer texto de imagem** usando um pipeline **OCR ac
 Próximos passos? Experimente encadear este código com um gerador de PDF para criar PDFs pesquisáveis, ou alimente as strings extraídas em um pipeline de processamento de linguagem natural. Você também pode experimentar `GpuMode.Auto` para tornar seu aplicativo adaptável a ambientes sem GPU.
 
 Happy coding, and may your OCR runs be lightning‑quick! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

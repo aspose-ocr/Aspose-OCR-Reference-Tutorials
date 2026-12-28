@@ -166,8 +166,6 @@ Absolut. Verpacken Sie die Lade‑ und Erkennungslogik in eine `foreach (var fil
 
 ## Visuelle Übersicht
 
-![Diagramm, das den Offline-OCR‑Ablauf zeigt – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Workflow zum Extrahieren von Text aus Bild")
-
 *Die Abbildung hebt die vier Hauptphasen hervor, die in diesem Leitfaden behandelt werden.*
 
 ## Fazit

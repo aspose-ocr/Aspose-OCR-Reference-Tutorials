@@ -37,8 +37,6 @@ Los requisitos previos son mínimos: Python 3.8+, una biblioteca Aspose OCR 
 
 ---
 
-![Extraer texto de PDF usando Aspose OCR](https://example.com/placeholder-image.jpg "extraer texto de pdf")
-
 *Texto alternativo de la imagen: “extraer texto de pdf usando el motor Aspose OCR en Python”*
 
 ## Paso 1 – Instalar e Importar Aspose OCR

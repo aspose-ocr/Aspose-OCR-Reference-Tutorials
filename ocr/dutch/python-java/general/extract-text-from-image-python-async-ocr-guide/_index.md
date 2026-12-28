@@ -37,8 +37,6 @@ Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 
 Er zijn geen extra systeemafhankelijkheden nodig; Aspose OCR bundelt alles wat je nodig hebt.
 
-![Diagram die async OCR‑stroom toont – tekst uit afbeelding halen met python](https://example.com/async-ocr-diagram.png "async OCR‑stroom – tekst uit afbeelding halen met python")
-
 ## Stap 1 – De asynchrone hulpfunctie instellen  
 
 Het hart van de oplossing is een `async`‑functie die een afbeelding laadt, OCR start en vervolgens wacht op het resultaat. Door de functie asynchroon te houden, kun je andere coroutines (bijv. meer bestanden downloaden) uitvoeren terwijl de OCR‑engine op de achtergrond werkt.

@@ -217,5 +217,3 @@ Bây giờ bạn đã biết cách **nhận dạng văn bản từ hình ảnh**
 Bước tiếp theo? Hãy thử kết hợp đoạn mã này với một trình tạo PDF để tạo các PDF có thể tìm kiếm, hoặc đưa các chuỗi đã trích xuất vào một pipeline xử lý ngôn ngữ tự nhiên. Bạn cũng có thể thử `GpuMode.Auto` để ứng dụng của mình thích nghi với môi trường không có GPU.
 
 Chúc lập trình vui vẻ, và chúc các lần chạy OCR của bạn luôn nhanh như chớp!
-
-![ví dụ nhận dạng văn bản từ hình ảnh](https://example.com/ocr-demo.png "nhận dạng văn bản từ hình ảnh bằng OCR tăng tốc GPU")

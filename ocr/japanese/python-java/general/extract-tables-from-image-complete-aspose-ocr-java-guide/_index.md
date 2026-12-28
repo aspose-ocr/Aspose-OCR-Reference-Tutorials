@@ -234,6 +234,4 @@ public class TableExtractor {
 
 低解像度のレシート処理やバッチ処理へのスケールに関する質問があれば、下のコメント欄に投稿してください。ハッピーコーディング！
 
-![画像からテーブルを抽出する例](https://example.com/assets/extract-tables-from-image.png "画像からテーブルを抽出 – サンプル出力")
-
 ---

@@ -48,8 +48,6 @@ Ha már valaha is egy csomó beolvasott PDF-et néztél, és azt gondoltad: „B
 
 **Előfeltételek**: Python 3.8+, alapvető ismeretek az `asyncio`‑ról vagy a `concurrent.futures`‑ről, valamint egy OCR könyvtár, amely egy példához hasonló `OcrEngine` osztályt biztosít (pl. Aspose.OCR, Tesseract wrapper, vagy egy egyedi wrapper). Nehéz beállításra nincs szükség – csak telepítsd a könyvtárat, és már indulhatsz.
 
-![szöveg kinyerése képek PDF-ből](https://example.com/placeholder.png "OCR kimenet képernyőképe – szöveg kinyerése képek PDF-ből")
-
 ## Képek PDF-ből szöveg kinyerése – OCR motor beállítása
 
 Az első dolog, amire szükséged van, egy OCR motor példány, amely a dokumentumaid nyelvére van konfigurálva. A példában franciát használunk, de bármely támogatott nyelvre cserélheted.

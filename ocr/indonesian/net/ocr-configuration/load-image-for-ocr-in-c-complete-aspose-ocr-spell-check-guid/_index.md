@@ -41,8 +41,6 @@ Berikut faktanya: solusi sebenarnya cukup sederhana setelah Anda memahami dua ko
 
 Itu saja. Tidak ada SDK tambahan, tidak ada kunci cloud—hanya dua paket NuGet dan sebuah gambar.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: contoh load image for ocr menampilkan gambar struk yang sedang diproses.*
 
 ## Langkah 1: Memuat Gambar untuk OCR

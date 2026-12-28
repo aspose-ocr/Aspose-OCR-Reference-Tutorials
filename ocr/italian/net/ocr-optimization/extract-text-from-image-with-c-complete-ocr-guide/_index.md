@@ -41,8 +41,6 @@ Questo è tutto. Nessuna libreria aggiuntiva, nessun framework di elaborazione i
 
 ---
 
-![Diagramma che mostra la pipeline OCR – carica immagine, preelabora, riconosci, output testo](https://example.com/ocr-pipeline.png "estrarre testo da immagine usando Aspose OCR")
-
 *Testo alternativo dell'immagine: illustrazione della pipeline Aspose OCR per estrarre testo da immagine.*
 
 ## Passo 1 – Carica immagine per OCR

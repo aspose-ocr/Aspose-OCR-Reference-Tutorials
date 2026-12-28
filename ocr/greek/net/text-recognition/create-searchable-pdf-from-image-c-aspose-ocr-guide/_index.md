@@ -216,8 +216,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## Οπτικό αποτέλεσμα
 
-![PDF με δυνατότητα αναζήτησης δημιουργημένο με Aspose OCR – δημιουργία PDF με δυνατότητα αναζήτησης](https://example.com/images/searchable-pdf.png)
-
 *Το παραπάνω στιγμιότυπο δείχνει ένα PDF όπου η εικόνα είναι ορατή, αλλά το στρώμα κειμένου μπορεί να αναζητηθεί.*
 
 ## Συμπέρασμα

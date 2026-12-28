@@ -62,8 +62,6 @@ url: /java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-gu
 
 If you’ve ever needed to **extract text from png** files but weren’t sure how to scale the operation beyond a handful of pictures, you’re in the right place. Many developers start with a single‑image OCR call and quickly hit performance walls when the folder grows to dozens or hundreds of files. With Aspose OCR for Java you can spin up a robust batch OCR pipeline that walks a directory, filters only the image types you care about, runs recognition in parallel, and returns the results in the same order as the source files. By the end of this guide you’ll have a ready‑to‑drop Java snippet that handles **batch OCR processing** reliably and efficiently.
 
-![Convert images to text example](https://example.com/convert-images-to-text.png "Screenshot of Java console output showing converted text from PNG files")
-
 ## Quick answers
 - **What library handles OCR?** Aspose OCR for Java.
 - **Can I process PNG and JPG together?** Yes – the sample filters both extensions.

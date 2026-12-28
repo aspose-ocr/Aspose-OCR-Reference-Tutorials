@@ -209,8 +209,6 @@ You should see the language code followed by the extracted text, just like the s
 
 ## Visual Overview
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* automatic language detection example output showing detected language code and extracted multilingual text.
 
 ---

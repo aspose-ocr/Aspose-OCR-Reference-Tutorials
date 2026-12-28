@@ -222,5 +222,3 @@ Deze **c# ocr tutorial** laat je zien hoe je:
 Al dit is haalbaar met slechts een handvol regels, een gratis Aspose.OCR‑proefversie, en de bovenstaande code. Probeer het, pas de talenlijst aan, en je hebt binnen enkele minuten een productie‑klare OCR‑pipeline.
 
 ---
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

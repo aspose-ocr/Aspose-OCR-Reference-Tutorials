@@ -186,5 +186,3 @@ Heb je een stapel facturen? Plaats de methode in een lus, wijs een map aan, en l
 ---
 
 *Klaar om een stap hoger te gaan?* Probeer een watermerk toe te voegen, metadata in te sluiten, of zelfs meerdere OCR‑verwerkte PDF’s aan elkaar te plakken. De Aspose‑suite biedt talloze extensies—verken de docs en houd het momentum vast. Happy coding!
-
-![Create searchable PDF from image example screenshot](https://example.com/images/create-searchable-pdf.png "create searchable pdf example")

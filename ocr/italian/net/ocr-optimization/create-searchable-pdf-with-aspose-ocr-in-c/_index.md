@@ -223,8 +223,6 @@ Questo frammento dimostra che hai davvero **convertito pdf in formato ricercabil
 
 ## Esempio Immagine
 
-![Esempio di output PDF ricercabile](https://example.com/images/searchable-pdf.png "Crea PDF ricercabile usando Aspose OCR")
-
 *Testo alternativo:* **esempio di creazione PDF ricercabile** che mostra la vista prima (scansionata) e dopo (ricercabile).
 
 ---

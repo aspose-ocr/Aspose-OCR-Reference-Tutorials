@@ -44,8 +44,6 @@ Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama hangi kütüph
 
 Yoğun kurulum yok, harici hizmet yok, sadece birkaç NuGet paketi.
 
-![C# kullanarak görüntüden metin çıkarma](https://example.com/assets/ocr-sample.png)
-
 *Alt metin: Aspose OCR ile C# kullanarak görüntüden metin çıkarma*
 
 ## Adım 1: İşlemek İstediğiniz Görüntüyü Yükleyin  

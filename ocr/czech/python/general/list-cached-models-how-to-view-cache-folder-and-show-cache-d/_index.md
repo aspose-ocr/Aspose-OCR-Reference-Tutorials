@@ -198,8 +198,6 @@ Spusťte jej a okamžitě uvidíte jak seznam uložených modelů **a** umístě
 
 ## Visual Overview
 
-![snímek obrazovky list cached models](https://example.com/images/list-cached-models.png "list cached models – výstup v konzoli zobrazující modely a cestu ke cache")
-
 *Alt text:* *list cached models – výstup v konzoli zobrazující názvy uložených modelů a cestu k adresáři cache.*
 
 ## Conclusion

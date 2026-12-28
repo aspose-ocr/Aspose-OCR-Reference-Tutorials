@@ -197,8 +197,6 @@ Bu fikirlerin her biri, **ocr image to pdf**, **recognize text from image** ve *
 
 ---
 
-![Tarama görüntüsünden → OCR motoruna → gömülü fontlarla PDF/A‑2b'ye akışı gösteren diyagram](https://example.com/flow-diagram.png "aranabilir pdf iş akışı")
-
 *Görsel alt metni: aranabilir pdf iş akışı diyagramı, OCR, font gömme ve PDF/A‑2b çıktısını gösterir.*
 
 ---

@@ -70,8 +70,6 @@ Before we start, make sure you have:
 
 That’s it—no heavy dependencies, no GPU magic, just plain Python.
 
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
-
 *Alt text: extract text from images demo screenshot*
 
 ## Step 1 – Set Up the OCR Engine (Primary Keyword in Action)

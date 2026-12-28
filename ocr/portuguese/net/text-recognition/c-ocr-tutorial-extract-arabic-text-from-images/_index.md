@@ -227,5 +227,3 @@ Agora você tem uma base sólida para tarefas de **reconhecer texto em imagem** 
 Tem perguntas ou uma imagem complicada que se recusa a cooperar? Deixe um comentário, e vamos solucionar juntos. Boa codificação e aproveite transformar imagens em texto pesquisável!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")

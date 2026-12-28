@@ -198,5 +198,3 @@ Vous savez maintenant **comment exécuter l'OCR** sur n’importe quelle image, 
 Prêt pour le prochain défi ? Essayez d’intégrer **extraction de texte depuis l’image** dans une base de données interrogeable, ou expérimentez des règles de post‑traitement personnalisées adaptées à votre domaine. Le ciel est la limite, et avec le bon pipeline, vous verrez rarement une faute passer inaperçue.
 
 Bon codage ! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

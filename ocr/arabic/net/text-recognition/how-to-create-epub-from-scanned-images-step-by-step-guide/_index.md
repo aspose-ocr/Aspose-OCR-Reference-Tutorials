@@ -282,4 +282,3 @@ epubBook.Chapters.Add(imgChapter);
 --- 
 
 *صورة توضح سير العمل (نص بديل: “كيفية إنشاء epub من صورة ممسوحة باستخدام مكتبات Aspose OCR و ePub”)*
-![كيفية إنشاء epub من صورة ممسوحة باستخدام مكتبات Aspose OCR و ePub](https://example.com/placeholder-image.png)

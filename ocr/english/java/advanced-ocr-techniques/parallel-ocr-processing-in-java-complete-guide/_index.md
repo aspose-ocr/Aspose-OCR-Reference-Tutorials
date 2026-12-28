@@ -62,8 +62,6 @@ No external services, no hidden magic—just pure Java code you can run today.
 
 ---
 
-![Diagram of parallel OCR processing architecture](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
-
 *Alt text: Parallel OCR processing architecture diagram illustrating multiple threads handling pages of a TIFF image.*
 
 ## Prerequisites

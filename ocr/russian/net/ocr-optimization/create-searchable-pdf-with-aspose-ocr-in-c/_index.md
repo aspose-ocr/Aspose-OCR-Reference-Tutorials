@@ -223,8 +223,6 @@ else
 
 ## Пример изображения
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt text:* **create searchable pdf** пример, показывающий до (скан) и после (поисковый) вид.
 
 ---

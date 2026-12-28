@@ -168,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Alább egy gyors előtte‑utána illusztráció (a tényleges kimenet eltérhet).
 
-![OCR végrehajtása képen eredmény](https://example.com/ocr-before-after.png "OCR végrehajtása képen – előfeldolgozott vs eredeti")
-
 *Alt szöveg:* “OCR végrehajtása képen – az eredeti zajos beolvasás és az OCR-re előkészített előfeldolgozott verzió összehasonlítása”.
 
 ---

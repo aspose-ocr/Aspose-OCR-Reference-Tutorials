@@ -183,8 +183,6 @@ Ahora dispones de un ayudante reutilizable que puede **establecer el archivo de 
 
 ## Resumen visual
 
-![Diagrama que muestra cómo cargar la licencia OCR en Python y aplicar una licencia actualizada sin reiniciar](https://example.com/images/load-ocr-license-diagram.png "Flujo de carga de licencia OCR")
-
 *Texto alternativo:* **Diagrama que muestra cómo cargar la licencia OCR en Python** – la imagen describe el flujo desde la llamada inicial a `set_license` hasta la aplicación de una licencia actualizada y la verificación de su validez.
 
 ---

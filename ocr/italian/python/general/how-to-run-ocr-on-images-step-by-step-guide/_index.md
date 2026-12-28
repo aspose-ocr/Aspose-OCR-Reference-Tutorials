@@ -196,5 +196,3 @@ Ora sai **come eseguire OCR** su qualsiasi immagine, dal caricamento all'estrazi
 Pronto per la prossima sfida? Prova a integrare **estrazione di testo da immagine** in un database ricercabile, o sperimenta regole di post‑processing personalizzate per il tuo dominio. Il cielo è il limite, e con la pipeline giusta difficilmente un errore di battitura ti sfuggirà.
 
 Buon coding! 🚀
-
-![esempio di come eseguire OCR](https://example.com/ocr-demo.png "esempio di come eseguire OCR")

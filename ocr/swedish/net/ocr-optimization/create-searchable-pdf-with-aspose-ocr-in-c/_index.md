@@ -222,8 +222,6 @@ Detta kodstycke bevisar att du verkligen **konverterar pdf till sökbar** format
 
 ## Bildexempel
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt‑text:* **create searchable pdf**‑exempel som visar före (skannad) och efter (sökbar) vy.
 
 ---

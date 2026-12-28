@@ -45,8 +45,6 @@ url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-oc
 
 以下我們將流程拆分為邏輯步驟。每個步驟都有清晰的標題、程式碼片段，以及簡短的「為什麼」說明，讓你了解呼叫背後的原因。
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image")
-
 ---
 
 ### 步驟 1：設定 OCR 引擎

@@ -203,4 +203,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![अरबी टेक्स्ट को पहचानने का उदाहरण](https://example.com/arabic-ocr.png "एक्शन में अरबी OCR दिखाते हुए स्क्रीनशॉट")

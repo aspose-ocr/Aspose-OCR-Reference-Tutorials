@@ -61,8 +61,6 @@ Bu kılavuzda, **OCR için görüntü yükleme**, bu yüklemeyi **akıştan OCR 
 
 **Önkoşullar**: .NET 6 veya üzeri, Visual Studio 2022 (veya VS Code) ve bir Aspose.OCR lisansı (ücretsiz deneme sürümü test için yeterlidir). Bunlara sahipseniz, başlayalım.
 
-![görüntüden metin tanıma iş akışı diyagramı](https://example.com/ocr-workflow.png "görüntüden metin tanıma iş akışı")
-
 ## ASP.NET Core’da Görüntüden Metin Tanıma Nasıl Yapılır
 
 Çözümün kalbi tek bir denetleyicide bulunur. Aşağıda **tam, çalıştırılabilir kod** yer alıyor; her import, her `using` yönergesi ve her async çağrı dahil, böylece yeni bir ASP.NET Core Web API projesine doğrudan kopyalayıp yapıştırabilirsiniz.

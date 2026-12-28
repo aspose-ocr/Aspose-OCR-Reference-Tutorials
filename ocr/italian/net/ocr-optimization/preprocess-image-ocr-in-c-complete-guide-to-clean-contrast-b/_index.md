@@ -223,4 +223,3 @@ Buon coding, e che i tuoi risultati OCR siano cristallini!
 ---
 
 *Immagine che illustra la pipeline di preprocessing*  
-![flusso di lavoro preprocess image OCR](https://example.com/ocr-workflow.png "flusso di lavoro preprocess image OCR")

@@ -41,8 +41,6 @@ C’est tout. Pas de bibliothèques supplémentaires, pas de frameworks de trait
 
 ---
 
-![Diagramme montrant le pipeline OCR – charger l'image, prétraiter, reconnaître, produire le texte](https://example.com/ocr-pipeline.png "extraire du texte d'une image avec Aspose OCR")
-
 *Texte alternatif de l'image : illustration du pipeline Aspose OCR pour extraire du texte d'une image.*
 
 ## Étape 1 – Charger l'image pour l'OCR

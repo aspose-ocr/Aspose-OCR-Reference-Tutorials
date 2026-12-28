@@ -217,5 +217,3 @@ Tutorial **c# ocr tutorial** ini menunjukkan cara:
 - Secara opsional menulis PDF yang dapat dicari (**image to pdf ocr**).  
 
 Semua itu dapat dicapai dengan hanya beberapa baris kode, versi percobaan Aspose.OCR gratis, dan kode di atas. Cobalah, sesuaikan daftar bahasa, dan Anda akan memiliki pipeline OCR siap produksi dalam hitungan menit.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

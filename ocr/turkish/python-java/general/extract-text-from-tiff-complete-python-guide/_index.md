@@ -246,6 +246,4 @@ Python ve Aspose OCR kullanarak **TIFF'ten metin çıkarma** için ihtiyacınız
 
 Ölçekleme, lisanslama veya bulut depolama entegrasyonu hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar! 
 
-![TIFF dosyasından çıkarılan metne kadar OCR akışını gösteren diyagram](https://example.com/placeholder-image.png "Python kullanarak TIFF'ten metin çıkarma")
-
 *Görsel alt metni: Python kullanarak TIFF'ten metin çıkarma*

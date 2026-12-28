@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### Expected Output
 
 프로그램을 실행하면 확인 메시지가 출력되고, 생성된 `archived-document.pdf`는 다음을 만족합니다:

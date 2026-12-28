@@ -191,8 +191,6 @@ public static class CyrillicOcrDemo
 
 `Main()` から `CyrillicOcrDemo.RecognizeCyrillic();` を呼び出すと、抽出されたキリル文字がコンソールに表示されます。
 
-![画像からテキストを抽出する例](https://example.com/ocr-screenshot.png "Aspose OCR を使用した画像からテキストを抽出するスクリーンショット")
-
 *画像の代替テキスト: “Aspose OCR を使用した画像からテキストを抽出するスクリーンショット”* – これで主要キーワードに対する画像 alt 要件を満たしています。
 
 ## 一般的なエッジケースの対処

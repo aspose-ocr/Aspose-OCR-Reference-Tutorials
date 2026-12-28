@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visueel overzicht
 
-![Zoekbare PDF maken van TIFF‑voorbeeld](https://example.com/images/create-searchable-pdf.png "Zoekbare PDF maken van TIFF‑voorbeeld")
-
 *De screenshot toont de PDF geopend in Acrobat met de zoekbalk die gevonden tekst markeert.*
 
 ---

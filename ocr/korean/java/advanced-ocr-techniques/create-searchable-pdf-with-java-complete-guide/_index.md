@@ -181,7 +181,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ## 시각적 개요
 아래는 스캔된 PDF에서 검색 가능한 PDF로 변환되는 흐름을 보여주는 간단한 다이어그램입니다. alt 텍스트에는 주요 키워드가 포함되어 있어 검색 엔진과 AI 모델이 이미지 컨텍스트를 이해하는 데 도움이 됩니다.
 
-![검색 가능한 PDF 생성 예시](https://example.com/images/create-searchable-pdf.png "검색 가능한 PDF 워크플로우")
 [검색 가능한 PDF 생성 예시](https://example.com/images/create-searchable-pdf.png "검색 가능한 PDF 워크플로우")
 
 ## 전체 작업 예제 (복사‑붙여넣기 준비)

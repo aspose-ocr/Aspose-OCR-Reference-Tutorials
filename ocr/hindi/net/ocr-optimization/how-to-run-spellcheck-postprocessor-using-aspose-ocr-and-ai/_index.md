@@ -75,8 +75,6 @@ url: /hi/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 
 आप एक runnable कंसोल एप्लिकेशन के साथ समाप्त करेंगे जो सुधारा गया OCR टेक्स्ट कंसोल में प्रिंट करता है।
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Aspose OCR का उपयोग करके OCR परिणामों पर स्पेलचेक पोस्टप्रोसेसर चलाने का आरेख"}
-
 ## Step 1: आवश्यक NuGet पैकेज इंस्टॉल करें
 
 टर्मिनल में अपने प्रोजेक्ट फ़ोल्डर को खोलें और चलाएँ:

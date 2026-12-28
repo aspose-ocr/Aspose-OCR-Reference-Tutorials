@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![przykład rozpoznawania tekstu na obrazie](https://example.com/ocr-demo.png "Zrzut ekranu konsoli OCR pokazujący wynik rozpoznawania tekstu na obrazie")
-
 *Alt text:* **wynik rozpoznawania tekstu na obrazie** z aplikacji konsolowej C# OCR.
 
 ---

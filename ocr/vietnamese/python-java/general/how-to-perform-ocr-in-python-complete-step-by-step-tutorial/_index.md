@@ -41,8 +41,6 @@ Trong tutorial này chúng ta sẽ đi qua một ví dụ thực hành cho thấ
 
 ---  
 
-![ví dụ cách thực hiện OCR](https://example.com/ocr-demo.png "cách thực hiện OCR trong Python – văn bản đã nhận dạng hiển thị")  
-
 *Văn bản thay thế hình ảnh: cách thực hiện OCR trong Python – mẫu kết quả*  
 
 ## Bước 1 – Kích Hoạt Giấy Phép Dùng Thử (Không Cần Đường Dẫn Tệp)  

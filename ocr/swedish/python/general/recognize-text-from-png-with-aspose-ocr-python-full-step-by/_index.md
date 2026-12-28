@@ -268,8 +268,6 @@ Vad blir nästa? Prova att föra OCR‑utdata in i en naturlig språk‑pipeline
 
 Har du frågor om att hantera färgade bakgrunder eller flerspråkiga dokument? Lämna en kommentar nedan, och lycka till med kodandet!
 
-![exempel på att känna igen text från png](https://example.com/ocr-png-screenshot.png "igenkänna text från png")
-
 *Bilden visar ett terminalfönster där skriptet skriver ut den extraherade texten från en PNG-fil.*
 
 ## Vad bör du lära dig härnäst?

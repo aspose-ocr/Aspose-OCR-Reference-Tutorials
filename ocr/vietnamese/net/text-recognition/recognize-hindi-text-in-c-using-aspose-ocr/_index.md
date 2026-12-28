@@ -161,8 +161,6 @@ Lưu, biên dịch (`dotnet build`), và chạy (`dotnet run`). Console sẽ in 
 
 ## Tổng quan trực quan (tùy chọn)
 
-![sơ đồ luồng nhận dạng văn bản hindi](https://example.com/recognize-hindi-text-diagram.png "Sơ đồ hiển thị luồng nhận dạng văn bản Hindi bằng Aspose OCR")
-
 *Văn bản thay thế:* *sơ đồ luồng nhận dạng văn bản hindi* – hình ảnh minh họa việc khởi tạo engine, cài đặt ngôn ngữ, tải tài nguyên, và trích xuất văn bản.
 
 ## Những khó khăn thường gặp & cách tránh

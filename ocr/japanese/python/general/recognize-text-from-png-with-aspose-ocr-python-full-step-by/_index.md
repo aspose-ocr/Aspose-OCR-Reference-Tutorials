@@ -265,8 +265,6 @@ You now have a robust, end‑to‑end method to **recognize text from png** usin
 
 カラー背景やマルチ言語ドキュメントの取り扱いについて質問がありますか？ 以下にコメントを残してください。ハッピーコーディング！
 
-![PNG からテキストを認識する例](https://example.com/ocr-png-screenshot.png "PNG からテキストを認識")
-
 *画像は、スクリプトが PNG ファイルから抽出したテキストを端末ウィンドウに出力している様子を示しています。*
 
 ## 次に学ぶべきことは？

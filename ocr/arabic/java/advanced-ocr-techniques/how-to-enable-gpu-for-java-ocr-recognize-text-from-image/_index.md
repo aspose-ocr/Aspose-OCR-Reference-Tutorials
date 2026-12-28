@@ -244,8 +244,6 @@ public class GpuOcrDemo {
 
 ---
 
-![مخطط يوضح خط أنابيب OCR مع تسريع GPU – كيفية تمكين GPU لـ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "كيفية تمكين GPU لـ Java OCR")
-
 [مخطط يوضح خط أنابيب OCR مع تسريع GPU – كيفية تمكين GPU لـ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "كيفية تمكين GPU لـ Java OCR")
 
 ---

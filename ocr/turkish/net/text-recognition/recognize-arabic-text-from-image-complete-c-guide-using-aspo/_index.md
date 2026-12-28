@@ -77,8 +77,6 @@ Bu öğreticide, Aspose OCR ile **görselden Arapça metni tanıma** yöntemini 
 
 OCR konusunda önceden deneyim gerekmez; sadece C#'a temel bir anlayış ve bir .NET geliştirme ortamı (Visual Studio, Rider veya CLI) yeterlidir. Hadi başlayalım.
 
-![Aspose OCR kullanarak görselden Arapça metni tanıma](https://example.com/images/arabic-ocr.png "Aspose OCR kullanarak görselden Arapça metni tanıma")
-
 ## Önkoşullar
 
 | Gereksinim | Sebep |

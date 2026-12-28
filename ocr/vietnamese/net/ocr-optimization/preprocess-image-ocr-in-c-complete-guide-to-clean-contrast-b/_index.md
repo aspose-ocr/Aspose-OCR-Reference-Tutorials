@@ -199,4 +199,3 @@ Bước tiếp theo? Hãy thử thay `DenoiseFilter` bằng `GaussianBlurFilter`
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ trong suốt như pha lê!  
 
 *Hình ảnh minh họa quy trình tiền xử lý OCR*  
-![quy trình tiền xử lý OCR hình ảnh](https://example.com/ocr-workflow.png "quy trình tiền xử lý OCR hình ảnh")

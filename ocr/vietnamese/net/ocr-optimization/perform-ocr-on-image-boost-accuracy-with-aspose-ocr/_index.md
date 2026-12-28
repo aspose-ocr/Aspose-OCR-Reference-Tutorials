@@ -154,8 +154,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Dưới đây là một minh họa nhanh trước‑và‑sau (kết quả thực tế của bạn có thể khác).
 
-![Kết quả thực hiện OCR trên hình ảnh](https://example.com/ocr-before-after.png "Thực hiện OCR trên Hình ảnh – tiền xử lý so với gốc")
-
 *Alt text:* “Thực hiện OCR trên Hình ảnh – so sánh bản scan nhiễu gốc và phiên bản đã tiền xử lý sẵn sàng cho OCR”.
 
 ## ## Tổng kết: Ví dụ Hoạt động Đầy đủ

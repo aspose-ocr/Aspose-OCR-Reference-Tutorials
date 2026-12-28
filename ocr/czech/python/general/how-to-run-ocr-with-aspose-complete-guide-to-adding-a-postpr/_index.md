@@ -240,5 +240,3 @@ Odtud můžete dále zkoumat:
 - Škálovat řešení pomocí fronty pro dávkové zpracování tisíců obrázků.  
 
 Vyzkoušejte to, upravte parametry a nechte AI udělat těžkou práci pro vaše OCR projekty. Šťastné kódování!  
-
-![Diagram znázorňující OCR engine, který přijímá obrázek, poté předává surové výsledky AI post‑processoru a nakonec výstupuje opravený text – jak spustit OCR s Aspose a post‑process](https://example.com/ocr-postprocess-diagram.png)

@@ -226,5 +226,3 @@ Sie haben nun eine solide Basis für **recognize image text**‑Aufgaben – sei
 - Experimentieren Sie mit Vorverarbeitung (Kontrast, Binarisierung) mittels `System.Drawing` oder `ImageSharp`, um die Genauigkeit bei verrauschten Scans zu erhöhen.
 
 Haben Sie Fragen oder ein kniffliges Bild, das nicht mitarbeiten will? Hinterlassen Sie einen Kommentar, und wir lösen das Problem gemeinsam. Viel Spaß beim Programmieren und beim Umwandeln von Bildern in durchsuchbaren Text!  
-
-![c# ocr tutorial extrahiert arabischen Text aus Bild](https://example.com/placeholder-image.jpg "c# ocr tutorial – arabischen Text aus Bild extrahieren")

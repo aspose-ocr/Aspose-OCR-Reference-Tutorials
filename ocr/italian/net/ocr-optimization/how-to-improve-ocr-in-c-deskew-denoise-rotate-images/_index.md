@@ -177,8 +177,6 @@ Ora hai un **esempio c# ocr** completo che non solo migliora la precisione ma si
 
 Di seguito trovi un diagramma rapido che illustra il flusso dall'immagine grezza al testo pulito.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Testo alternativo*: **esempio di come migliorare l'OCR – diagramma di flusso della pre‑elaborazione che mostra i passaggi di deskew e denoise**
 
 ## Domande frequenti

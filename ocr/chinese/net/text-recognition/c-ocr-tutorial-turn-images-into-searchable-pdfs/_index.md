@@ -218,5 +218,3 @@ dotnet run
 只需几行代码、一个免费 Aspose.OCR 试用版，即可实现上述全部功能。动手试一试，调整语言列表，你将在几分钟内拥有生产就绪的 OCR 流水线。
 
 ---
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

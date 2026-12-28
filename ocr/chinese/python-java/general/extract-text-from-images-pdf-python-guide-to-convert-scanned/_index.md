@@ -44,8 +44,6 @@ url: /zh/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 
 **先决条件**：Python 3.8+、对 `asyncio` 或 `concurrent.futures` 有基本了解，以及一个提供类似 `OcrEngine` 类的 OCR 库（如 Aspose.OCR、Tesseract 包装器或自定义包装器）。无需繁重的配置——只需安装库即可开始。
 
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
-
 ## 从图片 PDF 中提取文本 – 设置 OCR 引擎
 
 首先需要一个已为文档语言配置好的 OCR 引擎实例。本例使用法语，你可以替换为任何受支持的语言。

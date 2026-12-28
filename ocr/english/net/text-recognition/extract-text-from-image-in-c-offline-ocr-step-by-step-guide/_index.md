@@ -174,8 +174,6 @@ Absolutely. Wrap the loading and recognition logic in a `foreach (var file in Di
 
 ## Visual Overview
 
-![Diagram showing offline OCR flow – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *The illustration highlights the four main stages covered in this guide.*
 
 ## Conclusion

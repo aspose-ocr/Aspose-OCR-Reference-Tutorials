@@ -238,5 +238,3 @@ Most már egy szilárd, vég‑től‑végig megoldással rendelkezel a **extrac
 Ezután próbáld meg az eredményt CSV fájlba láncolni, a sorokat relációs adatbázisba betölteni, vagy kombinálni az OCR lépést egy nyugta‑összeg‑kinyerő rutinnal. Ugyanez a minta működik számlák, árlisták és bármely beolvasott dokumentum esetén, amely adatokat egy rács mögött rejteget.  
 
 Van kérdésed az alacsony felbontású nyugták kezelésével vagy a kötegelt feldolgozásra való skálázással kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!  
-
-![Képből kinyert táblázatok példája](https://example.com/assets/extract-tables-from-image.png "Képből kinyert táblázatok – minta kimenet")

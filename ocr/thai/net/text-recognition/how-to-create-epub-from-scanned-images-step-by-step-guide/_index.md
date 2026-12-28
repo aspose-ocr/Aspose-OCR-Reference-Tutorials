@@ -281,4 +281,3 @@ Aspose ePub ปฏิบัติตามสเปค EPUB 3.2 ซึ่ง
 --- 
 
 *ภาพแสดงกระบวนการ (alt text: “วิธีสร้าง epub จากภาพสแกนโดยใช้ Aspose OCR และ ePub libraries”)*
-![วิธีสร้าง epub จากภาพสแกนโดยใช้ Aspose OCR และ ePub libraries](https://example.com/placeholder-image.png)

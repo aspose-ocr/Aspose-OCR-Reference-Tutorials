@@ -235,8 +235,6 @@ Acabamos de cubrir **cómo habilitar GPU** en un **java ocr example**, mostramos
 
 ¿Tienes más preguntas sobre OCR acelerado por GPU o necesitas ayuda ajustando la configuración? ¡Deja un comentario y feliz codificación! 
 
-![Cómo habilitar GPU en ejemplo OCR Java](https://example.com/images/gpu-ocr-java.png "Cómo habilitar GPU en OCR Java")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.

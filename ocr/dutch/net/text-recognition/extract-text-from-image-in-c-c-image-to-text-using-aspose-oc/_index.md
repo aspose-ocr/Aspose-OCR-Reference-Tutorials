@@ -48,8 +48,6 @@ Er is geen externe documentatie nodig; alles wat je nodig hebt staat in de code�
 
 Als je dit hebt, duiken we erin.
 
-![Tekst extraheren uit afbeelding met Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "tekst extraheren uit afbeelding met Aspose OCR")
-
 ## Stap 1 – Laad de afbeelding voor OCR
 
 Het eerste wat je moet doen is de OCR‑engine iets geven om te lezen. Aspose OCR werkt met diverse formaten, maar PNG is een veelgebruikte keuze voor screenshots en gescande graphics.

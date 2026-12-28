@@ -71,8 +71,6 @@ url: /el/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 
 Χωρίς βαριά εργαλεία GUI, χωρίς χειροκίνητη αντιγραφή—απλώς καθαρός κώδικας που μπορείτε να ενσωματώσετε σε μια CI pipeline ή σε μια επιτραπέζια εφαρμογή.
 
-![Μετατροπή PDF σε Κείμενο χρησιμοποιώντας Python OCR](https://example.com/images/convert-pdf-to-text.png "Μετατροπή PDF σε Κείμενο χρησιμοποιώντας Python OCR")
-
 ## Prerequisites
 
 Before we dive in, make sure you have:

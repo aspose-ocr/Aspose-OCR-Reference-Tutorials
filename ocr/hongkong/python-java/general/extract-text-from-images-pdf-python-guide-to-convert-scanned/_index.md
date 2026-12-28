@@ -44,8 +44,6 @@ url: /zh-hant/python-java/general/extract-text-from-images-pdf-python-guide-to-c
 
 **先備條件**：Python 3.8+、對 `asyncio` 或 `concurrent.futures` 有基本了解，以及一個提供類似 `OcrEngine` 類別的 OCR 函式庫（例如 Aspose.OCR、Tesseract 包裝器，或自訂包裝器）。不需要繁雜的設定——只要安裝函式庫即可開始。
 
-![從圖像 PDF 提取文字](https://example.com/placeholder.png "OCR 輸出截圖 – 從圖像 PDF 提取文字")
-
 ## 從圖像 PDF 提取文字 – 設定 OCR 引擎
 
 首先，你需要一個已設定好文件語言的 OCR 引擎實例。此範例使用法文，你可以自行換成任何支援的語言。

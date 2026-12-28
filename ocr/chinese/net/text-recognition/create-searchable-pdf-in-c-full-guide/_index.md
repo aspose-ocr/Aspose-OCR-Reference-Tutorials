@@ -28,8 +28,6 @@ url: /zh/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 在本教程中，我们将演示一个完整的可运行示例，展示如何使用 Aspose OCR for .NET **将 PDF 转换为可搜索**、**在 PDF 上运行 OCR**，甚至**从 PDF 中提取文本**。完成后，你将拥有一个已保存到磁盘的可搜索 PDF，随时可用于索引或共享。
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## 你将学习到
 
 - 如何使用 Aspose PDF 辅助工具**加载 PDF 文件 C#**。  

@@ -216,5 +216,3 @@ dotnet run
 - โดยออปชันเขียน PDF ที่ค้นหาได้ (**image to pdf ocr**).  
 
 ทั้งหมดนี้ทำได้ด้วยเพียงไม่กี่บรรทัด, การทดลองใช้ Aspose.OCR ฟรี, และโค้ดข้างต้น. ลองใช้, ปรับรายการภาษา, แล้วคุณจะมี pipeline OCR ที่พร้อมใช้งานในไม่กี่นาที.
-
-![ตัวอย่างภาพ c# ocr tutorial](https://example.com/placeholder-image.jpg "ตัวอย่างภาพ c# ocr tutorial")

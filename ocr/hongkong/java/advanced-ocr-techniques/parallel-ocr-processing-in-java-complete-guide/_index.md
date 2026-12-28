@@ -61,8 +61,6 @@ url: /zh-hant/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-compl
 
 不需要外部服務，也沒有隱藏的魔法——只要純粹的 Java 程式碼，今天就能執行。
 
-![平行 OCR 處理架構圖](https://example.com/parallel-ocr-diagram.png "平行 OCR 處理架構圖")
-
 *Alt text: 平行 OCR 處理架構圖，說明多個執行緒處理 TIFF 圖片的各頁面。*
 
 ## 前置條件

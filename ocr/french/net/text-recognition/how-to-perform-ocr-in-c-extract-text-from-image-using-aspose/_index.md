@@ -195,5 +195,3 @@ Vous disposez désormais d’une solution claire, de bout en bout, pour **commen
 Et après ? Essayez de remplacer le modèle anglais par une autre langue, expérimentez différents formats d’image, ou intégrez le payload JSON dans un index de recherche. Le ciel est la limite, et avec ces blocs de construction vous êtes prêt à relever tout défi d’extraction de texte qui se présentera.
 
 Bon codage, et que vos résultats OCR soient toujours précis ! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

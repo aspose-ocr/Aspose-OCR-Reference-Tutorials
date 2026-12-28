@@ -238,6 +238,4 @@ A continuación, intenta encadenar la salida a un archivo CSV, insertar las fila
 
 ¿Tienes preguntas sobre cómo manejar recibos de baja resolución o escalar esto a procesamiento por lotes? ¡Deja un comentario abajo y feliz codificación!  
 
-![Ejemplo de extracción de tablas de imagen](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

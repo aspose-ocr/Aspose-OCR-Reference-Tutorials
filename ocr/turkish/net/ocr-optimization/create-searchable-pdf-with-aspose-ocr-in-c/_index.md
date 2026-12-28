@@ -222,8 +222,6 @@ Bu kod parçacığı, **pdf’yi aranabilir** formata dönüştürdüğünüzü,
 
 ## Görsel Örnek
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt metin:* **aranabilir pdf** örneği, öncesi (taranmış) ve sonrası (aranabilir) görünümü gösterir.
 
 ---

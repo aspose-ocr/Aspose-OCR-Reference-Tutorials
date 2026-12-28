@@ -147,8 +147,6 @@ Jika Anda memproses ratusan catatan dalam satu batch, panggil `ocr_engine.dispos
 
 ## Ringkasan Visual Cepat
 
-![contoh mengenali teks tulisan tangan](https://example.com/handwritten-note.png "contoh mengenali teks tulisan tangan")
-
 *Gambar di atas menunjukkan catatan tulisan tangan tipikal yang dapat diubah skrip kami menjadi teks biasa.*
 
 ## Contoh Kerja Penuh (Skrip Satu‑File)

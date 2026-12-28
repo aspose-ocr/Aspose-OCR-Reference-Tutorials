@@ -215,8 +215,6 @@ Những điều chỉnh này đảm bảo rằng **trích xuất văn bản từ
 
 ## Kết quả Trực quan
 
-![PDF có thể tìm kiếm được tạo bằng Aspose OCR – tạo PDF có thể tìm kiếm](https://example.com/images/searchable-pdf.png)
-
 *Ảnh chụp màn hình trên cho thấy một PDF mà hình ảnh hiển thị, nhưng lớp văn bản có thể được tìm kiếm.*
 
 ## Kết luận

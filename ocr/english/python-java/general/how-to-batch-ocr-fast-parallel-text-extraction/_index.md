@@ -158,8 +158,6 @@ If you know most of your workload is PDFs, you might allocate more threads for t
 
 ## Visual Overview (optional)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *The diagram illustrates the flow from file discovery → batch creation → parallel execution → result aggregation.*
 
 ## Full Script You Can Copy‑Paste

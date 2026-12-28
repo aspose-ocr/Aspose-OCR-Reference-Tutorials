@@ -187,8 +187,6 @@ Mi a következő? Próbáld meg a whitelistet kisbetűkre cserélni, kísérlete
 
 Van kérdésed vagy egy makacs kép, ami nem akar együttműködni? Hagyj egy megjegyzést alább, és jó kódolást!
 
-![Diagram, amely bemutatja az OCR képen végrehajtásának lépéseit Python használatával](https://example.com/ocr-flow.png "Diagram, amely megmutatja, hogyan hajtsunk végre OCR‑t képen egy Python OCR motorral")
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

@@ -212,5 +212,3 @@ Vezměte výše uvedený kód, nahraďte vlastní cesty k obrázkům a začněte
 Šťastné programování a nebojte se experimentovat – OCR je překvapivě shovívavé, jakmile je engine správně nastaven!
 
 --- 
-
-![Diagram ukazující offline OCR workflow – jak používat OCR v zabezpečeném prostředí](https://example.com/ocr-workflow.png "jak používat OCR diagram")

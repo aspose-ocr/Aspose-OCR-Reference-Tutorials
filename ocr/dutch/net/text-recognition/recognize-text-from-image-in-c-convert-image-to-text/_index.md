@@ -60,8 +60,6 @@ We behandelen alles, van het installeren van het NuGet‑pakket tot het afhandel
 
 Dat is alles—geen extra DLL’s, geen externe services, alleen pure C#.
 
-![tekst herkennen uit afbeelding voorbeeld](https://example.com/ocr-screenshot.png "tekst herkennen uit afbeelding voorbeeld")
-
 *(De screenshot toont de console‑output na het herkennen van een voorbeeld‑JPG.)*
 
 ## Stap 1: Installeer Aspose  OCR via NuGet

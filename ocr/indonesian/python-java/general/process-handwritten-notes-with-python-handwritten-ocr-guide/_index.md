@@ -40,8 +40,6 @@ Kami akan membahas setiap langkah—mengimpor pustaka Aspose OCR, memuat JPG, me
 
 ---
 
-![Contoh proses catatan tulisan tangan](https://example.com/handwritten-notes.png "proses catatan tulisan tangan")
-
 *Teks alternatif: proses catatan tulisan tangan – contoh gambar menampilkan teks tulisan tangan siap untuk OCR.*
 
 ## Proses Catatan Tulis Tangan: Menyiapkan Mesin OCR

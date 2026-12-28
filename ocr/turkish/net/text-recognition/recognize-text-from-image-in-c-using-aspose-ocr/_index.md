@@ -217,8 +217,6 @@ Konsola tanınan metnin yazdırıldığını görmelisiniz, bu da **görüntüde
 
 ## Bonus: Görsel Yardım
 
-![PNG → Özel ONNX Modeli → Aspose OCR Motoru → Konsol Çıktısı akışını gösteren diyagram](https://example.com/ocr-flow.png "görüntüden metin tanıma akış diyagramı")
-
 *Alt metin:* *Bir PNG'nin Aspose OCR kullanarak özel bir ONNX modeli üzerinden nasıl işlendiğini gösteren görüntüden metin tanıma akış diyagramı.*
 
 ---

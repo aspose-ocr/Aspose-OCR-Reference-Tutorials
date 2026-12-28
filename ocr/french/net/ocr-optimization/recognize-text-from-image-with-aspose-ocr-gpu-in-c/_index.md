@@ -197,5 +197,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **rec
 Ensuite, vous voudrez peut‑être explorer le **post‑traitement** de la sortie OCR (vérification orthographique, extraction par expression régulière des numéros de facture, etc.) ou intégrer le résultat dans une base de données pour des archives consultables. Si vous êtes curieux d’autres formats, essayez d’alimenter un JPEG ou PNG dans le même pipeline — l’API est indépendante du format.  
 
 Des questions sur le choix du GPU, les packs de langues, ou le dimensionnement à des centaines de pages par jour ? Laissez un commentaire ci‑dessous, et bon codage !  
-
-![Diagramme illustrant le pipeline OCR où un TIFF haute résolution est injecté dans le moteur GPU, produisant une sortie de texte reconnu – reconnaître du texte à partir d'une image](https://example.com/ocr-pipeline.png "reconnaître du texte à partir d'une image avec le moteur GPU d'Aspose OCR")

@@ -252,6 +252,4 @@ Heb je vragen over schalen, licenties of integratie met cloud‑opslag? Laat een
 
 ---
 
-![Diagram toont de OCR‑stroom van TIFF‑bestand naar geëxtraheerde tekst](https://example.com/placeholder-image.png "Tekst extraheren uit TIFF met Python")
-
 *Afbeeldings‑alt‑tekst: Tekst extraheren uit TIFF met Python*

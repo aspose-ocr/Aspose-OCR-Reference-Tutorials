@@ -203,8 +203,6 @@ dotnet run
 
 ## ボーナス: ビジュアルエイド
 
-![PNG → カスタム ONNX モデル → Aspose OCR エンジン → コンソール出力 のフローを示す図](https://example.com/ocr-flow.png "画像からテキストを認識 フローダイアグラム")
-
 *Alt text:* *画像からテキストを認識 フローダイアグラムは、PNG がカスタム ONNX モデルを介して Aspose OCR で処理される様子を示しています。*
 
 ## 結論

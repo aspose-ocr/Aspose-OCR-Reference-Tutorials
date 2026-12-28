@@ -37,8 +37,6 @@ I den här guiden får du en komplett, färdig‑att‑köra lösning. Du lär d
 
 Det är allt. Om du redan har Visual Studio, öppna ett nytt konsolprojekt så är du redo att kopiera‑klistra.
 
-![c# OCR‑handledningsexempel som visar ett kvitto som bearbetas](https://example.com/placeholder.jpg "c# OCR‑handledningsexempel")
-
 *(Alt‑text: c# OCR‑handledning – skärmbild av OCR‑motor som bearbetar en kvittobild)*
 
 ## Steg 1 – Skapa och konfigurera OCR‑motorn (c# OCR‑handledningens grund)

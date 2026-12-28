@@ -210,5 +210,3 @@ class BatchDemo
 अगला कदम तैयार है? भाषा को French में बदलें, PDF‑से‑इमेज कन्वर्ज़न जोड़ें, या OCR टेक्स्ट को डेटाबेस में स्टोर करें। पैटर्न वही रहता है: एक बार इनिशियलाइज़ करें, लिस्ट फीड करें, और Aspose को पैरलल में भारी काम करने दें।
 
 कोई सवाल है या अपने खुद के ट्यूनिंग शेयर करना चाहते हैं? नीचे कमेंट करें, और हैप्पी कोडिंग! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

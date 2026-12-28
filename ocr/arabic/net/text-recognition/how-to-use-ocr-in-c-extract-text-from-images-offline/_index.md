@@ -232,5 +232,3 @@ class Program
 برمجة سعيدة، ولا تتردد في التجربة—OCR يتسامح بشكل مدهش بمجرد إعداد المحرك بشكل صحيح!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")

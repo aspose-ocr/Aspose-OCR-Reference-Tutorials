@@ -220,8 +220,6 @@ Ahora que dominas lo básico, considera ampliar el flujo de trabajo: añadir esc
 
 Si encuentras algún problema, deja un comentario abajo—¡feliz OCR!
 
-![ejemplo de región de interés OCR](https://example.com/ocr_roi_example.png "ejemplo de región de interés OCR")
-
 ## ¿Qué Deberías Aprender Después?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

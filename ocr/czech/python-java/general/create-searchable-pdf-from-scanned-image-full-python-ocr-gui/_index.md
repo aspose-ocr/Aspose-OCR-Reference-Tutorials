@@ -52,8 +52,6 @@ Předchozí zkušenost s OCR není vyžadována – stačí funkční prostřed�
 
 Below is a high‑level flowchart of the steps we’ll implement.  
 
-![Diagram pracovního postupu pro vytvoření prohledávatelného PDF](https://example.com/flowchart.png "Diagram pracovního postupu pro vytvoření prohledávatelného PDF")
-
 *Alt text: Diagram pracovního postupu pro vytvoření prohledávatelného PDF ukazující inicializaci engine, načtení obrázku, rozpoznání OCR, konverzi do PDF a zápis souboru.*
 
 ## Krok 1: Inicializace OCR engine (how to ocr pdf)

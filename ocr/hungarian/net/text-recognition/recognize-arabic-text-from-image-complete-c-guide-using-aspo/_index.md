@@ -81,8 +81,6 @@ i buktatók (kódolási problémák, képminőség, nyelvi visszalépés).
 
 Nem OCR‑tapasztalat nem szükséges; csak alapvető C# ismeret és egy .NET fejlesztői környezet (Visual Studio, Rider vagy a CLI) kell. Vágjunk bele.
 
-![arab szöveg felismerése képről az Aspose OCR használatával](https://example.com/images/arabic-ocr.png "arab szöveg felismerése képről az Aspose OCR használatával")
-
 ## Előfeltételek
 
 | Követelmény | Indoklás |

@@ -198,5 +198,3 @@ Masz teraz kompletną, kompleksową metodę na **how to OCR PDF** w C#. Inicjali
 Co dalej? Spróbuj połączyć ten przepływ pracy z systemem zarządzania dokumentami lub poeksperymentuj z różnymi językami (`engine.Language = OcrLanguage.French;`). Możesz także zbadać przetwarzanie wsadowe wielu plików w folderze — po prostu iteruj kroki z nową instancją `engine` przy każdym uruchomieniu.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

@@ -216,8 +216,6 @@ Contoh ini berfokus pada satu gambar, tetapi Anda dapat melakukan loop pada seti
 - **Ukuran JSON:** Jika Anda hanya membutuhkan teks, hilangkan properti `Regions` untuk menjaga payload tetap kecil.  
 - **Pemeriksaan versi:** Tutorial ini diuji dengan Aspose.OCR 23.9.0; versi yang lebih baru mempertahankan antarmuka API yang sama, tetapi selalu periksa catatan rilis untuk perubahan yang memecah kompatibilitas.
 
-![Contoh output JSON OCR – aspose ocr example](https://example.com/sample-ocr-json.png "pratinjau JSON contoh aspose ocr")
-
 ## Kesimpulan
 
 Kami telah melewati contoh **aspose ocr example** lengkap yang membaca gambar, mengekstrak teksnya, dan menulis hasilnya ke file JSON menggunakan C# murni. Solusinya mandiri, siap produksi, dan mudah diperluas—baik Anda ingin menambahkan dukungan bahasa, menyesuaikan ambang kepercayaan, atau mengirim JSON ke layanan downstream.

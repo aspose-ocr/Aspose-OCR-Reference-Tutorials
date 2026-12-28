@@ -80,8 +80,6 @@ url: /ru/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 
 В конце вы получите готовое консольное приложение, которое выводит исправленный OCR‑текст в консоль.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Диаграмма, показывающая, как запустить постпроцессор проверки орфографии на результатах OCR с помощью Aspose OCR"}
-
 ## Шаг 1: Установите необходимые пакеты NuGet
 
 Откройте папку проекта в терминале и выполните:

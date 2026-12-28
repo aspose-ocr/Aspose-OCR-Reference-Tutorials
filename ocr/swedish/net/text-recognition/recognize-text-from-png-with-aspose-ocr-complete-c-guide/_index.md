@@ -204,7 +204,6 @@ Thank you for your purchase!
 Om du får en tom sträng, dubbelkolla att bilderna innehåller **recognizable text** (klar kontrast, inte ett foto av ett suddigt skylt). Aspose OCR fungerar bäst med högkvalitativa skanningar—tänk 300 dpi eller högre.
 
 > **Image example**  
-> ![exempel på utdata från recognize text from png](https://example.com/ocr-output.png "recognize text from png – konsolutdata")
 
 ---
 

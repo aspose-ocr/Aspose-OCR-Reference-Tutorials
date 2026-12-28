@@ -53,8 +53,6 @@ Başlamadan önce şunların yüklü olduğundan emin olun:
 
 Hepsi bu—ekstra yerel ikili dosyalar veya karmaşık yapılandırma dosyalarına gerek yok.
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "recognize text image using Aspose OCR Java")
-
 *Image alt text: recognize text image using Aspose OCR Java*
 
 ## Bu java ocr örneğinin önemi

@@ -202,8 +202,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 以下是一個佔位圖示，左側為原始傾斜圖像，右側為校正且降噪後的版本。
 
-![如何校正圖像 – 前後處理比較](https://example.com/deskew-before-after.png "如何校正圖像範例")
-
 *Alt text:* 如何校正圖像 – 原始與處理後圖像的視覺比較。
 
 ## 結論

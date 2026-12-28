@@ -30,8 +30,6 @@ Zastanawiałeś się kiedyś **jak usuwać pliki**, które nie są już potrzebn
 
 W tym przewodniku pokażemy Ci zwięzłe, gotowe do uruchomienia rozwiązanie, które nie tylko uczy **jak usuwać pliki**, ale także wyjaśnia **clear model cache**, **list directory files python**, **filter files by extension** oraz **delete file python** w bezpieczny, wieloplatformowy sposób. Po zakończeniu będziesz mieć jednowierszowy skrypt, który możesz wkleić do dowolnego projektu, oraz kilka wskazówek dotyczących obsługi przypadków brzegowych.
 
-![how to delete files illustration](https://example.com/clear-cache.png "how to delete files in Python")
-
 ## How to Delete Files in Python – Clear Model Cache
 
 ### What the tutorial covers

@@ -165,7 +165,6 @@ Aspose OCR प्रत्येक पेज को आंतरिक रू�
 
 इसे चलाने से **recognize text from picture** फ़ाइलें, **convert image to text**, और अंत में **perform OCR on PNG** (या कोई भी समर्थित फ़ॉर्मेट) `ocr-output.txt` में लिखे जाएंगे।
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *ऊपर की इमेज सिर्फ एक चित्र से टेक्स्ट निकालने की अवधारणा को दर्शाती है; वास्तविक OCR कार्य कोड में होता है।*

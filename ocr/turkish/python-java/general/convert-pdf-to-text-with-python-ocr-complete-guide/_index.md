@@ -70,8 +70,6 @@ Bu öğreticide, sadece **convert pdf to text** yapmakla kalmayıp, aynı zamand
 
 Ağır GUI araçları yok, manuel kopyalama yok—sadece CI boru hattına veya bir masaüstü yardımcı programına ekleyebileceğiniz saf kod.
 
-![Python OCR ile PDF'yi Metne Dönüştür](https://example.com/images/convert-pdf-to-text.png "Python OCR ile PDF'yi Metne Dönüştür")
-
 ## Önkoşullar
 
 İlerlemeye başlamadan önce, şunların olduğundan emin olun:

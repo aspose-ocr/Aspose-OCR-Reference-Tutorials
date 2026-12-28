@@ -237,5 +237,3 @@ From here you might explore:
 Give it a try, tweak the settings to match your hardware, and let the searchable PDFs do the heavy lifting for you. Happy coding!  
 
 ---
-
-![Kereshető PDF diagram](https://example.com/images/create-searchable-pdf.png "Kereshető PDF példa"){: alt="kereshető pdf munkafolyamat diagram"}

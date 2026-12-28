@@ -238,6 +238,4 @@ public class TableExtractor {
 
 लो‑रेज़ोल्यूशन रसीदों को हैंडल करने या बैच प्रोसेसिंग के लिए स्केल करने के बारे में सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

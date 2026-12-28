@@ -47,8 +47,6 @@ Am Ende haben Sie ein eigenständiges Programm, das den Text aus jeder Quittung 
 
 Wenn Sie das bereits haben, großartig – lassen Sie uns loslegen.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Schritt 1: Aspose.OCR installieren und ein neues Projekt erstellen
 
 Zuerst das Wichtigste: Sie benötigen die Bibliothek, die die eigentliche Schwerarbeit übernimmt. Öffnen Sie ein Terminal in Ihrem Projektordner und führen Sie aus:

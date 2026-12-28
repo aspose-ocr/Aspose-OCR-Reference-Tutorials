@@ -217,8 +217,6 @@ Et ensuite ? Essayez d'alimenter le moteur OCR avec des PDF, expérimentez les
 
 Des questions ou une image récalcitrante qui refuse de coopérer ? Laissez un commentaire ci‑dessous, et bon codage !
 
-![Diagramme montrant le flux de fichier image → InputStream → OcrEngine → sortie texte – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagramme du flux de conversion d'image en texte")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.

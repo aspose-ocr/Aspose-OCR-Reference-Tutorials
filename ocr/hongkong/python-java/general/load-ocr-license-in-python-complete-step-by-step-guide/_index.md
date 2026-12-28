@@ -179,8 +179,6 @@ load_license_from_path(user_selected_path)
 
 ## 視覺摘要
 
-![說明如何在 Python 中載入 OCR 授權並在不重新啟動的情況下套用更新授權的圖示](https://example.com/images/load-ocr-license-diagram.png "載入 OCR 授權工作流程")
-
 *Alt text:* **說明如何在 Python 中載入 OCR 授權** – 圖片概述了從最初的 `set_license` 呼叫到套用更新授權並驗證有效性的流程。
 
 ---

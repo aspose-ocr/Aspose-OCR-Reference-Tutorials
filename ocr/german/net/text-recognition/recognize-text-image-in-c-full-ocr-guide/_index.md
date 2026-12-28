@@ -196,8 +196,6 @@ Console.WriteLine(text);
 
 **Warum Sie das lieben werden:** Der Helfer isoliert die OCR‑Logik, sodass Sie sich auf die Geschäftslogik konzentrieren können – perfekt für ein **c# ocr example**, das in mehreren Projekten wiederverwendet wird.
 
-![Beispiel für Textbild erkennen](https://example.com/ocr-demo.png "Screenshot der OCR-Konsolenausgabe, die das Ergebnis von recognize text image zeigt")
-
 *Alt-Text:* **recognize text image** Ausgabe einer C# OCR‑Konsolenanwendung.
 
 ## Häufig gestellte Fragen

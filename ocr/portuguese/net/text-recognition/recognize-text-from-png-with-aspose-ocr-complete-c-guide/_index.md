@@ -202,7 +202,6 @@ Thank you for your purchase!
 Se receber uma string vazia, verifique novamente se as imagens contêm **texto reconhecível** (contraste claro, não uma fotografia de uma placa borrada). Aspose OCR funciona melhor com digitalizações de alta qualidade — pense em 300 dpi ou mais.
 
 > **Image example**  
-> ![exemplo de saída de reconhecimento de texto de png](https://example.com/ocr-output.png "reconhecer texto de png – saída do console")
 
 ---
 

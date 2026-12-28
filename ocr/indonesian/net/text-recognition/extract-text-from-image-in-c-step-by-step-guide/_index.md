@@ -59,8 +59,6 @@ Secara umum prosesnya terlihat seperti ini:
 
 Berikut adalah diagram singkat yang menggambarkan aliran data:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Diagram ini hanya bersifat ilustratif; kode yang melakukan pekerjaan berat.*
 
 ## Ekstrak Teks dari Gambar – Konsep Inti

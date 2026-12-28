@@ -174,8 +174,6 @@ Thank you for your business!
 
 ## 시각적 요약  
 
-![전처리 전 노이즈가 있는 샘플 입력 이미지 – 이미지 노이즈 감소 예시](https://example.com/images/noisy-scan.png "이미지 노이즈 감소")
-
 [전처리 전 노이즈가 있는 샘플 입력 이미지 – 이미지 노이즈 감소 예시](https://example.com/images/noisy-scan.png "이미지 노이즈 감소")
 
 위 alt 텍스트에는 **주요 키워드**가 포함되어 있어 SEO를 만족시키면서 이미지 접근성을 설명합니다.

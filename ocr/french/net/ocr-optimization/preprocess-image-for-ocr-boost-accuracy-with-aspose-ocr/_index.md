@@ -136,8 +136,6 @@ Thank you for your business!
 
 Si le texte apparaît brouillé, revérifiez la résolution du scan original (300 dpi est une bonne base) et envisagez d’ajuster la force du `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *L’image ci‑dessus illustre une vue avant‑et‑après d’une page numérisée après l’application des trois filtres.*
 
 ## Conseils supplémentaires pour supprimer le bruit des fichiers de scan

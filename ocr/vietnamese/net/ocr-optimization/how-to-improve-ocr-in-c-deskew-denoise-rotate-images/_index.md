@@ -176,8 +176,6 @@ Bây giờ bạn có một **c# ocr example** hoàn chỉnh, không chỉ cải 
 
 Dưới đây là một sơ đồ nhanh minh họa luồng từ ảnh thô đến văn bản đã được làm sạch.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – sơ đồ tiền xử lý hiển thị các bước cân đối và loại bỏ nhiễu**
 
 ## Câu Hỏi Thường Gặp

@@ -225,4 +225,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 --- 
 
 *Image illustration (optional)*  
-![アラビア文字認識例](https://example.com/arabic-ocr.png "アラビア OCR の実行例")

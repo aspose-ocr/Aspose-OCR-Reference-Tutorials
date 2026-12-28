@@ -203,8 +203,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![ejemplo de cómo enderezar una imagen](https://example.com/deskew-demo.png "ejemplo de cómo enderezar una imagen")
-
 *Texto alternativo de la imagen:* **ejemplo de cómo enderezar una imagen** – muestra un antes/después de un TIFF rotado corregido por AutoDeskewFilter.
 
 ---

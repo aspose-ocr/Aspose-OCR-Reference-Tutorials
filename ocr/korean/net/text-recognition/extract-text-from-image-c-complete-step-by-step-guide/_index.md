@@ -39,8 +39,6 @@ url: /ko/net/text-recognition/extract-text-from-image-c-complete-step-by-step-gu
 
 **Prerequisites** – .NET 6 이상, Visual Studio 2022(또는 선호하는 편집기), 그리고 처리하려는 이미지 파일이 필요합니다. OCR 경험이 없어도 됩니다.
 
-![이미지에서 텍스트 추출 C# 예시](https://example.com/placeholder.png "이미지에서 텍스트 추출 C# 스크린샷")
-
 ## 단계 1: Aspose.OCR NuGet 패키지 설치
 
 코드를 작성하기 전에 가장 먼저 해야 할 일은 Aspose OCR 라이브러리를 프로젝트에 추가하는 것입니다. 이 패키지는 모든 네이티브 모델을 포함하고 깔끔한 C# API를 제공합니다.

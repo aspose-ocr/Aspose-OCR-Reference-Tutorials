@@ -242,5 +242,3 @@ Aspose.OCR 只能處理影像，但你可以結合 Aspose.PDF，先把每一頁 
 準備好進一步挑戰了嗎？試著把一批掃描發票投入同樣的流程，實驗不同語言套件，或將 JSON 輸出整合至可搜尋的資料庫。未來的可能性無限，而你剛寫好的程式碼，就是起飛的發射台。
 
 如果本指南對你有幫助，歡迎分享給同事、為專案加星，或在下方留言分享你的 OCR 成功案例。祝開發順利！
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

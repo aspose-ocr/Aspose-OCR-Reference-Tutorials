@@ -210,5 +210,3 @@ Acabamos de demostrar un flujo de trabajo limpio de **OCR por lotes de imágenes
 ¿Listo para el siguiente paso? Prueba cambiar el idioma a francés, añade conversión de PDF a imagen o almacena el texto OCR en una base de datos. El patrón sigue siendo el mismo: inicializar una vez, alimentar una lista y dejar que Aspose haga el trabajo pesado en paralelo.
 
 ¿Tienes preguntas o quieres compartir tus propias mejoras? Deja un comentario abajo, ¡y feliz codificación! 
-
-![Flujo de procesamiento de imágenes OCR por lotes](https://example.com/placeholder.png "Diagrama que ilustra el flujo de trabajo de OCR por lotes")

@@ -55,8 +55,6 @@ pip install aspose-ocr-python-net
 
 이제 시작해봅시다.
 
-![OCR 모델 경로 구성 및 post‑processor 등록을 보여주는 Python 코드 스니펫](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR을 사용한 Python에서 OCR 모델 경로 구성"}
-
 ## 단계 1: Aspose AI OCR 헬퍼 가져오기 – 준비 단계
 
 먼저 `AsposeAI` 클래스를 가져와야 합니다. 이 클래스는 복잡한 모델 관리와 후처리 로직을 감싸고 있습니다.

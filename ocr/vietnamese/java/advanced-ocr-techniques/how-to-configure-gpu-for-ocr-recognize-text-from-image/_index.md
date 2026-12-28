@@ -59,8 +59,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Mẹo chuyên nghiệp:** Nếu gặp lỗi *out‑of‑memory*, hãy giảm giới hạn bộ nhớ hoặc chia hình ảnh lớn thành các ô trước khi nhận dạng.
 
-![sơ đồ cấu hình gpu](https://example.com/placeholder.png "Sơ đồ hiển thị các bước cấu hình GPU – cách cấu hình gpu")
-
 ## Bước 2: Tiêm cài đặt GPU vào OCR Engine
 
 Bây giờ chúng ta đã có một thể hiện `GpuSettings`, cần chuyển nó cho `OcrEngine`. Đây là nơi từ khóa phụ **configure gpu settings** tự nhiên xuất hiện.

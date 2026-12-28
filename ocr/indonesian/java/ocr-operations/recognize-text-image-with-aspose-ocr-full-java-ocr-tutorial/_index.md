@@ -55,8 +55,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Itu saja—tidak ada binari native tambahan atau file konfigurasi yang rumit.
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "mengenali gambar teks menggunakan Aspose OCR Java")
-
 *Teks alt gambar: mengenali gambar teks menggunakan Aspose OCR Java*
 
 ## Mengapa contoh java ocr ini penting

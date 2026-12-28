@@ -243,5 +243,3 @@ Von hier aus können Sie:
 - Die Lösung mit einem Queuesystem skalieren, um Tausende von Bildern stapelweise zu verarbeiten.
 
 Probieren Sie es aus, passen Sie die Parameter an und lassen Sie die KI die schwere Arbeit für Ihre OCR‑Projekte übernehmen. Viel Spaß beim Coden!  
-
-![Diagramm, das die OCR‑Engine zeigt, die ein Bild verarbeitet, dann die Rohresultate an den KI‑Postprozessor weitergibt und schließlich den korrigierten Text ausgibt – wie man OCR mit Aspose ausführt und nachverarbeitet](https://example.com/ocr-postprocess-diagram.png)

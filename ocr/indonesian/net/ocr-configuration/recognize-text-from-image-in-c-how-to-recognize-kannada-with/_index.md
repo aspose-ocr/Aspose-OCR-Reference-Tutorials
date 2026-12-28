@@ -192,8 +192,6 @@ Anda juga dapat menampilkan skor kepercayaan dengan memeriksa `result.Confidence
 
 Berikut adalah cuplikan cepat dari output konsol yang seharusnya Anda lihat setelah run berhasil.
 
-![output mengenali teks dari gambar](https://example.com/ocr-output.png "contoh output mengenali teks dari gambar")
-
 *Gambar menunjukkan konsol mencetak string Kannada yang dikenali.*
 
 ## Kesimpulan

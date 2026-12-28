@@ -54,8 +54,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="مخطط قياس زمن الاستدلال"}
-
 ## الخطوة 1: تحميل نموذج GGUF – تهيئة نموذج HuggingFace
 
 أول شيء تحتاجه هو كائن تهيئة صحيح يخبر Aspose AI من أين يجلب النموذج وكيف يتعامل معه. هنا نقوم **بتحميل نموذج GGUF** و**تهيئة معلمات نموذج huggingface**.

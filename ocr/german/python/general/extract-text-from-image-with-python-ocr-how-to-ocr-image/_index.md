@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Bildbeispiel:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Hinweis:** Der `print`‑Aufruf verwendet standardmäßig UTF‑8‑Kodierung in modernem Python, sodass Sie die Sonderzeichen in den meisten Terminals korrekt sehen sollten. Wenn die Ausgabe verzerrt ist, stellen Sie Ihre Konsole auf UTF‑8 ein oder schreiben Sie die Zeichenkette mit `encoding='utf-8'` in eine Datei.
 

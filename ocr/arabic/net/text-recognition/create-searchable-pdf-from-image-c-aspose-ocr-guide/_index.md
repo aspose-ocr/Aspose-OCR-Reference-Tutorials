@@ -215,8 +215,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## النتيجة البصرية
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *تُظهر اللقطة أعلاه PDF حيث الصورة مرئية، لكن طبقة النص يمكن البحث فيها.*
 
 ## الخلاصة

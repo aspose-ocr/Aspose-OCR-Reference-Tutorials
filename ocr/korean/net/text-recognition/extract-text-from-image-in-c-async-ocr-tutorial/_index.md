@@ -46,8 +46,6 @@ url: /ko/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 추가 라이브러리는 필요하지 않습니다—Aspose가 무거운 작업을 처리합니다.
 
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
-
 ## 1단계 – Aspose.OCR 설치 및 프로젝트 설정
 
 우리가 **create OCR engine**을 만들기 전에, 라이브러리가 사용 가능해야 합니다.

@@ -168,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 فيما يلي مخطط تدفق بسيط يوضح العملية من المخرجات الخام إلى النص المنقّى.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "مخطط يوضح كيف يمر ناتج AI الخام عبر معالج ما بعد التدقيق الإملائي ليصبح clean ai generated text")
-
 *نص بديل:* clean ai generated text workflow
 
 ## خلاصة: لماذا هذا مهم

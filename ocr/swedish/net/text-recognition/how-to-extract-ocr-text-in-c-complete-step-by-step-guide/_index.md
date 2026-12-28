@@ -239,5 +239,3 @@ Du har precis lärt dig **hur man extraherar OCR**‑text från en bild med C#. 
 Redo för nästa steg? Prova att mata in en batch av skannade fakturor i samma pipeline, experimentera med olika språkpaket, eller integrera JSON‑utdata i en sökbar databas. Himlen är gränsen, och koden du just skrev är startplattan.
 
 Om du fann den här guiden hjälpsam, dela gärna den med kollegor, stjärnmärka repot, eller lämna en kommentar med dina egna OCR‑framgångar. Happy coding! 
-
-![exempel på hur man extraherar OCR](https://example.com/ocr-demo.png "exempel på hur man extraherar OCR")

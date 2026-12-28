@@ -71,8 +71,6 @@ Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya **mengonve
 
 Tanpa alat GUI berat, tanpa penyalinan manual—hanya kode murni yang dapat Anda masukkan ke dalam pipeline CI atau utilitas desktop.
 
-![Mengonversi PDF ke Teks menggunakan Python OCR](https://example.com/images/convert-pdf-to-text.png "Mengonversi PDF ke Teks menggunakan Python OCR")
-
 ## Prasyarat
 
 Sebelum kita mulai, pastikan Anda memiliki:

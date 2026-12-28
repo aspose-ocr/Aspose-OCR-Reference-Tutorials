@@ -218,8 +218,6 @@ Was kommt als Nächstes? Versuchen Sie, die OCR‑Engine mit PDFs zu füttern, e
 
 Haben Sie Fragen oder ein kniffliges Bild, das nicht kooperiert? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Coden! 
 
-![Diagramm, das den Ablauf von Bilddatei → InputStream → OcrEngine → Textausgabe – convert image to text zeigt](https://example.com/convert-image-to-text-diagram.png "Ablaufdiagramm convert image to text")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält komplette funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

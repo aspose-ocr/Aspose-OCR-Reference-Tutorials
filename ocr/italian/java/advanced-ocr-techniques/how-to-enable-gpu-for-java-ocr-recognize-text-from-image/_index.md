@@ -245,8 +245,6 @@ Provalo, modifica il pre‑processing dell'immagine e sperimenta con lavori batc
 
 ---
 
-![Diagramma che mostra la pipeline OCR accelerata da GPU – come abilitare la GPU per Java OCR](https://example.com/images/gpu-ocr-pipeline.png "come abilitare gpu per Java OCR")
-
 [Diagramma che mostra la pipeline OCR accelerata da GPU – come abilitare la GPU per Java OCR](https://example.com/images/gpu-ocr-pipeline.png "come abilitare gpu per Java OCR")
 
 ---

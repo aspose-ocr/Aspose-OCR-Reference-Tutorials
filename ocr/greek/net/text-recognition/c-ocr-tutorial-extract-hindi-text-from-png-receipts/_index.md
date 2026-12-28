@@ -179,8 +179,6 @@ if (amountMatch.Success)
 
 ## Εικονογράφηση
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *Το στιγμιότυπο δείχνει μια απόδειξη Hindi πριν και μετά τη μετατροπή OCR.*
 
 ## Ανακεφαλαίωση: Τι Καλύψαμε

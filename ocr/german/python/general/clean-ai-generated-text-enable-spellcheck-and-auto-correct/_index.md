@@ -168,8 +168,6 @@ Damit bleibt der Speicherverbrauch gering und du erhältst weiterhin die gleiche
 
 Unten siehst du ein einfaches Flussdiagramm, das den Prozess von roher Ausgabe zu bereinigtem Text illustriert.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt‑Text:* clean ai generated text workflow
 
 ## Zusammenfassung: Warum das wichtig ist

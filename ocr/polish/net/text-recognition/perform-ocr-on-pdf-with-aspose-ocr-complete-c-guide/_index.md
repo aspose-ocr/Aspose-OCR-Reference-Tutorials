@@ -164,8 +164,6 @@ Właściwość `Binary` zawiera surowe bajty PDF. Możesz także przesłać je b
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *Tekst alternatywny obrazu: Diagram przepływu OCR ilustrujący, jak zeskanowany PDF jest przekształcany w przeszukiwalny PDF.*
 
 ---

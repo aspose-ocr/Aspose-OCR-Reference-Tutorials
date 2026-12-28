@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Αντικαταστήστε το `YOUR_DIRECTORY` με την πραγματική διαδρομή του φακέλου. Αν έχετε ένα δυναμικό σύνολο, μπορείτε επίσης να χρησιμοποιήσετε `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` και να τροφοδοτήσετε το αποτέλεσμα στη λίστα. Το βασικό σημείο είναι ότι **extract text from PNG** είναι απλώς θέμα τροφοδότησης των σωστών ονομάτων αρχείων στην ουρά.
 
-![Πώς να κάνετε batch OCR workflow](https://example.com/placeholder.png "Διάγραμμα που απεικονίζει πώς να κάνετε batch OCR μια συλλογή αρχείων PNG")
-
 *Image alt text: how to batch OCR workflow diagram* → *Κείμενο εναλλακτικής εικόνας: διάγραμμα workflow batch OCR*
 
 ## C# OCR tutorial – Διαμόρφωση της ουράς αναγνώρισης

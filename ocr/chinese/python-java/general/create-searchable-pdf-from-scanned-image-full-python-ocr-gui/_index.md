@@ -50,8 +50,6 @@ url: /zh/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 
 下面是我们将实现的步骤的高级流程图。  
 
-![创建可搜索 PDF 工作流图](https://example.com/flowchart.png "创建可搜索 PDF 工作流图")
-
 *Alt text: 创建可搜索 PDF 工作流图，展示引擎初始化、图像加载、OCR 识别、PDF 转换以及文件写入。*
 
 ---

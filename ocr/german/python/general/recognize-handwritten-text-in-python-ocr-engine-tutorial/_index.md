@@ -149,8 +149,6 @@ Wenn du Hunderte von Notizen stapelweise verarbeitest, rufe `ocr_engine.dispose(
 
 ## Kurze visuelle Zusammenfassung
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *Das obige Bild zeigt eine typische handgeschriebene Notiz, die unser Skript in Klartext umwandeln kann.*
 
 ## Vollständiges funktionierendes Beispiel (Ein‑Datei‑Skript)

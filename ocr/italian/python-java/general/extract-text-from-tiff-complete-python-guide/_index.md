@@ -252,6 +252,4 @@ Hai domande su scaling, licenze o integrazione con storage cloud? Lascia un comm
 
 ---
 
-![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "Extract text from TIFF using Python")
-
 *Testo alternativo immagine: Estrai testo da TIFF usando Python*

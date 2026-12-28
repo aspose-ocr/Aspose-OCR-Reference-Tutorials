@@ -246,5 +246,3 @@ A: Конечно. Замените `Console.WriteLine` на `StreamWriter` и �
 ---
 
 *Счастливого кодинга! Если столкнётесь с какими‑либо проблемами, оставьте комментарий ниже — я постараюсь помочь вам настроить OCR‑конвейер.*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

@@ -197,8 +197,6 @@ Varje idé bygger på kärnkoncepten **ocr image to pdf**, **recognize text from
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Bildtext: create searchable pdf‑arbetsflödesdiagram som illustrerar OCR, teckensnitts­inbäddning och PDF/A‑2b‑utdata.*
 
 ---

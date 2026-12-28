@@ -244,5 +244,3 @@ Dans ce guide nous avons vu **comment exécuter l’OCR** avec le moteur .NET d�
 - Mettre à l’échelle la solution avec un système de file d’attente pour le traitement par lots de milliers d’images.
 
 Essayez, ajustez les paramètres, et laissez l’IA faire le gros du travail pour vos projets OCR. Bon codage !  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

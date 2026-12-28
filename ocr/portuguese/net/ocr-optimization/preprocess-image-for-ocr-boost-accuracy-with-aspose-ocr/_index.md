@@ -136,8 +136,6 @@ Thank you for your business!
 
 Se o texto parecer confuso, verifique novamente a resolução do escaneamento original (300 dpi é uma boa base) e considere ajustar a força do `DenoiseFilter`.
 
-![exemplo de preprocessamento de imagem para OCR](https://example.com/images/preprocess-ocr.png "exemplo de preprocessamento de imagem para OCR")
-
 *A imagem acima ilustra uma visualização antes‑e‑depois de uma página escaneada após a aplicação dos três filtros.*
 
 ## Dicas Adicionais para Remover Ruído de Arquivos de Escaneamento

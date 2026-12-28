@@ -45,8 +45,6 @@ Externí dokumentace není potřeba; vše, co potřebujete, je v níže uvedený
 
 Pokud máte vše připravené, pojďme na to.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## Krok 1 – Načtení obrázku pro OCR
 
 Prvním krokem je poskytnout OCR enginu něco ke čtení. Aspose OCR pracuje s řadou formátů, ale PNG je běžná volba pro screenshoty a naskenovanou grafiku.

@@ -59,8 +59,6 @@ url: /th/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 
 เท่านี้—ไม่มี DLL เพิ่มเติม ไม่มีบริการภายนอก เพียงแค่ C# แท้ๆ
 
-![ตัวอย่างการจดจำข้อความจากรูปภาพ](https://example.com/ocr-screenshot.png "ตัวอย่างการจดจำข้อความจากรูปภาพ")
-
 *(ภาพหน้าจอแสดงผลลัพธ์คอนโซลหลังจากจดจำ JPG ตัวอย่าง)*
 
 ## ขั้นตอน 1: ติดตั้ง Aspose  OCR ผ่าน NuGet

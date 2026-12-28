@@ -215,5 +215,3 @@ Total Amount: $1,235.00
 接下来可以尝试将此代码与 PDF 生成器结合，创建可搜索的 PDF，或将提取的字符串送入自然语言处理管道。你也可以实验 `GpuMode.Auto`，让应用在没有 GPU 的环境中自动适配。
 
 祝编码愉快，愿你的 OCR 运行如闪电般迅速！
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

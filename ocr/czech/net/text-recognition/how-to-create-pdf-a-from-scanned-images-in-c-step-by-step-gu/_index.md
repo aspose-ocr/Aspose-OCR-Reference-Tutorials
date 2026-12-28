@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### Očekávaný výstup
 
 Spuštění programu vypíše potvrzovací řádek a výsledný `archived-document.pdf`:

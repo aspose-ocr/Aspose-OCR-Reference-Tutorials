@@ -36,8 +36,6 @@ url: /zh-hant/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-com
 
 就這樣。沒有笨重的 OCR 引擎，沒有原生二進位檔，只是純 Java。
 
-![OCR 流程圖：recognize pdf text](https://example.com/ocr-flow.png "OCR 流程圖：recognize pdf text")
-
 *圖片說明：示意 Aspose OCR 如何從掃描頁面識別 pdf text。*
 
 ## 步驟實作說明

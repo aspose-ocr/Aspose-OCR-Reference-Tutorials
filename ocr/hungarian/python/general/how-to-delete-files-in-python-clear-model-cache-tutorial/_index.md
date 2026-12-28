@@ -30,8 +30,6 @@ Gondolkodtál már azon, **hogyan töröljünk fájlokat**, amikre már nincs sz
 
 Ebben az útmutatóban egy tömör, azonnal futtatható megoldást mutatunk be, amely nem csak **hogyan töröljünk fájlokat** tanítja meg, hanem elmagyarázza a **clear model cache**, **list directory files python**, **filter files by extension** és **delete file python** lépéseket is biztonságos, platformfüggetlen módon. A végére egy egy‑soros szkriptet kapsz, amelyet bármely projektbe beilleszthetsz, valamint néhány tippet a széljegyek kezeléséhez.
 
-![how to delete files illustration](https://example.com/clear-cache.png "how to delete files in Python")
-
 ## How to Delete Files in Python – Clear Model Cache
 
 ### What the tutorial covers

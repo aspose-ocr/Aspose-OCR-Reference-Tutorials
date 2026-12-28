@@ -30,8 +30,6 @@ Haben Sie jemals **durchsuchbare PDF** aus einem gescannten Buch erstellen müss
 
 In diesem Tutorial gehen wir ein komplettes, ausführbares Beispiel durch, das zeigt, wie man **PDF in durchsuchbares konvertiert**, **OCR auf PDF ausführt** und sogar **Text aus PDF extrahiert** mit Aspose OCR für .NET. Am Ende haben Sie ein durchsuchbares PDF auf der Festplatte, bereit zum Indizieren oder Teilen.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Voraussetzungen
 
 | Anforderung | Warum es wichtig ist |

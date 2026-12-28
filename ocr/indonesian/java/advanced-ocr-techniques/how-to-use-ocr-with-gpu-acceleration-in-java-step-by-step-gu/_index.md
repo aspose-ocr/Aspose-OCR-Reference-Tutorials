@@ -168,8 +168,6 @@ Sekarang Anda telah menguasai **mengenali gambar teks** dan **mengekstrak teks d
 
 Ada pertanyaan lebih lanjut tentang OCR, percepatan GPU, atau fitur Aspose? Silakan tinggalkan komentar atau jelajahi dokumentasi resmi Aspose OCR untuk opsi kustomisasi yang lebih mendalam. Selamat coding! 🚀
 
-![diagram cara menggunakan ocr](https://example.com/images/ocr-gpu-diagram.png "diagram cara menggunakan ocr")
-
 ---
 
 **Terakhir diperbarui:** 2026-09-18  

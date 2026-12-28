@@ -149,8 +149,6 @@ Nếu bạn đang xử lý hàng trăm ghi chú trong một lô, hãy gọi `ocr
 
 ## Tóm tắt nhanh bằng hình ảnh
 
-![ví dụ nhận dạng văn bản viết tay](https://example.com/handwritten-note.png "ví dụ nhận dạng văn bản viết tay")
-
 *Hình ảnh trên cho thấy một ghi chú viết tay điển hình mà script của chúng ta có thể chuyển thành văn bản thuần.*
 
 ## Ví dụ làm việc đầy đủ (Script một file)

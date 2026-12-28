@@ -236,8 +236,6 @@ mixed-ocr-demo/
 
 وجود هيكل المشروع بالكامل في المقال يسهل على القرّاء نسخ البنية إلى بيئتهم المتكاملة وتشغيلها فورًا.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *نص بديل للصورة:* مثال ناتج OCR متعدد اللغات – يُظهر النص الإنجليزي والمالايالام المستخرج من نفس الصورة.
 
 ## ملخص وخطوات مستقبلية

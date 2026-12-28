@@ -38,8 +38,6 @@ Dobrou zprávou je, že Aspose OCR pro Javu vám usnadní **rozpoznat text PDF**
 
 To je vše. Žádné těžkopádné OCR enginy, žádné nativní binární soubory, jen čistá Java.
 
-![Diagram procesu OCR rozpoznávajícího text PDF](https://example.com/ocr-flow.png "Diagram procesu OCR rozpoznávajícího text PDF")
-
 *Popisek obrázku: diagram ukazující, jak Aspose OCR rozpoznává text PDF ze skenovaných stránek.*
 
 ## Implementace krok za krokem

@@ -59,8 +59,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** *out‑of‑memory* hataları alırsanız, bellek sınırını düşürün veya tanımadan önce büyük görüntüleri parçalara bölün.
 
-![GPU yapılandırma diyagramı](https://example.com/placeholder.png "GPU yapılandırma adımlarını gösteren diyagram – GPU nasıl yapılandırılır")
-
 ## Adım 2: GPU Ayarlarını OCR Motoruna Enjekte Et
 
 Şimdi bir `GpuSettings` örneğimiz olduğuna göre, bunu `OcrEngine`'e vermemiz gerekir. İşte **configure gpu settings** ikincil anahtar kelimesinin doğal olarak yer aldığı yer.

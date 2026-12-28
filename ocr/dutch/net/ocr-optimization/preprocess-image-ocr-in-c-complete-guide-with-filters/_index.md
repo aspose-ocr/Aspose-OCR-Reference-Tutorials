@@ -137,8 +137,6 @@ Zelfs als het originele bestand 10° gedraaid was, vlekjes had en een laag contr
 
 Hieronder staat een snelle illustratie van de preprocessing‑pipeline. Het diagram is niet vereist om de code uit te voeren, maar helpt de stroom te visualiseren.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt‑tekst: preprocess image OCR pipeline die deskew, denoise, contrast boost en adaptive binarization stappen toont.*
 
 ## Veelgestelde vragen & valkuilen  

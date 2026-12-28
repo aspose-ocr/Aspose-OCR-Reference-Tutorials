@@ -41,8 +41,6 @@ A lényeg: a megoldás meglehetősen egyszerű, ha megértjük a két mozgó ré
 
 Ennyi. Nincs extra SDK, nincs felhőkulcs – csak a két NuGet csomag és egy kép.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt szöveg: load image for ocr példakép, amely egy nyugta képet mutat feldolgozás közben.*
 
 ## Step 1: Load Image for OCR

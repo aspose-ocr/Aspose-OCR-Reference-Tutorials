@@ -176,8 +176,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 في الأسفل مخطط سريع يوضح التدفق من الصورة الخام إلى النص المنقح.
 
-![how to improve OCR example – مخطط تدفق ما قبل المعالجة يُظهر خطوات deskew و denoise](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – مخطط تدفق ما قبل المعالجة يُظهر خطوات deskew و denoise**
 
 ## الأسئلة المتكررة

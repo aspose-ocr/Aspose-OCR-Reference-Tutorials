@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Astuce :** Si vous traitez des documents qui peuvent être à l’envers, activez le drapeau `setAutoRotate` sur le `DeskewFilter` (disponible dans les versions récentes d’Aspose). Il retourne automatiquement de 180° quand c’est nécessaire.
 
-![Diagram showing before and after rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
-
 *Image alt text: how to deskew image example*
 
 ---

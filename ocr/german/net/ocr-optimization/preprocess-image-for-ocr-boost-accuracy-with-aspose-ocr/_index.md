@@ -138,8 +138,6 @@ Wenn der Text wirr aussieht, prüfen Sie die Auflösung des Original‑Scans (30
 
 ---
 
-![Beispiel für Bild‑vorverarbeitung für OCR](https://example.com/images/preprocess-ocr.png "Beispiel für Bild‑vorverarbeitung für OCR")
-
 *Das Bild oben zeigt eine Vorher‑Nachher‑Ansicht einer gescannten Seite nach Anwendung der drei Filter.*
 
 ## Zusätzliche Tipps zum Entfernen von Rauschen aus Scan‑Dateien

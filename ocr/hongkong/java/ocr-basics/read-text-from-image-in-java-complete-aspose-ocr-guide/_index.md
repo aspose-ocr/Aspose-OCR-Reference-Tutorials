@@ -154,7 +154,6 @@ Aspose OCR 會將每頁視為圖像處理，因此相同的**read text from imag
 
 執行此程式將**recognize text from picture**檔案、**convert image to text**，並最終**perform OCR on PNG**（或任何支援格式），同時將所有結果寫入 `ocr-output.txt`。
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *上圖僅示意從圖片抽取文字的概念；實際的 OCR 工作在程式碼中完成。*

@@ -233,8 +233,6 @@ Sırada ne var? Dil paketleri ekleyin, farklı görüntü formatlarıyla (PNG, T
 
 GPU‑hızlandırmalı OCR hakkında daha fazla sorunuz mu var ya da ayarları ince ayarlamakta yardıma mı ihtiyacınız var? Yorum bırakın, mutlu kodlamalar!
 
-![Java OCR örneğinde GPU'yu nasıl etkinleştirirsiniz](https://example.com/images/gpu-ocr-java.png "How to enable GPU in Java OCR")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.

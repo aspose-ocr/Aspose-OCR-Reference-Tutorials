@@ -150,8 +150,6 @@ Thank you for your business!
 
 眼见为实。下面是一张占位示意图，比较原始文件与处理后版本。alt 文本已明确包含主要关键词以利 SEO。
 
-![展示如何在 OCR 预处理中增强对比度 – 原始图像 vs. 增强后图像](https://example.com/contrast-demo.png "如何在 OCR 预处理中增强对比度")
-
 *如果你在自己的图像上运行代码，会发现可读性同样有显著提升。*
 
 ---

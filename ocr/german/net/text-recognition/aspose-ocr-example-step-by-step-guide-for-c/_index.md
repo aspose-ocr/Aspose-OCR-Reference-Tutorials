@@ -83,8 +83,6 @@ Auf hoher Ebene sieht der Prozess so aus:
 
 Unten finden Sie ein Diagramm, das den Ablauf visualisiert.  
 
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Image alt text: aspose ocr example workflow zeigt Engine-Erstellung, Bildladen, Erkennung, JSON‑Umwandlung und Dateispeicherung.*
 
 ## Schritt 1 – Erstelle die OCR‑Engine (Primäre Einrichtung)

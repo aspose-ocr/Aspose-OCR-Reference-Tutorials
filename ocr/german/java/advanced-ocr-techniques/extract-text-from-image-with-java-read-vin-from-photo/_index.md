@@ -256,7 +256,6 @@ Was kommt als Nächstes? Versuchen Sie, dieses Snippet in einen Spring Boot‑Mi
 
 Viel Spaß beim Programmieren, und möge Ihre OCR stets kristallklar sein! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

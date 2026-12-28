@@ -190,8 +190,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![contoh cara mengoreksi kemiringan gambar](https://example.com/deskew-demo.png "contoh cara mengoreksi kemiringan gambar")
-
 *Teks alt gambar:* **contoh cara mengoreksi kemiringan gambar** – menampilkan sebelum/setelah TIFF yang diputar dan telah dikoreksi oleh AutoDeskewFilter.
 
 ## Kesimpulan

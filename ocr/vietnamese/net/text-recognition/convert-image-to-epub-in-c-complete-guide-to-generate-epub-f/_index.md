@@ -41,8 +41,6 @@ Không cần công cụ bên ngoài, không cần sao chép‑dán thủ công, 
 
 > **Mẹo:** Giữ mỗi hình ảnh dưới 5 MB; Aspose OCR có thể xử lý các file lớn hơn, nhưng việc sử dụng bộ nhớ sẽ tăng nhanh.
 
-![Sơ đồ quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR](https://example.com/workflow.png "Quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR")
-
 *Văn bản thay thế: Quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR*
 
 ## Bước 1 – Thiết Lập Engine OCR (Tại Sao Điều Này Quan Trọng)

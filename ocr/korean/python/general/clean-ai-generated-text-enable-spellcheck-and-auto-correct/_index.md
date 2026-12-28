@@ -166,8 +166,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 아래는 원시 출력에서 정제된 텍스트로 변환되는 과정을 보여주는 간단한 흐름도입니다.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text workflow
 
 ## Recap: Why This Matters

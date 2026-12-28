@@ -169,8 +169,6 @@ Ini menjaga penggunaan memori rendah dan tetap memberikan kualitas **clean ai ge
 
 Berikut diagram alur sederhana yang menggambarkan proses dari output mentah ke teks yang dibersihkan.
 
-![alur kerja teks ai yang dihasilkan bersih](https://example.com/images/clean-ai-text-workflow.png "Diagram yang menunjukkan bagaimana output AI mentah melewati post‑processor pemeriksaan ejaan menjadi clean ai generated text")
-
 *Alt text:* alur kerja teks ai yang dihasilkan bersih
 
 ## Ringkasan: Mengapa Ini Penting

@@ -53,8 +53,6 @@ Antes de mergulharmos, certifique‑se de que você tem:
 
 É isso — sem binários nativos extras ou arquivos de configuração complexos.
 
-![Diagrama mostrando o pipeline OCR para reconhecer texto em imagem usando Aspose OCR Java](https://example.com/ocr-pipeline.png "Diagrama mostrando o pipeline OCR para reconhecer texto em imagem usando Aspose OCR Java")
-
 *Texto alternativo da imagem: reconhecer texto em imagem usando Aspose OCR Java*
 
 ## Why this java ocr example matters

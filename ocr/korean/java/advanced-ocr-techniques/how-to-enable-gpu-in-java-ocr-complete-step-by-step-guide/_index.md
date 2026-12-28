@@ -295,8 +295,6 @@ Got more questions about GPU‑accelerated OCR or need help tweaking the setting
 
 GPU‑가속 OCR에 대한 추가 질문이 있거나 설정 조정이 필요하면 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
-![Java OCR 예제에서 GPU 활성화 방법](https://example.com/images/gpu-ocr-java.png "Java OCR 예제에서 GPU 활성화 방법")
-
 ## 다음에 배울 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

@@ -40,8 +40,6 @@ Dalam tutorial ini kami akan membahas solusi praktis menggunakan pustaka Aspose.
 
 **Prerequisites** – Anda memerlukan .NET 6 atau lebih baru, Visual Studio 2022 (atau editor apa pun yang Anda sukai), dan file gambar yang ingin Anda proses. Tidak diperlukan pengalaman OCR sebelumnya.
 
-![extract text from image c# example](https://example.com/placeholder.png "extract text from image c# screenshot")
-
 ## Langkah 1: Instal Paket NuGet Aspose.OCR
 
 Sebelum menulis kode apa pun, hal pertama yang harus dilakukan adalah menambahkan pustaka Aspose OCR ke proyek Anda. Paket ini menyertakan semua model native dan memberikan API C# yang bersih.

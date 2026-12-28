@@ -179,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Vue d’ensemble visuelle
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *La capture d’écran montre le panneau `ProcessingSettings` où vous pouvez ajuster le nombre de threads et activer/désactiver le découpage.*
 
 ---

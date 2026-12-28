@@ -166,8 +166,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 ด้านล่างเป็นภาพเปรียบเทียบก่อน‑และหลังการเตรียม (ผลลัพธ์จริงอาจแตกต่าง)
 
-![Perform OCR on Image result](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Alt text:* “Perform OCR on Image – การเปรียบเทียบสแกนที่มีเสียงรบกวนกับเวอร์ชันที่ผ่านการเตรียมพร้อมสำหรับ OCR”
 
 ---

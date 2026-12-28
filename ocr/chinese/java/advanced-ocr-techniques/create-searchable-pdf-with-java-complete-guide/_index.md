@@ -189,7 +189,6 @@ This small change can cut processing time dramatically for large contracts where
 
 Below is a simple diagram showing the flow from a scanned PDF to a searchable PDF. The alt text includes the primary keyword, helping both search engines and AI models understand the image context.
 
-![创建可搜索 PDF 示例](https://example.com/images/create-searchable-pdf.png "创建可搜索 PDF 工作流")
 [创建可搜索 PDF 示例](https://example.com/images/create-searchable-pdf.png "创建可搜索 PDF 工作流")
 
 ## 完整可运行示例（复制粘贴即可）

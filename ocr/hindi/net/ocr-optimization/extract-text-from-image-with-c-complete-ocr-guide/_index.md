@@ -41,8 +41,6 @@ url: /hi/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 
 ---
 
-![OCR पाइपलाइन दिखाता आरेख – छवि लोड, प्री‑प्रोसेस, पहचान, आउटपुट टेक्स्ट](https://example.com/ocr-pipeline.png "Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें")
-
 *छवि वैकल्पिक पाठ: Aspose OCR पाइपलाइन चित्रण के साथ छवि से टेक्स्ट निकालें।*
 
 ## चरण 1 – OCR के लिए छवि लोड करें

@@ -38,8 +38,6 @@ url: /es/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 
 No se requieren bibliotecas adicionales; Aspose maneja tanto el análisis de PDF como el OCR internamente.  
 
-![Diagrama que muestra cómo un PDF escaneado se convierte en texto plano – ilustración del proceso de cómo hacer ocr pdf](https://example.com/ocr-pdf-diagram.png "diagrama de cómo hacer ocr pdf")
-
 ## Paso 1: Inicializar el motor OCR — Establecer idioma y opciones  
 
 Lo primero que hacemos es crear una instancia de `OcrEngine` y decirle qué idioma buscar. El inglés es el más común, pero Aspose soporta docenas de idiomas; simplemente cambia `OcrLanguage.English` por el que necesites.

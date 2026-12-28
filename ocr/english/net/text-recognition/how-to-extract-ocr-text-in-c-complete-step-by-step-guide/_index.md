@@ -245,5 +245,3 @@ You’ve just learned **how to extract OCR** text from an image using C#. By ini
 Ready for the next step? Try feeding a batch of scanned invoices into the same pipeline, experiment with different language packs, or integrate the JSON output into a searchable database. The sky’s the limit, and the code you just wrote is the launchpad.
 
 If you found this guide helpful, feel free to share it with teammates, star the repo, or drop a comment with your own OCR success stories. Happy coding! 
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

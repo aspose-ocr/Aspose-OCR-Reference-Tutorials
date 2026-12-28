@@ -146,8 +146,6 @@ Total: $123.45
 
 以下是一張快速示意圖，說明前置處理管線的流程。圖示本身不會影響程式執行，但有助於理解整體走向。
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: 顯示 deskew、denoise、contrast boost 與 adaptive binarization 步驟的 preprocess image OCR pipeline。*
 
 ---

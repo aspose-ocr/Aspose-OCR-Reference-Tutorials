@@ -71,8 +71,6 @@ url: /ru/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 
 Никаких тяжёлых GUI‑инструментов, без ручного копирования — только чистый код, который можно вставить в CI‑конвейер или настольную утилиту.
 
-![Конвертация PDF в текст с помощью Python OCR](https://example.com/images/convert-pdf-to-text.png "Конвертация PDF в текст с помощью Python OCR")
-
 ## Необходимые условия
 
 Прежде чем погрузиться, убедитесь, что у вас есть:

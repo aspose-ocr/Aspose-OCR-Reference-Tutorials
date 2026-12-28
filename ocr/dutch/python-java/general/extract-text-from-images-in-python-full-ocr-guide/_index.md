@@ -70,8 +70,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 
 Dat is alles—geen zware afhankelijkheden, geen GPU‑magie, gewoon pure Python.
 
-![voorbeeld van tekst uit afbeeldingen extraheren](https://example.com/ocr-demo.png "Schermafbeelding die de uitvoer van tekst uit afbeeldingen extraheren toont")
-
 *Alt‑tekst: voorbeeld van tekst uit afbeeldingen‑demo‑schermafbeelding*
 
 ## Stap 1 – De OCR‑engine instellen (Primaire trefwoord in actie)

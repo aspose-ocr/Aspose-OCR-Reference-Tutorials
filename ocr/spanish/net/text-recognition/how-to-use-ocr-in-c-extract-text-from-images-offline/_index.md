@@ -233,5 +233,3 @@ Toma el código anterior, reemplaza las rutas de tus propias imágenes y comienz
 ¡Feliz codificación y siéntete libre de experimentar — OCR es sorprendentemente indulgente una vez que el motor está configurado correctamente!
 
 --- 
-
-![Diagrama que muestra el flujo de trabajo de OCR sin conexión – cómo usar OCR en un entorno seguro](https://example.com/ocr-workflow.png "diagrama de cómo usar OCR")

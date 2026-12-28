@@ -75,8 +75,6 @@ url: /zh-hant/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 如果沒有 GPU，程式碼會自動回退至 CPU 模式——不必擔心。
 
-![在圖像上執行 OCR 範例輸出，顯示已辨識的收據文字](https://example.com/ocr-output.png "在圖像上執行 OCR – 範例主控台輸出")
-
 ## 步驟 1：在圖像上�行 OCR – 設定引擎
 
 首先：建立 OCR 引擎的實例。此物件是整個流程的核心；它保存所有設定細節並執行繁重的運算。

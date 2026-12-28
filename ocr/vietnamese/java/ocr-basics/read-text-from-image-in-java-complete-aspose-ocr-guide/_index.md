@@ -156,7 +156,6 @@ Dưới đây là chương trình đầy đủ bao gồm các tinh chỉnh tùy 
 
 Chạy đoạn này sẽ **recognize text from picture** các tệp, **convert image to text**, và cuối cùng **perform OCR on PNG** (hoặc bất kỳ định dạng hỗ trợ nào) đồng thời ghi mọi thứ vào `ocr-output.txt`.
 
-![đọc văn bản từ hình ảnh bằng Aspose OCR](https://example.com/placeholder-image.png "đọc văn bản từ hình ảnh bằng Aspose OCR")
 [đọc văn bản từ hình ảnh bằng Aspose OCR](https://example.com/placeholder-image.png "đọc văn bản từ hình ảnh bằng Aspose OCR")
 
 *Hình ảnh trên chỉ minh họa ý tưởng trích xuất văn bản từ một bức ảnh; công việc OCR thực tế diễn ra trong mã.*

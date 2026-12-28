@@ -34,8 +34,6 @@ url: /ko/python/general/extract-text-from-handwritten-image-with-python-ocr-step
 
 이 튜토리얼에서는 인기 있는 Python OCR 라이브러리를 사용해 **손글씨 사진을 텍스트로 변환**하는 완전한 실행 예제를 단계별로 보여드립니다. 모호한 설명이 아니라 바로 복사·붙여넣기 할 수 있는 구체적인 코드와 설명, 팁을 제공합니다.
 
-![손글씨 이미지에서 텍스트 추출](https://example.com/placeholder-handwritten.jpg "손글씨 이미지에서 텍스트 추출")
-
 ## 준비 사항
 
 시작하기 전에 아래 항목들을 확인하세요:

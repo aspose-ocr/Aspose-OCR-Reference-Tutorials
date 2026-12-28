@@ -35,8 +35,6 @@ Gondolkodtál már azon, **hogyan ismerjünk fel kézzel írott szöveget** egy 
 
 Ebben a tutorialban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **alakítsd át a kézzel írott fotót szöveggé** egy népszerű Python OCR könyvtár segítségével. Nincs homályos hivatkozás, csak konkrét kód, magyarázatok és tippek, amelyeket már ma másolhatsz‑beilleszthetsz.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## Amire szükséged lesz
 
 Mielőtt belevágnánk, győződj meg róla, hogy a következőkkel rendelkezel:

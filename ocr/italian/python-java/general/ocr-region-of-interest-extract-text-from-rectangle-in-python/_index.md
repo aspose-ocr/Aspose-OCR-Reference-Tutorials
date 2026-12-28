@@ -220,8 +220,6 @@ Ora che hai padroneggiato le basi, considera di estendere il flusso di lavoro: a
 
 Se incontri un problema, lascia un commento qui sotto—buon OCR!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## Cosa Dovresti Imparare Dopo?
 
 - [Come Estrarre Testo da Immagine Preparando Rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

@@ -196,8 +196,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *ข้อความแทนภาพ:* **recognize text image** ผลลัพธ์จากแอปคอนโซล OCR ด้วย C#.
 
 ---

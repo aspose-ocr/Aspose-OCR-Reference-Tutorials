@@ -39,8 +39,6 @@ Já se perguntou **como fazer OCR em PDF com C#** quando tem um contrato escanea
 
 Nenhuma biblioteca adicional é necessária; a Aspose lida tanto com a análise de PDF quanto com OCR nos bastidores.  
 
-![Diagrama mostrando como um PDF escaneado é convertido em texto simples – ilustração do processo de como fazer OCR em PDF](https://example.com/ocr-pdf-diagram.png "diagrama de como fazer OCR em PDF")
-
 ## Etapa 1: Inicializar o Motor OCR — Definir Idioma e Opções  
 
 A primeira coisa que fazemos é criar uma instância de `OcrEngine` e informar a qual idioma ela deve procurar. O inglês é o mais comum, mas a Aspose suporta dezenas de idiomas; basta trocar `OcrLanguage.English` pelo que você precisar.

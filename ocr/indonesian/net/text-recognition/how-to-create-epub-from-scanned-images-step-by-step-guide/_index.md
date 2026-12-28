@@ -283,4 +283,3 @@ Selanjutnya, coba kembangkan tutorial: tambahkan daftar isi, sematkan pemindaian
 --- 
 
 *Image illustrating the workflow (alt text: “how to create epub from scanned image using Aspose OCR and ePub libraries”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

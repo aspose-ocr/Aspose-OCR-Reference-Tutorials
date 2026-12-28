@@ -40,8 +40,6 @@ Här är grejen: lösningen är faktiskt ganska enkel när du förstår de två 
 
 Det är allt. Inga extra SDK:er, inga molnnycklar—bara de två NuGet‑paketen och en bild.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: exempel på load image for ocr som visar en kvittobild som bearbetas.*
 
 ## Step 1: Load Image for OCR

@@ -202,7 +202,6 @@ Se desideri vedere l'immagine pulita prima dell'OCR, puoi esportarla:
                  .save("cleaned_form.png");
 ```
 
-![esempio di correzione dell'inclinazione dell'immagine](https://example.com/cleaned_form.png "Risultato della correzione dell'inclinazione dell'immagine usando Aspose OCR")
 [esempio di correzione dell'inclinazione dell'immagine](https://example.com/cleaned_form.png "Risultato della correzione dell'inclinazione dell'immagine usando Aspose OCR")
 
 Il **testo alternativo** include la parola chiave principale, soddisfacendo il requisito SEO e aiutando gli screen reader.

@@ -37,8 +37,6 @@ url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 แค่นั้นเอง หากคุณมี Visual Studio อยู่แล้ว เปิดโปรเจกต์คอนโซลใหม่และคุณพร้อมคัดลอก‑วาง
 
-![ตัวอย่าง c# OCR tutorial แสดงภาพใบเสร็จที่กำลังประมวลผล](https://example.com/placeholder.jpg "ตัวอย่าง c# OCR tutorial")
-
 *(ข้อความแทน: c# OCR tutorial – ภาพหน้าจอของ OCR engine ที่ประมวลผลภาพใบเสร็จ)*
 
 ## ขั้นตอนที่ 1 – สร้างและกำหนดค่า OCR Engine (c# OCR tutorial foundation)

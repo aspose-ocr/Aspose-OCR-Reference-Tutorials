@@ -219,8 +219,6 @@ Apa selanjutnya? Cobalah memberi mesin OCR dengan PDF, bereksperimen dengan peng
 
 Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram yang menunjukkan alur dari file gambar → InputStream → OcrEngine → Output teks – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram alur convert image to text")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

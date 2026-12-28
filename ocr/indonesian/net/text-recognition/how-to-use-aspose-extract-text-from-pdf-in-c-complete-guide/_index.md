@@ -199,5 +199,3 @@ Kami telah membahas **cara menggunakan Aspose** untuk membaca PDF multi‑halama
 Dari sini Anda dapat bereksperimen dengan pemrosesan batch, pengaturan bahasa, atau mengalirkan string yang diekstrak ke analitik selanjutnya. Pola ini dapat diskalakan, dan karena kode ini mandiri, Anda dapat menyalin‑tempelnya ke aplikasi konsol .NET apa pun atau layanan latar belakang.
 
 Ada pertanyaan tentang penanganan PDF terenkripsi atau integrasi dengan Aspose.PDF untuk file berisi konten campuran? Tinggalkan komentar, dan selamat coding! 
-
-![Diagram alur kerja Aspose OCR](https://example.com/images/aspose-ocr-workflow.png "Diagram yang menunjukkan cara menggunakan Aspose OCR untuk mengekstrak teks dari PDF")

@@ -215,5 +215,3 @@ Nyní víte, jak **rozpoznat text z obrázku** pomocí **GPU‑akcelerovaného O
 Další kroky? Zkuste propojit tento kód s generátorem PDF a vytvořit prohledávatelné PDF, nebo předat extrahované řetězce do pipeline zpracování přirozeného jazyka. Můžete také experimentovat s `GpuMode.Auto`, aby vaše aplikace byla přizpůsobitelná prostředím bez GPU.
 
 Šťastné kódování a ať jsou vaše OCR běhy bleskově rychlé! 
-
-![rozpoznat text z obrázku příklad](https://example.com/ocr-demo.png "rozpoznat text z obrázku pomocí GPU‑akcelerovaného OCR")

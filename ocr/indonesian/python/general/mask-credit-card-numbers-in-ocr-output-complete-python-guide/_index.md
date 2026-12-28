@@ -256,5 +256,3 @@ Kami baru saja menunjukkan cara **menyamarkan nomor kartu kredit** dalam hasil O
 Siap untuk langkah selanjutnya? Cobalah menggabungkan penyamaran ini dengan rutinitas **penyisipan ke database** yang hanya menyimpan empat digit terakhir untuk referensi, atau integrasikan **batch processor** yang memindai seluruh folder struk semalaman. Anda juga dapat menjelajahi tugas **OCR post‑processing** lain seperti standarisasi alamat atau deteksi bahasa—semuanya mengikuti pola yang sama seperti yang kami gunakan di sini.
 
 Ada pertanyaan tentang kasus pinggir, kinerja, atau cara menyesuaikan kode untuk perpustakaan OCR lain? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding, dan tetap aman!  
-
-![Diagram yang menggambarkan cara kerja penyamaran nomor kartu kredit dalam pipeline OCR](https://example.com/images/ocr-mask-flow.png "Diagram alur penyamaran post‑processing OCR")

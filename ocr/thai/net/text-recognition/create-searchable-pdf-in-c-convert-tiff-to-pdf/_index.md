@@ -48,8 +48,6 @@ url: /th/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 
 แค่นั้นเอง ไม่ต้องตั้งค่าเพิ่มเติมใด ๆ  
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
-
 ## Step 1 – Initialize the OCR Engine (ocr engine c#)
 
 ก่อนที่เราจะประมวลผลภาพใด ๆ เราต้องมีอินสแตนซ์ของ `OcrEngine` วัตถุนี้เก็บการตั้งค่า OCR ทั้งหมดและทำงานหนักเบื้องหลัง  

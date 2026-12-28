@@ -46,8 +46,6 @@ We lopen alles door wat je nodig hebt: van het installeren van de Aspose OCR Clo
 
 Als je ooit een standaard OCR‑engine hebt geprobeerd en onzin kreeg op handgeschreven notities, is de “handwritten OCR mode”‑vlag de game‑changer die je miste. En dankzij het Hugging Face‑model krijg je ook een professionele afwerking zonder je Python‑omgeving te verlaten.
 
-![hoe OCR uit te voeren diagram](https://example.com/ocr-workflow.png "hoe OCR uit te voeren")
-
 *Afbeeldingsalt‑tekst: hoe OCR‑workflowdiagram*
 
 ## Stap 1: Vereiste pakketten installeren

@@ -190,5 +190,3 @@ Ahora sabes **cómo usar Aspose** para realizar OCR en C#, desde la inicializaci
 Siéntete libre de experimentar: cambia el paquete de idioma, procesa una página PDF o integra el código en un servicio más grande. El patrón central sigue siendo el mismo—crea el motor, configúralo offline, elige el idioma correcto, reconoce y lee la salida.
 
 ¿Tienes preguntas sobre cómo manejar otros scripts o escalar esto a cientos de imágenes? Deja un comentario, ¡y feliz codificación!  
-
-![ejemplo de cómo usar aspose OCR](https://example.com/placeholder-image.png "ejemplo de cómo usar aspose OCR")

@@ -59,8 +59,6 @@ url: /tr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing
 
 Eğer **PNG dosyalarından metin çıkarmak** gerektiğinde ancak işlemi birkaç resimle sınırlı tutmanın ötesine nasıl ölçeklendireceğinizi bilmiyorsanız, doğru yerdesiniz. Birçok geliştirici tek bir görüntü OCR çağrısıyla başlar ve klasör onlarca ya da yüzlerce dosyaya ulaştığında performans sınırlarına çabucak çarpar. Aspose OCR for Java ile bir dizini dolaşan, yalnızca ilgilendiğiniz görüntü türlerini filtreleyen, tanıma işlemini paralel olarak yürüten ve sonuçları kaynak dosyalarla aynı sırada döndüren sağlam bir toplu OCR hattı oluşturabilirsiniz. Bu kılavuzun sonunda **toplu OCR işleme**yi güvenilir ve verimli bir şekilde yöneten, doğrudan kullanıma hazır bir Java kod parçacığına sahip olacaksınız.
 
-![Görüntüleri metne dönüştürme örneği](https://example.com/convert-images-to-text.png "Java konsol çıktısının PNG dosyalarından dönüştürülmüş metni gösteren ekran görüntüsü")
-
 ## Hızlı Yanıtlar
 - **OCR'ı hangi kütüphane yönetir?** Aspose OCR for Java.
 - **PNG ve JPG'yi birlikte işleyebilir miyim?** Evet – örnek her iki uzantıyı da filtreliyor.

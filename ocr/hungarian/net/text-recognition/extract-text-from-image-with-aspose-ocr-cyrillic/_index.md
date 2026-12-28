@@ -194,8 +194,6 @@ public static class CyrillicOcrDemo
 
 Futtasd a `CyrillicOcrDemo.RecognizeCyrillic();`‑t a `Main()`‑ból, és a konzolon meg kell jelennie a kinyert cirill karaktereknek.
 
-![Extract text from image example](https://example.com/ocr-screenshot.png "Screenshot showing extract text from image using Aspose OCR")
-
 *Image alt text: “Screenshot showing extract text from image using Aspose OCR”* – ez teljesíti a kép‑alt követelményt a fő kulcsszóhoz.
 
 ## Handling Common Edge Cases

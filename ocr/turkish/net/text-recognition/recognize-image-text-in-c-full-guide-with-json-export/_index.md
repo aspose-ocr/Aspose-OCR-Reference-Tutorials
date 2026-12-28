@@ -242,5 +242,3 @@ Sırada ne var? Aspose yerine başka bir motor (Tesseract, Microsoft OCR) deneyi
 Ölçekleme, hata yönetimi veya Azure Functions entegrasyonu hakkında sorularınız mı var? Yorum bırakın ya da GitHub’da bana mesaj atın. İyi kodlamalar, OCR'ınız her zaman net olsun! 
 
 ---
-
-![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")

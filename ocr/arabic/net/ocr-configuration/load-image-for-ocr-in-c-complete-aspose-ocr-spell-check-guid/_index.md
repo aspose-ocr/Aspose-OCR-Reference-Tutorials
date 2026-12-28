@@ -42,8 +42,6 @@ url: /ar/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 هذا كل شيء. لا تحتاج إلى SDK إضافية، ولا مفاتيح سحابة—فقط الحزمتان من NuGet وصورة واحدة.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *نص بديل: مثال على تحميل صورة للتعرف الضوئي على الأحرف يُظهر صورة إيصال يتم معالجتها.*
 
 ## الخطوة 1: تحميل الصورة للتعرف الضوئي على الأحرف

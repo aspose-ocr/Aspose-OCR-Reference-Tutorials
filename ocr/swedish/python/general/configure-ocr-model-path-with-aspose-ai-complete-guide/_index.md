@@ -56,8 +56,6 @@ pip install aspose-ocr-python-net
 
 Nu kör vi igång.
 
-![Python‑kodsnutt som visar konfiguration av OCR-modellens sökväg och registrering av post‑processor](https://example.com/placeholder-image.png){.align-center width=600 alt="Konfigurera OCR-modellens sökväg i Python med Aspose AI OCR"}
-
 ## Steg 1: Importera Aspose AI OCR‑hjälpen – Sätter scenen
 
 Det första du gör är att importera `AsposeAI`‑klassen. Denna klass omsluter den tunga modellhanteringen och logiken för efterbehandling.

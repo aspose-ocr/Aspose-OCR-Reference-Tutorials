@@ -216,8 +216,6 @@ Du bör se den igenkända texten skriven i konsolen, vilket bekräftar att **rec
 
 ## Bonus: Visuell hjälp
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt‑text:* *recognize text from image flow diagram som illustrerar hur en PNG bearbetas genom en anpassad ONNX‑modell med Aspose OCR.*
 
 ---

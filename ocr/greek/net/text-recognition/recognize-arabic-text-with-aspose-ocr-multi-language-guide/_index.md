@@ -225,4 +225,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![παράδειγμα αναγνώρισης αραβικού κειμένου](https://example.com/arabic-ocr.png "Στιγμιότυπο οθόνης που δείχνει το Aspose OCR σε δράση")

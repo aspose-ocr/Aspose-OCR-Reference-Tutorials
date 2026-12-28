@@ -55,8 +55,6 @@ Tidak diperlukan pengalaman sebelumnya dengan OCR—hanya lingkungan Python 3 
 
 Berikut adalah diagram alur tingkat tinggi dari langkah‑langkah yang akan kami terapkan.  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt text: Diagram alur pembuatan PDF yang dapat dicari yang menunjukkan inisialisasi mesin, pemuatan gambar, pengenalan OCR, konversi PDF, dan penulisan file.*
 
 ---

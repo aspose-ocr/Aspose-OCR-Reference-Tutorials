@@ -60,8 +60,6 @@ Mindent lefedünk a NuGet csomag telepítésétől a speciális esetek, példáu
 
 Ennyi—nincsenek extra DLL‑ek, külső szolgáltatások, csak tiszta C#.
 
-![szöveg felismerése képről példa](https://example.com/ocr-screenshot.png "szöveg felismerése képről példa")
-
 *(A képernyőkép a konzol kimenetét mutatja egy mintajpg felismerése után.)*
 
 ## 1. lépés: Aspose  OCR telepítése NuGet‑en keresztül

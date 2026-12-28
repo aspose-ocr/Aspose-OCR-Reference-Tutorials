@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Below is a placeholder illustration showing the original skewed image on the left and the deskewed, denoised version on the right.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – visual comparison of original vs. processed image.
 
 ## Conclusion

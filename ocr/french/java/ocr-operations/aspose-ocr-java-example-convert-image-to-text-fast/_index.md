@@ -203,5 +203,3 @@ Vous disposez maintenant d'un **exemple complet aspose ocr java** qui montre com
 Et après ? Essayez de remplacer le code de langue par `"en"` pour l'anglais, expérimentez différents formats d'image, ou combinez Aspose OCR avec une bibliothèque PDF pour extraire le texte directement des documents numérisés. Le ciel est la limite, et avec cette base vous êtes prêt à créer des pipelines OCR robustes et prêts pour la production en Java.
 
 Des questions ou une image récalcitrante qui ne coopère pas ? Laissez un commentaire ci‑dessous—bon codage !
-
-![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

@@ -154,7 +154,6 @@ Aspose OCR は各ページを内部的に画像として扱うため、同じ **
 
 このプログラムを実行すると、**画像からテキストを認識** し、**画像をテキストに変換** し、さらに **PNG（またはサポートされている任意の形式）で OCR を実行** して、すべて `ocr-output.txt` に書き出します。
 
-![Aspose OCR を使用した画像からテキストの読み取り](https://example.com/placeholder-image.png "Aspose OCR を使用した画像からテキストの読み取り")
 [ Aspose OCR を使用した画像からテキストの読み取り ](https://example.com/placeholder-image.png "Aspose OCR を使用した画像からテキストの読み取り")
 
 *上の画像は、画像からテキストを抽出する概念を示すだけで、実際の OCR 処理はコード内で行われます。*

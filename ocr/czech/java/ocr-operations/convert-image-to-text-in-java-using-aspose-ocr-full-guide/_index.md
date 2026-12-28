@@ -216,8 +216,6 @@ Co dál? Zkuste předat OCR engine PDF soubory, experimentujte s nastavením jaz
 
 Máte otázky nebo obtížný obrázek, který odmítá spolupracovat? Zanechte komentář níže a šťastné programování! 
 
-![Diagram zobrazující tok od souboru obrázku → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram toku convert image to text")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.

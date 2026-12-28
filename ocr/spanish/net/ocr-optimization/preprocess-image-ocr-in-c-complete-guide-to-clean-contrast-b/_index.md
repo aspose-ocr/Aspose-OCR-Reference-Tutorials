@@ -213,4 +213,3 @@ Acabamos de **preprocess image OCR** de principio a fin: cargar el archivo, **el
 ¡Feliz codificación, y que tus resultados OCR sean cristalinos!  
 
 *Imagen que ilustra la cadena de preprocesamiento*  
-![flujo de trabajo de preprocess image OCR](https://example.com/ocr-workflow.png "flujo de trabajo de preprocess image OCR")

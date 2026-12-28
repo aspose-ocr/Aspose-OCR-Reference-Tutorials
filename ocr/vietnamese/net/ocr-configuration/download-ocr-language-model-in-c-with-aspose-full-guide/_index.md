@@ -39,8 +39,6 @@ Trong tutorial này, chúng ta sẽ đi qua một giải pháp sạch sẽ, từ
 
 Nếu bạn đã có những thứ trên, chúng ta có thể bỏ qua phần “nếu tôi không có chúng” và bắt đầu ngay.
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## Bước 1 – Cài đặt Aspose.OCR qua NuGet
 
 Đầu tiên, thêm thư viện Aspose OCR vào dự án của bạn. Mở terminal trong thư mục solution và chạy:

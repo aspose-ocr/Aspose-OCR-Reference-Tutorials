@@ -59,8 +59,6 @@ url: /it/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing
 
 Se hai mai dovuto **estrarre testo da png** file ma non sapevi come scalare l'operazione oltre una manciata di immagini, sei nel posto giusto. Molti sviluppatori iniziano con una singola chiamata OCR per immagine e si imbattono rapidamente in limiti di prestazioni quando la cartella cresce a decine o centinaia di file. Con Aspose OCR per Java puoi creare una solida pipeline OCR batch che attraversa una directory, filtra solo i tipi di immagine di tuo interesse, esegue il riconoscimento in parallelo e restituisce i risultati nello stesso ordine dei file di origine. Alla fine di questa guida avrai uno snippet Java pronto da usare che gestisce **batch OCR processing** in modo affidabile ed efficiente.
 
-![Esempio di conversione di immagini in testo](https://example.com/convert-images-to-text.png "Screenshot dell'output della console Java che mostra il testo convertito da file PNG")
-
 ## Risposte rapide
 - **Quale libreria gestisce l'OCR?** Aspose OCR for Java.
 - **Posso elaborare PNG e JPG insieme?** Sì – il campione filtra entrambe le estensioni.

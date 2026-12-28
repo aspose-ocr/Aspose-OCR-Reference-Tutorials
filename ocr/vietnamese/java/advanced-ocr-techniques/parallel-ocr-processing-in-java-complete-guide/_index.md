@@ -65,8 +65,6 @@ Không có dịch vụ bên ngoài, không có phép thuật ẩn—chỉ mã Ja
 
 ---
 
-![Sơ đồ kiến trúc xử lý OCR song song](https://example.com/parallel-ocr-diagram.png "Sơ đồ kiến trúc xử lý OCR song song")
-
 *Văn bản thay thế: Sơ đồ kiến trúc xử lý OCR song song minh họa nhiều luồng xử lý các trang của một hình ảnh TIFF.*
 
 ## Yêu cầu trước

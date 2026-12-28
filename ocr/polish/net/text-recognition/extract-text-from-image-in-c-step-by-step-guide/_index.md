@@ -59,8 +59,6 @@ Na wysokim poziomie proces wygląda następująco:
 
 Poniżej szybki diagram ilustrujący przepływ danych:
 
-![Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#](https://example.com/placeholder-image.png){.align-center alt="Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#"}
-
 *Diagram jest czysto ilustracyjny; to kod wykonuje ciężką pracę.*
 
 ## Wyodrębnianie tekstu z obrazu – kluczowe pojęcia

@@ -205,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Di seguito è un'illustrazione segnaposto che mostra l'immagine originale inclinata a sinistra e la versione corretta e denoizzata a destra.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Testo alternativo:* how to deskew image – confronto visivo dell'immagine originale vs. quella elaborata.
 
 ## Conclusione

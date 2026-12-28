@@ -224,8 +224,6 @@ Ez a kódrészlet bizonyítja, hogy valóban **konvertálsz pdf‑t kereshető**
 
 ## Képes példa
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt szöveg:* **create searchable pdf** példa, amely a beolvasott (előtte) és a kereshető (utána) nézetet mutatja.
 
 ---

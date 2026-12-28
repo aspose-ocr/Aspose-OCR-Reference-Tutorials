@@ -283,4 +283,3 @@ Ensuite, essayez d'étendre le tutoriel : ajoutez une table des matières, int
 --- 
 
 *Image illustrant le flux de travail (alt text: “comment créer un epub à partir d'une image numérisée en utilisant les bibliothèques Aspose OCR et ePub”)*
-![comment créer un epub à partir d'une image numérisée en utilisant les bibliothèques Aspose OCR et ePub](https://example.com/placeholder-image.png)

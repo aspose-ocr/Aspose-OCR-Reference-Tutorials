@@ -66,8 +66,6 @@ url: /fr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 
 Si vous devez **obtenir du texte OCR** à partir d'un document numérisé et vous vous demandez **comment utiliser l'OCR** dans un projet Java, vous êtes au bon endroit. Que vous automatisiez le traitement de factures, extrayiez des données de reçus multilingues ou convertissiez des formulaires manuscrits en texte consultable, la première étape consiste à transformer une image en caractères éditables. Ce tutoriel parcourt un **exemple java OCR** construit avec Aspose OCR for Java, vous montrant comment **charger l'image OCR**, configurer les paramètres de langue et **extraire le texte d'une image numérisée** en quelques lignes de code seulement.
 
-![Diagramme de flux montrant comment obtenir du texte OCR à partir d'une image avec Aspose OCR Java](https://example.com/ocr-flowchart.png "Diagramme de flux du texte OCR")
-
 ## Réponses rapides
 - **Quelle bibliothèque est la meilleure pour l'OCR Java ?** Aspose OCR for Java offre une précision élevée et une prise en charge multilingue prête à l'emploi.  
 - **Combien de lignes de code sont nécessaires ?** Environ 10 lignes pour charger une image, exécuter le moteur et afficher le résultat.  

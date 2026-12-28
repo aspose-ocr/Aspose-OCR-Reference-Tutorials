@@ -202,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![příklad opravy zkosení obrázku](https://example.com/deskew-demo.png "příklad opravy zkosení obrázku")
-
 *Text alternativního obrázku:* **příklad opravy zkosení obrázku** – ukazuje před/po otočeném TIFF opraveném pomocí AutoDeskewFilter.
 
 ---

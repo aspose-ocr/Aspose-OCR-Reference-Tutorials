@@ -194,5 +194,3 @@ Nyní máte jasné, end‑to‑end řešení **jak provést OCR** v C# a **extra
 Co dál? Vyzkoušejte výměnu anglického modelu za jiný jazyk, experimentujte s různými formáty obrázků nebo integrujte JSON payload do vyhledávacího indexu. Možnosti jsou neomezené a s těmito stavebními kameny jste připraveni čelit jakémukoli výzvu v extrakci textu.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy přesné! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

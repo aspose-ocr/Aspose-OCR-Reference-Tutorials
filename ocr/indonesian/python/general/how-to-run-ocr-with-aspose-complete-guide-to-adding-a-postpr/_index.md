@@ -243,5 +243,3 @@ Dari sini Anda dapat mengeksplor:
 - Menskalakan solusi dengan sistem antrean untuk pemrosesan batch ribuan gambar.
 
 Cobalah, ubah parameter, dan biarkan AI melakukan pekerjaan berat untuk proyek OCR Anda. Selamat coding!  
-
-![Diagram yang menggambarkan mesin OCR menerima gambar, kemudian mengirim hasil mentah ke post‑processor AI, akhirnya menghasilkan teks yang telah diperbaiki – cara menjalankan OCR dengan Aspose dan post‑process](https://example.com/ocr-postprocess-diagram.png)

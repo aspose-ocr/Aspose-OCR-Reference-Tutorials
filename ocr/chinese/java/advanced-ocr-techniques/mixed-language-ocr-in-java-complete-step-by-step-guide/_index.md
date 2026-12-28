@@ -229,8 +229,6 @@ mixed-ocr-demo/
 
 在文章中提供完整的项目布局，使读者能够轻松将结构复制到 IDE 中并立即运行。
 
-![混合语言 OCR 示例输出](https://example.com/assets/mixed-ocr-output.png "混合语言 OCR 示例输出")
-
 *图片 alt 文本:* 混合语言 OCR 示例输出 – 显示从同一图片中提取的 English 和 Malayalam 文本。
 
 ## 回顾与后续步骤

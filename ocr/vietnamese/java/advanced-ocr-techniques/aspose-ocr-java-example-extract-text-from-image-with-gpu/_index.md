@@ -211,8 +211,6 @@ Có câu hỏi hoặc cần trợ giúp điều chỉnh cài đặt bộ nhớ c
 
 ---
 
-![Ví dụ Aspose OCR Java mô tả luồng từ đầu vào hình ảnh → OCR tăng tốc GPU → đầu ra văn bản](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm code mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

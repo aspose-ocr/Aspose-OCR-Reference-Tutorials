@@ -44,8 +44,6 @@ url: /zh/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 无需额外库——Aspose 已经处理了所有繁重的工作。
 
-![从图像中提取文本示例](https://example.com/ocr-result.png "截图显示提取的文本 – 从图像中提取文本")
-
 ## 第一步 – 安装 Aspose.OCR 并设置项目
 
 在我们能够**创建 OCR 引擎**之前，需要先确保库已经可用。

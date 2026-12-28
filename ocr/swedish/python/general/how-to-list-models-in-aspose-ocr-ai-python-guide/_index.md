@@ -239,6 +239,4 @@ Lycka till med kodningen, och må din modellista alltid vara uppdaterad!
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "Hur man listar modeller")
-
 *Bild‑alternativtext:* **skärmdump av hur man listar modeller** (uppfyller primärt nyckelordskrav).  

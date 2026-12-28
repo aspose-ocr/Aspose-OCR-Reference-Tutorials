@@ -177,8 +177,6 @@ Nu heb je een compleet **c# ocr example** dat niet alleen de nauwkeurigheid verb
 
 Hieronder staat een snel diagram dat de stroom van ruwe afbeelding naar opgeschoonde tekst illustreert.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt‑tekst*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## Veelgestelde vragen

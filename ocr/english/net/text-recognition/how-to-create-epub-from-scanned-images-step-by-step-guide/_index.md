@@ -282,4 +282,3 @@ Next, try extending the tutorial: add a table of contents, embed the original sc
 --- 
 
 *Image illustrating the workflow (alt text: “how to create epub from scanned image using Aspose OCR and ePub libraries”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

@@ -196,5 +196,3 @@ namespace OcrPdfDemo
 다음 단계는? 이 워크플로를 문서 관리 시스템과 연결하거나, 다른 언어(`engine.Language = OcrLanguage.French;`)를 실험해 보세요. 폴더 내 여러 파일을 배치 처리하고 싶다면, 매번 새로운 `engine` 인스턴스를 사용해 루프를 돌리면 됩니다.
 
 행복한 코딩 되시고, 여러분의 PDF가 언제나 검색 가능하길 바랍니다! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

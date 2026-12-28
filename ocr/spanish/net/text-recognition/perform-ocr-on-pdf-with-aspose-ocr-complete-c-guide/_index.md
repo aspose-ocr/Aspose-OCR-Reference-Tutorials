@@ -163,8 +163,6 @@ La propiedad `Binary` contiene los bytes crudos del PDF. También podrías trans
 
 ---
 
-![Diagrama que muestra el flujo de conversión OCR para crear PDF buscable](https://example.com/ocr-flow.png "Diagrama del flujo de OCR en PDF")
-
 *Texto alternativo de la imagen: Diagrama del flujo de OCR en PDF que ilustra cómo un PDF escaneado se convierte en un PDF buscable.*
 
 ---

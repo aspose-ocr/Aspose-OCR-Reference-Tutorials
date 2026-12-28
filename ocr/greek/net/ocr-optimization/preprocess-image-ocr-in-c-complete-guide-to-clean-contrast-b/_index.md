@@ -212,4 +212,3 @@ class Program
 Καλό προγραμματισμό, και εύχομαι τα αποτελέσματα OCR σας να είναι κρυστάλλινα καθαρά!  
 
 *Image illustrating the preprocessing pipeline*  
-![ροή εργασίας προεπεξεργασίας image OCR](https://example.com/ocr-workflow.png "ροή εργασίας προεπεξεργασίας image OCR")

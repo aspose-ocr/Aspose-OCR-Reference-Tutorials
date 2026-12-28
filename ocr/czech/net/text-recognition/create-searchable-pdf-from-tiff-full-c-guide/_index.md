@@ -179,8 +179,6 @@ namespace SearchablePdfDemo
 
 ## Vizualizace
 
-![Příklad vytvoření prohledávatelného PDF z TIFF](https://example.com/images/create-searchable-pdf.png "Příklad vytvoření prohledávatelného PDF z TIFF")
-
 *Snímek obrazovky ukazuje PDF otevřené v Acrobat s vyhledávacím panelem zvýrazňujícím nalezený text.*
 
 ---

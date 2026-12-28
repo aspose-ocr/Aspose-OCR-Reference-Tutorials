@@ -163,8 +163,6 @@ A propriedade `Binary` contém os bytes brutos do PDF. Você também pode transm
 
 ---
 
-![Diagrama mostrando o fluxo de conversão OCR para criar PDF pesquisável](https://example.com/ocr-flow.png "Diagrama do fluxo de OCR em PDF")
-
 *Texto alternativo da imagem: Diagrama do fluxo de OCR em PDF ilustrando como um PDF escaneado é transformado em um PDF pesquisável.*
 
 ---

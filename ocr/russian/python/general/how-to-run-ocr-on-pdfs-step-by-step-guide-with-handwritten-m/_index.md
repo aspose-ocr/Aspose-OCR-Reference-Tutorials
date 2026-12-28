@@ -48,8 +48,6 @@ url: /ru/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 Если вы когда‑либо пробовали обычный OCR‑движок и получали набор бессмыслицы на рукописных заметках, флаг «handwritten OCR mode» — это то, чего не хватало. А благодаря модели Hugging Face вы получите профессиональную полировку без выхода из вашего Python‑окружения.
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *Image alt text: how to run OCR workflow diagram* → *Текст изображения: диаграмма процесса OCR*
 
 ---

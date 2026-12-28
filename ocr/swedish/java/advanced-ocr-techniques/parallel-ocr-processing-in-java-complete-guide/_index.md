@@ -64,8 +64,6 @@ Inga externa tjänster, ingen dold magi—bara ren Java‑kod som du kan köra r
 
 ---
 
-![Diagram of parallel OCR processing architecture](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
-
 *Alt text: Parallell OCR‑behandlingsarkitekturdiagram som visar flera trådar som hanterar sidor i en TIFF‑bild.*
 
 ## Förutsättningar

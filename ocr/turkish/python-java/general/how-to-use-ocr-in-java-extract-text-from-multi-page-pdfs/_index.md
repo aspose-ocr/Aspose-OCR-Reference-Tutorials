@@ -44,8 +44,6 @@ Bir taranmış sözleşme aldığınızı hayal edin — PDF içinde 12 sayf
 
 Hepsi bu—ek OCR motorları, yerel ikili dosyalar yok, sadece tek bir JAR ve bir lisans.
 
-![OCR kullanımı örneği](https://example.com/ocr-demo.png "Java’da OCR Kullanımı – sürecin görsel özeti")
-
 *Görsel alt metin: Java’da OCR kullanımı – yükleme, tanıma ve metin çıktısı sürecinin görsel özeti.*
 
 ---

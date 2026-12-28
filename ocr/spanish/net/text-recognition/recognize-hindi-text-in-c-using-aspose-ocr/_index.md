@@ -172,8 +172,6 @@ Guarda, compila (`dotnet build`) y ejecuta (`dotnet run`). La consola imprimirá
 
 ## Visión general visual (opcional)
 
-![diagrama del flujo de reconocimiento de texto hindi](https://example.com/recognize-hindi-text-diagram.png "Diagrama que muestra el flujo de reconocimiento de texto hindi con Aspose OCR")
-
 *Alt text:* *diagrama del flujo de reconocimiento de texto hindi* – la imagen ilustra la inicialización del motor, la configuración del idioma, la descarga de recursos y la extracción de texto.
 
 ---

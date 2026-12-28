@@ -84,8 +84,6 @@ At a high level the process looks like this:
 
 Below is a diagram that visualizes the flow.  
 
-![diagramma del flusso di esempio aspose ocr](https://example.com/ocr-workflow.png "flusso di esempio aspose ocr")
-
 *Testo alternativo dell'immagine: flusso di esempio aspose ocr che mostra la creazione del motore, il caricamento dell'immagine, il riconoscimento, la conversione in JSON e il salvataggio del file.*
 
 ## Passo 1 – Creare il motore OCR (Configurazione primaria)

@@ -44,8 +44,6 @@ Voici le point : la solution est en fait assez simple une fois que vous avez c
 
 C’est tout. Aucun SDK supplémentaire, aucune clé cloud—juste les deux packages NuGet et une image.
 
-![charger image pour ocr exemple](https://example.com/ocr-load.png "charger image pour ocr exemple")
-
 *Texte alternatif : exemple de chargement d’image pour l’OCR montrant une photo de reçu en cours de traitement.*
 
 ## Step 1: Load Image for OCR

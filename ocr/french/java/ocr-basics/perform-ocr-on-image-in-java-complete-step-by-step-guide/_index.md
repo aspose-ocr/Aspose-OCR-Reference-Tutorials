@@ -309,8 +309,6 @@ Ensuite, vous pourriez explorer :
 
 N’hésitez pas à expérimenter, à ajuster les paramètres, et à partager vos découvertes. Bon codage, et que vos images se transforment toujours en texte propre et interrogeable ! 
 
-![Diagramme montrant le flux de travail OCR pour effectuer la reconnaissance OCR sur une image](https://example.com/ocr-workflow.png "exemple de réalisation de la reconnaissance OCR sur une image")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.

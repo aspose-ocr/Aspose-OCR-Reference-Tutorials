@@ -225,5 +225,3 @@ Kami baru saja **recognize image text** dalam C# dari awal hingga akhir: memuat 
 Apa selanjutnya? Coba ganti Aspose dengan mesin lain (Tesseract, Microsoft OCR) dan bandingkan skor kepercayaan, atau masukkan JSON ke dalam basis data untuk pelaporan pengeluaran. Anda juga dapat memperluas aplikasi console menjadi ASP .NET Core Web API yang menerima unggahan gambar dan mengembalikan JSON secara langsung.
 
 Ada pertanyaan tentang skalabilitas, penanganan error, atau integrasi dengan Azure Functions? Tinggalkan komentar atau hubungi saya di GitHub. Selamat coding, semoga OCR Anda selalu tajam! 
-
-![Tangkapan layar output JSON OCR – contoh recognize image text](https://example.com/ocr-example.png "contoh recognize image text")

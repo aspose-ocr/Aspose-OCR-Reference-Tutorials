@@ -183,8 +183,6 @@ Ora hai un helper riutilizzabile che può **impostare il file di licenza** in ba
 
 ## Riepilogo visivo
 
-![Diagram showing how to load OCR license in Python and apply an updated license without restarting](https://example.com/images/load-ocr-license-diagram.png "Load OCR license workflow")
-
 *Testo alternativo:* **Diagramma che mostra come caricare la licenza OCR in Python** – l'immagine delinea il flusso dalla chiamata iniziale a `set_license` all'applicazione di una licenza aggiornata e alla verifica della validità.
 
 ---

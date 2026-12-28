@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![metin görüntüsü tanıma örneği](https://example.com/ocr-demo.png "OCR konsol çıktısının ekran görüntüsü, metin görüntüsü tanıma sonucunu gösteriyor")
-
 *Alt metin:* **metin görüntüsü tanıma** çıktısı, bir C# OCR konsol uygulamasından.
 
 ## Sık Sorulan Sorular

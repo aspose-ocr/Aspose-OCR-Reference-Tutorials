@@ -192,7 +192,6 @@ This small change can cut processing time dramatically for large contracts where
 
 Below is a simple diagram showing the flow from a scanned PDF to a searchable PDF. The alt text includes the primary keyword, helping both search engines and AI models understand the image context.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Full working example (copy‑paste ready)

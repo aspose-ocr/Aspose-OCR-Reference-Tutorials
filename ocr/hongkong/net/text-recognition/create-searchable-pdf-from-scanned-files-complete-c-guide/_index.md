@@ -250,5 +250,3 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 - [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [將影像轉為 PDF C# – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [辨識 PDF 文字 – 使用 Aspose.OCR for Java 進行 OCR 操作](/ocr/english/java/ocr-operations/)
-
-![建立可搜尋 PDF 流程圖](https://example.com/images/searchable-pdf-flow.png "建立可搜尋 PDF 流程圖")

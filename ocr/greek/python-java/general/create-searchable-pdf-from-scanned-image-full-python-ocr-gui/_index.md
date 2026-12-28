@@ -55,8 +55,6 @@ url: /el/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 
 Παρακάτω φαίνεται ένα υψηλού επιπέδου διάγραμμα ροής των βημάτων που θα υλοποιήσουμε.  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt text: Διάγραμμα ροής δημιουργίας αναζητήσιμου PDF που δείχνει την αρχικοποίηση της μηχανής, τη φόρτωση εικόνας, την αναγνώριση OCR, τη μετατροπή σε PDF και την εγγραφή του αρχείου.*
 
 ---

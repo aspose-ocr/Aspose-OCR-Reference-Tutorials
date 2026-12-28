@@ -57,8 +57,6 @@ url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-convert-image-
 
 就這麼簡單——不需要額外 DLL、也不需要外部服務，純粹使用 C#。
 
-![recognize text from image example](https://example.com/ocr-screenshot.png "recognize text from image example")
-
 *(螢幕截圖顯示辨識範例 JPG 後的主控台輸出。)*
 
 ## Step 1: Install Aspose  OCR via NuGet

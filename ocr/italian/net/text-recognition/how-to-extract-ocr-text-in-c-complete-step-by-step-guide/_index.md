@@ -244,5 +244,3 @@ Aspose.OCR funziona su immagini, ma puoi combinarlo con Aspose.PDF per rasterizz
 Hai appena imparato **come estrarre OCR** da un'immagine usando C#. Inizializzando il motore OCR, caricando il modello linguistico appropriato, riconoscendo un PNG e serializzando il risultato in JSON formattato, ora disponi di una solida base per qualsiasi progetto di digitalizzazione di documenti. Questo **c# ocr tutorial** ha anche mostrato come **estrarre testo da immagine**, **leggere testo da png**, e gestire le problematiche più comuni.
 
 Pronto per il passo successivo? Prova a far passare un batch di fattre un commento con le tue storie di successo OCR. Buon coding! 
-
-![come estrarre ocr esempio](https://example.com/ocr-demo.png "come estrarre ocr esempio")

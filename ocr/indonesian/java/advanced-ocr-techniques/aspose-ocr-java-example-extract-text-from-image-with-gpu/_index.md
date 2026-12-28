@@ -195,8 +195,6 @@ Mulai dari sini, silakan bereksperimen dengan nilai `GpuEngineOptions` yang berb
 
 Ada pertanyaan atau butuh bantuan menyesuaikan pengaturan memori untuk perangkat keras spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding!
 
-![Diagram Contoh Aspose OCR Java yang menunjukkan alur dari input gambar → OCR dipercepat GPU → output teks](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram contoh aspose ocr java")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.

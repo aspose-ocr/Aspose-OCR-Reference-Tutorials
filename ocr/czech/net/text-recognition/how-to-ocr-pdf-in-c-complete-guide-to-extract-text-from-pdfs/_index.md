@@ -38,8 +38,6 @@ Už jste se někdy ptali, **jak OCR PDF v C#** když máte naskenovanou smlouvu,
 
 Žádné další knihovny nejsou potřeba; Aspose pod kapotou zvládá jak parsování PDF, tak OCR.  
 
-![Diagram ukazující, jak je naskenované PDF převedeno na prostý text – ilustrace procesu OCR PDF](https://example.com/ocr-pdf-diagram.png "diagram jak OCR PDF")
-
 ## Krok 1: Inicializace OCR enginu — Nastavení jazyka a možností  
 
 První věc, kterou uděláme, je vytvořit instanci `OcrEngine` a nastavit jazyk, který má rozpoznávat. Angličtina je nejčastější, ale Aspose podporuje desítky jazyků; stačí vyměnit `OcrLanguage.English` za požadovaný jazyk.

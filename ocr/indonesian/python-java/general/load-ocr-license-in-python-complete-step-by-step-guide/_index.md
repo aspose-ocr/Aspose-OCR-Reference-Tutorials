@@ -181,8 +181,6 @@ Sekarang Anda memiliki pembantu yang dapat digunakan kembali yang dapat **set li
 
 ## Ringkasan Visual
 
-![Diagram yang menunjukkan cara memuat lisensi OCR di Python dan menerapkan lisensi yang diperbarui tanpa restart](https://example.com/images/load-ocr-license-diagram.png "Alur kerja memuat lisensi OCR")
-
 *Teks alternatif:* **Diagram yang menunjukkan cara memuat lisensi OCR di Python** – gambar menggambarkan alur dari pemanggilan `set_license` awal hingga menerapkan lisensi yang diperbarui dan memverifikasi keabsahan.
 
 ---

@@ -158,8 +158,6 @@ Batch result:
 
 ## نظرة بصرية (اختياري)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *الرسم البياني يوضح التدفق من اكتشاف الملفات → إنشاء الدفعة → التنفيذ المتوازي → تجميع النتائج.*
 
 ## البرنامج الكامل يمكنك نسخه ولصقه

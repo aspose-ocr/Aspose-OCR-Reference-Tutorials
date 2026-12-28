@@ -222,5 +222,3 @@ Cobremos **como habilitar OCR** em Java usando Aspose, demonstramos como **recon
 Pronto para o próximo passo? Experimente processar uma pasta inteira de PNGs, teste diferentes pacotes de idioma ou encaminhe a saída do OCR para um índice de busca. O céu é o limite depois que você domina o básico.
 
 Tem dúvidas ou encontrou algum problema? Deixe um comentário e vamos solucionar juntos. Boa codificação!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

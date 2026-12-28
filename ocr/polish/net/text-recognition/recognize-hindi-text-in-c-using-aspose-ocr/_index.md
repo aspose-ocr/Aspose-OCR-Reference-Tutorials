@@ -172,8 +172,6 @@ Zapisz, zbuduj (`dotnet build`) i uruchom (`dotnet run`). Konsola wydrukuje tran
 
 ## Wizualny przegląd (opcjonalnie)
 
-![diagram przepływu rozpoznawania tekstu hindi](https://example.com/recognize-hindi-text-diagram.png "Diagram pokazujący przepływ rozpoznawania tekstu hindi przy użyciu Aspose OCR")
-
 *Tekst alternatywny:* *diagram przepływu rozpoznawania tekstu hindi* – obraz ilustruje inicjalizację silnika, ustawienie języka, pobieranie zasobów i wyodrębnianie tekstu.
 
 ---

@@ -232,8 +232,6 @@ mixed-ocr-demo/
 
 Có toàn bộ cấu trúc dự án trong bài viết giúp người đọc dễ dàng sao chép cấu trúc vào IDE và chạy ngay lập tức.
 
-![kết quả ví dụ OCR đa ngôn ngữ](https://example.com/assets/mixed-ocr-output.png "kết quả ví dụ OCR đa ngôn ngữ")
-
 *Văn bản thay thế hình ảnh:* kết quả ví dụ OCR đa ngôn ngữ – hiển thị văn bản tiếng Anh và Malayalam được trích xuất từ cùng một bức ảnh.
 
 ## Tóm Tắt & Các Bước Tiếp Theo

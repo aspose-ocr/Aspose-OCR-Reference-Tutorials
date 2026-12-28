@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 فيما يلي توضيح placeholder يُظهر الصورة المائلة الأصلية على اليسار والإصدار المصحح والمُنقٍّ على اليمين.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *نص بديل:* how to deskew image – مقارنة بصرية بين الأصل والمعالجة.
 
 ## الخلاصة

@@ -38,8 +38,6 @@ url: /zh/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![手写笔记处理示例](https://example.com/handwritten-notes.png "手写笔记处理")
-
 *Alt text: 手写笔记处理 – 示例图像，展示已准备好进行 OCR 的手写文本。*
 
 ## 处理手写笔记：设置 OCR 引擎

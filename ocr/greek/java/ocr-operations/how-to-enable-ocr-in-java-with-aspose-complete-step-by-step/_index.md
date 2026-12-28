@@ -206,5 +206,3 @@ Hello World
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε την επεξεργασία ολόκληρου φακέλου PNG, πειραματιστείτε με διαφορετικά language packs, ή ενσωματώστε το OCR output σε ευρετήριο αναζήτησης. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τα βασικά.
 
 Έχετε ερωτήσεις ή αντιμετωπίζετε πρόβλημα; Αφήστε ένα σχόλιο και ας το λύσουμε μαζί. Καλό coding!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

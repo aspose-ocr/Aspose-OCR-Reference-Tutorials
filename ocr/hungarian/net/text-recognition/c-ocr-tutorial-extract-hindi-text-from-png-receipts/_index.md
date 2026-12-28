@@ -199,8 +199,6 @@ Ez a kis kódrészlet bemutatja, hogyan alakítható a nyers OCR kimenet struktu
 
 ## Kép illusztráció
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *The screenshot shows a Hindi receipt before and after OCR conversion.*  
 *A képernyőkép egy hindi nyugtát mutat OCR konverzió előtt és után.*
 

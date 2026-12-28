@@ -200,8 +200,6 @@ Speichern Sie dies als `SearchablePdfDemo.java`, passen Sie die Dateipfade an, k
 
 ## Visuelle Übersicht
 
-![Erstellen durchsuchbarer PDF Beispiel – Java-Code, der ein gescanntes Bild in ein durchsuchbares PDF umwandelt](https://example.com/create-searchable-pdf.png)
-
 *Bildbeschreibung: „Beispiel für das Erstellen durchsuchbarer PDFs in Java, das den OCR‑Engine‑Workflow zeigt.“*
 
 ## Fazit

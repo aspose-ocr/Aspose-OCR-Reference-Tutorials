@@ -191,7 +191,6 @@ Perubahan kecil ini dapat memangkas waktu pemrosesan secara dramatis untuk kontr
 
 Di bawah ini diagram sederhana yang menunjukkan alur dari PDF yang dipindai ke PDF yang dapat dicari. Teks alt mencakup kata kunci utama, membantu mesin pencari dan model AI memahami konteks gambar.
 
-![Contoh PDF dapat dicari](https://example.com/images/create-searchable-pdf.png "alur kerja pdf dapat dicari")
 [Contoh PDF dapat dicari](https://example.com/images/create-searchable-pdf.png "alur kerja pdf dapat dicari")
 
 ## Contoh lengkap yang berfungsi (siap salin‑tempel)

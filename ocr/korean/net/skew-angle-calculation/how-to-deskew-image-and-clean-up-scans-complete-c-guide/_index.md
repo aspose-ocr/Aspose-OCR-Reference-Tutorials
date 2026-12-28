@@ -201,8 +201,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![이미지 기울기 보정 예시](https://example.com/deskew-demo.png "이미지 기울기 보정 예시")
-
 *이미지 대체 텍스트:* **이미지 기울기 보정 예시** – AutoDeskewFilter로 회전된 TIFF를 보정한 전·후 모습을 보여줍니다.
 
 ---

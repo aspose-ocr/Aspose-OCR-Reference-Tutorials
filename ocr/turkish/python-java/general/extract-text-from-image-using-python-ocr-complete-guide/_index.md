@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 `multilang_page.png` dosyasını, içinde başka dillerde metin bulunan herhangi bir resimle değiştirmekten çekinmeyin—**otomatik dil algılama OCR** sayesinde script hâlâ mantıklı bir dil etiketi ve ilgili metni sağlayacaktır.
 
-![Görüntüden metin çıkarma örneği](https://example.com/ocr-sample.png "Görüntüden metin çıkarma")
-
 ## Sonuç
 
 Artık bir görüntüden **OCR metni nasıl çıkarılır**, **otomatik dil algılama OCR** nasıl etkinleştirilir ve **çok dilli görüntü OCR** senaryoları minimum kodla nasıl yönetilir, biliyorsunuz. Bir OCR motoru örneği oluşturup, otomatik dil algılamayı açıp `recognize_image` çağırarak hem dil tanımlayıcısını hem de ham metni güvenilir bir şekilde alabilirsiniz.

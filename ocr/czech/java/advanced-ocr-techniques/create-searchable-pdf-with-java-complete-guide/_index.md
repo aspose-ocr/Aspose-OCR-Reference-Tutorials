@@ -191,7 +191,6 @@ Tato malá změna může dramaticky zkrátit dobu zpracování u velkých smluv,
 
 Níže je jednoduchý diagram zobrazující tok od naskenovaného PDF k prohledávatelnému PDF. Alt text obsahuje hlavní klíčové slovo, což pomáhá jak vyhledávačům, tak AI modelům pochopit kontext obrázku.
 
-![Příklad vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "průběh vytvoření prohledávatelného pdf")
 [Příklad vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "průběh vytvoření prohledávatelného pdf")
 
 ## Kompletní funkční příklad (připravený ke kopírování a vložení)

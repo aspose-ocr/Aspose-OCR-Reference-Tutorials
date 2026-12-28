@@ -39,8 +39,6 @@ Ebben a tutorialban végigvezetünk a teljes folyamaton – hogyan **recognize P
 
 Ennyi – nincs külső szolgáltatás, nincs bonyolult parancssori eszköz. Merüljünk el.
 
-![Kereshető PDF példája](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## 1. lépés – Projekt beállítása és az Aspose.OCR telepítése
 
 Mielőtt bármilyen kódot írnál, hozz létre egy új konzolos projektet, és add hozzá az Aspose.OCR csomagot:

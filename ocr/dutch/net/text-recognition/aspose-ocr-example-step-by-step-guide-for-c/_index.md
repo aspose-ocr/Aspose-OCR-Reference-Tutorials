@@ -82,8 +82,6 @@ Op een hoog niveau ziet het proces er als volgt uit:
 
 Hieronder staat een diagram dat de stroom visualiseert.  
 
-![aspose ocr voorbeeld workflow diagram](https://example.com/ocr-workflow.png "aspose ocr voorbeeld workflow")
-
 *Afbeeldingsbeschrijving: aspose ocr voorbeeld workflow die enginecreatie, afbeelding laden, herkenning, JSON‑conversie en bestandssaving toont.*
 
 ## Stap 1 – Maak de OCR‑engine (Primaire setup)

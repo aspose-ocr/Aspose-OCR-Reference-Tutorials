@@ -79,8 +79,6 @@ url: /ar/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 إذا لم يكن لديك GPU، سيعود الكود ببساطة إلى وضع CPU — لا تقلق.
 
-![مثال إخراج تشغيل OCR على الصورة](https://example.com/ocr-output.png "تشغيل OCR على الصورة – مثال إخراج وحدة التحكم")
-
 *نص بديل: مثال إخراج تشغيل OCR على الصورة يُظهر النص المعترف به من الفاتورة.*
 
 ---

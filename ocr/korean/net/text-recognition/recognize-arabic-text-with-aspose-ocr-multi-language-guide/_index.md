@@ -225,4 +225,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![아랍어 텍스트 인식 예시](https://example.com/arabic-ocr.png "아랍어 OCR 작동 모습을 보여주는 스크린샷")

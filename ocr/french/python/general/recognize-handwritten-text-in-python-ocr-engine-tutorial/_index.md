@@ -147,8 +147,6 @@ Si vous traitez des centaines de notes en lot, appelez `ocr_engine.dispose()` un
 
 ## Récapitulatif visuel rapide
 
-![exemple de reconnaissance de texte manuscrit](https://example.com/handwritten-note.png "exemple de reconnaissance de texte manuscrit")
-
 *L’image ci‑dessus montre une note manuscrite typique que notre script peut transformer en texte brut.*
 
 ## Exemple complet fonctionnel (script monofichier)

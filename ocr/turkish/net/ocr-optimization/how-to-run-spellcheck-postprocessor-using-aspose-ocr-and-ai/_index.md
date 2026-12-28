@@ -80,8 +80,6 @@ AI modelini nasıl yapılandıracağınızı, otomatik indirmeleri nasıl etkinl
 
 Düzeltmiş OCR metnini konsola yazdıran çalıştırılabilir bir konsol uygulaması ile bitireceksiniz.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Aspose OCR kullanarak OCR sonuçları üzerinde spellcheck postprocessor nasıl çalıştırılır gösteren diyagram"}
-
 ## Adım 1: Gerekli NuGet paketlerini kurun
 
 Proje klasörünüzü bir terminalde açın ve şu komutu çalıştırın:

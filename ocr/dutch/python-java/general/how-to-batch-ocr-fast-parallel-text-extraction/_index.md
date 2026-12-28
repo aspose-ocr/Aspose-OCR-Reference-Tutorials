@@ -159,8 +159,6 @@ Als je weet dat het grootste deel van je werklast PDF's zijn, kun je meer thread
 
 ## Visueel overzicht (optioneel)
 
-![workflow diagram batch ocr](https://example.com/ocr-workflow.png "workflow batch ocr")
-
 *Het diagram illustreert de stroom van bestandsdetectie → batch‑creatie → parallelle uitvoering → resultaatsaggregatie.*
 
 ## Volledig script dat je kunt copy‑pasten

@@ -44,8 +44,6 @@ url: /hi/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-ful
 
 नीचे हम प्रक्रिया को तार्किक चरणों में विभाजित करते हैं। प्रत्येक चरण में एक स्पष्ट शीर्षक, एक कोड स्निपेट, और एक छोटा “क्यों” पैराग्राफ होता है जिससे आप कॉल के पीछे की तर्क समझ सकें।
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image")
-
 ### चरण 1: OCR इंजन सेट अप करें
 
 पहले हम एक `OcrEngine` इंस्टेंस बनाते हैं। `using` ब्लॉक उचित डिस्पोज़ल सुनिश्चित करता है, जिससे हम काम समाप्त करने पर नेटिव रिसोर्सेज़ मुक्त हो जाते हैं।

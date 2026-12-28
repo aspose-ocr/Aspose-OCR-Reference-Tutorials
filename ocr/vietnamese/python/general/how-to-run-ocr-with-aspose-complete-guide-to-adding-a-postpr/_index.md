@@ -242,5 +242,3 @@ Từ đây, bạn có thể khám phá:
 - Mở rộng giải pháp với hệ thống queue để xử lý hàng ngàn ảnh theo batch.
 
 Hãy thử, tinh chỉnh các tham số, và để AI thực hiện phần việc nặng cho dự án OCR của bạn. Chúc lập trình vui vẻ!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

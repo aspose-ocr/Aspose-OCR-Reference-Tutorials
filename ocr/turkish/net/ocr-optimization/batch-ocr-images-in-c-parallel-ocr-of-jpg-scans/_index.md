@@ -210,5 +210,3 @@ Temiz bir **batch OCR images** iş akışı, **extract text from jpg** dosyalar�
 Bir sonraki adıma hazır mısınız? Dili Fransızcaya değiştirin, PDF‑to‑image dönüşümü ekleyin veya OCR metnini bir veritabanına kaydedin. Desen aynı kalır: bir kez başlatın, bir liste besleyin ve Aspose'un paralel olarak ağır işi yapmasına izin verin.
 
 Sorularınız mı var ya da kendi ayarlamalarınızı paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

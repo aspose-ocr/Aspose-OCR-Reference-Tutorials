@@ -211,5 +211,3 @@ public class UkrainianExample {
 接下来怎么办？尝试将语言代码改为 `"en"` 以处理英文，实验不同的图像格式，或将 Aspose OCR 与 PDF 库结合，从扫描文档直接提取文本。可能性无限，凭借此基础，您已准备好在 Java 中构建稳健的生产级 OCR 流程。
 
 有问题或遇到难以处理的图像吗？在下方留言——祝编码愉快！  
-
-![aspose ocr java 示例输出](https://example.com/placeholder.png "显示乌克兰文本的控制台输出截图")

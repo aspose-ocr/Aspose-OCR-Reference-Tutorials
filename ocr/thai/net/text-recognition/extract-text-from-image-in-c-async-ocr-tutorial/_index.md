@@ -46,8 +46,6 @@ url: /th/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 ไม่ต้องใช้ไลบรารีเพิ่มเติม—Aspose จะจัดการส่วนที่หนักให้คุณเอง
 
-![ตัวอย่างการดึงข้อความจากรูปภาพ](https://example.com/ocr-result.png "ภาพหน้าจอแสดงข้อความที่ดึงออก – extract text from image")
-
 ## ขั้นตอนที่ 1 – ติดตั้ง Aspose.OCR และตั้งค่าโปรเจกต์
 
 ก่อนที่เราจะ **create OCR engine** ไลบรารีต้องพร้อมใช้งานก่อน

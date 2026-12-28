@@ -38,8 +38,6 @@ Tin tốt là Aspose OCR cho Java giúp bạn **recognize pdf text** một cách
 
 Đó là tất cả. Không có engine OCR nặng, không có binary gốc, chỉ thuần Java.
 
-![Sơ đồ quá trình OCR nhận dạng văn bản PDF](https://example.com/ocr-flow.png "Sơ đồ quá trình OCR nhận dạng văn bản PDF")
-
 *Văn bản thay thế hình ảnh: sơ đồ cho thấy cách Aspose OCR nhận dạng văn bản PDF từ các trang đã quét.*
 
 ## Triển khai từng bước

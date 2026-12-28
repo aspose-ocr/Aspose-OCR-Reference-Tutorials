@@ -307,8 +307,6 @@ Volgende stappen die je kunt verkennen:
 
 Voel je vrij om te experimenteren, de parameters aan te passen, en je bevindingen te delen. Veel plezier met coderen, en moge je afbeeldingen altijd omgezet worden in schone, doorzoekbare tekst! 
 
-![Diagram dat de OCR-werkstroom toont om OCR op afbeelding uit te voeren](https://example.com/ocr-workflow.png "voorbeeld van OCR op afbeelding")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

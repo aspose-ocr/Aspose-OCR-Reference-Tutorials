@@ -44,8 +44,6 @@ Imagina que recibes un contrato escaneado — un TIFF de 12 páginas dentr
 
 Eso es todo—sin motores OCR adicionales, sin binarios nativos, solo un único JAR y una licencia.
 
-![ejemplo de cómo usar OCR](https://example.com/ocr-demo.png "Cómo usar OCR en Java – visión general visual del proceso")
-
 *Texto alternativo de la imagen: cómo usar OCR en Java – visión general visual de la carga, reconocimiento y salida de texto.*
 
 ## Paso 1: Configurar el motor OCR – **Cómo usar OCR** correctamente

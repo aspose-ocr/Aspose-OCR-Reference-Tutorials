@@ -177,8 +177,6 @@ Jetzt haben Sie ein vollständiges **c# ocr example**, das nicht nur die Genauig
 
 Unten finden Sie ein kurzes Diagramm, das den Ablauf vom Rohbild zum bereinigten Text veranschaulicht.  
 
-![wie man OCR verbessert – Vorverarbeitungs‑Flussdiagramm](https://example.com/ocr-flowchart.png)
-
 *Alt‑Text*: **wie man OCR verbessert – Vorverarbeitungs‑Flussdiagramm, das Entzerren‑ und Rauschreduktions‑Schritte zeigt**
 
 ## Häufig gestellte Fragen

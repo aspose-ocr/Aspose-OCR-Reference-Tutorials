@@ -152,7 +152,6 @@ print(recognized_text)
 ```
 
 *Exemplo de imagem:*  
-![Exemplo de saída de extração de texto de imagem](https://example.com/ocr-output.png "Exemplo de saída de extração de texto de imagem")
 
 > **Nota:** A chamada `print` usa codificação UTF‑8 por padrão no Python moderno, então você deverá ver os caracteres especiais corretamente na maioria dos terminais. Se a saída aparecer corrompida, configure seu console para UTF‑8 ou grave a string em um arquivo com `encoding='utf-8'`.
 

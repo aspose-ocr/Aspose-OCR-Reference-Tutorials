@@ -65,8 +65,6 @@ Bez zewnętrznych usług, bez ukrytej magii — po prostu czysty kod Java, któr
 
 ---
 
-![Diagram architektury równoległego przetwarzania OCR](https://example.com/parallel-ocr-diagram.png "Diagram architektury równoległego przetwarzania OCR")
-
 *Tekst alternatywny: Diagram architektury równoległego przetwarzania OCR ilustrujący wiele wątków obsługujących strony obrazu TIFF.*
 
 ## Wymagania wstępne

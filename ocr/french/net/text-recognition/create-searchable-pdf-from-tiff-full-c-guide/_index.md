@@ -180,8 +180,6 @@ namespace SearchablePdfDemo
 
 ## Vue d'ensemble visuelle
 
-![Créer un PDF consultable à partir de TIFF - exemple](https://example.com/images/create-searchable-pdf.png "Créer un PDF consultable à partir de TIFF - exemple")
-
 *La capture d'écran montre le PDF ouvert dans Acrobat avec la barre de recherche mettant en évidence le texte trouvé.*
 
 ---

@@ -86,8 +86,6 @@ url: /zh-hant/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-c
 
 如果你已備妥上述條件，讓我們開始吧。
 
-![提升影像對比度 Java OCR 範例](https://example.com/ocr-contrast.png "提升影像對比度")
-
 *圖片說明：提升影像對比度 Java OCR 範例*
 
 ---

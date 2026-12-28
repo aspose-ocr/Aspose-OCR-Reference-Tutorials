@@ -64,8 +64,6 @@ url: /ar/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 
 ---
 
-![مخطط بنية معالجة OCR المتوازية](https://example.com/parallel-ocr-diagram.png "مخطط بنية معالجة OCR المتوازية")
-
 *النص البديل: مخطط بنية معالجة OCR المتوازية يوضح عدة خيوط تتعامل مع صفحات صورة TIFF.*
 
 ## المتطلبات المسبقة

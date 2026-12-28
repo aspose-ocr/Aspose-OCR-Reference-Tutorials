@@ -148,8 +148,6 @@ ai_processor.free_resources()
 
 Se prevedi di elaborare una cartella di immagini, avvolgi l'intero flusso in un ciclo `for` e chiama `free_resources()` dopo ogni file per evitare perdite di memoria.
 
-![Diagramma del flusso per correggere gli errori OCR](https://example.com/diagram.png "Diagramma che mostra il flusso di correzione degli errori OCR dal caricamento dell'immagine al post‑processing AI")
-
 *Testo alternativo dell'immagine: "Panoramica del flusso di correzione degli errori OCR"*
 
 ---

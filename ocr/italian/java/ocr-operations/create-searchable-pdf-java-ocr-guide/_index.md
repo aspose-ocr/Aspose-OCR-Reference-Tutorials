@@ -240,5 +240,3 @@ Da qui potresti esplorare:
 Provalo, regola le impostazioni per adattarle al tuo hardware, e lascia che i PDF ricercabili facciano il lavoro pesante per te. Buon coding!  
 
 ---
-
-![Diagramma PDF ricercabile](https://example.com/images/create-searchable-pdf.png "Esempio di PDF ricercabile"){: alt="diagramma del flusso di lavoro del PDF ricercabile"}

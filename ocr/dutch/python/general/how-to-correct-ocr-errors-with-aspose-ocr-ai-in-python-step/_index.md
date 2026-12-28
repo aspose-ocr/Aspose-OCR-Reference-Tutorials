@@ -31,8 +31,6 @@ In deze tutorial lopen we een volledige, uitvoerbare oplossing door die laat zie
 
 > **Pro tip:** Als je slechts een paar woorden hoeft op te schonen, bespaart het snelle model je meestal zowel tijd als GPU‑geheugen. Bewaar het zware model voor bulk‑verwerking.
 
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
-
 ## Wat je zult leren
 
 - Hoe je **Aspose OCR AI** opzet in een verse Python‑omgeving.  

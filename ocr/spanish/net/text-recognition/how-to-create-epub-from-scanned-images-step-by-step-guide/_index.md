@@ -283,4 +283,3 @@ A continuación, prueba ampliar el tutorial: añade una tabla de contenidos, inc
 --- 
 
 *Imagen que ilustra el flujo de trabajo (texto alternativo: “cómo crear epub a partir de una imagen escaneada usando las bibliotecas Aspose OCR y ePub”)*
-![cómo crear epub a partir de una imagen escaneada usando las bibliotecas Aspose OCR y ePub](https://example.com/placeholder-image.png)

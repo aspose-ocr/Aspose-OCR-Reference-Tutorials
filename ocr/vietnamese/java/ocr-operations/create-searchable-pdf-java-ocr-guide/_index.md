@@ -235,5 +235,3 @@ Từ đây bạn có thể khám phá:
 Hãy thử, điều chỉnh các thiết lập cho phù hợp với phần cứng của bạn, và để các PDF có thể tìm kiếm thực hiện phần việc nặng cho bạn. Chúc lập trình vui vẻ!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="luồng công việc tạo pdf có thể tìm kiếm"}

@@ -49,8 +49,6 @@ Dat is alles. Geen extra OCR‑engines, geen native DLL’s, alleen één NuGet�
 
 Hieronder splitsen we het proces op in logische stappen. Elke stap heeft een duidelijke kop, een codefragment en een korte “waarom”‑paragraaf zodat je de reden achter de aanroep begrijpt.
 
-![voorbeeld van hoe een afbeelding rechtzetten](https://example.com/deskew-demo.png "hoe een afbeelding rechtzetten")
-
 ---
 
 ### Stap 1: OCR‑engine instellen

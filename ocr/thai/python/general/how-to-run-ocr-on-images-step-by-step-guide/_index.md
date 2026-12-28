@@ -194,5 +194,3 @@ OCR engine ส่วนใหญ่รับพาธไฟล์, แต่บ�
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองผสาน **extract text from image** เข้าไปในฐานข้อมูลที่ค้นหาได้, หรือทดลองกฎ post‑processing ที่กำหนดเองตามโดเมนของคุณ. ไม่มีขีดจำกัด, และด้วย pipeline ที่เหมาะสม คุณจะแทบไม่เห็นข้อพิมพ์ผิดหลุดผ่านอีกเลย
 
 Happy coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

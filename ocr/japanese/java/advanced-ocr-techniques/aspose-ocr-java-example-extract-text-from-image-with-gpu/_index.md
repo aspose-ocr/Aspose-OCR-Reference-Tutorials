@@ -207,8 +207,6 @@ Total          $5.85
 
 ハードウェア固有のメモリ設定でお困りの場合や質問があれば、下のコメント欄に書き込んでください。Happy coding!
 
-![Aspose OCR Java Example のフローダイアグラム（画像入力 → GPU 加速 OCR → テキスト出力）](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example ダイアグラム")
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。

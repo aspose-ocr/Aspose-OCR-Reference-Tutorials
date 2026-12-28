@@ -40,8 +40,6 @@ In questo tutorial ti mostreremo esattamente come rilevare la lingua dell'immagi
 
 Questo è tutto. Se hai già questi elementi, puoi passare direttamente al codice.
 
-![rilevare la lingua dell'immagine usando Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "rilevare la lingua dell'immagine usando Aspose OCR in C#")
-
 ## Passo 1: Configurare il motore OCR (rilevare la lingua dell'immagine)
 
 Creare un'istanza del motore OCR è la prima cosa da fare. Pensa al motore come al cervello che guarderà i pixel, deciderà la lingua e poi leggerà i caratteri.

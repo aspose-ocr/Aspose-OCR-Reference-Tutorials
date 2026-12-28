@@ -90,8 +90,6 @@ In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door met Aspos
 
 Als je dat hebt, laten we beginnen.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
-
 *Afbeeldings‑alt‑tekst: voorbeeld van beeldcontrastverhoging in Java OCR*
 
 ---

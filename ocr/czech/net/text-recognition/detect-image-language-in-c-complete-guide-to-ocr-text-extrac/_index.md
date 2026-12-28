@@ -39,8 +39,6 @@ V tomto tutoriálu vám ukážeme přesně, jak **detekovat jazyk obrázku** a
 
 To je vše. Pokud už máte tyto komponenty, můžete rovnou přejít ke kódu.
 
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
-
 ## Krok 1: Nastavení OCR enginu (detekce jazyka obrázku)
 
 Vytvoření instance OCR enginu je první věc, kterou uděláte. Představte si engine jako mozek, který se podívá na pixely, určí jazyk a pak přečte znaky.

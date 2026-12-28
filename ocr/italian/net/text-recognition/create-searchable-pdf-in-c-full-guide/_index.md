@@ -29,8 +29,6 @@ Hai mai avuto bisogno di **creare PDF ricercabili** da un libro scansionato ma n
 
 In questo tutorial percorreremo un esempio completo e eseguibile che mostra come **convertire PDF in ricercabile**, **eseguire OCR su PDF** e persino **estrarre testo da PDF** usando Aspose OCR per .NET. Alla fine avrai un PDF ricercabile salvato su disco, pronto per l'indicizzazione o la condivisione.
 
-![Crea esempio PDF ricercabile](https://example.com/image.png "Crea esempio PDF ricercabile")
-
 ## Prerequisiti
 
 | Requisito | Perché è importante |

@@ -242,5 +242,3 @@ A: Convert each page to an image (e.g., using `pdf2image`) and feed them sequent
 - 수천 개 이미지의 배치 처리를 위한 큐 시스템으로 솔루션 확장하기
 
 한 번 실행해 보고 파라미터를 조정해 보세요. AI가 OCR 프로젝트의 무거운 작업을 대신해 줄 것입니다. 즐거운 코딩 되세요!  
-
-![Aspose와 OCR 엔진이 이미지를 받아들이고, 원시 결과를 AI 포스트프로세서에 전달한 뒤 교정된 텍스트를 출력하는 다이어그램 – Aspose로 OCR 실행 및 포스트프로세스 방법](https://example.com/ocr-postprocess-diagram.png)

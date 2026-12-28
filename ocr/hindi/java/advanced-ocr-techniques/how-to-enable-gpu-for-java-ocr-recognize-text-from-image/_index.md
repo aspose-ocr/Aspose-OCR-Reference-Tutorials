@@ -233,8 +233,6 @@ public class GpuOcrDemo {
 
 ---
 
-![GPU‑accelerated OCR पाइपलाइन दिखाता आरेख – Java OCR के लिए GPU कैसे सक्षम करें](https://example.com/images/gpu-ocr-pipeline.png "Java OCR के लिए GPU कैसे सक्षम करें")
-
 [GPU‑accelerated OCR पाइपलाइन दिखाता आरेख – Java OCR के लिए GPU कैसे सक्षम करें](https://example.com/images/gpu-ocr-pipeline.png "Java OCR के लिए GPU कैसे सक्षम करें")
 
 ---

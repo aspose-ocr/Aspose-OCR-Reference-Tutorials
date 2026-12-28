@@ -247,5 +247,3 @@ A: แน่นอน. แทนที่ `Console.WriteLine` ด้วย `Stre
 ---
 
 *ขอให้สนุกกับการเขียนโค้ด! หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่าง – ฉันจะพยายามช่วยคุณปรับแต่ง pipeline ของ OCR ให้ดีที่สุด* 
-
-![ดึงข้อความจาก TIFF ด้วย Aspose OCR](https://example.com/images/extract-text-from-tiff.png "ดึงข้อความจาก TIFF ด้วย Aspose OCR")

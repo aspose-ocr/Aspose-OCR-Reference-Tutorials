@@ -30,8 +30,6 @@ Heb je je ooit afgevraagd **hoe je bestanden kunt verwijderen** die je niet meer
 
 In deze gids laten we je een beknopte, kant‑klaar oplossing zien die niet alleen **hoe je bestanden kunt verwijderen** uitlegt, maar ook **clear model cache**, **list directory files python**, **filter files by extension** en **delete file python** behandelt op een veilige, platform‑onafhankelijke manier. Aan het einde heb je een één‑regel script dat je in elk project kunt gebruiken, plus een reeks tips voor het omgaan met randgevallen.
 
-![illustratie hoe bestanden te verwijderen](https://example.com/clear-cache.png "hoe bestanden te verwijderen in Python")
-
 ## Hoe bestanden te verwijderen in Python – modelcache wissen
 
 ### Wat de tutorial behandelt

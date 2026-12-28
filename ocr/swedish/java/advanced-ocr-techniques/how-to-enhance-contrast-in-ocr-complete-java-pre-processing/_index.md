@@ -152,8 +152,6 @@ Om resultatet fortfarande ser suddigt ut, överväg att justera `ContrastEnhance
 
 Att se är att tro. Nedan är en platshållarillustration som jämför originalfilen med den bearbetade versionen. Alt‑texten nämner uttryckligen huvudnyckelordet för SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Om du kör koden på din egen bild kommer du att märka samma dramatiska förbättring i läsbarhet.*
 
 ---

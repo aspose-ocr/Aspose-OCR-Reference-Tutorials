@@ -252,6 +252,4 @@ Có câu hỏi về mở rộng quy mô, giấy phép, hoặc tích hợp với 
 
 ---
 
-![Sơ đồ mô tả luồng OCR từ tệp TIFF đến văn bản đã trích xuất](https://example.com/placeholder-image.png "Trích xuất văn bản từ TIFF bằng Python")
-
 *Văn bản thay thế: Trích xuất văn bản từ TIFF bằng Python*

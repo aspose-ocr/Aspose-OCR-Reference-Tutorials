@@ -209,8 +209,6 @@ Total          $5.85
 
 ---
 
-![Aspose OCR Java 示例示意图，展示从图像输入 → GPU 加速 OCR → 文本输出的流程](https://example.com/images/aspose-ocr-java-example-diagram.png "Aspose OCR Java 示例示意图")
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都包含完整可运行的代码示例和逐步说明。

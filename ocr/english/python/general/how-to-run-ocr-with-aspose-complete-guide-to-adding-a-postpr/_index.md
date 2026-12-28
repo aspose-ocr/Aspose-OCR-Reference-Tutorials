@@ -242,5 +242,3 @@ From here you might explore:
 - Scaling the solution with a queue system for batch processing of thousands of images.
 
 Give it a spin, tweak the parameters, and let the AI do the heavy lifting for your OCR projects. Happy coding!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

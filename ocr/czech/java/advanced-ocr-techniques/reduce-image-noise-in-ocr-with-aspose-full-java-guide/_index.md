@@ -176,8 +176,6 @@ Pokud byl původní obrázek šumivý, všimnete si mnohem méně zkreslených z
 
 ## Vizualní shrnutí  
 
-![Ukázkový vstupní obrázek ukazující šum před zpracováním – příklad snížení šumu obrázku](https://example.com/images/noisy-scan.png "snížení šumu obrázku")
-
 [Ukázkový vstupní obrázek ukazující šum před zpracováním – příklad snížení šumu obrázku](https://example.com/images/noisy-scan.png "snížení šumu obrázku")
 
 Výše uvedený alt text obsahuje **primární klíčové slovo**, což vyhovuje SEO a zároveň popisuje obrázek pro přístupnost.

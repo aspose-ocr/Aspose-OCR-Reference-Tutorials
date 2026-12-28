@@ -190,5 +190,3 @@ Vous savez maintenant **comment utiliser Aspose** pour réaliser de l’OCR en C
 N’hésitez pas à expérimenter : changez le pack de langue, traitez une page PDF, ou intégrez le code dans un service plus vaste. Le schéma de base reste le même — créez le moteur, mettez‑le hors ligne, choisissez la bonne langue, reconnaissez, puis lisez la sortie.
 
 Des questions sur la prise en charge d’autres scripts ou sur le passage à des centaines d’images ? Laissez un commentaire, et bon codage !  
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")

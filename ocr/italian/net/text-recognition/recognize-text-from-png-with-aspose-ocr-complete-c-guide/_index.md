@@ -196,7 +196,6 @@ Thank you for your purchase!
 Se ottieni una stringa vuota, ricontrolla che le immagini contengano **testo riconoscibile** (contrasto chiaro, non una fotografia di un cartello sfocato). Aspose OCR funziona al meglio con scansioni di alta qualità—pensa a 300 dpi o più.
 
 > **Esempio immagine**  
-> ![esempio di output di riconoscimento testo da png](https://example.com/ocr-output.png "riconoscimento testo da png – output console")
 
 ## Passo 4: Problemi comuni quando **estrai testo da pagine scansionate**
 

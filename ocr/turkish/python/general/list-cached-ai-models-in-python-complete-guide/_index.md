@@ -161,8 +161,6 @@ Windows’ta ise `C:\Users\you\AppData\Local\ai\models` gibi bir şey görebilir
 
 ## Görsel Özet
 
-![Önbelleğe alınmış AI modellerini listeleme, adlarını alma ve önbellek dizinini bulma sürecini gösteren diyagram](https://example.com/images/list-cached-ai-models.png)
-
 *Alt metin:* AI SDK kullanarak Python’da **önbelleğe alınmış AI modellerini listeleme** sürecini gösteren diyagram.
 
 ---

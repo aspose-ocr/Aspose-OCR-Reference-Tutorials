@@ -265,8 +265,6 @@ if __name__ == "__main__":
 
 对处理彩色背景或多语言文档有疑问吗？在下方留言吧，祝编码愉快！
 
-![recognize text from png 示例](https://example.com/ocr-png-screenshot.png "recognize text from png 示例")
-
 *图片展示了一个终端窗口，脚本在其中打印了 PNG 文件提取的文本。*
 
 ## 接下来你应该学习什么？

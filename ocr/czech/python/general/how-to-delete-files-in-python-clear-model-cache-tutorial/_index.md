@@ -30,8 +30,6 @@ Už jste se někdy zamýšleli **jak smazat soubory**, které už nepotřebujete
 
 V tomto průvodci vám ukážeme stručné, připravené řešení, které nejen učí **jak smazat soubory**, ale také vysvětluje **clear model cache**, **list directory files python**, **filter files by extension** a **delete file python** bezpečným, multiplatformním způsobem. Na konci budete mít jednorázový skript, který můžete vložit do jakéhokoli projektu, plus několik tipů pro řešení okrajových případů.
 
-![ilustrace jak smazat soubory](https://example.com/clear-cache.png "jak smazat soubory v Pythonu")
-
 ## Jak smazat soubory v Pythonu – vyčištění mezipaměti modelu
 
 ### Co tutoriál pokrývá

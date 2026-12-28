@@ -59,8 +59,6 @@ url: /hu/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing
 
 Ha valaha is **szöveget kellett kinyerni png** fájlokból, de nem tudtad, hogyan skálázhatod a műveletet egy csomó kép fölé, jó helyen vagy. Sok fejlesztő egyetlen kép OCR hívással kezd, és gyorsan teljesítménykorlátokba ütközik, amikor a mappa tucatnyi vagy akár száz fájlra nő. Az Aspose OCR for Java segítségével egy robusztus kötegelt OCR csővezetéket hozhatsz létre, amely bejár egy könyvtárat, csak a kívánt képtípusokat szűri, párhuzamosan futtatja a felismerést, és az eredményeket ugyanabban a sorrendben adja vissza, mint a forrásfájlok. A végére egy kész Java kódrészletet kapsz, amely megbízhatóan és hatékonyan kezeli a **kötegelt OCR feldolgozást**.
 
-![Képek szöveggé konvertálása példa](https://example.com/convert-images-to-text.png "Képernyőkép a Java konzol kimenetéről, amely a PNG fájlokból konvertált szöveget mutatja")
-
 ## Gyors válaszok
 - **Melyik könyvtár kezeli az OCR-t?** Aspose OCR for Java.
 - **Feldolgozhatom a PNG és JPG fájlokat együtt?** Igen – a minta mindkét kiterjesztést szűri.

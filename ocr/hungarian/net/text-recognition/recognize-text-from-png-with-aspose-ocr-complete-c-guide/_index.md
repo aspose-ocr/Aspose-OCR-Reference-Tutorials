@@ -206,7 +206,6 @@ Thank you for your purchase!
 Ha üres stringet kapsz, ellenőrizd, hogy a képek **felismerhető szöveget** tartalmaznak (jó kontraszt, nem egy elmosódott jelzőtábláról készült fénykép). Az Aspose OCR a magas minőségű beolvasásokkal működik a legjobban – gondolj 300 dpi vagy annál nagyobb felbontásra.
 
 > **Képes példa**  
-> ![szöveg felismerése png példakimenet](https://example.com/ocr-output.png "szöveg felismerése png – konzol kimenet")
 
 ---
 

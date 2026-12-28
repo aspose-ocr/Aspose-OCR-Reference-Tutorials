@@ -62,8 +62,6 @@ In questa guida percorreremo un esempio completo, pronto‑all'uso, che mostra c
 
 **Prerequisiti**: .NET 6 o successivo, Visual Studio 2022 (o VS Code) e una licenza Aspose.OCR (la versione di prova gratuita è sufficiente per i test). Se li hai, immergiamoci.
 
-![recognize text from image workflow diagram](https://example.com/ocr-workflow.png "recognize text from image workflow")
-
 ## Come riconoscere testo da immagine in ASP.NET Core
 
 Il cuore della soluzione vive in un unico controller. Di seguito trovi il **codice completo, eseguibile**; ogni import, ogni direttiva `using` e ogni chiamata async è inclusa così puoi copiarlo e incollarlo direttamente in un nuovo progetto ASP.NET Core Web API.

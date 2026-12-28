@@ -188,8 +188,6 @@ Et après ? Essayez de remplacer la liste blanche par des lettres minuscules, ex
 
 Des questions ou une image capricieuse qui refuse de coopérer ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
-![Diagramme illustrant les étapes pour effectuer une OCR sur une image avec Python](https://example.com/ocr-flow.png "Diagramme montrant comment effectuer une OCR sur une image avec un moteur OCR Python")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.

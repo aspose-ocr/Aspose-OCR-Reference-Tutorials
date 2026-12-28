@@ -174,8 +174,6 @@ Kesinlikle. Yükleme ve tanıma mantığını bir `foreach (var file in Director
 
 ## Görsel Genel Bakış
 
-![Çevrimdışı OCR akışını gösteren diyagram – görüntüden metin çıkar → OCR için görüntü yükle → png'den metin tanı → metni çıktı al](https://example.com/ocr-flow.png "Görüntüden metin çıkarma iş akışı")
-
 *İllüstrasyon, bu kılavuzda ele alınan dört ana aşamayı vurgular.*
 
 ## Sonuç

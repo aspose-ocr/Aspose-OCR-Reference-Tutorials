@@ -38,8 +38,6 @@ url: /ru/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 
 Вот и всё — никаких дополнительных бинарных файлов, никакой ручной настройки модели. Приступим.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## Шаг 1: Импорт классов Aspose OCR и настройка окружения
 
 Мы начинаем с импорта необходимых классов из библиотеки Aspose OCR. Импорт всего сразу делает скрипт аккуратным и упрощает поиск недостающих зависимостей.

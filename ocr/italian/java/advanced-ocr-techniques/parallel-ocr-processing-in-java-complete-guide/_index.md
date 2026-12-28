@@ -63,8 +63,6 @@ Nessun servizio esterno, nessuna magia nascosta—solo puro codice Java che puoi
 
 ---
 
-![Diagramma dell'architettura di elaborazione OCR parallela](https://example.com/parallel-ocr-diagram.png "Diagramma dell'architettura di elaborazione OCR parallela")
-
 *Alt text: Diagramma dell'architettura di elaborazione OCR parallela che illustra più thread che gestiscono le pagine di un'immagine TIFF.*
 
 ## Prerequisiti

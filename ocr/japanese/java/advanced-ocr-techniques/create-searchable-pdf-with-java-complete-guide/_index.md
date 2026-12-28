@@ -193,7 +193,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 
 以下は、スキャンした PDF から検索可能な PDF へのフローを示すシンプルな図です。alt テキストには主要キーワードが含まれており、検索エンジンと AI モデルの両方が画像のコンテキストを理解しやすくなります。
 
-![検索可能な PDF の作成例](https://example.com/images/create-searchable-pdf.png "検索可能な PDF ワークフローの作成")
 [検索可能な PDF の作成例](https://example.com/images/create-searchable-pdf.png "検索可能な PDF ワークフローの作成")
 
 ## 完全な動作例（コピー＆ペースト可能）

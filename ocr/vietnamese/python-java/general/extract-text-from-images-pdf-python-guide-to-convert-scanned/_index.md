@@ -48,8 +48,6 @@ Nếu bạn từng nhìn chằm chằm vào một đống PDF đã quét và ngh
 
 **Yêu cầu trước**: Python 3.8+, hiểu biết cơ bản về `asyncio` hoặc `concurrent.futures`, và một thư viện OCR cung cấp lớp `OcrEngine` tương tự như trong ví dụ (ví dụ: Aspose.OCR, wrapper Tesseract, hoặc wrapper tùy chỉnh). Không cần cài đặt phức tạp—chỉ cần cài thư viện và bạn đã sẵn sàng.
 
-![trích xuất văn bản từ pdf hình ảnh](https://example.com/placeholder.png "Ảnh chụp màn hình kết quả OCR – trích xuất văn bản từ pdf hình ảnh")
-
 ## Trích xuất Văn bản từ PDF Hình ảnh – Cài Đặt Engine OCR
 
 Điều đầu tiên bạn cần là một thể hiện engine OCR được cấu hình cho ngôn ngữ của tài liệu. Trong ví dụ của chúng tôi, chúng tôi sẽ dùng tiếng Pháp, nhưng bạn có thể thay đổi sang bất kỳ ngôn ngữ nào được hỗ trợ.

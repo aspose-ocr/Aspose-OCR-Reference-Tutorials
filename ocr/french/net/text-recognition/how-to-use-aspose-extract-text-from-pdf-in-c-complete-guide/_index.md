@@ -215,5 +215,3 @@ Nous avons couvert **how to use Aspose** pour lire un PDF multi‑pages, exécut
 À partir de là, vous pouvez expérimenter le traitement par lots, les paramètres de langue, ou acheminer la chaîne extraite vers des analyses en aval. Le modèle est évolutif, et comme le code est autonome, vous pouvez le copier‑coller dans n'importe quelle application console .NET ou service en arrière‑plan.
 
 Des questions sur la gestion des PDFs chiffrés ou l'intégration avec Aspose.PDF pour des fichiers à contenu mixte ? Laissez un commentaire, et bon codage ! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

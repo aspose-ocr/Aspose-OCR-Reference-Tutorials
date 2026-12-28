@@ -248,5 +248,3 @@ Tất cả các mở rộng này đều quay lại ý tưởng cốt lõi là **
 ---
 
 *Chúc bạn lập trình vui vẻ! Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới – tôi sẽ cố gắng giúp bạn tinh chỉnh pipeline OCR.* 
-
-![Trích xuất văn bản từ TIFF bằng Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Trích xuất văn bản từ TIFF bằng Aspose OCR")

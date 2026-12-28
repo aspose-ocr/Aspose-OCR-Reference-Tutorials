@@ -56,8 +56,6 @@ url: /zh/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-proce
 
 在本教程中，我们将一步步演示一个实用的端到端解决方案，使用 Aspose OCR 的 `BatchRecognizer` 实现 **批量 OCR 处理**，监听进度事件，最终 **输出每张图像的第一行文本**。没有冗余，只提供可以直接放入控制台应用并立即运行的代码。
 
-> ![使用 Aspose OCR 将图像转换为文本](https://example.com/convert-images-to-text.png "使用 Aspose OCR 将图像转换为文本的示意图")
-
 ## 你将学到的内容
 
 - 如何在 C# 项目中设置 Aspose OCR 引擎。  

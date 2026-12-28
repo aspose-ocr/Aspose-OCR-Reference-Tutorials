@@ -42,8 +42,6 @@ Stellen Sie sich vor, Sie erhalten einen gescannten Vertrag — ein 12‑sei
 
 Das war’s – keine zusätzlichen OCR‑Engines, keine nativen Binärdateien, nur ein einzelnes JAR und eine Lizenz.
 
-![Beispiel zur Verwendung von OCR](https://example.com/ocr-demo.png "Wie man OCR in Java verwendet – visuelle Übersicht des Prozesses")
-
 *Bildbeschreibung: Wie man OCR in Java verwendet – visuelle Übersicht über das Laden, Erkennen und Ausgeben von Text.*
 
 ## Schritt 1: OCR‑Engine einrichten – **How to Use OCR** korrekt

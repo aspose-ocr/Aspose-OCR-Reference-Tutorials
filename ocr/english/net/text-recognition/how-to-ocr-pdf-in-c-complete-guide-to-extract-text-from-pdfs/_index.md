@@ -38,8 +38,6 @@ Ever wondered **how to OCR PDF in C#** when you have a scanned contract that ref
 
 No additional libraries are required; Aspose handles both PDF parsing and OCR under the hood.  
 
-![Diagram showing how a scanned PDF is turned into plain text – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
-
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
 The first thing we do is create an `OcrEngine` instance and tell it which language to look for. English is the most common, but Aspose supports dozens of languages; just swap `OcrLanguage.English` for whatever you need.

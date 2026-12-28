@@ -236,6 +236,4 @@ A: 使用 `list_remote()` 查看 Aspose 是否提供对应语言的模型。如�
 
 ---
 
-![列出模型截图](https://example.com/images/how-to-list-models.png "列出模型")
-
 *图片 alt 文本:* **列出模型截图** (满足主要关键词要求)。

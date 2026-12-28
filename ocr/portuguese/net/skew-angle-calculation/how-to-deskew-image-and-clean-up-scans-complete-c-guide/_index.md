@@ -203,8 +203,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![exemplo de como corrigir inclinação de imagem](https://example.com/deskew-demo.png "exemplo de como corrigir inclinação de imagem")
-
 *Texto alternativo da imagem:* **exemplo de como corrigir inclinação de imagem** – mostra um antes/depois de um TIFF rotacionado corrigido pelo AutoDeskewFilter.
 
 ---

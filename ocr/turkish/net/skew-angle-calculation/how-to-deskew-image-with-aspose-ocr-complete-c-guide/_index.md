@@ -205,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Aşağıda, sol tarafta orijinal eğik görüntüyü, sağ tarafta ise düzleştirilmiş ve gürültüsü azaltılmış versiyonu gösteren bir yer tutucu illüstrasyon bulunuyor.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt metin:* how to deskew image – orijinal ve işlenmiş görüntünün görsel karşılaştırması.
 
 ## Sonuç

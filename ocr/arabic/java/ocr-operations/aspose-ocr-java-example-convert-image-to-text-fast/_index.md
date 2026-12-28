@@ -217,5 +217,3 @@ public class UkrainianExample {
 ما الخطوة التالية؟ جرّب استبدال رمز اللغة بـ `"en"` للإنجليزية، جرب صيغ صور مختلفة، أو اجمع بين Aspose OCR ومكتبة PDF لاستخراج النص مباشرة من المستندات الممسوحة. السماء هي الحد، ومع هذا الأساس أنت جاهز لبناء خطوط معالجة OCR قوية وجاهزة للإنتاج في Java.
 
 هل لديك أسئلة أو صورة صعبة لا تتعاون؟ اترك تعليقًا أدناه—برمجة سعيدة!  
-
-![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

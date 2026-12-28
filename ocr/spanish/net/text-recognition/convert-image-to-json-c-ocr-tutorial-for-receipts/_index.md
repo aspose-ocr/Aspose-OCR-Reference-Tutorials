@@ -180,8 +180,6 @@ Si recibes un error como *401 Unauthorized*, verifica que tu clave API sea váli
 
 ## Visión General Visual
 
-![Diagrama que muestra el flujo desde archivo de imagen → cliente OCR → respuesta JSON → parseo personalizado → salida JSON final](https://example.com/ocr-flow-diagram.png "convertir imagen a json")
-
 *Texto alternativo:* *diagrama de flujo de convertir imagen a json que ilustra los pasos cubiertos en este tutorial.*
 
 ## Recapitulación

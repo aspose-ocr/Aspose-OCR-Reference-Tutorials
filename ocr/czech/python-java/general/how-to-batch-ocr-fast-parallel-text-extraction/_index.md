@@ -158,8 +158,6 @@ Pokud víte, že většina vašeho zatížení jsou PDF, můžete pro ně alokov
 
 ## Vizualizace (volitelné)
 
-![diagram pracovního postupu hromadného OCR](https://example.com/ocr-workflow.png "diagram pracovního postupu hromadného OCR")
-
 *Diagram ukazuje tok od objevení souborů → vytvoření dávky → paralelní vykonání → agregaci výsledků.*
 
 ## Kompletní skript, který můžete zkopírovat‑vložit

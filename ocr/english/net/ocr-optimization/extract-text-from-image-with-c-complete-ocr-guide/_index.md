@@ -41,8 +41,6 @@ That’s it. No extra libraries, no heavyweight image‑processing frameworks. A
 
 ---
 
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
-
 *Image alt text: extract text from image using Aspose OCR pipeline illustration.*
 
 ## Step 1 – Load Image for OCR

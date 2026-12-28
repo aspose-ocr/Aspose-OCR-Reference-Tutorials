@@ -179,8 +179,6 @@ Custom JSON output:
 
 ## 視覺概覽
 
-![顯示從影像檔 → OCR 客戶端 → JSON 回應 → 自訂解析 → 最終 JSON 輸出的流程圖](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *convert image to json 流程圖，說明本教學所涵蓋的步驟。*
 
 ## 重點回顧

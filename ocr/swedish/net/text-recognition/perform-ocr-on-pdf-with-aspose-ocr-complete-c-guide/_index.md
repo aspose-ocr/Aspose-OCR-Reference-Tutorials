@@ -149,8 +149,6 @@ Console.WriteLine("Searchable PDF created.");
 
 `Binary`‑egenskapen innehåller de råa PDF‑bytena. Du kan också strömma dem direkt till ett webbsvar om du bygger ett API.
 
-![Diagram som visar OCR‑konverteringsflödet för att skapa sökbar PDF](https://example.com/ocr-flow.png "Flödesdiagram för att utföra OCR på PDF")
-
 *Bildtext: Flödesdiagram för att utföra OCR på PDF som illustrerar hur en skannad PDF omvandlas till en sökbar PDF.*
 
 ## Särskilda fall & Praktiska tips

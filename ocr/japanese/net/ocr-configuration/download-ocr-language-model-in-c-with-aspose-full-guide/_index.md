@@ -37,8 +37,6 @@ Ever needed to **download OCR language model** files on the fly but weren’t su
 
 これらが揃っていれば、「もしも持っていなかったら」パートは飛ばして、すぐに始められます。
 
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
-
 ## ステップ 1 – NuGet で Aspose.OCR をインストール
 
 まず、Aspose OCR ライブラリをプロジェクトに追加します。ソリューション フォルダーでターミナルを開き、次のコマンドを実行してください。

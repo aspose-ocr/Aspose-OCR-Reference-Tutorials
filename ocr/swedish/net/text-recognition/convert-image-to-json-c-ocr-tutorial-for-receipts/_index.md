@@ -180,8 +180,6 @@ Om du får ett fel som *401 Unauthorized*, dubbelkolla att din API‑nyckel är 
 
 ## Visuell översikt
 
-![Diagram som visar flödet från bildfil → OCR‑klient → JSON‑svar → anpassad parsning → slutligt JSON‑output](https://example.com/ocr-flow-diagram.png "konvertera bild till json")
-
 *Alt‑text:* *konvertera bild till json‑flödesdiagram som illustrerar stegen som täcks i den här handledningen.*
 
 ## Sammanfattning

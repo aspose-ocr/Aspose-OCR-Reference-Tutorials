@@ -233,5 +233,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 試著動手實作，依硬體調整設定，讓可搜尋的 PDF 為你分擔繁重的工作。祝程式開發愉快！
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}

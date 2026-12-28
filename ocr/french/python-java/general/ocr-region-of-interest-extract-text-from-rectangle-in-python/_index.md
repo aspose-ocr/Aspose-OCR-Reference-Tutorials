@@ -220,8 +220,6 @@ Maintenant que vous avez maîtrisé les bases, envisagez d'étendre le flux de t
 
 Si vous rencontrez un problème, laissez un commentaire ci‑dessous—bon OCR !
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

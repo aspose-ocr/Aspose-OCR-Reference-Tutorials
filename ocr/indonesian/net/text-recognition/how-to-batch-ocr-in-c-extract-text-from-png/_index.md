@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Ganti `YOUR_DIRECTORY` dengan path folder yang sebenarnya. Jika Anda memiliki kumpulan dinamis, Anda juga dapat menggunakan `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` dan memasukkan hasilnya ke dalam daftar. Intinya, **ekstrak teks dari PNG** hanyalah soal memberi nama file yang tepat ke antrian.
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Image alt text: diagram alur kerja batch OCR*
 
 ## C# OCR tutorial – Mengonfigurasi antrian pengenalan

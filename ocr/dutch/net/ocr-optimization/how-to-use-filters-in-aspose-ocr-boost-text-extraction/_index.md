@@ -161,8 +161,6 @@ Je zou iets heel dicht bij dat moeten zien, met minimale spelfouten. Zonder de f
 
 ## Visuele samenvatting
 
-![Schermafbeelding van OCR‑engine‑output die geëxtraheerde tekst toont na het toepassen van filters](https://example.com/ocr-output.png "OCR-output na het gebruiken van filters")
-
 *Alt‑tekst: Schermafbeelding van OCR‑engine‑output die geëxtraheerde tekst toont na het toepassen van filters.*
 
 ---

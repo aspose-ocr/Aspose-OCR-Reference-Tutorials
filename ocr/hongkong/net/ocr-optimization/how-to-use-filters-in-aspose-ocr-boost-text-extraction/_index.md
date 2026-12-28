@@ -159,8 +159,6 @@ Total         $4.45
 
 ## 視覺摘要
 
-![套用過濾器後 OCR 引擎輸出之擷取文字的螢幕截圖](https://example.com/ocr-output.png "使用過濾器後的 OCR 輸出")
-
 *Alt text: 套用過濾器後 OCR 引擎輸出之擷取文字的螢幕截圖。*
 
 ---

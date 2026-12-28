@@ -32,8 +32,6 @@ url: /zh-hant/python/general/extract-text-from-handwritten-image-with-python-ocr
 
 在本教學中，我們將一步步示範完整、可直接執行的範例，告訴你如何使用流行的 Python OCR 函式庫 **將手寫照片轉換為文字**。不會有模糊的參考，只有具體的程式碼、說明與可立即複製貼上的技巧。
 
-![從手寫圖像提取文字](https://example.com/placeholder-handwritten.jpg "從手寫圖像提取文字")
-
 ## 您需要的條件
 
 | 需求 | 為何重要 |

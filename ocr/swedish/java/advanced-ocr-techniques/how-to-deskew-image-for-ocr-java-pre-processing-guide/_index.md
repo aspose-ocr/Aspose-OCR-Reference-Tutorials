@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Pro tip:** Om du hanterar dokument som kan vara upp och ner, aktivera `setAutoRotate`‑flaggan på `DeskewFilter` (tillgänglig i nyare Aspose‑utgåvor). Den vänder automatiskt 180° vid behov.
 
-![Diagram som visar före och efter rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
-
 *Bildtext: how to deskew image example*
 
 ---

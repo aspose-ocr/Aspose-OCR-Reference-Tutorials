@@ -283,4 +283,3 @@ Aspose ePub EPUB 3.2 स्पेसिफिकेशन का पाल�
 --- 
 
 *इमेज वर्कफ़्लो को दर्शाता है (alt text: “Aspose OCR और ePub लाइब्रेरीज़ का उपयोग करके स्कैन की गई इमेज से ePub बनाने की प्रक्रिया”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)

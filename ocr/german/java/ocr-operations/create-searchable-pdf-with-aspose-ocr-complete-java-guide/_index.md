@@ -251,8 +251,6 @@ Jetzt können Sie die Belegverarbeitung automatisieren, gescannte Verträge arch
 
 Haben Sie weitere Fragen zu **aspose ocr pdf** oder möchten Sie tiefer in die PDF‑Anpassung einsteigen? Hinterlassen Sie einen Kommentar, und happy coding!  
 
-![create searchable pdf example](https://example.com/images/create-searchable-pdf.png "Screenshot, der ein durchsuchbares PDF zeigt, das von Aspose OCR erzeugt wurde")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -168,8 +168,6 @@ Isso mantém o uso de memória baixo e ainda entrega a mesma qualidade de **clea
 
 Abaixo está um diagrama de fluxo simples ilustrando o processo da saída bruta ao texto limpo.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* fluxo de texto gerado por IA limpo
 
 ## Recapitulação: Por que Isso Importa

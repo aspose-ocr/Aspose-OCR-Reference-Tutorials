@@ -148,8 +148,6 @@ Se você estiver processando centenas de notas em lote, chame `ocr_engine.dispos
 
 ## Recapitulação visual rápida
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *A imagem acima mostra uma nota manuscrita típica que nosso script pode transformar em texto simples.*
 
 ## Exemplo completo em funcionamento (script de um arquivo)

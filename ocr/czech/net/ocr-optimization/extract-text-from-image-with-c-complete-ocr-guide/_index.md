@@ -41,8 +41,6 @@ To je vše. Žádné extra knihovny, žádné těžkopádné frameworky pro zpra
 
 ---
 
-![Diagram ukazující OCR pipeline – načtení obrázku, předzpracování, rozpoznání, výstup textu](https://example.com/ocr-pipeline.png "extrahování textu z obrázku pomocí Aspose OCR")
-
 *Text obrázku: ilustrace pipeline Aspose OCR pro extrahování textu z obrázku.*
 
 ## Krok 1 – Načtení obrázku pro OCR

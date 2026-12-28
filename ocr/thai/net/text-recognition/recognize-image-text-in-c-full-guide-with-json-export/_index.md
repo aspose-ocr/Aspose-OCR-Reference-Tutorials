@@ -240,5 +240,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 มีคำถามเกี่ยวกับการสเกล, การจัดการข้อผิดพลาด, หรือการผสานกับ Azure Functions? แสดงความคิดเห็นหรือทักมาที่ GitHub ของฉันได้เลย โค้ดดิ้งอย่างสนุกสนาน, ขอให้ OCR ของคุณคมชัดเสมอ!
 
 ---
-
-![Screenshot of OCR JSON output – ตัวอย่างการจดจำข้อความในรูปภาพ](https://example.com/ocr-example.png "ตัวอย่างการจดจำข้อความในรูปภาพ")

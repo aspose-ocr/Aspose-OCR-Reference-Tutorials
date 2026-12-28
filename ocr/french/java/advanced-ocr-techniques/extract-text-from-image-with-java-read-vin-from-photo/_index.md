@@ -260,7 +260,6 @@ Et après ? Essayez d'intégrer cet extrait dans un microservice Spring Boot, 
 
 Bon codage, et que votre OCR soit toujours d'une clarté cristalline ! 
 
-![exemple d'extraction de texte à partir d'une image](https://example.com/ocr-demo.png "exemple d'extraction de texte à partir d'une image")
 [exemple d'extraction de texte à partir d'une image](https://example.com/ocr-demo.png "exemple d'extraction de texte à partir d'une image")
 
 ---

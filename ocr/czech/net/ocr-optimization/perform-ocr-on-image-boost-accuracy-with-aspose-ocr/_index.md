@@ -167,8 +167,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Níže je rychlá ilustrace před‑a‑po (váš skutečný výstup se může lišit).
 
-![Provést OCR na obrázku výsledek](https://example.com/ocr-before-after.png "Provést OCR na obrázku – předzpracované vs originál")
-
 *Alt text:* „Provést OCR na obrázku – srovnání původního špinavého skenu a předzpracované verze připravené pro OCR“.
 
 ---

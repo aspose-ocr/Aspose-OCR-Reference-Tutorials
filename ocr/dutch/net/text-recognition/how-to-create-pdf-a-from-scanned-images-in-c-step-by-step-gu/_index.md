@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![C# code om PDF/A te maken van een gescande afbeelding met Aspose OCR](https://example.com/placeholder-image.png "C# code om PDF/A te maken van een gescande afbeelding met Aspose OCR")
-
 ### Verwachte uitvoer
 
 Het uitvoeren van het programma print een bevestigingsregel, en het resulterende `archived-document.pdf`:

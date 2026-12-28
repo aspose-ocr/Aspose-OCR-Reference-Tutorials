@@ -41,8 +41,6 @@ Dat is alles. Geen extra bibliotheken, geen zware beeld‑verwerkingsframeworks.
 
 ---
 
-![Diagram dat de OCR-pijplijn toont – afbeelding laden, voorverwerken, herkennen, tekst output](https://example.com/ocr-pipeline.png "tekst uit afbeelding extraheren met Aspose OCR")
-
 *Afbeeldingsalt‑tekst: tekst uit afbeelding extraheren met Aspose OCR‑pijplijnillustratie.*
 
 ## Stap 1 – Afbeelding laden voor OCR

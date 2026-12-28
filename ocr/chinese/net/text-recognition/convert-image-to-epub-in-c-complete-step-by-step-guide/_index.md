@@ -297,8 +297,6 @@ namespace ImageToEpubDemo
 
 祝编码愉快，愿你的 ePub 转换快速且完美！ 
 
-![展示从图像文件 → OCR 引擎 → ePub 输出的工作流](https://example.com/convert-image-to-epub-diagram.png)
-
 ## 接下来你应该学习什么？
 
 - [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -247,8 +247,6 @@ Give it a spin, tweak the image preprocessing, and experiment with batch jobs. T
 
 ---
 
-![Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "how to enable gpu for Java OCR")
-
 [Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "how to enable gpu for Java OCR")
 
 ---

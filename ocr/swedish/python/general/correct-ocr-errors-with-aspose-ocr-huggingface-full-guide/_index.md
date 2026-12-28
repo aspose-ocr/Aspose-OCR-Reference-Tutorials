@@ -148,8 +148,6 @@ Om du planerar att bearbeta en mapp med bilder, omslut hela flödet i en `for`�
 
 ---
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagram showing the correct OCR errors pipeline from loading image to AI post‑processing")
-
 *Bildtext: "Översikt över pipeline för att korrigera OCR-fel"*
 
 ---

@@ -41,8 +41,6 @@ url: /ru/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt text: process handwritten notes – пример изображения, показывающего рукописный текст, готовый к OCR.*
 
 ## Обработка рукописных заметок: настройка OCR‑движка

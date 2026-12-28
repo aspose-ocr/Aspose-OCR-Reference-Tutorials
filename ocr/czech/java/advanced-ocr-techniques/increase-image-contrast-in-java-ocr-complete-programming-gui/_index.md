@@ -88,8 +88,6 @@ V tomto tutoriálu projdeme praktickým, end‑to‑end příkladem s využitím
 
 Pokud máte vše připravené, pojďme na to.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "zvýšení kontrastu obrázku")
-
 *Alternativní text obrázku: zvýšení kontrastu obrázku v Java OCR příklad*
 
 ---

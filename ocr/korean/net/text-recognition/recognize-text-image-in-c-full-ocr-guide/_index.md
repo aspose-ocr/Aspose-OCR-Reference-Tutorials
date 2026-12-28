@@ -195,8 +195,6 @@ Console.WriteLine(text);
 
 **왜 좋아할까:** 헬퍼가 OCR 관련 로직을 분리해 비즈니스 로직에 집중할 수 있게 합니다—프로젝트 전반에 재사용될 **c# ocr example** 에 이상적입니다.
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alt text:* **recognize text image** 출력 (C# OCR 콘솔 애플리케이션).
 
 ## 자주 묻는 질문

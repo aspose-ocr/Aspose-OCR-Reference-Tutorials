@@ -154,8 +154,6 @@ Si el resultado sigue viéndose borroso, considera ajustar los parámetros del `
 
 Ver para creer. A continuación tienes una ilustración de marcador de posición que compara el archivo original con la versión procesada. El texto alternativo menciona explícitamente la palabra clave principal para SEO.
 
-![Diagrama que muestra cómo mejorar el contraste en el pre‑procesamiento OCR – imagen original vs. mejorada](https://example.com/contrast-demo.png "Cómo mejorar el contraste en el pre‑procesamiento OCR")
-
 *Si ejecutas el código con tu propia imagen, notarás el mismo aumento dramático en la legibilidad.*
 
 ---

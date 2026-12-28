@@ -153,8 +153,6 @@ Nếu kết quả vẫn mờ, hãy cân nhắc điều chỉnh các tham số c�
 
 Thấy mới tin. Dưới đây là một hình minh họa placeholder so sánh file gốc với phiên bản đã xử lý. Văn bản alt đề cập rõ ràng từ khóa chính cho SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Nếu bạn chạy mã trên ảnh của mình, bạn sẽ nhận thấy sự cải thiện đáng kể trong khả năng đọc.*
 
 ---

@@ -58,8 +58,6 @@ url: /ar/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-proce
 
 في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية يستخدم `BatchRecognizer` من Aspose OCR لإجراء **معالجة OCR دفعية**، وربط أحداث التقدم، وأخيرًا **إخراج نص السطر الأول** لكل صورة. لا إطالة، فقط الشيفرة التي يمكنك وضعها في تطبيق كونسول وتشغيله اليوم.
 
-> ![تحويل الصور إلى نص باستخدام Aspose OCR](https://example.com/convert-images-to-text.png "توضيح لتحويل الصور إلى نص باستخدام Aspose OCR")
-
 ## ما ستتعلمه
 
 - كيفية إعداد محرك Aspose OCR في مشروع C#.  

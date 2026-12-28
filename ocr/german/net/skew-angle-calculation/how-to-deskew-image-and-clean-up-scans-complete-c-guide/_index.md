@@ -203,8 +203,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![Beispiel für Bildentzerrung](https://example.com/deskew-demo.png "Beispiel für Bildentzerrung")
-
 *Image alt text:* **Beispiel für Bildentzerrung** – zeigt ein Vorher/Nachher eines gedrehten TIFFs, das von AutoDeskewFilter korrigiert wurde.
 
 ---

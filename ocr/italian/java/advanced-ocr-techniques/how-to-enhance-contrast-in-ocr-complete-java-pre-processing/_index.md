@@ -155,8 +155,6 @@ Se il risultato è ancora sfocato, considera di regolare i parametri di `Contras
 
 Vedere è credere. Di seguito trovi un'illustrazione segnaposto che confronta il file originale con la versione elaborata. Il testo alternativo menziona esplicitamente la parola chiave principale per la SEO.
 
-![Diagramma che mostra come migliorare il contrasto nel pre‑processing OCR – immagine originale vs. migliorata](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Se esegui il codice sulla tua immagine, noterai lo stesso notevole aumento di leggibilità.*
 
 ---

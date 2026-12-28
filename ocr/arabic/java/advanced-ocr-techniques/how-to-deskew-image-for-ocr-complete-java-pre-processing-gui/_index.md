@@ -191,7 +191,6 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![مثال على تصحيح إمالة الصورة](https://example.com/cleaned_form.png "نتيجة تصحيح إمالة الصورة باستخدام Aspose OCR")
 [مثال على تصحيح إمالة الصورة](https://example.com/cleaned_form.png "نتيجة تصحيح إمالة الصورة باستخدام Aspose OCR")
 
 يتضمن **نص alt** الكلمة المفتاحية الأساسية، مما يلبي متطلبات SEO ويساعد قارئات الشاشة.

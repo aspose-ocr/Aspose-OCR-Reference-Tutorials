@@ -198,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![ví dụ nhận dạng văn bản trong hình ảnh](https://example.com/ocr-demo.png "Ảnh chụp màn hình đầu ra console OCR hiển thị kết quả nhận dạng văn bản trong hình ảnh")
-
 *Alt text:* **nhận dạng văn bản trong hình ảnh** từ một ứng dụng console OCR C#.
 
 ---

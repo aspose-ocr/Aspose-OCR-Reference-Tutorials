@@ -161,8 +161,6 @@ Total         $4.45
 
 ## ملخص بصري
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *نص بديل: لقطة شاشة لمخرجات محرك OCR تُظهر النص المستخرج بعد تطبيق الفلاتر.*
 
 ---

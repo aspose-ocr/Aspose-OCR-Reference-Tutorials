@@ -41,8 +41,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch ein komplettes, sofort 
 
 **Voraussetzungen** – Sie benötigen .NET 6+ (oder .NET Framework 4.7.2+), Visual Studio 2022 oder eine IDE Ihrer Wahl und eine gültige Aspose.OCR‑Lizenz (die kostenlose Testversion reicht für Demos). Weitere Bibliotheken sind nicht nötig.
 
-![Diagramm zum Batch‑OCR](https://example.com/ocr-flow.png "Diagramm zum Batch‑OCR Ablauf")
-
 ## Schritt 1: Aspose.OCR installieren und ein neues Konsolenprojekt erstellen
 
 Fügen Sie zunächst das Aspose.OCR‑NuGet‑Paket zu Ihrem Projekt hinzu:

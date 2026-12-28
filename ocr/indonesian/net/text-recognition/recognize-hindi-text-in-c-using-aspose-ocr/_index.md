@@ -172,8 +172,6 @@ Simpan, bangun (`dotnet build`), dan jalankan (`dotnet run`). Konsol akan mencet
 
 ## Gambaran visual (opsional)
 
-![diagram alur mengenali teks Hindi](https://example.com/recognize-hindi-text-diagram.png "Diagram yang menunjukkan alur mengenali teks Hindi dengan Aspose OCR")
-
 *Alt text:* *diagram alur mengenali teks Hindi* – gambar menggambarkan inisialisasi mesin, pengaturan bahasa, pengunduhan sumber daya, dan ekstraksi teks.
 
 ---

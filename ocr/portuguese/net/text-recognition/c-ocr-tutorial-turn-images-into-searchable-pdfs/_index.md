@@ -216,5 +216,3 @@ Este **c# ocr tutorial** mostra como:
 - Opcionalmente gravar um PDF pesquisável (**image to pdf ocr**).  
 
 Tudo isso é possível com apenas algumas linhas, um trial gratuito do Aspose.OCR e o código acima. Experimente, ajuste a lista de idiomas e você terá um pipeline OCR pronto para produção em minutos.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

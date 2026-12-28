@@ -41,8 +41,6 @@ Thực tế là: giải pháp khá đơn giản một khi bạn hiểu hai thàn
 
 Đó là tất cả. Không cần SDK bổ sung, không cần khóa cloud — chỉ cần hai gói NuGet và một bức ảnh.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: ví dụ load image for ocr hiển thị một bức ảnh hóa đơn đang được xử lý.*
 
 ## Step 1: Load Image for OCR

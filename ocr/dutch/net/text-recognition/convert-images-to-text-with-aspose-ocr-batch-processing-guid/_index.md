@@ -59,8 +59,6 @@ Heb je je ooit afgevraagd hoe je **afbeeldingen naar tekst** kunt **converteren*
 
 In deze tutorial lopen we een praktische, end‑to‑end oplossing door die Aspose OCR’s `BatchRecognizer` gebruikt om **batch OCR‑verwerking** uit te voeren, zich te abonneren op voortgangs‑events, en uiteindelijk **de eerste regel tekst** voor elke afbeelding **uit te geven**. Geen poespas, alleen de code die je vandaag in een console‑app kunt plaatsen en uitvoeren.
 
-> ![afbeeldingen naar tekst converteren met Aspose OCR](https://example.com/convert-images-to-text.png "Illustratie van het converteren van afbeeldingen naar tekst met Aspose OCR")
-
 ## Wat je zult leren
 
 - Hoe je een Aspose OCR‑engine instelt in een C#‑project.  

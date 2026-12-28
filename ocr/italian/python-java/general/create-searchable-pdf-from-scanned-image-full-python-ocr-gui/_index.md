@@ -54,8 +54,6 @@ Non è necessaria alcuna esperienza pregressa con l'OCR—basta un ambiente Pyth
 
 Di seguito è riportato un diagramma di flusso ad alto livello dei passaggi che implementeremo.  
 
-![Diagramma del flusso per creare PDF ricercabile](https://example.com/flowchart.png "Diagramma del flusso per creare PDF ricercabile")
-
 *Testo alternativo: Diagramma del flusso per creare PDF ricercabile che mostra l'inizializzazione del motore, il caricamento dell'immagine, il riconoscimento OCR, la conversione PDF e la scrittura del file.*
 
 ---

@@ -37,8 +37,6 @@ url: /zh/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 
 ---
 
-![显示 OCR 流水线的图示 – 加载图像、预处理、识别、输出文本](https://example.com/ocr-pipeline.png "使用 Aspose OCR 提取图像文本")
-
 *图片说明：使用 Aspose OCR 流水线提取图像文本的示意图。*
 
 ## 第一步 – 加载用于 OCR 的图像

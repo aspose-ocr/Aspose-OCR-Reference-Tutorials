@@ -41,8 +41,6 @@ url: /ar/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![معالجة الملاحظات المكتوبة بخط اليد – صورة توضيحية تُظهر نصًا مكتوبًا بخط اليد جاهزًا لـ OCR](https://example.com/handwritten-notes.png "معالجة الملاحظات المكتوبة بخط اليد")
-
 *Alt text: معالجة الملاحظات المكتوبة بخط اليد – صورة توضيحية تُظهر نصًا مكتوبًا بخط اليد جاهزًا لـ OCR.*
 
 ## معالجة الملاحظات المكتوبة بخط اليد: إعداد محرك OCR

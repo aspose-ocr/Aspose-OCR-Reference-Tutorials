@@ -35,8 +35,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, futtatható példán, amely m
 
 Nem szükséges további rendszerfüggőség; az Aspose OCR mindent tartalmaz, amire szükséged van.
 
-![Diagram az aszinkron OCR folyamatról – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## 1. lépés – Aszinkron segédfüggvény beállítása  
 
 A megoldás szíve egy `async` függvény, amely betölti a képet, elindítja az OCR-t, majd megvárja az eredményt. Az aszinkron függvény megtartása azt jelenti, hogy más korutinokat (pl. további fájlok letöltését) is futtathatsz, míg az OCR motor a háttérben dolgozik.

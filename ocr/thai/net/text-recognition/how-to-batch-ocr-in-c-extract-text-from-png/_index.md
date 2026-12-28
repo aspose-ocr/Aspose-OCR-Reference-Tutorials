@@ -85,7 +85,6 @@ var imagePaths = new List<string>
 
 แทนที่ `YOUR_DIRECTORY` ด้วยพาธโฟลเดอร์จริงของคุณ หากคุณมีชุดไฟล์แบบไดนามิกก็สามารถใช้ `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` แล้วใส่ผลลัพธ์ลงในรายการได้ จุดสำคัญคือ **การดึงข้อความจาก PNG** เพียงแค่การป้อนชื่อไฟล์ที่ถูกต้องเข้าไปในคิว
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
 *ข้อความภาพ: แผนผังการทำ OCR เป็นชุด*
 
 ## C# OCR tutorial – ตั้งค่าคิวการจดจำ

@@ -46,8 +46,6 @@ Chúng tôi sẽ hướng dẫn mọi thứ bạn cần: từ cài đặt Aspose
 
 Nếu bạn từng thử một engine OCR thông thường và nhận được các ký tự vô nghĩa trên các ghi chú viết tay, cờ “handwritten OCR mode” là yếu tố thay đổi trò chơi mà bạn đã bỏ lỡ. Và nhờ mô hình Hugging Face, bạn cũng sẽ có được sự tinh chỉnh cấp chuyên nghiệp mà không cần rời khỏi môi trường Python.
 
-![sơ đồ quy trình chạy OCR](https://example.com/ocr-workflow.png "cách chạy OCR")
-
 *Văn bản thay thế hình ảnh: sơ đồ quy trình chạy OCR*
 
 ## Bước 1: Cài đặt các gói cần thiết

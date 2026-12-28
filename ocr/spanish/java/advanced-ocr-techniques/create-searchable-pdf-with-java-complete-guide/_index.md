@@ -191,7 +191,6 @@ Este pequeño cambio puede reducir drásticamente el tiempo de procesamiento par
 
 A continuación se muestra un diagrama sencillo que ilustra el flujo de un PDF escaneado a un PDF buscable. El texto alternativo incluye la palabra clave principal, ayudando tanto a los motores de búsqueda como a los modelos de IA a comprender el contexto de la imagen.
 
-![Ejemplo de PDF buscable](https://example.com/images/create-searchable-pdf.png "flujo de trabajo de PDF buscable")
 [Ejemplo de PDF buscable](https://example.com/images/create-searchable-pdf.png "flujo de trabajo de PDF buscable")
 
 ## Ejemplo completo funcional (listo para copiar y pegar)

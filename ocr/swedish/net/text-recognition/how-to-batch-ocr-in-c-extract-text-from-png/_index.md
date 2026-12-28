@@ -86,8 +86,6 @@ var imagePaths = new List<string>
 
 Byt ut `YOUR_DIRECTORY` mot den faktiska mappens sökväg. Om du har en dynamisk uppsättning kan du också använda `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` och mata in resultatet i listan. Huvudpoängen är att **extrahera text från PNG** bara handlar om att leverera rätt filnamn till kön.
 
-![Hur man batch‑OCR:ar arbetsflöde](https://example.com/placeholder.png "Diagram som illustrerar hur man batch‑OCR:ar en samling PNG‑filer")
-
 *Bildtext: diagram som visar hur man batch‑OCR:ar en samling PNG‑filer*
 
 ## C# OCR‑tutorial – Konfigurera igenkänningskön

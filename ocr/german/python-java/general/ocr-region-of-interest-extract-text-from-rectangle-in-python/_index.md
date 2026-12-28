@@ -220,8 +220,6 @@ Jetzt, wo Sie die Grundlagen beherrschen, überlegen Sie, den Workflow zu erweit
 
 Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar – happy OCRing!
 
-![Beispiel für OCR Region of Interest](https://example.com/ocr_roi_example.png "Beispiel für OCR Region of Interest")
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)

@@ -159,8 +159,6 @@ Měli byste vidět něco velmi blízkého originálu, s minimálními překlepy.
 
 ## Vizuální shrnutí
 
-![Snímek obrazovky výstupu OCR enginu zobrazující extrahovaný text po použití filtrů](https://example.com/ocr-output.png "Výstup OCR po použití filtrů")
-
 *Alt text: Snímek obrazovky výstupu OCR enginu zobrazující extrahovaný text po použití filtrů.*
 
 ---

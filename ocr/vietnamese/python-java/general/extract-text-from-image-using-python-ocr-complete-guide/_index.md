@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Bạn có thể thay `multilang_page.png` bằng bất kỳ bức ảnh nào chứa văn bản ở các ngôn ngữ khác—nhờ **auto detect language OCR**, script vẫn sẽ cung cấp thẻ ngôn ngữ hợp lý và văn bản tương ứng.
 
-![Trích xuất văn bản từ hình ảnh ví dụ](https://example.com/ocr-sample.png "Trích xuất văn bản từ hình ảnh")
-
 ## Kết luận
 
 Bây giờ bạn đã biết **cách trích xuất văn bản OCR** từ một hình ảnh, cách bật **auto detect language OCR**, và cách xử lý các tình huống **OCR hình ảnh đa ngôn ngữ** chỉ với một vài dòng code. Bằng cách tạo một OCR engine instance, bật tính năng phát hiện ngôn ngữ tự động, và gọi `recognize_image`, bạn có thể tin cậy để lấy cả định danh ngôn ngữ và văn bản thô.

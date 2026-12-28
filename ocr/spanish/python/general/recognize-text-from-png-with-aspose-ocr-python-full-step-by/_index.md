@@ -270,8 +270,6 @@ Ahora dispones de un método robusto y de extremo a extremo para **reconocer tex
 
 ---
 
-![reconocer texto de png ejemplo](https://example.com/ocr-png-screenshot.png "reconocer texto de png")
-
 *La imagen muestra una ventana de terminal donde el script imprime el texto extraído de un archivo PNG.*
 
 ## ¿Qué deberías aprender a continuación?

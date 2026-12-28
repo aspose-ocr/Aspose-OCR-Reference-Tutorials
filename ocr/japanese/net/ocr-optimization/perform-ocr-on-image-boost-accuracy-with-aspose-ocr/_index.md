@@ -164,8 +164,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 以下は前後の比較イメージです（実際の出力は環境により異なる場合があります）。
 
-![画像で OCR を実行した結果](https://example.com/ocr-before-after.png "画像で OCR – 前処理前と前処理後の比較")
-
 *代替テキスト:* 「画像で OCR – ノイズの多い元画像と前処理後の画像の比較」。
 
 ---

@@ -169,8 +169,6 @@ Dit houdt het geheugenverbruik laag en levert nog steeds dezelfde **clean ai gen
 
 Hieronder staat een eenvoudig stroomdiagram dat het proces van ruwe output naar opgeschoonde tekst illustreert.
 
-![workflow voor clean ai generated text](https://example.com/images/clean-ai-text-workflow.png "Diagram dat laat zien hoe ruwe AI-output door de spell‑check post‑processor gaat om clean ai generated text te worden")
-
 *Alt‑tekst:* workflow voor clean ai generated text
 
 ## Samenvatting: waarom dit belangrijk is

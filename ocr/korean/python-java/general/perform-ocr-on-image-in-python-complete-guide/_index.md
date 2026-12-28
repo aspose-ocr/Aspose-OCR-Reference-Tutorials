@@ -185,8 +185,6 @@ What’s next? Try swapping the whitelist for lowercase letters, experiment with
 
 Got questions or a quirky image that refuses to cooperate? Drop a comment below, and happy coding! 
 
-![Python을 사용한 이미지 OCR 수행 단계 도식](https://example.com/ocr-flow.png "Python OCR 엔진으로 이미지 OCR 수행 방법을 보여주는 도식")
-
 ## 다음에 배울 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

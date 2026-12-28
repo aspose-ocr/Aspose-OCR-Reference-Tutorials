@@ -48,8 +48,6 @@ Pokud jste někdy zírali na hromadu naskenovaných PDF a pomysleli si: „Musí
 
 **Prerequisites**: Python 3.8+, základní pochopení `asyncio` nebo `concurrent.futures` a OCR knihovnu, která poskytuje třídu `OcrEngine` podobnou té v příkladu (např. Aspose.OCR, obal Tesseractu nebo vlastní obal). Žádné těžké nastavení není potřeba — stačí nainstalovat knihovnu a můžete začít.
 
-![extrahování textu z PDF obrázků](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
-
 ## Extrahování textu z PDF obrázků – Nastavení OCR engine
 
 První věc, kterou potřebujete, je instance OCR engine nakonfigurovaná pro jazyk vašich dokumentů. V našem případě použijeme francouzštinu, ale můžete ji nahradit libovolným podporovaným jazykem.

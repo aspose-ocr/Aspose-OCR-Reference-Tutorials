@@ -217,8 +217,6 @@ Deberías ver el texto reconocido impreso en la consola, confirmando que **recon
 
 ## Bonus: Ayuda visual
 
-![Diagrama que muestra el flujo de PNG → Modelo ONNX personalizado → Motor Aspose OCR → Salida de consola](https://example.com/ocr-flow.png "diagrama del flujo de reconocer texto de imagen")
-
 *Alt text:* *diagrama del flujo de **recognize text from image** que ilustra cómo se procesa un PNG a través de un modelo ONNX personalizado usando Aspose OCR.*
 
 ---

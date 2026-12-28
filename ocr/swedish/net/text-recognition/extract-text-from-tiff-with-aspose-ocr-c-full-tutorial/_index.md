@@ -248,5 +248,3 @@ Alla dessa tillägg knyter tillbaka till huvudidén att **extrahera text från T
 ---
 
 *Lycka till med kodandet! Om du stöter på några konstigheter, lämna en kommentar nedan – jag gör mitt bästa för att hjälpa dig finjustera OCR‑pipeline:n.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

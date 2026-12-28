@@ -210,5 +210,3 @@ Nous venons de démontrer un flux de travail propre de **batch OCR images** qui 
 Prêt pour l’étape suivante ? Essayez de changer la langue en français, ajoutez la conversion PDF‑vers‑image, ou stockez le texte OCR dans une base de données. Le principe reste le même : initialiser une fois, fournir une liste, et laisser Aspose faire le travail lourd en parallèle.
 
 Des questions ou des astuces à partager ? Laissez un commentaire ci‑dessous, et bon codage ! 
-
-![Flux de traitement d'images OCR par lots](https://example.com/placeholder.png "Diagramme illustrant le flux de travail d'images OCR par lots")

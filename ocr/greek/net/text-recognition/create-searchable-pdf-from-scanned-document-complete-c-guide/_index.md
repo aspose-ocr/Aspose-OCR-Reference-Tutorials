@@ -39,8 +39,6 @@ url: /el/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 
 Αυτό είναι όλο—χωρίς εξωτερικές υπηρεσίες, χωρίς χροβαριστά εργαλεία γραμμής εντολών. Ας βουτήξουμε.
 
-![Δημιουργία παραδείγματος αναζητήσιμου PDF](https://example.com/create-searchable-pdf.png "δημιουργία παραδείγματος αναζητήσιμου pdf")
-
 ## Βήμα 1 – Ρύθμιση του Έργου και Εγκατάσταση του Aspose.OCR
 
 Πριν γράψετε κώδικα, δημιουργήστε ένα νέο έργο console και προσθέστε το πακέτο Aspose.OCR:

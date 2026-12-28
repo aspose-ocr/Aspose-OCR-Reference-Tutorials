@@ -37,8 +37,6 @@ url: /ja/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 
 それだけです。これらが揃っていれば、すぐにコードに取り掛かれます。
 
-![Aspose OCR を使用した C# での画像言語検出](https://example.com/aspose-ocr-demo.png "Aspose OCR を使用した C# での画像言語検出")
-
 ## 手順 1: OCR エンジンの設定 (画像言語の検出)
 
 OCR エンジンのインスタンスを作成することが最初のステップです。エンジンはピクセルを見て言語を判断し、文字を読み取る脳のようなものと考えてください。

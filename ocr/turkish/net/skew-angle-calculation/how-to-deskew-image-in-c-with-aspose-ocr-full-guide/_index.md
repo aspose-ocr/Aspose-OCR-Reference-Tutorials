@@ -49,8 +49,6 @@ Hepsi bu. Başka OCR motoru, yerel DLL yok, sadece tek bir NuGet referansı.
 
 Aşağıda süreci mantıksal adımlara ayırıyoruz. Her adım net bir başlığa, bir kod parçacığına ve çağrının nedenini açıklayan kısa bir “neden” paragrafına sahiptir, böylece mantığını anlayabilirsiniz.
 
-![görüntüyü nasıl düzeltir örnek](https://example.com/deskew-demo.png "görüntüyü nasıl düzeltir")
-
 ---
 
 ### Adım 1: OCR Motorunu Kurma

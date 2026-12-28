@@ -46,8 +46,6 @@ Wir gehen alles durch, was Sie benötigen: von der Installation des Aspose OCR C
 
 Wenn Sie jemals eine Standard‑OCR‑Engine ausprobiert haben und bei handschriftlichen Notizen Kauderwelsch erhalten haben, ist das Flag **handwritten OCR mode** der Wendepunkt, den Sie vermisst haben. Und dank des Hugging Face‑Modells erhalten Sie zudem eine professionelle Verfeinerung, ohne Ihre Python‑Umgebung zu verlassen.
 
-![Diagramm zum OCR‑Ablauf](https://example.com/ocr-workflow.png "wie man OCR ausführt")
-
 *Image alt text: Diagramm zum OCR‑Ablauf*
 
 ---

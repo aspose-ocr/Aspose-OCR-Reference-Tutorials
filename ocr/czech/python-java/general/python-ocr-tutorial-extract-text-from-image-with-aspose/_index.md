@@ -201,8 +201,6 @@ if __name__ == "__main__":
 
 Spuštění skriptu by mělo zobrazit obsah účtenky ve vaší konzoli a také vytvořit `receipt_output.txt` se stejnými daty.
 
-![Python OCR tutoriál – ukázkový výstup účtenky](https://example.com/receipt_output.png "příklad python ocr tutoriálu")
-
 *Text alternativního obrázku:* **python ocr tutorial – sample receipt output**
 
 ## Shrnutí a další kroky

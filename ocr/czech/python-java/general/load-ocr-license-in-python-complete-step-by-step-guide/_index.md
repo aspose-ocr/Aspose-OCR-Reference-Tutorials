@@ -181,8 +181,6 @@ Nyní máte znovupoužitelnou pomocnou funkci, která může **set license file*
 
 ## Vizualizovaný souhrn
 
-![Diagram ukazující, jak načíst OCR licenci v Pythonu a aplikovat aktualizovanou licenci bez restartování](https://example.com/images/load-ocr-license-diagram.png "Průběh načítání OCR licence")
-
 *Alt text:* **Diagram ukazující, jak načíst OCR licenci v Pythonu** – obrázek znázorňuje tok od počátečního volání `set_license` po aplikaci aktualizované licence a ověření platnosti.
 
 ---

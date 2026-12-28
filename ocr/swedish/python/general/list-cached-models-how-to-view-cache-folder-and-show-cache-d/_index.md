@@ -197,8 +197,6 @@ Kör det så får du omedelbart både listan över cachade modeller **och** plat
 
 ## Visuell översikt
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – konsolutskrift som visar modeller och cache‑sökväg")
-
 *Alt‑text:* *list cached models – konsolutskrift som visar namn på cachade modeller och sökvägen till cache‑katalogen.*
 
 ## Slutsats

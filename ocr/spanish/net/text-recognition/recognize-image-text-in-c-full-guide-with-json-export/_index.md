@@ -241,5 +241,3 @@ Acabamos de **reconocer texto de imagen** en C# de principio a fin: cargar el ar
 ¿Tienes preguntas sobre escalado, manejo de errores o integración con Azure Functions? Deja un comentario o envíame un mensaje en GitHub. ¡Feliz codificación, y que tu OCR siempre sea nítido! 
 
 ---
-
-![Captura de pantalla de la salida JSON del OCR – ejemplo de reconocer texto de imagen](https://example.com/ocr-example.png "ejemplo de reconocer texto de imagen")

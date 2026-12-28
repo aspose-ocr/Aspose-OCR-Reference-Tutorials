@@ -39,8 +39,6 @@ url: /ja/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 以上です。追加の SDK やクラウドキーは不要—2 つの NuGet パッケージと画像だけで完結します。
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: OCR 用画像を読み込む例として、レシート画像が処理されている様子。*
 
 ## 手順 1: OCR 用画像を読み込む

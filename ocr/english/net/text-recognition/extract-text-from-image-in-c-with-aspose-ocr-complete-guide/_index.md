@@ -259,8 +259,6 @@ What’s next? Try swapping the language to French, experiment with `Region` to 
 
 If you hit any snags or have ideas for improvements, feel free to drop a comment below. Happy coding! 
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

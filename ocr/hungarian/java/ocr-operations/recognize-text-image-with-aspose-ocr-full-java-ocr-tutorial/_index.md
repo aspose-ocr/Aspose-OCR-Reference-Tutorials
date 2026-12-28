@@ -55,7 +55,6 @@ Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:
 
 Ennyi – nincs szükség extra natív binárisokra vagy bonyolult konfigurációs fájlokra.
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "recognize text image using Aspose OCR Java")
 *Image alt text: recognize text image using Aspose OCR Java*
 
 ## Why this java ocr example matters

@@ -216,5 +216,3 @@ You now know how to **recognize text from image** using a **GPU‑accelerated OC
 Next steps? Try chaining this code with a PDF generator to create searchable PDFs, or feed the extracted strings into a natural‑language processing pipeline. You could also experiment with `GpuMode.Auto` to make your app adaptable to environments without a GPU.
 
 Happy coding, and may your OCR runs be lightning‑quick! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

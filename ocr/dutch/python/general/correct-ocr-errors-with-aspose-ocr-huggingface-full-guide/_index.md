@@ -148,8 +148,6 @@ ai_processor.free_resources()
 
 Als je van plan bent een map met afbeeldingen te verwerken, wikkel je de hele flow in een `for`‑loop en roep je `free_resources()` aan na elk bestand om geheugenlekken te voorkomen.
 
-![Diagram van de correcte OCR-fouten pipeline van het laden van de afbeelding tot AI‑post‑processing](https://example.com/diagram.png "Diagram dat de correcte OCR-fouten pipeline toont van het laden van de afbeelding tot AI‑post‑processing")
-
 *Afbeeldings‑alt‑tekst: "Overzicht van de correcte OCR-fouten pipeline"*
 
 ---

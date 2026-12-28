@@ -65,8 +65,6 @@ If you’ve ever tried a vanilla OCR engine and got gibberish on handwritten not
 
 手書きノートで文字化けが発生したことがあるなら、「手書き OCR モード」フラグが欠かせません。また、Hugging Face モデルのおかげで、Python 環境を離れることなくプロフェッショナルな仕上がりが得られます。
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *Image alt text: how to run OCR workflow diagram*
 
 *画像代替テキスト: OCR実行フローダイアグラム*

@@ -198,7 +198,6 @@ Thank you for your purchase!
 यदि आपको खाली स्ट्रिंग मिलती है, तो दोबारा जांचें कि इमेज में **recognizable text** है (स्पष्ट कंट्रास्ट, धुंधले साइन की फोटो नहीं)। Aspose OCR उच्च‑गुणवत्ता स्कैन के साथ सबसे अच्छा काम करता है—जैसे 300 dpi या उससे अधिक।
 
 > **इमेज उदाहरण**  
-> ![recognize text from png example output](https://example.com/ocr-output.png "recognize text from png – console output")
 
 ## चरण 4: **extracting text from scanned pages** के सामान्य जाल
 

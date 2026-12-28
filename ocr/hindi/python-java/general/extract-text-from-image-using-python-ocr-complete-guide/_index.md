@@ -188,8 +188,6 @@ Welcome to our multilingual brochure.
 
 `multilang_page.png` को किसी भी ऐसी इमेज से बदलें जिसमें अन्य भाषाओं में टेक्स्ट हो—**auto detect language OCR** की बदौलत स्क्रिप्ट अभी भी एक समझदार भाषा टैग और संबंधित टेक्स्ट देगी।
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## निष्कर्ष
 
 अब आप बिल्कुल जानते हैं कि **इमेज से OCR टेक्स्ट कैसे निकाला जाए**, कैसे **auto detect language OCR** को सक्षम किया जाए, और कैसे न्यूनतम कोड के साथ **multilingual image OCR** परिदृश्यों को संभाला जाए। OCR इंजन इंस्टेंस बनाकर, ऑटोमैटिक भाषा डिटेक्शन चालू करके, और `recognize_image` कॉल करके आप भाषा पहचानकर्ता और कच्चा टेक्स्ट दोनों विश्वसनीय रूप से निकाल सकते हैं।

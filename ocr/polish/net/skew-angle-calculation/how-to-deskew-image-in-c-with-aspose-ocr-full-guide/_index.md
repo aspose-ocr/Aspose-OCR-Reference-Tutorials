@@ -47,8 +47,6 @@ To wszystko. Bez dodatkowych silników OCR, bez natywnych DLL‑ów, tylko jedno
 
 Poniżej dzielimy proces na logiczne etapy. Każdy krok ma wyraźny nagłówek, fragment kodu i krótki akapit „dlaczego”, abyś zrozumiał uzasadnienie wywołania.
 
-![przykład prostowania obrazu](https://example.com/deskew-demo.png "przykład prostowania obrazu")
-
 ---
 
 ### Krok 1: Konfiguracja silnika OCR

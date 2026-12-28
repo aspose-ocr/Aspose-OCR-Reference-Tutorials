@@ -218,5 +218,3 @@ dotnet run
 - كتابة ملف PDF قابل للبحث اختياريًا (**image to pdf ocr**).  
 
 كل ذلك ممكن باستخدام بضع أسطر فقط، نسخة تجريبية مجانية من Aspose.OCR، والكود أعلاه. جرّبه، عدّل قائمة اللغات، وستحصل على خط أنابيب OCR جاهز للإنتاج في دقائق.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

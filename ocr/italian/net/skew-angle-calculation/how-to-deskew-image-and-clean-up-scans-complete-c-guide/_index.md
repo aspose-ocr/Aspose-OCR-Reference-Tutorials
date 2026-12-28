@@ -193,8 +193,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![esempio di come raddrizzare un'immagine](https://example.com/deskew-demo.png "esempio di come raddrizzare un'immagine")
-
 *Testo alternativo dell'immagine:* **esempio di come raddrizzare un'immagine** – mostra un prima/dopo di un TIFF ruotato corretto da AutoDeskewFilter.
 
 ## Conclusione

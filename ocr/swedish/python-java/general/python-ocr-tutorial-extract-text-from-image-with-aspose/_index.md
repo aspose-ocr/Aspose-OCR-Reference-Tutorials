@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Att köra skriptet bör visa kvittots innehåll i din konsol och även skapa `receipt_output.txt` med samma data.
 
-![Python OCR‑tutorial – exempel på kvittooutput](https://example.com/receipt_output.png "python ocr tutorial exempel")
-
 *Bild alt‑text:* **python ocr tutorial – exempel på kvittooutput**
 
 ## Sammanfattning & nästa steg

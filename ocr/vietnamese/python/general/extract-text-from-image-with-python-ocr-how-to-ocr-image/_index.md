@@ -162,7 +162,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Ví dụ kết quả trích xuất văn bản từ hình ảnh](https://example.com/ocr-output.png "Ví dụ kết quả trích xuất văn bản từ hình ảnh")
 
 > **Lưu ý:** Lệnh `print` sử dụng mã hoá UTF‑8 theo mặc định trong Python hiện đại, vì vậy bạn sẽ thấy các ký tự đặc biệt hiển thị đúng trong hầu hết các terminal. Nếu bạn nhận được đầu ra bị rối, hãy đặt console của bạn sang UTF‑8 hoặc ghi chuỗi ra file với `encoding='utf-8'`.
 

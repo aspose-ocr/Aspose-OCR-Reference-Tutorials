@@ -32,8 +32,6 @@ Vous êtes-vous déjà demandé **comment supprimer des fichiers** dont vous n�
 
 Dans ce guide, nous vous présentons une solution concise, prête à l’emploi, qui non seulement explique **comment supprimer des fichiers**, mais aussi **clear model cache**, **list directory files python**, **filter files by extension**, et **delete file python** de manière sûre et multiplateforme. À la fin, vous disposerez d’un script d’une ligne que vous pourrez intégrer à n’importe quel projet, ainsi que de quelques astuces pour gérer les cas limites.
 
-![illustration de la suppression de fichiers](https://example.com/clear-cache.png "comment supprimer des fichiers en Python")
-
 ## Comment supprimer des fichiers en Python – nettoyer le cache du modèle
 
 ### Ce que couvre le tutoriel

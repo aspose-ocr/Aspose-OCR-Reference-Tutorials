@@ -174,8 +174,6 @@ Absolutamente. Envuelve la lógica de carga y reconocimiento en un bucle `foreac
 
 ## Visión general visual
 
-![Diagram showing offline OCR flow – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *La ilustración destaca las cuatro etapas principales cubiertas en esta guía.*
 
 ## Conclusión

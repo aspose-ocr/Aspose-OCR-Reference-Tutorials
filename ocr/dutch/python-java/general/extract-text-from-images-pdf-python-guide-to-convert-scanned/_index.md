@@ -47,8 +47,6 @@ Als je ooit naar een stapel gescande PDF's hebt gekeken en dacht: “Er moet toc
 
 **Voorwaarden**: Python 3.8+, een basisbegrip van `asyncio` of `concurrent.futures`, en een OCR‑bibliotheek die een `OcrEngine`‑klasse exposeert die vergelijkbaar is met die in het voorbeeld (bijv. Aspose.OCR, Tesseract‑wrapper, of een aangepaste wrapper). Geen zware installatie vereist—installeer gewoon de bibliotheek en je bent klaar om te gaan.
 
-![tekst extraheren uit afbeeldingen pdf](https://example.com/placeholder.png "Schermafbeelding van OCR-uitvoer – tekst extraheren uit afbeeldingen pdf")
-
 ## Tekst extraheren uit afbeeldingen PDF – OCR-engine instellen
 
 Het eerste wat je nodig hebt is een OCR‑engine‑instantie geconfigureerd voor de taal van je documenten. In ons geval gebruiken we Frans, maar je kunt dit vervangen door elke ondersteunde taal.

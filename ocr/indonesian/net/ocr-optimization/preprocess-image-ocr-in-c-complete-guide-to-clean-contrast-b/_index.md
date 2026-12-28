@@ -212,4 +212,3 @@ Langkah selanjutnya? Coba ganti `DenoiseFilter` dengan `GaussianBlurFilter` jika
 Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
 
 *Gambar yang menggambarkan alur pra-pemrosesan*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

@@ -163,8 +163,6 @@ Akkor nagyon hasonló szöveget kell látnod, minimális helyesírási hibával.
 
 ## Vizuális összefoglaló
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt text: Képernyőkép az OCR motor kimenetéről, amely a szűrők alkalmazása után mutatja a kinyert szöveget.*
 
 ---

@@ -283,4 +283,3 @@ epubBook.Chapters.Add(imgChapter);
 --- 
 
 *Εικόνα που απεικονίζει τη ροή εργασίας (alt text: “πώς να δημιουργήσετε epub από σαρωμένη εικόνα χρησιμοποιώντας τις βιβλιοθήκες Aspose OCR και ePub”)*  
-![πώς να δημιουργήσετε epub από σαρωμένη εικόνα χρησιμοποιώντας τις βιβλιοθήκες Aspose OCR και ePub](https://example.com/placeholder-image.png)

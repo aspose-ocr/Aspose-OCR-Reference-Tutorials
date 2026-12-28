@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje, ja
 
 > **Požadavek:** .NET 6.0 nebo novější, Visual Studio (nebo jakékoli C# IDE) a NuGet balíček Aspose OCR. Předchozí zkušenost s OCR není nutná.
 
-![příklad provádění OCR na obrázku](https://example.com/placeholder-image.png "příklad provádění OCR na obrázku")
-
 ## Krok 1: Instalace NuGet balíčku Aspose OCR
 
 Než budete moci **provádět OCR na obrázku**, potřebujete knihovnu Aspose OCR ve svém projektu. Otevřete NuGet Package Manager a spusťte:

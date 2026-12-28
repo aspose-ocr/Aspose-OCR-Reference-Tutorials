@@ -37,8 +37,6 @@ I den här handledningen går vi igenom hela processen – hur du **identifierar
 
 Det är allt – inga externa tjänster, inga krångliga kommandoradsverktyg. Låt oss dyka ner.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## Steg 1 – Skapa ditt projekt och installera Aspose.OCR
 
 Innan du skriver någon kod, skapa ett nytt konsolprojekt och lägg till Aspose.OCR‑paketet:

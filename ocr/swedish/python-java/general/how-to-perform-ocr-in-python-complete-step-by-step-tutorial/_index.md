@@ -41,8 +41,6 @@ I den här handledningen går vi igenom ett praktiskt exempel som visar **hur ma
 
 ---  
 
-![exempel på hur man utför OCR](https://example.com/ocr-demo.png "hur man utför OCR i Python – erkänd text visas")  
-
 *Bildtext: hur man utför OCR i Python – exempelutdata*  
 
 ## Steg 1 – Aktivera en provlicens (Ingen filsökväg behövs)  

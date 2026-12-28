@@ -215,5 +215,3 @@ Wir haben behandelt, **how to use Aspose** zu verwenden, um eine mehrseitige PDF
 Ab hier können Sie Batch‑Verarbeitung, Spracheinstellungen oder das Weiterleiten des extrahierten Strings an nachgelagerte Analysen ausprobieren. Das Muster skaliert, und weil der Code eigenständig ist, können Sie ihn in jede .NET‑Konsolen‑App oder Hintergrund‑Service kopieren‑einfügen.
 
 Haben Sie Fragen zum Umgang mit verschlüsselten PDFs oder zur Integration mit Aspose.PDF für gemischte Inhalte? Hinterlassen Sie einen Kommentar und happy coding! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

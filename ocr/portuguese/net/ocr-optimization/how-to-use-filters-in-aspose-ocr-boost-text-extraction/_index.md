@@ -162,8 +162,6 @@ Você deverá ver algo muito próximo disso, com poucos erros de ortografia. Sem
 
 ## Resumo Visual
 
-![Captura de tela da saída do motor OCR mostrando texto extraído após aplicar filtros](https://example.com/ocr-output.png "Saída OCR após usar filtros")
-
 *Texto alternativo: Captura de tela da saída do motor OCR mostrando texto extraído após aplicar filtros.*
 
 ---

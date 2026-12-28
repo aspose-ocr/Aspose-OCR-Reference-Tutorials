@@ -40,8 +40,6 @@ OCR용 이미지를 **로드**하는 방법을 C# 콘솔 앱에서 머리카락�
 
 그게 전부입니다. 추가 SDK나 클라우드 키는 필요 없으며, 두 개의 NuGet 패키지와 이미지 파일만 있으면 됩니다.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: OCR용 이미지를 로드하는 예시로, 영수증 사진이 처리되는 모습을 보여줍니다.*
 
 ## Step 1: Load Image for OCR

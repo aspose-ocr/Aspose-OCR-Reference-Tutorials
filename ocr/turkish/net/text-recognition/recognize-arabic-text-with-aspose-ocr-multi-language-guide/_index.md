@@ -227,4 +227,3 @@ Keyifli kodlamalar, OCR hatlarınız her zaman doğru olsun!
 --- 
 
 *Image illustration (optional)*  
-![Arapça metni tanıma örneği](https://example.com/arabic-ocr.png "Arapça OCR'un çalışmasını gösteren ekran görüntüsü")

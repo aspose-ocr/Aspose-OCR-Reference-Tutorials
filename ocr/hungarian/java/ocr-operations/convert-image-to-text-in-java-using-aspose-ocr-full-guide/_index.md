@@ -217,8 +217,6 @@ Mi a következő? Próbáld meg az OCR motort PDF-ekkel táplálni, kísérletez
 
 Van kérdésed vagy egy nehéz kép, ami nem működik? Hagyj megjegyzést alább, és jó kódolást! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

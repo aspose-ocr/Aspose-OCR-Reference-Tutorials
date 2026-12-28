@@ -218,8 +218,6 @@ class JsonResultDemo
 
 Aşağıda, görüntü dosyası → OCR motoru → JSON çıktısı → depolama akışını görselleştiren hızlı bir diyagram var. Her adımın daha büyük bir veri hattında nerede konumlandığını görmenize yardımcı olur.
 
-![Görüntü Üzerinde OCR İş Akışı Diyagramı](https://example.com/ocr-workflow.png "Görüntü Üzerinde OCR")
-
 *Alt metin: Aspose OCR kullanarak görüntü üzerinde OCR nasıl yapılır, JSON’a dönüştürülür ve dosyaya kaydedilir gösteren diyagram.*
 
 ## Örneği Genişletmek

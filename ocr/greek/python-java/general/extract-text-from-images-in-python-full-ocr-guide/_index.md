@@ -72,8 +72,6 @@ url: /el/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 
 Αυτό είναι όλο — χωρίς βαριές εξαρτήσεις, χωρίς μαγικά GPU, μόνο καθαρή Python.
 
-![extract text from images example](https://example.com/ocr-demo.png "Στιγμιότυπο που δείχνει το αποτέλεσμα εξαγωγής κειμένου από εικόνες")
-
 *Alt text: στιγμιότυπο επίδειξης εξαγωγής κειμένου από εικόνες*
 
 ## Βήμα 1 – Ρύθμιση της Μηχανής OCR (Κύρια Λέξη‑Κλειδί σε Δράση)

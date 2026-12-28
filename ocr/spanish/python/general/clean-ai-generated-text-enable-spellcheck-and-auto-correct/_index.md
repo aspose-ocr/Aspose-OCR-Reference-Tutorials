@@ -168,8 +168,6 @@ Esto mantiene bajo el uso de memoria y aún entrega la misma calidad de **clean 
 
 A continuación hay un diagrama de flujo simple que ilustra el proceso desde la salida cruda hasta el texto limpiado.
 
-![flujo de trabajo de texto generado por IA limpio](https://example.com/images/clean-ai-text-workflow.png "Diagrama que muestra cómo la salida cruda de IA pasa por el post‑processor de corrector ortográfico para convertirse en texto generado por IA limpio")
-
 *Texto alternativo:* flujo de trabajo de texto generado por IA limpio
 
 ## Recapitulación: Por Qué Es Importante

@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 Das Ausführen des Skripts sollte den Inhalt des Kassenbons in Ihrer Konsole anzeigen und zudem `receipt_output.txt` mit denselben Daten erzeugen.
 
-![Python OCR‑Tutorial – Beispiel für Kassenbon‑Ausgabe](https://example.com/receipt_output.png "python ocr tutorial beispiel")
-
 *Bild‑Alt‑Text:* **python ocr tutorial – sample receipt output**
 
 ## Zusammenfassung & nächste Schritte

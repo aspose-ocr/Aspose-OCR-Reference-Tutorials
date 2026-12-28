@@ -176,8 +176,6 @@ Agora você tem um **c# ocr example** completo que não só melhora a precisão,
 
 Abaixo está um diagrama rápido que ilustra o fluxo da imagem bruta ao texto limpo.  
 
-![exemplo de como melhorar OCR – fluxograma de pré‑processamento](https://example.com/ocr-flowchart.png)
-
 *Texto alternativo*: **exemplo de como melhorar OCR – fluxograma de pré‑processamento mostrando etapas de deskew e denoise**
 
 ## Perguntas Frequentes

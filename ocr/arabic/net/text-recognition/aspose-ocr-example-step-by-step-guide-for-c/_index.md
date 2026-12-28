@@ -82,8 +82,6 @@ url: /ar/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 فيما يلي رسم بياني يوضح تدفق العملية.  
 
-![مخطط سير عمل مثال aspose ocr]((https://example.com/ocr-workflow.png) "مخطط سير عمل مثال aspose ocr")
-
 *نص بديل للصورة: مخطط سير عمل مثال aspose ocr يُظهر إنشاء المحرك، تحميل الصورة، التعرف، تحويل إلى JSON، وحفظ الملف.*
 
 ## الخطوة 1 – إنشاء محرك OCR (الإعداد الأساسي)

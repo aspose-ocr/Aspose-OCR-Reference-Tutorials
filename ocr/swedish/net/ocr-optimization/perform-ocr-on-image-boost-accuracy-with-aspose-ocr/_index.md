@@ -153,8 +153,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Nedan är en snabb före‑och‑efter‑illustration (ditt faktiska resultat kan variera).
 
-![Resultat av OCR på bild](https://example.com/ocr-before-after.png "OCR på bild – förbehandlad vs original")
-
 *Alt text:* “OCR på bild – jämförelse av original brusig skanning och förbehandlad version redo för OCR”.
 
 ## ## Sammanfattning: Fullt fungerande exempel

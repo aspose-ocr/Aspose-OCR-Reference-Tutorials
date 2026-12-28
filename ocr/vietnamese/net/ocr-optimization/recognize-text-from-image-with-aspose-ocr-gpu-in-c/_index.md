@@ -199,5 +199,3 @@ Bạn đã có một giải pháp hoàn chỉnh, đầu‑tới‑cuối để *
 Tiếp theo, bạn có thể khám phá **xử lý hậu kỳ** cho đầu ra OCR (kiểm tra chính tả, trích xuất regex các số hoá đơn, v.v.) hoặc tích hợp kết quả vào cơ sở dữ liệu để tạo kho lưu trữ có thể tìm kiếm. Nếu bạn muốn thử các định dạng khác, hãy đưa JPEG hoặc PNG vào cùng pipeline — API không phụ thuộc vào định dạng.
 
 Có câu hỏi về việc chọn GPU, gói ngôn ngữ, hoặc mở rộng quy mô lên hàng trăm trang mỗi ngày? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "recognize text from image using Aspose OCR GPU engine")

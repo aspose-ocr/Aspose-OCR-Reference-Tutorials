@@ -38,8 +38,6 @@ A jó hír, hogy az Aspose OCR for Java-val a **PDF szöveg felismerése** gyere
 
 Ennyi. Nincs nehéz OCR motor, nincs natív bináris, csak tiszta Java.
 
-![Diagram of OCR process recognizing pdf text](https://example.com/ocr-flow.png "Diagram of OCR process recognizing pdf text")
-
 *Image alt text: diagram showing how Aspose OCR recognizes pdf text from scanned pages.*
 
 ## Lépésről‑lépésre megvalósítás

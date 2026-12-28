@@ -39,8 +39,6 @@ Aspose OCR kütüphanesini içe aktarmaktan JPG dosyasını yüklemeye, motoru �
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt metin: el yazısı notları işleme – OCR için hazır el yazısı metni gösteren örnek görüntü.*
 
 ## El Yazısı Notları İşleme: OCR Motorunu Kurma

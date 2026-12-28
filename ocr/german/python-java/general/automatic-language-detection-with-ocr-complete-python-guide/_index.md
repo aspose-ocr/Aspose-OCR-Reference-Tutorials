@@ -211,8 +211,6 @@ Sie sollten den Sprachcode gefolgt vom extrahierten Text sehen – genau wie in 
 
 ## Visueller Überblick
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt‑Text:* Beispielausgabe der automatischen Spracherkennung, die den erkannten Sprachcode und den extrahierten mehrsprachigen Text zeigt.
 
 ---

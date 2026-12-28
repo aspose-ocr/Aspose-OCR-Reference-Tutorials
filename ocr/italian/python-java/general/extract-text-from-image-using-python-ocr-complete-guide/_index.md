@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Sentiti libero di sostituire `multilang_page.png` con qualsiasi immagine che contenga testo in altre lingue—grazie al **auto detect language OCR**, lo script ti fornirà comunque un tag lingua sensato e il testo corrispondente.
 
-![Esempio di estrazione di testo da immagine](https://example.com/ocr-sample.png "Estrai testo da immagine")
-
 ## Conclusione
 
 Ora sai esattamente **come estrarre testo OCR** da un'immagine, come abilitare **auto detect language OCR** e come gestire scenari **OCR multilingue per immagini** con un codice minimo. Creando un'istanza del motore OCR, attivando il rilevamento automatico della lingua e chiamando `recognize_image`, puoi estrarre in modo affidabile sia l'identificatore della lingua sia il testo grezzo.

@@ -188,8 +188,6 @@ Welcome to our multilingual brochure.
 
 คุณสามารถเปลี่ยน `multilang_page.png` เป็นภาพใดก็ได้ที่มีข้อความในภาษาต่าง ๆ — ด้วย **auto detect language OCR** สคริปต์จะยังคงให้แท็กภาษาที่เหมาะสมและข้อความที่สอดคล้องกัน
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## สรุป
 
 ตอนนี้คุณรู้แล้วว่า **วิธีดึง OCR text** จากภาพอย่างไร, วิธีเปิด **auto detect language OCR**, และวิธีจัดการกับสถานการณ์ **multilingual image OCR** ด้วยโค้ดเพียงไม่กี่บรรทัด โดยการสร้างอินสแตนซ์ OCR engine, เปิดการตรวจจับภาษาอัตโนมัติ, และเรียก `recognize_image` คุณสามารถดึงทั้งตัวระบุภาษาและข้อความดิบได้อย่างน่าเชื่อถือ

@@ -216,8 +216,6 @@ Te poprawki zapewniają, że **extract text from image** działa niezawodnie w r
 
 ## Wynik wizualny
 
-![Przeszukiwalny PDF utworzony przy użyciu Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Powyższy zrzut ekranu pokazuje PDF, w którym obraz jest widoczny, ale warstwa tekstowa może być przeszukiwana.*
 
 ## Podsumowanie

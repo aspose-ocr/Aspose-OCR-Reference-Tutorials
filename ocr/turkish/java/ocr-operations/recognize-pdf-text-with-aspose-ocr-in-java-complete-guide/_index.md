@@ -38,8 +38,6 @@ Hiç **PDF metni tanıma** ihtiyacı duydunuz mu, ama hangi kütüphanenin hem h
 
 Hepsi bu. Ağır OCR motorları, yerel ikili dosyalar yok, sadece saf Java.
 
-![Diagram of OCR process recognizing pdf text](https://example.com/ocr-flow.png "Diagram of OCR process recognizing pdf text")
-
 *Görsel alt metni: Aspose OCR’ın taranmış sayfalardan PDF metni nasıl tanıdığını gösteren diyagram.*
 
 ## Adım‑Adım Uygulama

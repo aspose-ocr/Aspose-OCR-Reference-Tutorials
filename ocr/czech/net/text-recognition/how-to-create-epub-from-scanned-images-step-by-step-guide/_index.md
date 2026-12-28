@@ -283,4 +283,3 @@ Dále zkuste rozšířit tutoriál: přidejte obsah, vložte originální skeny 
 --- 
 
 *Obrázek ilustrující pracovní postup (alt text: “jak vytvořit epub ze skenovaného obrázku pomocí Aspose OCR a ePub knihoven”)*
-![jak vytvořit epub ze skenovaného obrázku pomocí Aspose OCR a ePub knihoven](https://example.com/placeholder-image.png)

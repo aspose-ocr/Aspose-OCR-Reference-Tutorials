@@ -233,5 +233,3 @@ Most már szilárd alapod van a **recognize image text** feladatokhoz – legyen
 - Kísérletezz előfeldolgozással (kontraszt, binarizálás) a `System.Drawing` vagy `ImageSharp` használatával, hogy növeld a pontosságot zajos beolvasásoknál.
 
 Van kérdésed vagy egy nehéz kép, ami nem működik? Hagyj megjegyzést, és együtt megoldjuk. Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!  
-
-![c# ocr tutorial arab szöveg kinyerése képről](https://example.com/placeholder-image.jpg "c# ocr tutorial – arab szöveg kinyerése képről")

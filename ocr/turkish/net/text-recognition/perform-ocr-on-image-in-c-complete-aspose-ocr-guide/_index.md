@@ -40,8 +40,6 @@ Bu öğreticide, Aspose OCR kütüphanesini kullanarak **perform OCR on image** 
 
 > **Önkoşul:** .NET 6.0 veya üzeri, Visual Studio (veya herhangi bir C# IDE), ve bir Aspose OCR NuGet paketi. Önceden OCR deneyimi gerekmez.
 
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
-
 ## Adım 1: Aspose OCR NuGet Paketini Yükleyin
 
 **perform OCR on image** yapabilmeniz için projenize Aspose OCR kütüphanesini eklemeniz gerekir. NuGet Paket Yöneticisini açın ve şu komutu çalıştırın:

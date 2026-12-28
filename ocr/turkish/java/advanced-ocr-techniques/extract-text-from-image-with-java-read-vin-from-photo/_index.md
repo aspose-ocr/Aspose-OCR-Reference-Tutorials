@@ -265,7 +265,6 @@ Sırada ne var? Bu kod parçacığını bir Spring Boot mikroservisine entegre e
 
 Kodlamaktan keyif alın, ve OCR'niz her zaman kristal gibi net olsun! 
 
-![görüntüden metin çıkarma örneği](https://example.com/ocr-demo.png "görüntüden metin çıkarma örneği")
 [görüntüden metin çıkarma örneği](https://example.com/ocr-demo.png "görüntüden metin çıkarma örneği")
 
 ---

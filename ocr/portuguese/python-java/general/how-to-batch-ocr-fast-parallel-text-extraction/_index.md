@@ -159,8 +159,6 @@ Se você sabe que a maior parte da sua carga de trabalho são PDFs, pode alocar 
 
 ## Visual Overview (optional)
 
-![diagrama do fluxo de batch ocr](https://example.com/ocr-workflow.png "fluxo de batch ocr")
-
 *O diagrama ilustra o fluxo desde a descoberta de arquivos → criação do lote → execução paralela → agregação de resultados.*
 
 ## Full Script You Can Copy‑Paste

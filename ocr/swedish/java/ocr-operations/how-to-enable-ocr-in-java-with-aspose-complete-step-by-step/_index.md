@@ -222,5 +222,3 @@ Vi har gått igenom **hur man aktiverar OCR** i Java med Aspose, demonstrerat hu
 Redo för nästa steg? Prova att bearbeta en hel mapp med PNG‑filer, experimentera med olika språkpaket, eller skicka OCR‑utdata till ett sökindex. Himlen är gränsen när du har bemästrat grunderna.
 
 Har du frågor eller stöter på problem? Lämna en kommentar så felsöker vi tillsammans. Lycka till med kodandet!  
-
-![illustration för hur man aktiverar OCR](https://example.com/placeholder-image.png "hur man aktiverar OCR i Java med Aspose")

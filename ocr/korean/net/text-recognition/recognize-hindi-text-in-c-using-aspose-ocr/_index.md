@@ -171,8 +171,6 @@ class LanguageModuleExample
 
 ## 시각적 개요 (선택 사항)
 
-![힌디어 텍스트 인식 흐름도](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR을 사용한 힌디어 텍스트 인식 흐름을 보여주는 다이어그램")
-
 *Alt text:* *힌디어 텍스트 인식 흐름도* – 이 이미지는 엔진 초기화, 언어 설정, 리소스 다운로드 및 텍스트 추출을 보여줍니다.
 
 ---

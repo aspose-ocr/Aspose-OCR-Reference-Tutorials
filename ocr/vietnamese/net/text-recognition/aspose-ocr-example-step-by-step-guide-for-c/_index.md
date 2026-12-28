@@ -82,8 +82,6 @@ Nếu bất kỳ mục nào còn thiếu, phần hướng dẫn vẫn có ý ngh
 
 Dưới đây là sơ đồ minh họa luồng công việc.  
 
-![đồ họa quy trình ví dụ aspose ocr](https://example.com/ocr-workflow.png "đồ họa quy trình ví dụ aspose ocr")
-
 *Văn bản thay thế hình ảnh: quy trình ví dụ aspose ocr hiển thị việc tạo engine, tải ảnh, nhận dạng, chuyển sang JSON và lưu file.*
 
 ## Bước 1 – Tạo Engine OCR (Cài đặt chính)

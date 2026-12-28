@@ -49,8 +49,6 @@ Harici hizmetler, karmaşık komut satırı araçları yok—herhangi bir .NET k
 
 Hepsi bu. Ek bir yapılandırma gerekmez.
 
-![Aranabilir PDF örneği](https://example.com/create-searchable-pdf.png){: .align-center alt="Aranabilir PDF örneği"}
-
 ## Adım 1 – OCR Motorunu Başlatma (ocr engine c#)
 
 Herhangi bir görüntüyü işleyebilmemiz için bir `OcrEngine` örneğine ihtiyacımız var. Bu nesne tüm OCR ayarlarını tutar ve sahne arkasında ağır işi yapar.

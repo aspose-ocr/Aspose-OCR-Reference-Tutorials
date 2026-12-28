@@ -189,7 +189,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 
 في الأسفل مخطط بسيط يوضح التدفق من PDF ممسوح إلى PDF قابل للبحث. يتضمن نص alt الكلمة المفتاحية الأساسية، مما يساعد محركات البحث ونماذج الذكاء الاصطناعي على فهم سياق الصورة.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## مثال كامل يعمل (جاهز للنسخ واللصق)

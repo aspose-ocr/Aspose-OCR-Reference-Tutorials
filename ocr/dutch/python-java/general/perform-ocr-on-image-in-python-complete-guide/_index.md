@@ -187,8 +187,6 @@ Wat nu? Probeer de whitelist te vervangen door kleine letters, experimenteer met
 
 Heb je vragen of een eigenzinnige afbeelding die niet wil meewerken? Laat een reactie achter hieronder, en happy coding! 
 
-![Diagram dat de stappen toont om OCR uit te voeren op afbeelding met Python](https://example.com/ocr-flow.png "Diagram dat laat zien hoe OCR uit te voeren op afbeelding met een Python OCR-engine")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.

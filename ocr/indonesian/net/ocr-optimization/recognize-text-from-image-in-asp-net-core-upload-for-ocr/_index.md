@@ -61,8 +61,6 @@ Dalam panduan ini kami akan membahas contoh lengkap yang siap dijalankan yang me
 
 **Prasyarat**: .NET 6 atau lebih baru, Visual Studio 2022 (atau VS Code), dan lisensi Aspose.OCR (versi percobaan gratis dapat digunakan untuk pengujian). Jika Anda sudah memiliki semuanya, mari kita mulai.
 
-![diagram alur mengenali teks dari gambar](https://example.com/ocr-workflow.png "alur mengenali teks dari gambar")
-
 ## Cara Mengenali Teks dari Gambar di ASP.NET Core
 
 Inti dari solusi ini berada dalam satu controller. Di bawah ini adalah **kode lengkap yang dapat dijalankan**; setiap impor, setiap direktif `using`, dan setiap panggilan async disertakan sehingga Anda dapat menyalin‑tempelnya langsung ke dalam proyek ASP.NET Core Web API baru.

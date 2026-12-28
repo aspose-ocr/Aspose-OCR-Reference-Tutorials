@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Afbeeldingsvoorbeeld:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Opmerking:** De `print`‑aanroep gebruikt standaard UTF‑8‑codering in moderne Python, dus je zou de speciale tekens correct moeten zien in de meeste terminals. Als je rommelige output krijgt, stel je console dan in op UTF‑8 of schrijf de string naar een bestand met `encoding='utf-8'`.
 

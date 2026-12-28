@@ -223,8 +223,6 @@ Ten fragment kodu dowodzi, że naprawdę **konwertujesz pdf do formatu przeszuki
 
 ## Przykład obrazu
 
-![Przykład wyniku przeszukiwalnego PDF](https://example.com/images/searchable-pdf.png "Tworzenie przeszukiwalnego PDF przy użyciu Aspose OCR")
-
 *Tekst alternatywny:* **przykład tworzenia przeszukiwalnego pdf** pokazujący przed (zeskanowany) i po (przeszukiwalny) widok.
 
 ---

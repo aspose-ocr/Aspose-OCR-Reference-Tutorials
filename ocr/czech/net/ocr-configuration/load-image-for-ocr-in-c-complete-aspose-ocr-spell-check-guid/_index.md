@@ -41,8 +41,6 @@ Jde o to, že řešení je ve skutečnosti poměrně jednoduché, jakmile pochop
 
 To je vše. Žádné další SDK, žádné cloudové klíče — pouze dva NuGet balíčky a obrázek.
 
-![načíst obrázek pro OCR příklad](https://example.com/ocr-load.png "načíst obrázek pro OCR příklad")
-
 *Alt text: příklad načtení obrázku pro OCR ukazující zpracovávaný obrázek účtenky.*
 
 ## Krok 1: Načíst obrázek pro OCR

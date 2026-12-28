@@ -255,8 +255,6 @@ Próbáld ki, állítsd be a DPI‑t, cseréld ki a nyelvi csomagokat, vagy csat
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy meg szeretnéd osztani a saját fejlesztéseidet. Jó kódolást!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.

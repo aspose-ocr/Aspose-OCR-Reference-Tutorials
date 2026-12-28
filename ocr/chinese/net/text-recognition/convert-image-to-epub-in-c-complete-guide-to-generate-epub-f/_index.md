@@ -37,8 +37,6 @@ url: /zh/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-gener
 
 > **Pro tip:** 将每张图片保持在 5 MB 以下；Aspose OCR 能处理更大的文件，但内存使用会迅速飙升。
 
-![使用 Aspose OCR 将图像转换为 ePub 的工作流程图](https://example.com/workflow.png "使用 Aspose OCR 将图像转换为 ePub 的工作流程")
-
 *Alt 文本：使用 Aspose OCR 将图像转换为 ePub 的工作流程*
 
 ## 第一步 – 设置 OCR 引擎（为何重要）

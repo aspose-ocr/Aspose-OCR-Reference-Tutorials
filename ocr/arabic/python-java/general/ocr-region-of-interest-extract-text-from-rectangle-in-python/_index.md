@@ -220,8 +220,6 @@ Amount: 1,245.67
 
 إذا واجهت أي صعوبة، اترك تعليقًا أدناه—نتمنى لك OCR موفق!
 
-![مثال على منطقة الاهتمام في OCR](https://example.com/ocr_roi_example.png "مثال على منطقة الاهتمام في OCR")
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

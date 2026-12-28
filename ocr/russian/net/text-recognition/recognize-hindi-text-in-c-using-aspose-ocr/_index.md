@@ -172,8 +172,6 @@ class LanguageModuleExample
 
 ## Визуальный обзор (необязательно)
 
-![recognize hindi text flow diagram](https://example.com/recognize-hindi-text-diagram.png "Diagram showing the flow of recognizing Hindi text with Aspose OCR")
-
 *Alt text:* *recognize hindi text flow diagram* — изображение иллюстрирует инициализацию движка, настройку языка, загрузку ресурсов и извлечение текста.
 
 ---

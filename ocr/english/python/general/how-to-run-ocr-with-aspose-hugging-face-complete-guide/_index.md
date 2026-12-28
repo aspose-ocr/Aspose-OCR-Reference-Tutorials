@@ -37,8 +37,6 @@ Good news: this tutorial shows you a ready‑to‑run solution that **uses a Hug
 
 That’s it—no extra binaries, no manual model fiddling. Let’s dive in.
 
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
 ## Step 1: Import Aspose OCR Classes & Set Up the Environment
 
 We start by pulling the necessary classes from the Aspose OCR library. Importing everything up front keeps the script tidy and makes it easy to spot missing dependencies.

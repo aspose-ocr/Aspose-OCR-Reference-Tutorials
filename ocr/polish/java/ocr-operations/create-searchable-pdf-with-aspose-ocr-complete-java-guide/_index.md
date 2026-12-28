@@ -251,8 +251,6 @@ Teraz możesz zautomatyzować przetwarzanie paragonów, archiwizować zeskanowan
 
 Masz więcej pytań o **aspose ocr pdf** lub chcesz zobaczyć bardziej szczegółowe omówienie dostosowywania PDF? Napisz komentarz i powodzenia w kodowaniu!  
 
-![przykład tworzenia przeszukiwalnego pdf](https://example.com/images/create-searchable-pdf.png "Zrzut ekranu pokazujący przeszukiwalny PDF wygenerowany przez Aspose OCR")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

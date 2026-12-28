@@ -191,8 +191,6 @@ class Program
 
 ด้านล่างเป็นภาพสแนปช็อตของผลลัพธ์คอนโซลที่คุณควรคาดหวังหลังจากรันสำเร็จ
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *ภาพแสดงคอนโซลพิมพ์สตริง Kannada ที่จดจำได้*
 
 ## สรุป

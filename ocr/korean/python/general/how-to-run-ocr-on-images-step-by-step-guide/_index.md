@@ -194,5 +194,3 @@ python ocr_demo.py
 다음 도전 과제는? **이미지에서 텍스트 추출**을 검색 가능한 데이터베이스에 연동하거나, 도메인에 특화된 맞춤형 후처리 규칙을 실험해 보세요. 파이프라인만 제대로 잡으면 오타가 눈에 띄게 줄어듭니다.
 
 행복한 코딩 되세요! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

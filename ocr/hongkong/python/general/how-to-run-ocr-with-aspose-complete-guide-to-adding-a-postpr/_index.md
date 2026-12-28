@@ -240,5 +240,3 @@ A: 先將每頁轉成影像（例如使用 `pdf2image`），再依序送入同�
 - 使用佇列系統擴展解決方案，批次處理成千上萬張圖片。
 
 快試試看，調整參數，讓 AI 為你的 OCR 專案分擔繁重工作。祝開發順利！
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

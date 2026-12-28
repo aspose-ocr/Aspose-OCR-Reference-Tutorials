@@ -238,6 +238,4 @@ Tiếp theo, hãy thử chuyển đầu ra sang file CSV, đẩy các hàng vào
 
 Có câu hỏi về xử lý biên lai độ phân giải thấp hoặc mở rộng quy mô batch? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!  
 
-![Ví dụ trích xuất bảng từ hình ảnh](https://example.com/assets/extract-tables-from-image.png "Trích xuất bảng từ hình ảnh – mẫu đầu ra")
-
 ---

@@ -211,8 +211,6 @@ Du bör se språkkoden följt av den extraherade texten, precis som i exempelutd
 
 ## Visuell översikt
 
-![exempel på utdata för automatisk språkdetektering](https://example.com/auto-lang-detect.png "automatisk språkdetektering")
-
 *Alt‑text:* exempel på utdata för automatisk språkdetektering som visar upptäckt språkkod och extraherad flerspråkig text.
 
 ---

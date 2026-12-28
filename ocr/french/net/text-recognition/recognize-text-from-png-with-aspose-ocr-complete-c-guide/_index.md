@@ -200,7 +200,6 @@ Thank you for your purchase!
 Si vous obtenez une chaîne vide, vérifiez que les images contiennent du **texte reconnaissable** (contraste net, pas une photo d’un panneau flou). Aspose OCR fonctionne mieux avec des numérisations de haute qualité—pensez à 300 dpi ou plus.
 
 > **Exemple d’image**  
-> ![exemple de sortie de reconnaissance de texte à partir de png](https://example.com/ocr-output.png "reconnaître du texte à partir de png – sortie console")
 
 ## Étape 4 : Pièges courants lors de **l’extraction de texte à partir de pages numérisées**
 

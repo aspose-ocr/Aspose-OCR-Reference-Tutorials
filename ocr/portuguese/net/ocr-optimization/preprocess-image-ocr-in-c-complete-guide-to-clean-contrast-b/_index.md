@@ -223,4 +223,3 @@ Feliz codificação, e que seus resultados de OCR sejam cristalinos!
 ---
 
 *Imagem ilustrando o pipeline de pré‑processamento*  
-![fluxo de trabalho de pré-processamento de OCR de imagem](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

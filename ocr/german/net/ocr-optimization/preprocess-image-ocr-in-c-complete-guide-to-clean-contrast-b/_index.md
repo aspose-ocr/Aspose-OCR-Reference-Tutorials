@@ -211,4 +211,3 @@ Nächste Schritte? Versuchen Sie, `DenoiseFilter` durch `GaussianBlurFilter` zu 
 Viel Spaß beim Coden und möge Ihr OCR‑Ergebnis kristallklar sein!  
 
 *Image illustrating the preprocessing pipeline*  
-![Vorverarbeitungs‑OCR‑Workflow](https://example.com/ocr-workflow.png "Vorverarbeitungs‑OCR‑Workflow")

@@ -44,8 +44,6 @@ Dobre wieści? Dzięki Aspose OCR możesz **wyodrębnić tekst z obrazu** i, w
 
 Bez skomplikowanej konfiguracji, bez zewnętrznych usług, tylko garść pakietów NuGet.
 
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
-
 *Alt text: wyodrębnić tekst z obrazu przy użyciu C# z Aspose OCR*
 
 ## Krok 1: Załaduj obraz, który chcesz przetworzyć  

@@ -37,8 +37,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-c-complete-step-by-st
 
 **Prerequisites** – 需要 .NET 6 或更新版本、Visual Studio 2022（或任何你慣用的編輯器），以及一張想要處理的圖像檔案。無需事先具備 OCR 經驗。
 
-![從圖像中提取文字 C# 範例](https://example.com/placeholder.png "從圖像中提取文字 C# 截圖")
-
 ## Step 1: Install the Aspose.OCR NuGet Package
 
 在撰寫任何程式碼之前，第一件事就是將 Aspose OCR 函式庫加入專案。此套件會把所有原生模型打包，並提供乾淨的 C# API。

@@ -60,8 +60,6 @@ url: /ru/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 
 Ниже представлена быстрая схема, иллюстрирующая поток данных:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Диаграмма носит лишь иллюстративный характер; реальную работу выполняет код.*
 
 ## Extract Text from Image – Core Concepts

@@ -199,8 +199,6 @@ All diese Ideen bauen auf den Kernkonzepten **ocr image to pdf**, **recognize te
 
 ---
 
-![Diagramm, das den Ablauf von gescanntem Bild → OCR‑Engine → PDF/A‑2b mit eingebetteten Schriftarten zeigt](https://example.com/flow-diagram.png "Workflow für durchsuchbares PDF erstellen")
-
 *Bild‑Alt‑Text: Workflow für durchsuchbares PDF erstellen, der OCR, Schriftart‑Einbettung und PDF/A‑2b‑Ausgabe illustriert.*
 
 ---

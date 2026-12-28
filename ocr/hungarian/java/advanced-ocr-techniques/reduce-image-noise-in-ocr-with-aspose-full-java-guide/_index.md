@@ -176,8 +176,6 @@ Ha az eredeti kép zajos volt, sokkal kevesebb torz karaktert fog észrevenni eg
 
 ## Vizuális összefoglaló  
 
-![Minta bemeneti kép, amely a zajt mutatja a feldolgozás előtt – képzaj csökkentés példája](https://example.com/images/noisy-scan.png "zaj csökkentése")
-
 [Minta bemeneti kép, amely a zajt mutatja a feldolgozás előtt – képzaj csökkentés példája](https://example.com/images/noisy-scan.png "zaj csökkentése")
 
 A fenti alt szöveg tartalmazza a **fő kulcsszót**, ami megfelel az SEO‑nak, miközben leírja a képet a hozzáférhetőség érdekében.

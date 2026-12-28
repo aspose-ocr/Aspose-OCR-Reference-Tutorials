@@ -199,5 +199,3 @@ Masz teraz kompletną, end‑to‑end rozwiązanie do **rozpoznawania tekstu z o
 Następnie możesz zbadać **post‑processing** wyników OCR (sprawdzanie pisowni, wyciąganie numerów faktur przy pomocy wyrażeń regularnych itp.) lub zintegrować wynik z bazą danych, aby uzyskać przeszukiwalne archiwa. Jeśli ciekawi cię obsługa innych formatów, spróbuj podać JPEG lub PNG do tego samego potoku – API jest format‑agnostyczne.
 
 Masz pytania dotyczące wyboru GPU, pakietów językowych lub skalowania rozwiązania do setek stron dziennie? Zostaw komentarz poniżej i powodzenia w kodowaniu!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "rozpoznawanie tekstu z obrazu przy użyciu silnika Aspose OCR GPU")

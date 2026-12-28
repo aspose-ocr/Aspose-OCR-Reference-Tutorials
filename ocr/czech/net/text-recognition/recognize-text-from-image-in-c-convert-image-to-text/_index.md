@@ -60,8 +60,6 @@ Probereme vše od instalace NuGet balíčku až po řešení okrajových přípa
 
 To je vše—žádné extra DLL, žádné externí služby, jen čisté C#.
 
-![příklad rozpoznání textu z obrázku](https://example.com/ocr-screenshot.png "příklad rozpoznání textu z obrázku")
-
 *(Snímek obrazovky ukazuje výstup konzole po rozpoznání ukázkového JPG.)*
 
 ## Krok 1: Instalace Aspose OCR přes NuGet

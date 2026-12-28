@@ -166,8 +166,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 ด้านล่างเป็นไดอะแกรมกระบวนการง่าย ๆ ที่แสดงขั้นตอนจากผลลัพธ์ดิบไปจนถึงข้อความที่ทำความสะอาดแล้ว
 
-![กระบวนการทำความสะอาดข้อความที่สร้างโดย AI](https://example.com/images/clean-ai-text-workflow.png "แผนภาพแสดงว่าข้อความดิบจาก AI ผ่าน post‑processor ตรวจสอบการสะกดเพื่อกลายเป็น clean ai generated text")
-
 *ข้อความแทน:* clean ai generated text workflow
 
 ## สรุป: ทำไมเรื่องนี้ถึงสำคัญ

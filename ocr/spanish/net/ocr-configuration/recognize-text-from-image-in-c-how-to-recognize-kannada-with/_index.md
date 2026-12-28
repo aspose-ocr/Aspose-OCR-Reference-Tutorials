@@ -192,8 +192,6 @@ También puedes volcar los puntajes de confianza inspeccionando `result.Confiden
 
 A continuación tienes una captura rápida de la salida de consola que deberías obtener tras una ejecución exitosa.
 
-![salida de reconocer texto de imagen](https://example.com/ocr-output.png "ejemplo de reconocer texto de imagen")
-
 *La imagen muestra la consola imprimiendo la cadena Kannada reconocida.*
 
 ## Conclusión

@@ -220,5 +220,3 @@ Elk van deze bouwt voort op dezelfde basis—**een afbeelding voor OCR laden**, 
 We hebben een compleet C# console‑applicatie doorgenomen die **GPU‑versnelling inschakelt** voor Aspose.OCR, **een afbeelding voor OCR laadt**, **GPU‑apparaat selecteert**, en uiteindelijk **tekst uit een bon extraheert** door **tekst uit afbeelding te herkennen**. De code is klaar om uitgevoerd te worden, de concepten zijn uitgelegd, en je hebt een duidelijk pad om de oplossing uit te breiden voor batch‑verwerking of diepere data‑extractie.
 
 Probeer het met je eigen bonnen, pas de taalinstellingen aan, en zie de prestatie‑sprong. Als je ergens tegenaan loopt, laat dan gerust een reactie achter—veel plezier met coderen! 
-
-![Diagram GPU‑versnelling inschakelen](https://example.com/gpu

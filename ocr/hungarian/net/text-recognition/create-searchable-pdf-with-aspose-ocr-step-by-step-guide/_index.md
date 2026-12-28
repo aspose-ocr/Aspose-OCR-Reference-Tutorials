@@ -195,8 +195,6 @@ Most, hogy már tudsz **create searchable pdf** fájlokat készíteni, fontold m
 
 Ezek az ötletek mind a **ocr image to pdf**, **recognize text from image**, és **embed fonts in pdf** alapfogalmakra épülnek, így egy robusztus dokumentum‑automatizálási folyamatot biztosítanak.
 
-![Diagram a beolvasott képtől → OCR motor → PDF/A‑2b beágyazott betűkészletekkel folyamatáról](https://example.com/flow-diagram.png "kereshető pdf munkafolyamat")
-
 *Kép alt szöveg: kereshető pdf munkafolyamat diagram, amely bemutatja az OCR‑t, a betűkészlet beágyazását és a PDF/A‑2b kimenetet.*
 
 ### TL;DR

@@ -255,8 +255,6 @@ Hãy thử nghiệm, điều chỉnh DPI, thay đổi gói ngôn ngữ, hoặc �
 
 Bạn cứ để lại bình luận nếu gặp khó khăn hoặc muốn chia sẻ các cải tiến của mình. Chúc lập trình vui vẻ!  
 
-![Lưu đồ tạo PDF có thể tìm kiếm](https://example.com/images/searchable-pdf-flow.png "Lưu đồ tạo PDF có thể tìm kiếm")
-
 ## Bạn nên học gì tiếp theo?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

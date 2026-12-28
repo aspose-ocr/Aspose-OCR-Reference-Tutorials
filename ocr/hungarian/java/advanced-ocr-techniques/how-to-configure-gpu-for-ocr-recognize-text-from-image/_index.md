@@ -60,8 +60,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tipp:** Ha *out‑of‑memory* hibákkal találkozol, csökkentsd a memóriahatárt, vagy oszd fel a nagy képeket csempékre a felismerés előtt.
 
-![hogyan konfiguráljuk a GPU diagram](https://example.com/placeholder.png "Diagram a GPU konfigurációs lépéseiről – how to configure gpu")
-
 ## 2. lépés: GPU beállítások injektálása az OCR motorba
 
 Most, hogy megvan a `GpuSettings` példány, át kell adnunk azt az `OcrEngine`‑nek. Itt illeszkedik természetesen a **configure gpu settings** másodlagos kulcsszó.

@@ -218,4 +218,3 @@ class Program
 ---
 
 *展示预处理流水线的示意图*  
-![预处理图像 OCR 工作流](https://example.com/ocr-workflow.png "预处理图像 OCR 工作流")

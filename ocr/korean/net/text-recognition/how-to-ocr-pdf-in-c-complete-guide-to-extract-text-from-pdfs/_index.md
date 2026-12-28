@@ -38,8 +38,6 @@ url: /ko/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 
 추가 라이브러리는 필요하지 않습니다. Aspose가 PDF 파싱과 OCR을 모두 내부에서 처리합니다.  
 
-![스캔된 PDF가 일반 텍스트로 변환되는 과정을 보여주는 다이어그램 – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
-
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
 먼저 `OcrEngine` 인스턴스를 생성하고 인식할 언어를 지정합니다. 영어가 가장 일반적이지만 Aspose는 수십 가지 언어를 지원하므로 `OcrLanguage.English`를 필요에 맞는 언어로 교체하면 됩니다.

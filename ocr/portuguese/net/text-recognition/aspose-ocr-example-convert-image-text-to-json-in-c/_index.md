@@ -216,8 +216,6 @@ O exemplo foca em uma única imagem, mas você pode percorrer cada página, exec
 - **Tamanho do JSON:** Se precisar apenas do texto, descarte a propriedade `Regions` para manter a carga útil pequena.  
 - **Verificação de versão:** Este tutorial foi testado com Aspose.OCR 23.9.0; versões mais recentes mantêm a mesma superfície de API, mas sempre confira as notas de lançamento para mudanças incompatíveis.
 
-![Sample OCR JSON output – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Conclusão
 
 Percorremos um **aspose ocr example** completo que lê uma imagem, extrai seu texto e grava o resultado em um arquivo JSON usando puro C#. A solução é autônoma, pronta para produção e fácil de estender—seja para adicionar suporte a idiomas, ajustar limites de confiança ou alimentar o JSON em um serviço downstream.

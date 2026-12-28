@@ -88,8 +88,6 @@ url: /ko/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 위 조건을 갖췄다면, 바로 시작해봅시다.
 
-![이미지 대비 증가 Java OCR 예시](https://example.com/ocr-contrast.png "이미지 대비 증가")
-
 *이미지 대체 텍스트: 이미지 대비 증가 Java OCR 예시*
 
 ---

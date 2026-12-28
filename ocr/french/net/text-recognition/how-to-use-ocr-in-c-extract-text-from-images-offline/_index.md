@@ -234,5 +234,3 @@ Prenez le code ci‑dessus, remplacez les chemins d’image par les vôtres, et 
 Bon codage, et n’hésitez pas à expérimenter — l'OCR est étonnamment indulgent une fois le moteur correctement configuré !
 
 ---
-
-![Diagramme montrant le flux de travail OCR hors ligne – comment utiliser l'OCR dans un environnement sécurisé](https://example.com/ocr-workflow.png "diagramme comment utiliser l'OCR")

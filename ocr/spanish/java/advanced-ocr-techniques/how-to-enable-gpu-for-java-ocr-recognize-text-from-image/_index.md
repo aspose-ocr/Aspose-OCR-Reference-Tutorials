@@ -244,8 +244,6 @@ Pruébalo, ajusta el pre‑procesamiento de la imagen y experimenta con trabajos
 
 ---
 
-![Diagrama que muestra la canalización OCR acelerada con GPU – cómo habilitar GPU para OCR en Java](https://example.com/images/gpu-ocr-pipeline.png "cómo habilitar gpu para OCR en Java")
-
 [Diagrama que muestra la canalización OCR acelerada con GPU – cómo habilitar GPU para OCR en Java](https://example.com/images/gpu-ocr-pipeline.png "cómo habilitar gpu para OCR en Java")
 
 ---

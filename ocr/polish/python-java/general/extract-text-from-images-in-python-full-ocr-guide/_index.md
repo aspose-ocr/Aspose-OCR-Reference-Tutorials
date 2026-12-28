@@ -69,8 +69,6 @@ Nie potrzebujesz żadnej zewnętrznej dokumentacji — wszystko, czego potrzebuj
 
 To wszystko — brak ciężkich zależności, żadnej magii GPU, po prostu czysty Python.
 
-![przykład wyodrębniania tekstu z obrazów](https://example.com/ocr-demo.png "Zrzut ekranu pokazujący wynik wyodrębniania tekstu z obrazów")
-
 *Alt text: zrzut ekranu demonstracji wyodrębniania tekstu z obrazów*
 
 ## Krok 1 – Konfiguracja silnika OCR (Główne słowo kluczowe w akcji)

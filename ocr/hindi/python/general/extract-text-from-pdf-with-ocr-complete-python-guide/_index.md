@@ -39,8 +39,6 @@ url: /hi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "PDF से टेक्स्ट निकालें")
-
 *Image alt text: “Python में Aspose OCR इंजन का उपयोग करके PDF से टेक्स्ट निकालें”*
 
 ## Step 1 – Install and Import Aspose OCR

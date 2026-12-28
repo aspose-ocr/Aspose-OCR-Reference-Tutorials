@@ -40,8 +40,6 @@ Trong tutorial này, chúng tôi sẽ chỉ cho bạn cách **phát hiện ngôn
 
 Đó là tất cả. Nếu bạn đã có những thành phần trên, bạn có thể ngay lập tức chuyển sang phần mã.
 
-![phát hiện ngôn ngữ ảnh bằng Aspose OCR trong C#](https://example.com/aspose-ocr-demo.png "phát hiện ngôn ngữ ảnh bằng Aspose OCR trong C#")
-
 ## Bước 1: Thiết lập Engine OCR (phát hiện ngôn ngữ ảnh)
 
 Tạo một thể hiện của OCR engine là việc đầu tiên bạn thực hiện. Hãy nghĩ engine như bộ não sẽ nhìn vào các pixel, quyết định ngôn ngữ, rồi đọc các ký tự.

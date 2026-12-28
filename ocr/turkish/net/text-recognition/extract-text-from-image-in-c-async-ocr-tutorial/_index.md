@@ -47,8 +47,6 @@ Bu öğreticide, Aspose.OCR kullanarak **görüntüden metin çıkarmayı** tam 
 
 Ek bir kütüphane gerekmez—Aspose ağır işi halleder.
 
-![Görüntüden metin çıkarma örneği](https://example.com/ocr-result.png "Çıkarılan metni gösteren ekran görüntüsü – görüntüden metin çıkarma")
-
 ## Step 1 – Install Aspose.OCR and Set Up the Project
 
 Before we can **create OCR engine**, the library itself has to be available.

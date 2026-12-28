@@ -78,8 +78,6 @@ url: /zh-hant/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 Below is a diagram that visualizes the flow.  
 
-![aspose ocr 範例工作流程圖](https://example.com/ocr-workflow.png "aspose ocr 範例工作流程")
-
 *圖片說明：aspose ocr 範例工作流程顯示引擎建立、影像載入、辨識、JSON 轉換與檔案儲存。*
 
 ## 步驟 1 – 建立 OCR 引擎（主要設定）

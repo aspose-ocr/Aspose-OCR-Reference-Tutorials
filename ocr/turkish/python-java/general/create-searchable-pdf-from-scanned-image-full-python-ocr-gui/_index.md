@@ -54,8 +54,6 @@ OCR konusunda önceden deneyim gerekmez—sadece çalışan bir Python 3 ortam
 
 Aşağıda uygulayacağımız adımların yüksek seviyeli akış diyagramı yer alıyor.  
 
-![Aranabilir PDF oluşturma iş akışı diyagramı](https://example.com/flowchart.png "Aranabilir PDF oluşturma iş akışı diyagramı")
-
 *Alt metin: Aranabilir PDF oluşturma iş akışı diyagramı, motor başlatma, görüntü yükleme, OCR tanıma, PDF dönüşümü ve dosya yazma adımlarını gösterir.*
 
 ---

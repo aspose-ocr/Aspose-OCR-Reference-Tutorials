@@ -215,5 +215,3 @@ Omówiliśmy **how to use Aspose** do odczytu wielostronicowego PDF, uruchomieni
 Od tego momentu możesz eksperymentować z przetwarzaniem wsadowym, ustawieniami językowymi lub przekazywaniem wyodrębnionego ciągu do dalszej analizy. Wzorzec jest skalowalny, a ponieważ kod jest samodzielny, możesz go kopiować‑wklejać do dowolnej aplikacji konsolowej .NET lub usługi w tle.
 
 Masz pytania dotyczące obsługi zaszyfrowanych PDF‑ów lub integracji z Aspose.PDF dla plików mieszanej zawartości? zostaw komentarz i powodzenia w kodowaniu! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

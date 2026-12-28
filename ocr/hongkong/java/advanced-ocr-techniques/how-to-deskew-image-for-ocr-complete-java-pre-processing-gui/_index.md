@@ -196,7 +196,6 @@ If you’d like to see the cleaned image before OCR, you can export it:
                  .save("cleaned_form.png");
 ```
 
-![如何校正影像範例](https://example.com/cleaned_form.png "使用 Aspose OCR 校正影像的結果")
 [如何校正影像範例](https://example.com/cleaned_form.png "使用 Aspose OCR 校正影像的結果")
 
 The **alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.

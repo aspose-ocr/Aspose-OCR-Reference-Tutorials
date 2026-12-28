@@ -77,8 +77,6 @@ Sie sehen, wie Sie das KI‑Modell konfigurieren, automatische Downloads aktivie
 
 Am Ende erhalten Sie eine ausführbare Konsolenanwendung, die den korrigierten OCR‑Text in der Konsole ausgibt.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagramm, das zeigt, wie man den spellcheck‑Postprozessor auf OCR‑Ergebnissen mit Aspose OCR ausführt"}
-
 ## Schritt 1: Erforderliche NuGet‑Pakete installieren
 
 Öffnen Sie Ihren Projektordner in einem Terminal und führen Sie aus:

@@ -35,8 +35,6 @@ url: /ar/python/general/extract-text-from-handwritten-image-with-python-ocr-step
 
 في هذا الدرس سنستعرض مثالًا كاملاً جاهزًا للتنفيذ يوضح لك بالضبط كيف **تحول صورة مكتوبة بخط اليد إلى نص** باستخدام مكتبة OCR شائعة في Python. لا مراجع غامضة، فقط كود ملموس، شروحات، ونصائح يمكنك نسخها ولصقها اليوم.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## ما ستحتاجه
 
 قبل أن نبدأ، تأكد من توفر ما يلي:

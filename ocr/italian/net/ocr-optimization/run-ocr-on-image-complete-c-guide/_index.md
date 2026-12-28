@@ -83,8 +83,6 @@ Se non hai una GPU, il codice tornerà semplicemente alla modalità CPU—nessun
 
 ---
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
-
 *Testo alternativo: Esempio di output di Run OCR on image che mostra il testo della ricevuta riconosciuto.*
 
 ---

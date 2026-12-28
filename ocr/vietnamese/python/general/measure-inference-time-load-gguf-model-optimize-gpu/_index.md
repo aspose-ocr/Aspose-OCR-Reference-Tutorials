@@ -54,8 +54,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![sơ đồ đo thời gian suy luận](https://example.com/measure-inference-time.png){alt="sơ đồ đo thời gian suy luận"}
-
 ## Bước 1: Tải Mô Hình GGUF – Cấu Hình Mô Hình HuggingFace
 
 Điều đầu tiên bạn cần là một đối tượng cấu hình phù hợp, cho biết Aspose AI nơi lấy mô hình và cách xử lý nó. Đây là nơi chúng ta **tải một mô hình GGUF** và **cấu hình các tham số huggingface model**.

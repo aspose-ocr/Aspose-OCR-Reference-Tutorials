@@ -62,8 +62,6 @@ url: /ja/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-comple
 
 これらの項目に馴染みがなくても心配しないでください – 以下の手順には、環境を整えるための正確なコマンドが含まれています。
 
-![Create searchable PDF using Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Create searchable PDF using Aspose OCR Java")
-
 ## ステップ 1: プロジェクトをセットアップし、**Create Searchable PDF** – プロジェクト初期化
 
 まず、Mavenプロジェクトを作成します。ターミナルを開き、以下を実行してください：

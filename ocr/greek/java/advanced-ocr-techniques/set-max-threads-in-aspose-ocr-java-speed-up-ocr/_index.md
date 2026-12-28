@@ -161,8 +161,6 @@ public class ParallelOcrDemo {
 
 ## Οπτική Επισκόπηση
 
-![διαμόρφωση set max threads στο Aspose OCR Java](https://example.com/images/set-max-threads.png "διαμόρφωση set max threads στο Aspose OCR Java")
-
 *Το στιγμιότυπο δείχνει το πάνελ `ProcessingSettings` όπου μπορείτε να προσαρμόσετε τον αριθμό νημάτων και να ενεργοποιήσετε/απενεργοποιήσετε το tiling.*
 
 ## Συχνές Ερωτήσεις & Ακραίες Περιπτώσεις

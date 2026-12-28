@@ -40,8 +40,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, 
 
 **Yêu cầu trước** – Bạn cần .NET 6+ (hoặc .NET Framework 4.7.2+), Visual Studio 2022 hoặc bất kỳ IDE nào bạn thích, và một giấy phép Aspose.OCR hợp lệ (bản dùng thử miễn phí đủ cho các demo). Không cần thư viện bên thứ ba nào khác.
 
-![sơ đồ OCR hàng loạt](https://example.com/ocr-flow.png "sơ đồ luồng OCR hàng loạt")
-
 ## Bước 1: Cài Đặt Aspose.OCR và Tạo Dự Án Console Mới
 
 Đầu tiên, thêm gói NuGet Aspose.OCR vào dự án của bạn:

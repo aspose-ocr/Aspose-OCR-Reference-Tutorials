@@ -160,8 +160,6 @@ Console.WriteLine("Searchable PDF created.");
 
 La proprietà `Binary` contiene i byte grezzi del PDF. Potresti anche trasmetterli direttamente in una risposta web se stai costruendo un’API.
 
-![Diagramma che mostra il flusso di conversione OCR per creare PDF ricercabile](https://example.com/ocr-flow.png "Diagramma del flusso di esecuzione OCR su PDF")
-
 *Testo alternativo immagine: Diagramma del flusso di esecuzione OCR su PDF che illustra come un PDF scansionato viene trasformato in un PDF ricercabile.*
 
 ---

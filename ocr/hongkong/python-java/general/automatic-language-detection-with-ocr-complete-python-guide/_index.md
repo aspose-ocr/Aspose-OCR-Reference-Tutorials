@@ -193,8 +193,6 @@ python automatic_language_detection_ocr.py
 
 ## 視覺概覽
 
-![自動語言偵測範例輸出](https://example.com/auto-lang-detect.png "自動語言偵測")
-
 *替代文字:* 顯示偵測到的語言代碼與擷取的多語言文字之自動語言偵測範例輸出。
 
 ## 結論

@@ -131,8 +131,6 @@ Thank you for your business!
 
 如果文字看起來亂碼，請再次確認原始掃描的解析度（300 dpi 為良好基準），並考慮調整 `DenoiseFilter` 的強度。
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *上圖展示了套用三個濾鏡前後的掃描頁面對比。*
 
 ## 移除掃描檔雜訊的額外技巧

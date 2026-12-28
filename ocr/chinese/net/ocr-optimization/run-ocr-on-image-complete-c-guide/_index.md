@@ -79,8 +79,6 @@ url: /zh/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 
 ---
 
-![在图像上运行 OCR 示例输出](https://example.com/ocr-output.png "在图像上运行 OCR – 示例控制台输出")
-
 *Alt text: 在图像上运行 OCR 示例输出，显示识别后的收据文本。*
 
 ---

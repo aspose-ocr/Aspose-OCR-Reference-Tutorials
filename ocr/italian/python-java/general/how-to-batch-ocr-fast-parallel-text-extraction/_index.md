@@ -158,8 +158,6 @@ Se sai che la maggior parte del carico è costituita da PDF, potresti assegnare 
 
 ## Panoramica visiva (opzionale)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Il diagramma illustra il flusso dalla scoperta dei file → creazione del batch → esecuzione parallela → aggregazione dei risultati.*
 
 ## Script completo da copiare‑incollare

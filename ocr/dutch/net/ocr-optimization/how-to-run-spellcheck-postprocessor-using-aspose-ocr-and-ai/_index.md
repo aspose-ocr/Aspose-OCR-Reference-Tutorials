@@ -79,8 +79,6 @@ Voordat je begint, zorg dat je het volgende hebt:
 
 Je eindigt met een uitvoerbare console‑applicatie die de gecorrigeerde OCR‑tekst naar de console print.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram die laat zien hoe spellcheck postprocessor op OCR‑resultaten wordt uitgevoerd met Aspose OCR"}
-
 ## Stap 1: Vereiste NuGet‑pakketten installeren
 
 Open je projectmap in een terminal en voer uit:

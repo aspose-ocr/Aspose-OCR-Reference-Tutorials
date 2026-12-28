@@ -195,5 +195,3 @@ Most már tudod, **hogyan futtassuk az OCR‑t** bármilyen képen, a kép betö
 Készen állsz a következő kihívásra? Próbáld meg integrálni a **extract text from image** funkciót egy kereshető adatbázisba, vagy kísérletezz egyedi utófeldolgozó szabályokkal, amelyek a saját domainedhez igazodnak. A lehetőségek végtelenek, és a megfelelő csővezetékkel szinte soha nem fogsz több elírást észrevenni.
 
 Boldog kódolást! 🚀
-
-![hogyan futtassuk az OCR‑t példakép](https://example.com/ocr-demo.png "hogyan futtassuk az OCR‑t példakép")

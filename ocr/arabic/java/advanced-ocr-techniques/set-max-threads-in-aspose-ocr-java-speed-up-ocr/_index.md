@@ -160,8 +160,6 @@ public class ParallelOcrDemo {
 
 ## نظرة بصرية
 
-![تكوين set max threads في Aspose OCR Java](https://example.com/images/set-max-threads.png "تكوين set max threads في Aspose OCR Java")
-
 *تُظهر لقطة الشاشة لوحة `ProcessingSettings` حيث يمكنك تعديل عدد المواضيع وتفعيل/إلغاء التجزيء.*
 
 ## أسئلة شائعة وحالات خاصة

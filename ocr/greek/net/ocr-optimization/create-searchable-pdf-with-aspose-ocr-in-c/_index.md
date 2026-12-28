@@ -222,8 +222,6 @@ else
 
 ## Image Example
 
-![Παράδειγμα εξόδου δημιουργίας αναζητήσιμου PDF](https://example.com/images/searchable-pdf.png "Δημιουργία αναζητήσιμου PDF με χρήση Aspose OCR")
-
 *Κείμενο alt:* **create searchable pdf** παράδειγμα που δείχνει πριν (σκαναρισμένο) και μετά (αναζητήσιμο) προβολή.
 
 ---

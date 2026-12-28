@@ -147,8 +147,6 @@ ai_processor.free_resources()
 
 ---
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagram showing the correct OCR errors pipeline from loading image to AI post‑processing")
-
 *ข้อความแทนภาพ: "ภาพรวมของกระบวนการแก้ไขข้อผิดพลาด OCR ตั้งแต่การโหลดภาพจนถึงการประมวลผล AI"*
 
 ---

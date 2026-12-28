@@ -236,8 +236,6 @@ mixed-ocr-demo/
 
 लेख में पूरे प्रोजेक्ट लेआउट को दिखाने से पाठकों को तुरंत अपनी IDE में स्ट्रक्चर कॉपी करके चलाने में मदद मिलती है।
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Image alt text:* मिश्रित भाषा OCR उदाहरण आउटपुट – एक ही तस्वीर से निकाले गए अंग्रेज़ी और मलयालम टेक्स्ट को दिखाता है।
 
 ## सारांश एवं अगले कदम

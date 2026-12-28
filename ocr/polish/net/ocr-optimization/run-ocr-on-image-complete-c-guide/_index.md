@@ -79,8 +79,6 @@ Nie są wymagane żadne zewnętrzne usługi – wystarczy lokalna biblioteka i p
 
 Jeśli nie masz GPU, kod po prostu przełączy się na tryb CPU – bez obaw.
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Uruchom OCR na obrazie – przykładowy wynik w konsoli")
-
 *Alt text: Przykładowy wynik uruchomienia OCR na obrazie pokazujący rozpoznany tekst paragonu.*
 
 ---

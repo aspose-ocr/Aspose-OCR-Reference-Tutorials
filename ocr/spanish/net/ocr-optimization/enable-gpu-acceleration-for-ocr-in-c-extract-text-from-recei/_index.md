@@ -220,5 +220,3 @@ Cada una de estas se basa en la misma base—**cargar imagen para OCR**, **selec
 Hemos recorrido una aplicación de consola C# completa que **habilita la aceleración GPU** para Aspose.OCR, **carga la imagen para OCR**, **selecciona el dispositivo GPU**, y finalmente **extrae texto del recibo** mediante **reconocer texto de la imagen**. El código está listo para ejecutarse, los conceptos están explicados, y tienes una ruta clara para ampliar la solución para procesamiento por lotes o extracción de datos más profunda.
 
 Pruébalo con tus propios recibos, ajusta la configuración de idioma y observa el salto de rendimiento. Si encuentras algún problema, no dudes en dejar un comentario—¡feliz codificación! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

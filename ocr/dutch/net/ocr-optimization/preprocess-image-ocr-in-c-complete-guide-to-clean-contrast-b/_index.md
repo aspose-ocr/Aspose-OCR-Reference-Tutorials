@@ -222,4 +222,3 @@ Happy coding, and may your OCR results be crystal clear!
 ---
 
 *Image illustrating the preprocessing pipeline*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

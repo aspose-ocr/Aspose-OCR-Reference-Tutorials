@@ -39,8 +39,6 @@ Python에서 **손글씨 메모를 처리**해야 한다면, 이 가이드는 �
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt text: process handwritten notes – 샘플 이미지에 손글씨 텍스트가 OCR을 위해 준비되어 있음.*
 
 ## 손글씨 메모 처리: OCR 엔진 설정하기

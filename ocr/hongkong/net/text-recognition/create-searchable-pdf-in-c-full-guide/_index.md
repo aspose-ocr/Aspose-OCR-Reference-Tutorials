@@ -37,8 +37,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 
 不需要任何複雜前置條件——只要 .NET 6（或更新版）以及 Aspose OCR 授權（免費試用版即可測試）。現在就開始吧。
 
-![建立可搜尋 PDF 範例](https://example.com/image.png "建立可搜尋 PDF 範例")
-
 ## 前置需求
 
 | 前置需求 | 為何重要 |

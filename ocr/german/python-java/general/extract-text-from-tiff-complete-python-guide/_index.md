@@ -252,6 +252,4 @@ Haben Sie Fragen zu Skalierung, Lizenzierung oder Integration mit Cloud‑Speich
 
 ---
 
-![Diagramm, das den OCR‑Fluss von TIFF‑Datei zu extrahiertem Text zeigt](https://example.com/placeholder-image.png "Text aus TIFF mit Python extrahieren")
-
 *Bild‑Alt‑Text: Text aus TIFF mit Python extrahieren*

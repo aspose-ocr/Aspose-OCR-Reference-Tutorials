@@ -38,8 +38,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 - Một hình ảnh mẫu (ví dụ, `medical_form.png`) chứa thuật ngữ chuyên ngành
 - Visual Studio, VS Code, hoặc bất kỳ trình soạn thảo nào bạn thích
 
-![ví dụ cải thiện OCR](https://example.com/placeholder.png "ví dụ cải thiện OCR – từ điển tùy chỉnh đang hoạt động")
-
 *Văn bản thay thế hình ảnh: “ví dụ cải thiện OCR hiển thị cách sử dụng từ điển tùy chỉnh trong Aspose OCR.”*
 
 ## Bước 1 – Thiết Lập Dự Án và Nhập Aspose OCR

@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Consejo profesional:** Si trabajas con documentos que pueden estar al revés, habilita la bandera `setAutoRotate` en el `DeskewFilter` (disponible en versiones más recientes de Aspose). Gira automáticamente 180° cuando sea necesario.
 
-![Diagrama que muestra antes y después de la rotación – cómo corregir la inclinación de una imagen](https://example.com/deskew-diagram.png "ejemplo de cómo corregir la inclinación de una imagen")
-
 *Texto alternativo de la imagen: ejemplo de cómo corregir la inclinación de una imagen*
 
 ---

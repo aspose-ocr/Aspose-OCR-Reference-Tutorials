@@ -37,8 +37,6 @@ In this tutorial we’ll walk through the entire process—how to **recognize PD
 
 That’s it—no external services, no messy command‑line tools. Let’s dive in.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
-
 ## Step 1 – Set Up Your Project and Install Aspose.OCR
 
 Before writing any code, create a new console project and add the Aspose.OCR package:

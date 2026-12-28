@@ -80,8 +80,6 @@ public class PreprocessDemo {
 > 
 > **Consiglio esperto:** Se devi gestire documenti che potrebbero essere capovolti, abilita il flag `setAutoRotate` sul `DeskewFilter` (disponibile nelle versioni più recenti di Aspose). Ruota automaticamente di 180° quando necessario.
 
-![Diagramma che mostra prima e dopo la rotazione – come correggere l'inclinazione dell'immagine](https://example.com/deskew-diagram.png "esempio di come correggere l'inclinazione dell'immagine")
-
 *Testo alternativo dell'immagine: esempio di come correggere l'inclinazione dell'immagine*
 
 ---

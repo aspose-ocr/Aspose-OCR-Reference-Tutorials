@@ -39,8 +39,6 @@ Heb je je ooit afgevraagd **how to OCR PDF in C#** wanneer je een gescand contra
 
 Er zijn geen extra bibliotheken nodig; Aspose verwerkt zowel PDF‑parsing als OCR onder de motorkap.  
 
-![Diagram dat laat zien hoe een gescande PDF wordt omgezet in platte tekst – illustratie van het OCR‑proces](https://example.com/ocr-pdf-diagram.png "diagram hoe ocr pdf")
-
 ## Stap 1: Initialise de OCR‑engine — Stel taal en opties in  
 
 Het eerste wat we doen is een `OcrEngine`‑instance maken en aangeven welke taal gezocht moet worden. Engels is het meest gebruikelijk, maar Aspose ondersteunt tientallen talen; vervang gewoon `OcrLanguage.English` door wat je nodig hebt.

@@ -196,5 +196,3 @@ Bây giờ bạn đã biết **cách chạy OCR** trên bất kỳ hình ảnh n
 Sẵn sàng cho thử thách tiếp theo? Hãy thử tích hợp **extract text from image** vào một cơ sở dữ liệu có thể tìm kiếm, hoặc thử nghiệm các quy tắc xử lý hậu kỳ tùy chỉnh phù hợp với lĩnh vực của bạn. Bầu trời là giới hạn, và với pipeline đúng, bạn sẽ hiếm khi thấy lỗi chính tả trượt qua nữa.
 
 Chúc lập trình vui vẻ! 🚀
-
-![ví dụ cách chạy OCR](https://example.com/ocr-demo.png "ví dụ cách chạy OCR")

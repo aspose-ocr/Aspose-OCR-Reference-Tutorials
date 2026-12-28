@@ -150,8 +150,6 @@ Jika Anda berencana memproses folder berisi gambar, bungkus seluruh alur dalam l
 
 ---
 
-![Diagram alur memperbaiki kesalahan OCR](https://example.com/diagram.png "Diagram yang menunjukkan alur pipeline memperbaiki kesalahan OCR dari memuat gambar hingga pemrosesan AI pasca‑proses")
-
 *Teks alt gambar: "Ikhtisar pipeline memperbaiki kesalahan OCR"*
 
 ---

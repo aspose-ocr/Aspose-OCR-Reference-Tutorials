@@ -37,8 +37,6 @@ url: /th/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 
 เท่านี้เอง ไม่ต้องใช้ OCR engine ที่หนักหน่วง ไม่ต้องมีไบนารีเนทีฟ เพียงแค่ Java ธรรมดา
 
-![แผนภาพกระบวนการ OCR ที่จดจำข้อความ PDF](https://example.com/ocr-flow.png "แผนภาพกระบวนการ OCR ที่จดจำข้อความ PDF")
-
 *ข้อความแทนภาพ: แผนภาพแสดงวิธีที่ Aspose OCR จดจำข้อความ PDF จากหน้าที่สแกน*
 
 ## การดำเนินการแบบขั้นตอน

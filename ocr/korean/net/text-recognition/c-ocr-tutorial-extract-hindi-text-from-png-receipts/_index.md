@@ -178,8 +178,6 @@ if (amountMatch.Success)
 
 ## 이미지 일러스트레이션
 
-![c# ocr tutorial - PNG 영수증에서 힌디어 텍스트 읽기](https://example.com/placeholder-image.png "c# ocr tutorial – png 영수증에서 텍스트 읽기")
-
 *스크린샷은 OCR 변환 전후의 힌디어 영수증을 보여줍니다.*
 
 ## 요약: 다룬 내용

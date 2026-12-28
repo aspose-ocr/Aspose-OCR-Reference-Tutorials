@@ -242,5 +242,3 @@ ocr_engine.dispose()
 - हजारों इमेजेज़ की बैच प्रोसेसिंग के लिए क्यू सिस्टम के साथ समाधान को स्केल करना।
 
 इसे आज़माएँ, पैरामीटर बदलें, और AI को आपके OCR प्रोजेक्ट्स की भारी मेहनत करने दें। कोडिंग का आनंद लें!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

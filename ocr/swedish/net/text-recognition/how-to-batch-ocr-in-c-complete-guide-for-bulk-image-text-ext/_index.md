@@ -38,8 +38,6 @@ I den här guiden går vi igenom ett komplett, färdigt‑att‑köra‑exempel 
 
 **Förutsättningar** – Du behöver .NET 6+ (eller .NET Framework 4.7.2+), Visual Studio 2022 eller någon annan IDE du föredrar, samt en giltig Aspose.OCR‑licens (gratis provversion fungerar för demo). Inga andra tredjepartsbibliotek krävs.
 
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
-
 ## Steg 1: Installera Aspose.OCR och skapa ett nytt konsolprojekt
 
 För att börja, lägg till Aspose.OCR‑NuGet‑paketet i ditt projekt:

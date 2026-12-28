@@ -37,8 +37,6 @@ Neste tutorial vamos percorrer todo o processo — como **reconhecer texto em PD
 
 É só isso — sem serviços externos, sem ferramentas de linha de comando complicadas. Vamos nessa.
 
-![Exemplo de criação de PDF pesquisável](https://example.com/create-searchable-pdf.png "exemplo de criação de PDF pesquisável")
-
 ## Etapa 1 – Configure seu projeto e instale o Aspose.OCR
 
 Antes de escrever qualquer código, crie um novo projeto de console e adicione o pacote Aspose.OCR:

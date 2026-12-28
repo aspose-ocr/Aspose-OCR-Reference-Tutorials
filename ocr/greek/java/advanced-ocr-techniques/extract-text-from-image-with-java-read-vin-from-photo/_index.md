@@ -263,7 +263,6 @@ What’s next? Try integrating this snippet into a Spring Boot microservice, or 
 
 Happy coding, and may your OCR always be crystal‑clear! 
 
-![εξαγωγή κειμένου από παράδειγμα εικόνας](https://example.com/ocr-demo.png "εξαγωγή κειμένου από παράδειγμα εικόνας")
 [εξαγωγή κειμένου από παράδειγμα εικόνας](https://example.com/ocr-demo.png "εξαγωγή κειμένου από παράδειγμα εικόνας")
 
 ---

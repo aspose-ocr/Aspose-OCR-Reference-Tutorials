@@ -71,8 +71,6 @@ In deze tutorial lopen we een praktische oplossing door die niet alleen **PDF na
 
 Geen zware GUI‑tools, geen handmatig kopiëren—alleen pure code die je kunt toevoegen aan een CI‑pipeline of een desktop‑utility.
 
-![PDF naar Tekst Converteren met Python OCR](https://example.com/images/convert-pdf-to-text.png "PDF naar Tekst Converteren met Python OCR")
-
 ## Vereisten
 
 Voordat we beginnen, zorg ervoor dat je het volgende hebt:

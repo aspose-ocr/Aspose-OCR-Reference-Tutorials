@@ -172,8 +172,6 @@ Sla op, bouw (`dotnet build`) en voer uit (`dotnet run`). De console zal de Hind
 
 ## Visueel overzicht (optioneel)
 
-![diagram van herken Hindi-tekst flow](https://example.com/recognize-hindi-text-diagram.png "Diagram dat de flow van het herkennen van Hindi-tekst met Aspose OCR toont")
-
 *Alt‑tekst:* *diagram van herken Hindi-tekst flow* – de afbeelding illustreert engine‑initialisatie, taalinstelling, resource‑download en tekst‑extractie.
 
 ---

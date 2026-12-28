@@ -238,6 +238,4 @@ Selanjutnya, coba sambungkan output ke file CSV, masukkan baris ke basis data re
 
 Ada pertanyaan tentang menangani struk beresolusi rendah atau memperluas ini ke pemrosesan batch? Tinggalkan komentar di bawah, dan selamat coding!  
 
-![Contoh ekstrak tabel dari gambar](https://example.com/assets/extract-tables-from-image.png "Ekstrak tabel dari gambar – contoh output")
-
 ---

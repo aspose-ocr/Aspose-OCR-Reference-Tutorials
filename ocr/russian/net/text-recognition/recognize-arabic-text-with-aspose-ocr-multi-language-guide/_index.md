@@ -226,4 +226,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![пример распознавания арабского текста](https://example.com/arabic-ocr.png "Скриншот, показывающий OCR арабского текста в действии")

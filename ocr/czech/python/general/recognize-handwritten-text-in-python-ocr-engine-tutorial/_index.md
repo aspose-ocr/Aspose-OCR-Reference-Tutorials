@@ -147,8 +147,6 @@ Pokud zpracováváte stovky poznámek najednou, po dokončení zavolejte `ocr_en
 
 ## Rychlé vizuální shrnutí
 
-![příklad rozpoznání ručně psaného textu](https://example.com/handwritten-note.png "příklad rozpoznání ručně psaného textu")
-
 *Obrázek výše ukazuje typickou ručně psanou poznámku, kterou náš skript dokáže převést na prostý text.*
 
 ## Kompletní funkční příklad (jednosouborový skript)

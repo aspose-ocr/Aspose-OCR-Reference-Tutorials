@@ -191,5 +191,3 @@ Artık **C#'ta OCR nasıl yapılır** ve **Aspose OCR kütüphanesini kullanarak
 Sırada ne var? İngilizce modelini başka bir dille değiştirin, farklı görüntü formatlarıyla deney yapın veya JSON yükünü bir arama indeksine entegre edin. Gökyüzü sınırdır ve bu yapı taşlarıyla karşınıza çıkan her metin‑çıkarma görevine hazır olacaksınız.
 
 Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman doğru olsun!
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

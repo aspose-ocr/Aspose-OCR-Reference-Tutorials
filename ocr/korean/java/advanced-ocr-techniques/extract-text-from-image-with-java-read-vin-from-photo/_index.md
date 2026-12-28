@@ -256,7 +256,6 @@ A: 예. `OcrResult` 객체의 `getConfidence()` 메서드를 통해 문자별 0~
 
 행복한 코딩 되세요, 그리고 OCR이 언제나 선명하게 작동하길 바랍니다! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

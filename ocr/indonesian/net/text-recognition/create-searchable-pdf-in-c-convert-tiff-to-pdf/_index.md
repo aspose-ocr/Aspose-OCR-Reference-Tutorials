@@ -50,8 +50,6 @@ Tidak ada layanan eksternal, tidak ada alat baris perintah yang rumit—hanya ko
 
 Itu saja. Tidak ada konfigurasi tambahan yang diperlukan.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
-
 ## Langkah 1 – Inisialisasi OCR Engine (ocr engine c#)
 
 Sebelum kita dapat memproses gambar apa pun, kita memerlukan sebuah instance `OcrEngine`. Objek ini menyimpan semua pengaturan OCR dan melakukan pekerjaan berat di belakang layar.

@@ -208,8 +208,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 A continuación se muestra una ilustración de ejemplo que presenta la imagen original sesgada a la izquierda y la versión corregida y desruida a la derecha.
 
-![Cómo corregir la inclinación de la imagen – antes y después del procesamiento](https://example.com/deskew-before-after.png "ejemplo de cómo corregir la inclinación de la imagen")
-
 *Texto alternativo:* cómo corregir la inclinación de la imagen – comparación visual de la imagen original vs. la procesada.
 
 ## Conclusión

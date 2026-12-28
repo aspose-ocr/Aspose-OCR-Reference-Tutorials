@@ -169,7 +169,6 @@ Thank you for your business!
 Jika gambar asli berisik, Anda akan melihat jauh lebih sedikit karakter kacau dibandingkan dengan menjalankan tanpa pipeline pra‑pemrosesan.
 
 ## Ringkasan visual
-![Contoh gambar input yang menunjukkan noise sebelum pemrosesan – contoh mengurangi noise gambar](https://example.com/images/noisy-scan.png "mengurangi noise gambar")
 
 [Contoh gambar input yang menunjukkan noise sebelum pemrosesan – contoh mengurangi noise gambar](https://example.com/images/noisy-scan.png "mengurangi noise gambar")
 

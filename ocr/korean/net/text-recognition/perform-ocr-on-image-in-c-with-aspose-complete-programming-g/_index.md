@@ -217,8 +217,6 @@ class JsonResultDemo
 
 아래는 이미지 파일 → OCR 엔진 → JSON 출력 → 저장소의 데이터 흐름을 시각화한 간단한 다이어그램입니다. 각 단계가 전체 파이프라인에서 어디에 위치하는지 파악하는 데 도움이 됩니다.
 
-![Aspose OCR을 사용하여 이미지에 OCR을 수행하고 JSON으로 변환하여 파일에 저장하는 과정을 보여주는 다이어그램](https://example.com/ocr-workflow.png "이미지에 OCR 수행 워크플로우")
-
 *Alt text: Aspose OCR을 사용하여 이미지에 OCR을 수행하고 JSON으로 변환하여 파일에 저장하는 다이어그램.*
 
 ## 예제 확장

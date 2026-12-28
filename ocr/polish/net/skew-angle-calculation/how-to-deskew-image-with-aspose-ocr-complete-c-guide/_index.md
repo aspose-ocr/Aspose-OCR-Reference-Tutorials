@@ -205,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Poniżej znajduje się ilustracja zastępcza pokazująca oryginalny skośny obraz po lewej i wyprostowaną, odszumioną wersję po prawej.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – porównanie wizualne oryginału i przetworzonego obrazu.
 
 ## Podsumowanie

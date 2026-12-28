@@ -178,8 +178,6 @@ if (amountMatch.Success)
 
 ## Bildillustration
 
-![c# ocr tutorial läser Hindi-text från PNG‑kvitto](https://example.com/placeholder-image.png "c# ocr tutorial – läs text från png‑kvitto")
-
 *Skärmbilden visar ett Hindi‑kvitto före och efter OCR‑konvertering.*
 
 ## Sammanfattning: Vad vi gick igenom

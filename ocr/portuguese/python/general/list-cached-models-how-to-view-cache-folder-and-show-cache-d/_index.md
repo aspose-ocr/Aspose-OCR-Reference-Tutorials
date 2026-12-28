@@ -199,8 +199,6 @@ Execute e você verá instantaneamente tanto a lista de modelos em cache **quant
 
 ## Visão geral visual
 
-![captura de tela de list cached models](https://example.com/images/list-cached-models.png "list cached models – saída de console mostrando modelos e o caminho do cache")
-
 *Texto alternativo:* *list cached models – saída de console exibindo nomes de modelos em cache e o caminho do diretório de cache.*
 
 ## Conclusão

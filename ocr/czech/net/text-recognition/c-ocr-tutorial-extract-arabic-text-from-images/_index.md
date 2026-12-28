@@ -225,5 +225,3 @@ Nyní máte pevný základ pro úlohy **recognize image text** — ať už jde o
 - Experimentujte s předzpracováním (kontrast, binarizace) pomocí `System.Drawing` nebo `ImageSharp` pro zvýšení přesnosti u špinavých skenů.
 
 Máte otázky nebo obtížný obrázek, který odmítá spolupracovat? Zanechte komentář a společně to vyřešíme. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text!
-
-![c# ocr tutorial extrahující arabský text z obrázku](https://example.com/placeholder-image.jpg "c# ocr tutorial – extrahování arabského textu z obrázku")

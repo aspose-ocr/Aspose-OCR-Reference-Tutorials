@@ -40,8 +40,6 @@ Bu öğreticide, hafif bir Python sarmalayıcı kullanarak **OCR nasıl yapılı
 
 ---  
 
-![OCR nasıl yapılır örneği](https://example.com/ocr-demo.png "Python’da OCR nasıl yapılır – tanınan metin gösterildi")  
-
 *Görsel alt metni: Python’da OCR nasıl yapılır – örnek çıktı*  
 
 ## Adım 1 – Deneme Lisansını Etkinleştirme (Dosya Yolu Gerekmez)  

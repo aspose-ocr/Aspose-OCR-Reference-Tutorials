@@ -191,8 +191,6 @@ public static class CyrillicOcrDemo
 
 Chạy `CyrillicOcrDemo.RecognizeCyrillic();` từ `Main()` và bạn sẽ thấy các ký tự Cyrillic đã trích xuất được in ra console.
 
-![Ví dụ trích xuất văn bản từ hình ảnh](https://example.com/ocr-screenshot.png "Ảnh chụp màn hình cho thấy việc trích xuất văn bản từ hình ảnh bằng Aspose OCR")
-
 *Văn bản thay thế hình ảnh: “Ảnh chụp màn hình cho thấy việc trích xuất văn bản từ hình ảnh bằng Aspose OCR”* – điều này đáp ứng yêu cầu alt cho từ khóa chính.
 
 ## Xử lý các trường hợp ngoại lệ phổ biến

@@ -216,5 +216,3 @@ Anda kini memiliki **contoh aspose ocr java lengkap** yang menunjukkan cara **me
 Apa selanjutnya? Coba ganti kode bahasa menjadi `"en"` untuk bahasa Inggris, bereksperimen dengan format gambar yang berbeda, atau gabungkan Aspose OCR dengan pustaka PDF untuk mengambil teks langsung dari dokumen yang dipindai. Tidak ada batasan, dan dengan fondasi ini Anda siap membangun pipeline OCR yang kuat dan siap produksi di Java.
 
 Ada pertanyaan atau gambar sulit yang tidak dapat diproses? Tinggalkan komentar di bawah—selamat coding!  
-
-![contoh output aspose ocr java](https://example.com/placeholder.png "Tangkapan layar output konsol yang menampilkan teks Ukraina")

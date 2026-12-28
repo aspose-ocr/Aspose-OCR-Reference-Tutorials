@@ -37,8 +37,6 @@ Aspose OCR 패키지를 설치하고, `OcrEngine`을 생성한 뒤 PDF를 로�
 
 ---
 
-![Aspose OCR을 사용한 PDF 텍스트 추출](https://example.com/placeholder-image.jpg "pdf에서 텍스트 추출")
-
 *이미지 대체 텍스트: “Python에서 Aspose OCR 엔진을 사용하여 pdf에서 텍스트를 추출”*
 
 ## 1단계 – Aspose OCR 설치 및 가져오기

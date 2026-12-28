@@ -187,8 +187,6 @@ Tiếp theo? Hãy thử thay đổi whitelist sang chữ thường, thử nghi�
 
 Có câu hỏi hoặc hình ảnh lạ khiến bạn gặp khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.

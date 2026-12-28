@@ -169,7 +169,6 @@ Thank you for your business!
 Se a imagem original era ruidosa, você notará muito menos caracteres embaralhados comparado a uma execução sem o pipeline de pré‑processamento.
 
 ## Resumo visual
-![Imagem de entrada de exemplo mostrando ruído antes do processamento – exemplo de redução de ruído de imagem](https://example.com/images/noisy-scan.png "reduzir ruído de imagem")
 [Imagem de entrada de exemplo mostrando ruído antes do processamento – exemplo de redução de ruído de imagem](https://example.com/images/noisy-scan.png "reduzir ruído de imagem")
 
 O texto alternativo acima contém a **palavra‑chave principal**, atendendo ao SEO e também descrevendo a imagem para acessibilidade.

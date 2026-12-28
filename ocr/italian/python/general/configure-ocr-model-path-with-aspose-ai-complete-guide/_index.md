@@ -57,8 +57,6 @@ pip install aspose-ocr-python-net
 
 Ora, immergiamoci.
 
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Configura il percorso del modello OCR in Python usando Aspose AI OCR"}
-
 ## Passo 1: Importa l'Aspose AI OCR Helper – Preparazione
 
 La prima cosa da fare è portare la classe `AsposeAI` nello scope. Questa classe incapsula la gestione del modello e la logica di post‑processing.

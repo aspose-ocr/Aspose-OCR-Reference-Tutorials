@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme praktické řešení pomocí knihovny Aspose.OCR. Na
 
 **Předpoklady** – potřebujete .NET 6 nebo novější, Visual Studio 2022 (nebo libovolný editor dle preference) a soubor obrázku, který chcete zpracovat. Předchozí zkušenosti s OCR nejsou vyžadovány.
 
-![extrahování textu z obrázku c# příklad](https://example.com/placeholder.png "snímek obrazovky extrahování textu z obrázku c#")
-
 ## Krok 1: Nainstalujte NuGet balíček Aspose.OCR
 
 Než napíšeme jakýkoli kód, první věc, kterou musíme udělat, je přidat knihovnu Aspose OCR do projektu. Balíček obsahuje všechny nativní modely a poskytuje čisté C# API.

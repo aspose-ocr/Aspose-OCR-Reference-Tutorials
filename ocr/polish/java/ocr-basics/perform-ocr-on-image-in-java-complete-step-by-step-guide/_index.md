@@ -306,8 +306,6 @@ Następnie możesz zbadać:
 
 Śmiało eksperymentuj, dostosowuj parametry i dziel się swoimi odkryciami. Miłego kodowania i niech Twoje obrazy zawsze zamieniają się w czysty, przeszukiwalny tekst! 
 
-![Diagram przedstawiający przepływ pracy OCR do wykonywania OCR na obrazie](https://example.com/ocr-workflow.png "przykład wykonywania OCR na obrazie")
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny, działający kod wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.

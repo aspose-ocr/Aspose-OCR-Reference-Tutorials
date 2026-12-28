@@ -88,8 +88,6 @@ url: /th/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 ถ้าคุณมีสิ่งเหล่านี้แล้ว ไปต่อกันเลย
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
-
 *ข้อความแทนภาพ: ตัวอย่างการเพิ่มคอนทราสต์ของภาพใน Java OCR*
 
 ---

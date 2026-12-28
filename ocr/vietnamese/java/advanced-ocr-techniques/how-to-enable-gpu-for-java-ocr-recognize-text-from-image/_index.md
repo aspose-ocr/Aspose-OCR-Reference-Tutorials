@@ -245,8 +245,6 @@ Hãy thử nghiệm, điều chỉnh tiền xử lý ảnh, và thử các công
 
 ---
 
-![Sơ đồ quy trình OCR tăng tốc GPU – cách bật GPU cho Java OCR](https://example.com/images/gpu-ocr-pipeline.png "cách bật gpu cho Java OCR")
-
 [Sơ đồ quy trình OCR tăng tốc GPU – cách bật GPU cho Java OCR](https://example.com/images/gpu-ocr-pipeline.png "cách bật gpu cho Java OCR")
 
 ---

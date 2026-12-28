@@ -306,8 +306,6 @@ Next, you might explore:
 
 Feel free to experiment, tweak the parameters, and share your findings. Happy coding, and may your images always turn into clean, searchable text! 
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

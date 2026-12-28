@@ -56,8 +56,6 @@ Op een hoog niveau ziet het proces er als volgt uit:
 3. **Roep** `RecognizeImage` aan op een lokaal JPG‑bestand.  
 4. **Print** de geëxtraheerde string naar de console of leid het door naar je eigen workflow.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Het diagram is puur illustratief; de code doet het zware werk.*
 
 ## Extract Text from Image – Core Concepts

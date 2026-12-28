@@ -39,8 +39,6 @@ url: /th/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![ตัวอย่างการทำ OCR](https://example.com/ocr-demo.png "วิธีทำ OCR ใน Python – แสดงข้อความที่จดจำได้")  
-
 *ข้อความแทนรูปภาพ: วิธีทำ OCR ใน Python – ตัวอย่างผลลัพธ์*  
 
 ## ขั้นตอนที่ 1 – เปิดใช้งานไลเซนส์ทดลอง (ไม่ต้องระบุเส้นทางไฟล์)  

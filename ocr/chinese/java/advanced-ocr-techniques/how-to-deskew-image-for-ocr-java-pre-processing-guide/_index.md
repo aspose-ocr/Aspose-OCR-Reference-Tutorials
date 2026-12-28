@@ -76,8 +76,6 @@ public class PreprocessDemo {
 
 > **小技巧：** 如果文档可能出现倒置，开启 `DeskewFilter` 的 `setAutoRotate` 标志（在新版 Aspose 中可用）。它会在需要时自动翻转 180°。
 
-![展示旋转前后对比的示意图 – 如何去倾斜图像](https://example.com/deskew-diagram.png "如何去倾斜图像示例")
-
 *图片说明文字：如何去倾斜图像示例*
 
 ---

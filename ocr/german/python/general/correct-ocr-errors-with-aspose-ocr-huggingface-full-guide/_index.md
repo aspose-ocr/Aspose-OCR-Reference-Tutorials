@@ -148,8 +148,6 @@ ai_processor.free_resources()
 
 Wenn Sie planen, einen Ordner mit Bildern zu verarbeiten, wickeln Sie den gesamten Ablauf in eine `for`‑Schleife ein und rufen Sie nach jeder Datei `free_resources()` auf, um Speicherlecks zu vermeiden.
 
-![Diagramm zum Korrigieren von OCR‑Fehlern](https://example.com/diagram.png "Diagramm, das die OCR‑Fehler‑Pipeline vom Laden des Bildes bis zur KI‑Nachbearbeitung zeigt")
-
 *Bild‑Alt‑Text: „Übersicht der OCR‑Fehler‑Pipeline“*
 
 ---

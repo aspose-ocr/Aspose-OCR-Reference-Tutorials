@@ -39,8 +39,6 @@ In this tutorial we’ll walk through a hands‑on example that shows **how to p
 
 ---  
 
-![how to perform OCR example](https://example.com/ocr-demo.png "how to perform OCR in Python – recognized text displayed")  
-
 *Image alt text: how to perform OCR in Python – sample output*  
 
 ## Step 1 – Activate a Trial License (No File Path Needed)  

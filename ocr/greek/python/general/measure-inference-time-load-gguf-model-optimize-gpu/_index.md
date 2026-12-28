@@ -55,8 +55,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![διάγραμμα μέτρησης χρόνου inference](https://example.com/measure-inference-time.png){alt="διάγραμμα μέτρησης χρόνου inference"}
-
 ## Βήμα 1: Φόρτωση του Μοντέλου GGUF – Ρύθμιση Μοντέλου HuggingFace
 
 Το πρώτο που χρειάζεστε είναι ένα σωστό αντικείμενο ρύθμισης που λέει στην Aspose AI πού να πάρει το μοντέλο και πώς να το χειριστεί. Εδώ **φορτώνουμε ένα μοντέλο GGUF** και **ρυθμίζουμε τις παραμέτρους του huggingface model**.

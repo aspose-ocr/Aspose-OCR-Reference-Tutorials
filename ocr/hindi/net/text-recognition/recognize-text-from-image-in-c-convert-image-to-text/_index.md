@@ -59,8 +59,6 @@ url: /hi/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 
 बस इतना ही—कोई अतिरिक्त DLLs नहीं, कोई बाहरी सर्विस नहीं, सिर्फ शुद्ध C#।
 
-![इमेज से टेक्स्ट पहचानने का उदाहरण](https://example.com/ocr-screenshot.png "इमेज से टेक्स्ट पहचानने का उदाहरण")
-
 *(स्क्रीनशॉट में एक सैंपल JPG को पहचानने के बाद कंसोल आउटपुट दिखाया गया है।)*
 
 ## चरण 1: NuGet से Aspose OCR इंस्टॉल करें

@@ -45,8 +45,6 @@ Tin tốt? Với Aspose OCR bạn có thể sửa độ xoay, loại bỏ nhi�
 
 Dưới đây chúng tôi chia quy trình thành các bước logic. Mỗi bước có tiêu đề rõ ràng, một đoạn mã mẫu, và một đoạn ngắn “tại sao” để bạn hiểu lý do đằng sau lệnh gọi.
 
-![ví dụ cách chỉnh nghiêng ảnh](https://example.com/deskew-demo.png "cách chỉnh nghiêng ảnh")
-
 ### Bước 1: Thiết lập Engine OCR
 
 Đầu tiên chúng ta tạo một thể hiện `OcrEngine`. Khối `using` đảm bảo giải phóng đúng cách, giải phóng tài nguyên gốc ngay khi chúng ta hoàn thành.

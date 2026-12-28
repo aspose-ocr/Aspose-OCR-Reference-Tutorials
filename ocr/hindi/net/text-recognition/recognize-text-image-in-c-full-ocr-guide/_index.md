@@ -196,8 +196,6 @@ Console.WriteLine(text);
 
 **Why you’ll love this:** हेल्पर OCR की जटिलताओं को अलग करता है, जिससे आप बिजनेस लॉजिक पर ध्यान दे सकते हैं—एक **c# ocr example** के लिए परफेक्ट जो प्रोजेक्ट्स में पुन: उपयोग होगा।
 
-![recognize text image उदाहरण](https://example.com/ocr-demo.png "OCR कंसोल आउटपुट का स्क्रीनशॉट जिसमें recognize text image परिणाम दिखाया गया है")
-
 *Alt text:* **recognize text image** आउटपुट एक C# OCR कंसोल एप्लिकेशन से।
 
 ## अक्सर पूछे जाने वाले प्रश्न

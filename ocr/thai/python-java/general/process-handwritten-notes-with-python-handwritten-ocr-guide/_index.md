@@ -39,7 +39,6 @@ url: /th/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")  
 *Alt text: process handwritten notes – ตัวอย่างภาพแสดงข้อความลายมือพร้อมสำหรับ OCR.*
 
 ## Process Handwritten Notes: Setting Up the OCR Engine

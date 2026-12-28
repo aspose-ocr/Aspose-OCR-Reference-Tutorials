@@ -199,8 +199,6 @@ Ce petit extrait montre comment transformer la sortie brute de l’OCR en donné
 
 ## Illustration
 
-![tutoriel c# ocr lisant du texte hindi à partir d'un reçu PNG](https://example.com/placeholder-image.png "tutoriel c# ocr – lire du texte à partir d'un reçu png")
-
 *La capture d’écran montre un reçu hindi avant et après la conversion OCR.*
 
 ---

@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Dưới đây là một hình minh họa placeholder cho thấy ảnh gốc bị nghiêng ở phía trái và phiên bản đã định thẳng, giảm nhiễu ở phía phải.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – so sánh trực quan giữa ảnh gốc và ảnh đã xử lý.
 
 ## Kết Luận

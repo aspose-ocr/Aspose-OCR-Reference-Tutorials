@@ -40,8 +40,6 @@ url: /th/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 ไม่มีโมเดล OCR เพิ่มเติม, ไม่มี API ภายนอก—เพียงแค่ Aspose OCR และไม่กี่บรรทัดของ C#.
 
-![ตัวอย่างการปรับปรุง OCR](https://example.com/placeholder.png "ตัวอย่างการปรับปรุง OCR – พจนานุกรมกำหนดเองทำงาน")
-
 *ข้อความแทนภาพ: “ตัวอย่างการปรับปรุง OCR แสดงการใช้พจนานุกรมกำหนดเองใน Aspose OCR.”*
 
 ## ขั้นตอนที่ 1 – ตั้งค่าโปรเจกต์และนำเข้า Aspose OCR

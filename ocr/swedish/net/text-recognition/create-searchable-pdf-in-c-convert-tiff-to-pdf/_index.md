@@ -48,8 +48,6 @@ Inga externa tjänster, inga krångliga kommandoradsverktyg – bara ren C#‑ko
 
 Det är allt. Ingen extra konfiguration behövs.
 
-![Skapa sökbar PDF-exempel](https://example.com/create-searchable-pdf.png){: .align-center alt="Skapa sökbar PDF-exempel"}
-
 ## Steg 1 – Initiera OCR‑motorn (ocr engine c#)
 
 Innan vi kan bearbeta någon bild behöver vi en instans av `OcrEngine`. Detta objekt innehåller alla OCR‑inställningar och gör det tunga lyftet bakom kulisserna.

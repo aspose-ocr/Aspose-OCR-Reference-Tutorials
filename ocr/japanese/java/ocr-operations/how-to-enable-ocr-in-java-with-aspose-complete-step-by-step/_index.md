@@ -219,5 +219,3 @@ Java で Aspose を使って **OCR を有効化** する方法、**画像から�
 次のステップに進みませんか？ PNG フォルダ全体を処理したり、別の言語パックを試したり、OCR 出力を検索インデックスに流し込んだりしてみましょう。基本をマスターすれば、可能性は無限です。
 
 質問や問題があればコメントで教えてください。一緒にトラブルシューティングしましょう。ハッピーコーディング！
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "Java で Aspose を使った OCR の有効化方法")

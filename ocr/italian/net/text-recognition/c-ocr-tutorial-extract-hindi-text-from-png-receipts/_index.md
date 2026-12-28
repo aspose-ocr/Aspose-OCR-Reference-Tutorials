@@ -180,8 +180,6 @@ Questo piccolo frammento mostra come trasformare l'output OCR grezzo in dati str
 
 ## Illustrazione immagine
 
-![c# ocr tutorial lettura testo Hindi da ricevuta PNG](https://example.com/placeholder-image.png "c# ocr tutorial – leggi testo da ricevuta png")
-
 *Lo screenshot mostra una ricevuta Hindi prima e dopo la conversione OCR.*
 
 ## Riepilogo: cosa abbiamo coperto

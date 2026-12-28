@@ -195,7 +195,6 @@ Se você quiser ver a imagem limpa antes do OCR, pode exportá‑la:
                  .save("cleaned_form.png");
 ```
 
-![exemplo de como corrigir inclinação de imagem](https://example.com/cleaned_form.png "Resultado de como corrigir inclinação de imagem usando Aspose OCR")
 [exemplo de como corrigir inclinação de imagem](https://example.com/cleaned_form.png "Resultado de como corrigir inclinação de imagem usando Aspose OCR")
 
 O **texto alt** inclui a palavra‑chave principal, atendendo ao requisito de SEO e ajudando leitores de tela.

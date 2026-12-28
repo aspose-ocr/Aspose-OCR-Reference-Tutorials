@@ -77,8 +77,6 @@ url: /hi/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 
 OCR का कोई पूर्व अनुभव आवश्यक नहीं है; बस C# की बुनियादी समझ और एक .NET डेवलपमेंट एनवायरनमेंट (Visual Studio, Rider, या CLI) चाहिए। चलिए शुरू करते हैं।
 
-![इमेज से अरबी टेक्स्ट पहचानें Aspose OCR के साथ](https://example.com/images/arabic-ocr.png "इमेज से अरबी टेक्स्ट पहचानें Aspose OCR के साथ")
-
 ## आवश्यकताएँ
 
 | Requirement | Reason |

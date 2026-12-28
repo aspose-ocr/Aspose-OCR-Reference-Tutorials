@@ -222,8 +222,6 @@ else
 
 ## 이미지 예시
 
-![검색 가능한 PDF 출력 예시](https://example.com/images/searchable-pdf.png "Aspose OCR을 사용한 검색 가능한 PDF 만들기")
-
 *Alt text:* **create searchable pdf** 예시로, 전(스캔)과 후(검색 가능) 뷰를 보여줍니다.
 
 ---

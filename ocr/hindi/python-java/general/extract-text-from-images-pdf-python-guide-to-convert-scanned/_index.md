@@ -48,8 +48,6 @@ url: /hi/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 
 **Prerequisites**: Python 3.8+, `asyncio` या `concurrent.futures` की बुनियादी समझ, और एक OCR लाइब्रेरी जो उदाहरण में दिखाए गए `OcrEngine` क्लास को एक्सपोज़ करती हो (जैसे, Aspose.OCR, Tesseract wrapper, या एक कस्टम wrapper)। कोई भारी सेटअप आवश्यक नहीं—सिर्फ लाइब्रेरी इंस्टॉल करें और आप तैयार हैं।
 
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
-
 ## इमेजेज़ PDF से टेक्स्ट निकालें – OCR इंजन सेटअप करना
 
 सबसे पहले आपको एक OCR इंजन इंस्टेंस चाहिए जो आपके दस्तावेज़ों की भाषा के लिए कॉन्फ़िगर किया गया हो। हमारे मामले में हम फ़्रेंच का उपयोग करेंगे, लेकिन आप इसे किसी भी समर्थित भाषा में बदल सकते हैं।

@@ -175,8 +175,6 @@ Now you have a complete **c# ocr example** that not only improves accuracy but a
 
 Below is a quick diagram that illustrates the flow from raw image to cleaned‑up text.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## Frequently Asked Questions

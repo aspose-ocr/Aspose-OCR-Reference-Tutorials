@@ -242,5 +242,3 @@ Tiếp theo là gì? Hãy thử thay Aspose bằng một engine khác (Tesseract
 Có câu hỏi về mở rộng, xử lý lỗi, hoặc tích hợp với Azure Functions? Để lại bình luận hoặc nhắn tin cho tôi trên GitHub. Chúc coding vui vẻ, và mong OCR của bạn luôn sắc nét! 
 
 ---
-
-![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")

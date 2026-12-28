@@ -222,5 +222,3 @@ Ten **c# ocr tutorial** pokazuje, jak:
 Wszystko to jest osiągalne przy użyciu kilku linii kodu, darmowej wersji próbnej Aspose.OCR i powyższego przykładu. Wypróbuj, zmodyfikuj listę języków i w kilka minut będziesz mieć gotowy do produkcji potok OCR.
 
 ---
-
-![przykładowy obrazek c# ocr tutorial](https://example.com/placeholder-image.jpg "przykładowy obrazek c# ocr tutorial")

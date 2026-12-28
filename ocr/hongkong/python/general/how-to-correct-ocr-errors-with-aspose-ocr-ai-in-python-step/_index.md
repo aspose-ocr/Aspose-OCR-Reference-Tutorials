@@ -29,8 +29,6 @@ url: /zh-hant/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-pyt
 
 > **專業提示：** 若只需要清理少量文字，快速模型通常能同時節省時間與 GPU 記憶體。將較重的模型留給大量批次處理使用。
 
-![說明如何使用 Aspose OCR AI 模型校正 OCR 的工作流程圖](https://example.com/ocr-correction-workflow.png "顯示如何使用 Aspose AI 模型校正 OCR 的圖示")
-
 ## 您將學到的內容
 
 - 如何在全新的 Python 環境中設定 **Aspose OCR AI**。  

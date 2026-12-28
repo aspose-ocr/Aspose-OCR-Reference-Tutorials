@@ -204,7 +204,6 @@ Thank you for your purchase!
 Jeśli otrzymasz pusty ciąg znaków, sprawdź ponownie, czy obrazy zawierają **rozpoznawalny tekst** (wyraźny kontrast, a nie zdjęcie rozmytego znaku). Aspose OCR działa najlepiej na wysokiej jakości skanach — myśl o 300 dpi lub wyżej.
 
 > **Przykład obrazu**  
-> ![przykład wyjścia rozpoznawania tekstu z png](https://example.com/ocr-output.png "rozpoznawanie tekstu z png – wynik w konsoli")
 
 ---
 

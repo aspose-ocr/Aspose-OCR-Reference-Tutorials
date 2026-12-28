@@ -46,8 +46,6 @@ Harici bir dokümantasyona gerek yok; ihtiyacınız olan her şey aşağıdaki k
 
 Bunlara sahipseniz, başlayalım.
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## Adım 1 – OCR için Görüntüyü Yükleme
 
 İlk yapmanız gereken OCR motoruna okunacak bir şey vermektir. Aspose OCR çeşitli formatları destekler, ancak PNG ekran görüntüleri ve taranmış grafikler için yaygın bir tercihtir.

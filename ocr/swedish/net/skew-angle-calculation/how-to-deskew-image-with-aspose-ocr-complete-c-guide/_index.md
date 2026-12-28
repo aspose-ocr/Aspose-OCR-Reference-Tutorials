@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Nedan är en platshållarillustration som visar den ursprungliga snedvridna bilden till vänster och den räta, brusreducerade versionen till höger.
 
-![Hur man räta upp bild – före och efter bearbetning](https://example.com/deskew-before-after.png "exempel på hur man räta upp bild")
-
 *Alt text:* hur man räta upp bild – visuell jämförelse av original vs. bearbetad bild.
 
 ## Slutsats

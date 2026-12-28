@@ -196,5 +196,3 @@ foreach (var pageResult in pages)
 接下來，您可以探索**後處理** OCR 輸出（拼寫檢查、正則表達式抽取發票號碼等），或將結果整合至資料庫以建立可搜尋的檔案庫。若想嘗試其他格式，只需將 JPEG 或 PNG 輸入相同流程——API 與格式無關。  
 
 對 GPU 選擇、語言包或每日處理上百頁的擴充有任何疑問嗎？歡迎在下方留言，祝開發順利！  
-
-![示意 OCR 流程圖：高解析度 TIFF 輸入 GPU 引擎，產生識別文字輸出 – 從圖像中識別文字](https://example.com/ocr-pipeline.png "使用 Aspose OCR GPU 引擎從圖像中識別文字")

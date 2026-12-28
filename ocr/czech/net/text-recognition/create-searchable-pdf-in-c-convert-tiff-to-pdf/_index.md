@@ -48,8 +48,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným k spuštění pří
 
 To je vše. Žádná další konfigurace není potřeba.
 
-![Příklad vytvoření prohledávatelného PDF](https://example.com/create-searchable-pdf.png){: .align-center alt="Příklad vytvoření prohledávatelného PDF"}
-
 ## Krok 1 – Inicializace OCR enginu (ocr engine c#)
 
 Než budeme moci zpracovat jakýkoli obrázek, potřebujeme instanci `OcrEngine`. Tento objekt obsahuje všechna nastavení OCR a provádí těžkou práci v pozadí.

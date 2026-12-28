@@ -185,8 +185,6 @@ Co dál? Vyzkoušejte zaměnit whitelist za malá písmena, experimentujte s rů
 
 Máte otázky nebo podivný obrázek, který odmítá spolupracovat? Zanechte komentář níže a šťastné kódování! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram ukazující, jak provést OCR na obrázku s Python OCR engineem")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

@@ -222,5 +222,3 @@ We’ve covered **how to enable OCR** in Java using Aspose, demonstrated how to 
 Ready for the next step? Try processing a whole folder of PNGs, experiment with different language packs, or pipe the OCR output into a search index. The sky’s the limit once you’ve mastered the basics.
 
 Got questions or hit a snag? Drop a comment, and let’s troubleshoot together. Happy coding!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

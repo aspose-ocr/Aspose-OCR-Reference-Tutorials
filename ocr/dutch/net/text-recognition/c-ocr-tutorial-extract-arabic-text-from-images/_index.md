@@ -228,5 +228,3 @@ Je beschikt nu over een solide basis voor **afbeeldingstekst herkennen**‑taken
 Heb je vragen of een lastige afbeelding die niet wil meewerken? Laat een reactie achter, dan lossen we het samen op. Veel programmeerplezier, en geniet van het omzetten van afbeeldingen naar doorzoekbare tekst!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")

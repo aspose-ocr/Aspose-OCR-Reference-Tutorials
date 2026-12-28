@@ -197,8 +197,6 @@ Cada una de estas ideas se basa en los conceptos centrales de **ocr image to pdf
 
 ---
 
-![Diagrama que muestra el flujo desde la imagen escaneada → motor OCR → PDF/A‑2b con fuentes incrustadas](https://example.com/flow-diagram.png "flujo de crear PDF buscable")
-
 *Texto alternativo de la imagen: diagrama del flujo de crear PDF buscable que ilustra OCR, incrustación de fuentes y salida PDF/A‑2b.*
 
 ---

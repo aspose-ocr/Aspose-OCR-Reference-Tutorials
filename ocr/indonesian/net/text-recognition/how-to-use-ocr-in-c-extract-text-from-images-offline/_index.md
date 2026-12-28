@@ -234,5 +234,3 @@ Ambil kode di atas, ganti jalur gambar Anda, dan mulailah membangun fitur sepert
 Selamat coding, dan jangan ragu bereksperimen—OCR ternyata cukup toleran setelah mesin disiapkan dengan benar!
 
 --- 
-
-![Diagram yang menunjukkan alur kerja OCR offline – cara menggunakan OCR di lingkungan yang aman](https://example.com/ocr-workflow.png "diagram cara menggunakan OCR")

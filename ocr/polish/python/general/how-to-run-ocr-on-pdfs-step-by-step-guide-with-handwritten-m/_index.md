@@ -45,8 +45,6 @@ Przejdziemy przez wszystko, czego potrzebujesz: od instalacji Aspose OCR Cloud S
 
 Jeśli kiedykolwiek próbowałeś standardowego silnika OCR i otrzymałeś bełkot na odręcznych notatkach, flaga „tryb odręcznego OCR” jest przełomem, którego brakowało. A dzięki modelowi Hugging Face uzyskasz także profesjonalny poziom dopracowania bez opuszczania środowiska Python.
 
-![diagram przepływu uruchamiania OCR](https://example.com/ocr-workflow.png "jak uruchomić OCR")
-
 *Tekst alternatywny obrazu: diagram przepływu uruchamiania OCR*
 
 ## Krok 1: Zainstaluj wymagane pakiety

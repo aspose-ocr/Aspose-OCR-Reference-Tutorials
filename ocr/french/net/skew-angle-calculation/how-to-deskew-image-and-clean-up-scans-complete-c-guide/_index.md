@@ -207,8 +207,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![exemple de redressement d'image](https://example.com/deskew-demo.png "exemple de redressement d'image")
-
 *Texte alternatif de l'image :* **exemple de redressement d'image** – montre un avant/après d'un TIFF tourné corrigé par AutoDeskewFilter.
 
 ---

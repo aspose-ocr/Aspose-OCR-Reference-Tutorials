@@ -76,8 +76,6 @@ public class PreprocessDemo {
 
 > **팁:** 문서가 뒤집혀 있을 수 있는 경우 `DeskewFilter`의 `setAutoRotate` 플래그를 활성화하세요(새로운 Aspose 릴리스에서 제공). 필요 시 자동으로 180° 회전합니다.
 
-![회전 전후를 보여주는 다이어그램 – 이미지 기울기 보정 방법](https://example.com/deskew-diagram.png "이미지 기울기 보정 예시")
-
 *이미지 대체 텍스트: 이미지 기울기 보정 예시*
 
 ## OCR용 이미지 전처리 – 노이즈 제거 및 정리

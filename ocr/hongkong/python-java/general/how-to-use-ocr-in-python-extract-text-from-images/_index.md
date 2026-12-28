@@ -67,8 +67,6 @@ pip install aspose-ocr-python-java
 
 事先準備好上述前置條件，可讓流程順暢，避免之後出現 “module not found” 的錯誤。
 
-![如何在 Python 中使用 OCR 工作流程](https://example.com/ocr-workflow.png "如何在 Python 中使用 OCR – 步驟說明圖")
-
 *圖片說明文字：示意圖顯示如何在 Python 中使用 OCR 從圖像提取文字。*
 
 ## 步驟 1：套用你的 Aspose OCR 授權（每個應用程式只需一次）

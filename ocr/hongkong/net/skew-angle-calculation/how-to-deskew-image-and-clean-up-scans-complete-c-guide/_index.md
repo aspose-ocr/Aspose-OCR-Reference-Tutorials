@@ -199,8 +199,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![如何校正影像示例](https://example.com/deskew-demo.png "如何校正影像示例")
-
 *圖片替代文字：* **如何校正影像示例** – 顯示一張經 AutoDeskewFilter 校正前後的 TIFF 對比圖。
 
 ---

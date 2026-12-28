@@ -212,4 +212,3 @@ Következő lépések? Próbáld ki a `DenoiseFilter` helyett a `GaussianBlurFil
 Boldog kódolást, és legyen az OCR eredményed kristálytiszta!  
 
 *Image illustrating the preprocessing pipeline*  
-![preprocess image OCR munkafolyamat](https://example.com/ocr-workflow.png "preprocess image OCR munkafolyamat")

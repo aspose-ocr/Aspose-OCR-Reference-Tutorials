@@ -204,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Níže je ukázková ilustrace, kde vlevo vidíte původní zkosený obrázek a vpravo vyrovnanou, denoizovanou verzi.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* jak vyrovnat zkosení obrázku – vizuální srovnání originálu a zpracovaného obrázku.
 
 ## Závěr

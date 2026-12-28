@@ -59,8 +59,6 @@ url: /zh/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-f
 
 **Prerequisites**: .NET 6 或更高版本，Visual Studio 2022（或 VS Code），以及 Aspose.OCR 许可证（免费试用可用于测试）。如果您已具备这些条件，下面开始吧。
 
-![识别图像文字工作流图](https://example.com/ocr-workflow.png "识别图像文字工作流")
-
 ## 在 ASP.NET Core 中如何识别图像文字
 
 解决方案的核心位于单个控制器中。下面是 **complete, runnable code**（完整、可运行的代码）；每个导入、每个 `using` 指令以及每个异步调用都已包含，您可以直接复制粘贴到新的 ASP.NET Core Web API 项目中。

@@ -41,8 +41,6 @@ In deze tutorial lopen we een praktische voorbeeld door dat laat zien **hoe je O
 
 ---  
 
-![hoe OCR uit te voeren voorbeeld](https://example.com/ocr-demo.png "hoe OCR uit te voeren in Python – herkende tekst weergegeven")  
-
 *Afbeeldingsalttekst: hoe OCR uit te voeren in Python – voorbeeldoutput*  
 
 ## Stap 1 – Activeer een proeflicentie (geen bestands pad nodig)  

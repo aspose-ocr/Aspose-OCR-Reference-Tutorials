@@ -206,8 +206,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Berikut ilustrasi placeholder yang menunjukkan gambar miring asli di sebelah kiri dan versi yang telah dikoreksi kemiringannya serta didenoise di sebelah kanan.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – perbandingan visual gambar asli vs. gambar yang diproses.
 
 ## Kesimpulan

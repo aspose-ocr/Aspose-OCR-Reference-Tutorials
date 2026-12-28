@@ -208,4 +208,3 @@ class Program
 祝編程愉快，願你的 OCR 結果清晰如水晶！  
 
 *Image illustrating the preprocessing pipeline*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")

@@ -197,8 +197,6 @@ Ognuna di queste idee si basa sui concetti fondamentali di **ocr image to pdf**,
 
 ---
 
-![Diagramma che mostra il flusso da immagine scansionata → motore OCR → PDF/A‑2b con font incorporati](https://example.com/flow-diagram.png "flusso di lavoro create searchable pdf")
-
 *Testo alternativo immagine: diagramma del flusso create searchable pdf che illustra OCR, incorporamento dei font e output PDF/A‑2b.*
 
 ### TL;DR

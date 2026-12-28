@@ -149,8 +149,6 @@ Hogy ha több száz jegyzetet dolgozol fel egy kötegben, hívd meg a `ocr_engin
 
 ## Gyors vizuális összefoglaló
 
-![kézírásos szöveg felismerése példa](https://example.com/handwritten-note.png "kézírásos szöveg felismerése példa")
-
 *The image above shows a typical handwritten note that our script can turn into plain text.*
 
 ## Teljes működő példa (egyfájlos szkript)

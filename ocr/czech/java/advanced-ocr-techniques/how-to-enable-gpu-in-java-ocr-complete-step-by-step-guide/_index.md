@@ -230,8 +230,6 @@ Co dál? Zkuste přidat jazykové balíčky, experimentujte s různými formáty
 
 Máte další otázky ohledně GPU‑akcelerovaného OCR nebo potřebujete pomoc s laděním nastavení? Zanechte komentář a šťastné programování! 
 
-![Jak povolit GPU v Java OCR příklad](https://example.com/images/gpu-ocr-java.png "Jak povolit GPU v Java OCR")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.

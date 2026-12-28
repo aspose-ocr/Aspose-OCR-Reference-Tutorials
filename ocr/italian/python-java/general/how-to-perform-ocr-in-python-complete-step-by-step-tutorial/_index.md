@@ -41,8 +41,6 @@ In questo tutorial percorreremo un esempio pratico che mostra **come eseguire OC
 
 ---  
 
-![esempio di come eseguire OCR](https://example.com/ocr-demo.png "come eseguire OCR in Python – testo riconosciuto mostrato")  
-
 *Testo alternativo dell'immagine: come eseguire OCR in Python – esempio di output*  
 
 ## Passo 1 – Attivare una licenza di prova (senza percorso file)  

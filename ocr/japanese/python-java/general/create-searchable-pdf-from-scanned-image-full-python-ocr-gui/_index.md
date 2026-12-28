@@ -50,8 +50,6 @@ OCRの経験は不要です—Python 3 が動作する環境と少しの好奇
 
 以下は実装するステップのハイレベルなフローチャートです。  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt text: エンジン初期化、画像読み込み、OCR認識、PDF変換、ファイル書き込みを示す検索可能なPDFワークフロー図。*
 
 ---

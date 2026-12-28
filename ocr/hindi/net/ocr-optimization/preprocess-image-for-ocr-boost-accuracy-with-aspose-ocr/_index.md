@@ -136,8 +136,6 @@ Thank you for your business!
 
 यदि टेक्स्ट गड़बड़ दिखता है, तो मूल स्कैन के रिज़ॉल्यूशन (300 dpi एक अच्छा बेसलाइन है) को दोबारा जांचें और `DenoiseFilter` की स्ट्रेंथ को समायोजित करने पर विचार करें।
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *ऊपर की तस्वीर तीन फ़िल्टर लागू करने के बाद स्कैन किए गए पृष्ठ का पहले‑और‑बाद का दृश्य दर्शाती है।*
 
 ## स्कैन फ़ाइलों से शोर हटाने के अतिरिक्त टिप्स

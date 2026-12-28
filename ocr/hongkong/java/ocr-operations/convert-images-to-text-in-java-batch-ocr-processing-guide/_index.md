@@ -57,8 +57,6 @@ url: /zh-hant/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-proce
 
 如果你曾經需要 **從 png 提取文字** 檔案，但不確定如何將操作規模擴展到多於少量圖片，你來對地方了。許多開發者從單張圖片的 OCR 呼叫開始，當資料夾增至數十或數百個檔案時，便會迅速碰到效能瓶頸。使用 Aspose OCR for Java，你可以建立一個強大的批次 OCR 流程，遍歷目錄、僅篩選你關心的影像類型、平行執行辨識，並以與來源檔案相同的順序返回結果。閱讀完本指南後，你將擁有一段可直接使用的 Java 程式碼，可靠且高效地處理 **批次 OCR 處理**。
 
-![將影像轉換為文字範例](https://example.com/convert-images-to-text.png "Java 主控台輸出螢幕截圖，顯示從 PNG 檔案轉換的文字")
-
 ## 快速解答
 - **什麼函式庫負責 OCR？** Aspose OCR for Java.
 - **我可以同時處理 PNG 與 JPG 嗎？** 是的 – 範例會同時篩選兩種副檔名。

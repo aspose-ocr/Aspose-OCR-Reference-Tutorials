@@ -137,8 +137,6 @@ Thank you for your business!
 
 Jeśli tekst wygląda na zniekształcony, sprawdź ponownie rozdzielczość oryginalnego skanu (300 dpi to dobra podstawa) i rozważ dostosowanie siły `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *Powyższy obraz ilustruje widok przed i po zastosowaniu trzech filtrów na zeskanowanej stronie.*
 
 ## Dodatkowe wskazówki, jak usuwać szumy z plików skanów

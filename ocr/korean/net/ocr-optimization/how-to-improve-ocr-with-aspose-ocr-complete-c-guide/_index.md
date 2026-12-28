@@ -40,8 +40,6 @@ url: /ko/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 추가 OCR 모델이나 외부 API는 필요 없습니다—Aspose OCR과 몇 줄의 C#만 있으면 됩니다.
 
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
-
 *Image alt text: “Aspose OCR에서 사용자 정의 사전 사용을 보여주는 how to improve OCR example.”*
 
 ## 1단계 – 프로젝트 설정 및 Aspose OCR 가져오기

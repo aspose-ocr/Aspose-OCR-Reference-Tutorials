@@ -242,5 +242,3 @@ A partir de aquí podrías explorar:
 - Escalar la solución con un sistema de colas para procesamiento por lotes de miles de imágenes.
 
 Pruébalo, ajusta los parámetros y deja que la IA haga el trabajo pesado en tus proyectos de OCR. ¡Feliz codificación!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)

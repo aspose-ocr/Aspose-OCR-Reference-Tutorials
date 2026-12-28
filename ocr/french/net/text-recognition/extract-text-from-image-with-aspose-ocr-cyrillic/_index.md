@@ -195,8 +195,6 @@ public static class CyrillicOcrDemo
 
 Exécutez `CyrillicOcrDemo.RecognizeCyrillic();` depuis `Main()` et vous devriez voir les caractères cyrilliques extraits affichés dans la console.
 
-![Exemple d'extraction de texte d'une image](https://example.com/ocr-screenshot.png "Capture d'écran montrant l'extraction de texte d'une image avec Aspose OCR")
-
 *Texte alternatif de l'image : “Capture d'écran montrant l'extraction de texte d'une image avec Aspose OCR”* – cela satisfait l'exigence d'alt d'image pour le mot‑clé principal.
 
 ## Gestion des cas limites courants

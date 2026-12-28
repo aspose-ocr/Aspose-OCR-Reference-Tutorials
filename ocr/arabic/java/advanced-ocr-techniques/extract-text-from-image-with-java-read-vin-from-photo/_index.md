@@ -257,7 +257,6 @@ for (File imgFile : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(
 
 برمجة سعيدة، ولتكن OCR دائمًا واضحة كالبلور!
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---

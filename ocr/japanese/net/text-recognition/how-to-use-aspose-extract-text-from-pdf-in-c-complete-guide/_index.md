@@ -212,5 +212,3 @@ class PdfMultiPage
 ここからはバッチ処理、言語設定、抽出文字列の下流分析へのパイプなどを試してみてください。コードが自己完結しているので、任意の .NET コンソールアプリやバックグラウンドサービスにコピペしてすぐに利用できます。
 
 暗号化 PDF の取り扱いや、混在コンテンツファイル向けに Aspose.PDF と組み合わせる方法など質問があればコメントで教えてください。Happy coding!
-
-![Aspose OCR ワークフロー図](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

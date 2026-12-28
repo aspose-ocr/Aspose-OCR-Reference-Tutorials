@@ -201,8 +201,6 @@ if __name__ == "__main__":
 
 Chạy script sẽ hiển thị nội dung hoá đơn trong console và đồng thời tạo file `receipt_output.txt` với cùng dữ liệu.
 
-![Hướng dẫn OCR Python – mẫu kết quả biên lai](https://example.com/receipt_output.png "ví dụ hướng dẫn OCR python")
-
 *Văn bản thay thế hình ảnh:* **hướng dẫn OCR python – mẫu kết quả biên lai**
 
 ## Tổng kết & Các Bước Tiếp Theo

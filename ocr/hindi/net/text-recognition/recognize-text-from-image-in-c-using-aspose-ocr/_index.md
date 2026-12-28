@@ -220,8 +220,6 @@ dotnet run
 
 ## बोनस: विज़ुअल सहायता
 
-![PNG → कस्टम ONNX मॉडल → Aspose OCR इंजन → कंसोल आउटपुट का प्रवाह दिखाने वाला आरेख](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt text:* *एक PNG को कस्टम ONNX मॉडल के माध्यम से Aspose OCR का उपयोग करके प्रोसेस करने के प्रवाह को दर्शाता हुआ इमेज‑से‑टेक्स्ट फ़्लो डायग्राम।*
 
 ---

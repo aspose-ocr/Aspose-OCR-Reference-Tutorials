@@ -30,8 +30,6 @@ Haben Sie sich jemals gefragt, **wie man Dateien** löscht, die Sie nicht mehr b
 
 In diesem Leitfaden zeigen wir Ihnen eine kompakte, sofort ausführbare Lösung, die nicht nur **wie man Dateien löscht** erklärt, sondern auch **clear model cache**, **list directory files python**, **filter files by extension** und **delete file python** auf sichere, plattformübergreifende Weise behandelt. Am Ende haben Sie ein Einzeiler‑Skript, das Sie in jedes Projekt einbinden können, plus ein paar Tipps zum Umgang mit Sonderfällen.
 
-![how to delete files illustration](https://example.com/clear-cache.png "how to delete files in Python")
-
 ## Wie man Dateien in Python löscht – Model‑Cache leeren
 
 ### Was das Tutorial behandelt

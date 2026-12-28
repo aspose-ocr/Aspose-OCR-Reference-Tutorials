@@ -229,8 +229,6 @@ Dovresti vedere i conteggi dei caratteri e i file `.txt` generati accanto a cias
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *Testo alternativo immagine: **Batch PDF OCR with GPU** diagramma di elaborazione che mostra PDF → OCR GPU → Output testo.*
 
 ---

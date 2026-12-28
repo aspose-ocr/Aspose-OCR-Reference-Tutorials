@@ -38,8 +38,6 @@ In this guide we’ll give you a complete, ready‑to‑run solution. You’ll l
 
 That’s it. If you already have Visual Studio, open a new console project and you’re ready to copy‑paste.
 
-![c# OCR tutorial example showing a receipt image being processed](https://example.com/placeholder.jpg "c# OCR tutorial example")
-
 *(Alt text: c# OCR tutorial – screenshot of OCR engine processing a receipt image)*
 
 ## Step 1 – Create and Configure the OCR Engine (c# OCR tutorial foundation)

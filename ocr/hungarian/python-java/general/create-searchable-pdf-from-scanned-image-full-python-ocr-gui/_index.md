@@ -54,8 +54,6 @@ Előzetes OCR tapasztalat nem szükséges – csak egy működő Python 3 kör
 
 Az alábbi magas szintű folyamatábra mutatja a megvalósítandó lépéseket.  
 
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
-
 *Alt text: Kereshető PDF munkafolyamat diagram, amely bemutatja a motor inicializálását, a kép betöltését, az OCR felismerést, a PDF konvertálást és a fájl írását.*
 
 ---

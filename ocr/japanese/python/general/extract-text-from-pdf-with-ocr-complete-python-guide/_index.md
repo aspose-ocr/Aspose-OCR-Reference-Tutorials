@@ -37,8 +37,6 @@ PDF が単なるスキャン画像だったことがありますか？その壁�
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extract text from pdf")
-
 *画像代替テキスト: “Python で Aspose OCR エンジンを使用して PDF からテキストを抽出”*
 
 ## Step 1 – Install and Import Aspose OCR

@@ -47,8 +47,6 @@ url: /hi/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 
 अगर आपके पास ये सब है, तो चलिए शुरू करते हैं।
 
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
-
 ## Step 1 – Load the Image for OCR
 
 सबसे पहले आपको OCR इंजन को पढ़ने के लिए कुछ देना होगा। Aspose OCR कई फॉर्मैट्स को सपोर्ट करता है, लेकिन PNG स्क्रीनशॉट और स्कैन की गई ग्राफ़िक्स के लिए आम तौर पर चुना जाता है।

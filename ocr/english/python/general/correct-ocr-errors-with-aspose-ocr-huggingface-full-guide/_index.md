@@ -148,8 +148,6 @@ If you plan to process a folder of images, wrap the whole flow in a `for` loop a
 
 ---
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagram showing the correct OCR errors pipeline from loading image to AI post‑processing")
-
 *Image alt text: "Correct OCR errors pipeline overview"*
 
 ---

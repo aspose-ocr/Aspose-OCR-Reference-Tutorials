@@ -29,8 +29,6 @@ Heb je ooit een **searchable PDF** moeten maken van een gescand boek, maar wist 
 
 In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien hoe je **convert PDF to searchable**, **run OCR on PDF**, en zelfs **extract text from PDF** kunt gebruiken met Aspose OCR voor .NET. Aan het einde heb je een searchable PDF op schijf, klaar voor indexering of delen.
 
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
-
 ## Wat je zult leren
 
 - Hoe je **load PDF file C#** kunt gebruiken met Aspose PDF helpers.  

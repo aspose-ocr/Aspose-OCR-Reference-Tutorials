@@ -189,8 +189,6 @@ class Program
 
 以下是成功執行後，Console 輸出的快照範例。
 
-![辨識圖像文字輸出](https://example.com/ocr-output.png "辨識圖像文字範例")
-
 *此圖顯示 Console 印出辨識出的卡納達字串。*
 
 ## 結論

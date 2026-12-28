@@ -52,8 +52,6 @@ Pokud hledáte **java ocr example**, který vám umožní **extrahovat text z ob
 
 To je vše – žádné extra nativní binární soubory ani složité konfigurační soubory.
 
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "recognize text image using Aspose OCR Java")
-
 *Image alt text: rozpoznání textu na obrázku pomocí Aspose OCR Java*
 
 ## Proč je tento java ocr example důležitý

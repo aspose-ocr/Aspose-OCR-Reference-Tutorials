@@ -191,5 +191,3 @@ namespace AsposeOcrDemo
 ما الخطوة التالية؟ جرّب استبدال نموذج الإنجليزية بنموذج لغة آخر، جرب صيغ صور مختلفة، أو دمج حمولة JSON في فهرس بحث. السماء هي الحد، ومع هذه اللبنات الأساسية أنت جاهز لمواجهة أي تحدٍ لاستخراج النصوص.
 
 برمجة سعيدة، ولتكن نتائج OCR دقيقة دائمًا! 
-
-![Diagram illustrating how to perform OCR in C# with Aspose OCR library](https://example.com/ocr-diagram.png)

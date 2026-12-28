@@ -204,7 +204,6 @@ Thank you for your purchase!
 If you get an empty string, double‑check that the images contain **recognizable text** (clear contrast, not a photograph of a blurry sign). Aspose OCR works best with high‑quality scans—think 300 dpi or higher.
 
 > **Image example**  
-> ![recognize text from png example output](https://example.com/ocr-output.png "recognize text from png – console output")
 
 ---
 

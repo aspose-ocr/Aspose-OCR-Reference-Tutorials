@@ -48,8 +48,6 @@ Se você já tentou um motor OCR padrão e recebeu lixo em notas manuscritas, a 
 
 ---
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "como executar OCR")
-
 *Texto alternativo da imagem: diagrama do fluxo de trabalho de como executar OCR*
 
 ---

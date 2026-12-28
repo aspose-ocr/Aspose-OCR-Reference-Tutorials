@@ -82,8 +82,6 @@ url: /hi/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 Below is a diagram that visualizes the flow.  
 
-![aspose ocr example कार्यप्रवाह आरेख](https://example.com/ocr-workflow.png "aspose ocr example कार्यप्रवाह")
-
 *छवि वैकल्पिक पाठ: aspose ocr example कार्यप्रवाह जिसमें इंजन निर्माण, इमेज लोडिंग, पहचान, JSON रूपांतरण, और फ़ाइल सहेजना दिखाया गया है।*
 
 ## चरण 1 – OCR इंजन बनाएं (प्राथमिक सेटअप)

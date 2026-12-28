@@ -293,4 +293,3 @@ Yukarıdaki eksiksiz kod örneğiyle, okunabilir herhangi bir taramayı anında 
 --- 
 
 *İş akışını gösteren görsel (alt metin: “tarama görüntüsünden epub oluşturma Aspose OCR ve ePub kütüphaneleri kullanarak”)*  
-![tarama görüntüsünden epub oluşturma Aspose OCR ve ePub kütüphaneleri kullanarak](https://example.com/placeholder-image.png)

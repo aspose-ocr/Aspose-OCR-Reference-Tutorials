@@ -48,8 +48,6 @@ url: /hi/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 ---
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *Image alt text: OCR वर्कफ़्लो डायग्राम कैसे चलाएँ*
 
 ---

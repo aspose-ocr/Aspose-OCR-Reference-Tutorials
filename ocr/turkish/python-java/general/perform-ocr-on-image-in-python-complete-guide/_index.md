@@ -187,8 +187,6 @@ Sırada ne var? Beyaz listeyi küçük harflere değiştirin, farklı görüntü
 
 Sorularınız veya işbirliği etmeyen tuhaf bir görüntünüz varsa, aşağıya yorum bırakın, kodlamanın tadını çıkarın! 
 
-![Python kullanarak görüntüde OCR gerçekleştirme adımlarını gösteren diyagram](https://example.com/ocr-flow.png "Python OCR motoru ile görüntüde OCR nasıl yapılır gösteren diyagram")
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

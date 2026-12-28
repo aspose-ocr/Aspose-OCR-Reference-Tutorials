@@ -82,8 +82,6 @@ url: /th/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 
 ด้านล่างเป็นแผนภาพที่แสดงกระบวนการ  
 
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
-
 *Image alt text: workflow ตัวอย่าง aspose ocr แสดงการสร้าง engine, การโหลดภาพ, การจดจำ, การแปลงเป็น JSON, และการบันทึกไฟล์.*
 
 ## ขั้นตอนที่ 1 – สร้าง OCR Engine (การตั้งค่าเบื้องต้น)

@@ -196,5 +196,3 @@ python ocr_demo.py
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να ενσωματώσετε **extract text from image** σε μια αναζητήσιμη βάση δεδομένων, ή πειραματιστείτε με προσαρμοσμένους κανόνες post‑processing προσαρμοσμένους στον τομέα σας. Ο ουρανός είναι το όριο, και με τη σωστή pipeline θα βλέπετε σπάνια ξανά τυπογραφικά λάθη.
 
 Καλό κώδικα! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

@@ -227,5 +227,3 @@ Právě jste se naučili **jak extrahovat OCR** text z obrázku pomocí C#. Inic
 Jste připraveni na další krok? Zkuste nasadit dávku naskenovaných faktur do stejného pipeline, experimentujte s různými jazykovými balíčky nebo integrujte JSON výstup do prohledávatelné databáze. Možnosti jsou neomezené a kód, který jste právě napsali, je startovací platformou.
 
 Pokud vám tento průvodce přišel užitečný, neváhejte ho sdílet s kolegy, dát hvězdičku repozitáři nebo zanechat komentář se svými úspěšnými OCR příběhy. Šťastné kódování!
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")

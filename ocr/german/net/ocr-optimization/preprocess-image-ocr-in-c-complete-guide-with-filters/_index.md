@@ -149,8 +149,6 @@ Selbst wenn die Originaldatei um 10° gedreht, mit Punkten versehen und mit geri
 
 Unten finden Sie eine kurze Illustration der Pre‑Processing‑Pipeline. Das Diagramm ist nicht zwingend für die Ausführung des Codes nötig, hilft aber, den Ablauf zu visualisieren.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt‑Text: preprocess image OCR pipeline zeigt die Schritte Deskew, Denoise, Contrast Boost und Adaptive Binarization.*
 
 ---

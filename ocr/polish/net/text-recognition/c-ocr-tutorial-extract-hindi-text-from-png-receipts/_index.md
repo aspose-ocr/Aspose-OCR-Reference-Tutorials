@@ -182,8 +182,6 @@ if (amountMatch.Success)
 
 ## Ilustracja obrazu
 
-![c# ocr tutorial odczytujący tekst w języku hindi z paragonu PNG](https://example.com/placeholder-image.png "c# ocr tutorial – odczyt tekstu z paragonu png")
-
 *Zrzut ekranu pokazuje paragon w języku hindi przed i po konwersji OCR.*
 
 ## Podsumowanie: Co omówiliśmy

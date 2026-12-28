@@ -269,7 +269,6 @@ Mi a következő? Próbálja meg integrálni ezt a kódrészletet egy Spring Boo
 
 Boldog kódolást, és legyen az OCR‑ja mindig kristálytiszta! 
 
-![szöveg kinyerése képből példa](https://example.com/ocr-demo.png "szöveg kinyerése képből példa")
 [szöveg kinyerése képből példa](https://example.com/ocr-demo.png "szöveg kinyerése képből példa")
 
 ---

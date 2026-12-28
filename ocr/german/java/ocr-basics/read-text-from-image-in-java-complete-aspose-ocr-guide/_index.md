@@ -156,7 +156,6 @@ Unten finden Sie das komplette Programm, das optionale Anpassungen, Batch‑Vera
 
 Das Ausführen dieses Codes **recognize text from picture** Dateien, **convert image to text** und schließlich **perform OCR on PNG** (oder jedes unterstützte Format) aus, während alles in `ocr-output.txt` geschrieben wird.
 
-![Text aus Bild mit Aspose OCR lesen](https://example.com/placeholder-image.png "Text aus Bild mit Aspose OCR lesen")
 [Text aus Bild mit Aspose OCR lesen](https://example.com/placeholder-image.png "Text aus Bild mit Aspose OCR lesen")
 
 *Das obige Bild veranschaulicht lediglich die Idee, Text aus einem Bild zu extrahieren; die eigentliche OCR‑Arbeit erfolgt im Code.*

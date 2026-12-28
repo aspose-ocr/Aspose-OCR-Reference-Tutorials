@@ -177,8 +177,6 @@ public class ParallelOcrDemo {
 
 ## Visual Overview
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *스크린샷은 `ProcessingSettings` 패널을 보여주며, 여기서 스레드 수를 조정하고 타일링을 토글할 수 있습니다.*
 
 ---

@@ -47,8 +47,6 @@ That’s it—no extra OCR engines, no native binaries, just a single JAR and a 
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "How to use OCR in Java – visual overview of the process")
-
 *Image alt text: how to use OCR in Java – visual overview of loading, recognizing, and outputting text.*
 
 ---

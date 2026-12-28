@@ -38,8 +38,6 @@ url: /th/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 
 > **ข้อกำหนดเบื้องต้น:** .NET 6.0 หรือใหม่กว่า, Visual Studio (หรือ IDE C# ใดก็ได้), และแพ็กเกจ Aspose OCR NuGet ไม่จำเป็นต้องมีประสบการณ์ OCR มาก่อน
 
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
-
 ## ขั้นตอนที่ 1: ติดตั้งแพ็กเกจ Aspose OCR NuGet
 
 ก่อนที่คุณจะ **ทำ OCR บนรูปภาพ** ได้ คุณต้องมีไลบรารี Aspose OCR อยู่ในโปรเจกต์ของคุณ เปิด NuGet Package Manager แล้วรัน:

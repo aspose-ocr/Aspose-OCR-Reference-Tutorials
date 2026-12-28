@@ -36,8 +36,6 @@ url: /zh-hant/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk
 
 **先決條件** – 需要 .NET 6+（或 .NET Framework 4.7.2+）、Visual Studio 2022 或任意你慣用的 IDE，並且擁有有效的 Aspose.OCR 授權（免費試用版可用於示範）。不需要其他第三方函式庫。
 
-![批量 OCR 圖示](https://example.com/ocr-flow.png "批量 OCR 流程圖")
-
 ## 步驟 1：安裝 Aspose.OCR 並建立新的 Console 專案
 
 首先，將 Aspose.OCR NuGet 套件加入你的專案：

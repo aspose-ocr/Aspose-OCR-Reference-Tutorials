@@ -199,8 +199,6 @@ Console.WriteLine(text);
 
 ---
 
-![παράδειγμα recognize text image](https://example.com/ocr-demo.png "Στιγμιότυπο οθόνης εξόδου OCR κονσόλας που δείχνει το αποτέλεσμα του recognize text image")
-
 *Κείμενο εναλλακτικής περιγραφής:* **recognize text image** έξοδος από μια εφαρμογή C# OCR κονσόλας.
 
 ---

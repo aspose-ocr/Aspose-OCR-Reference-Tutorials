@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![Codice C# per creare PDF/A da immagine scannerizzata usando Aspose OCR](https://example.com/placeholder-image.png "Codice C# per creare PDF/A da immagine scannerizzata usando Aspose OCR")
-
 ### Output previsto
 
 Eseguendo il programma stampa una riga di conferma, e il `archived-document.pdf` risultante:

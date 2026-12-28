@@ -238,6 +238,4 @@ Ensuite, essayez de chaîner la sortie vers un fichier CSV, d’insérer les lig
 
 Des questions sur la gestion de reçus basse résolution ou sur la mise à l’échelle en traitement par lots ? Laissez un commentaire ci‑dessous, et bon codage !  
 
-![Exemple d’extraction de tableaux à partir d’une image](https://example.com/assets/extract-tables-from-image.png "Extraction de tableaux à partir d’une image – sortie d’exemple")
-
 ---

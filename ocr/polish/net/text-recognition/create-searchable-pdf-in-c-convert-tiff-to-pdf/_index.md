@@ -50,8 +50,6 @@ Bez zewnętrznych usług, bez skomplikowanych narzędzi wiersza poleceń — po 
 
 To wszystko. Nie wymaga dodatkowej konfiguracji.
 
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
-
 ## Krok 1 – Inicjalizacja silnika OCR (ocr engine c#)
 
 Zanim będziemy mogli przetworzyć jakikolwiek obraz, potrzebujemy instancji `OcrEngine`. Ten obiekt przechowuje wszystkie ustawienia OCR i wykonuje ciężką pracę w tle.

@@ -156,8 +156,6 @@ Batch result:
 
 ## 可视化概览（可选）
 
-![如何批量 OCR 工作流图示](https://example.com/ocr-workflow.png "如何批量 OCR 工作流")
-
 *该图展示了从文件发现 → 批次创建 → 并行执行 → 结果聚合的整个流程。*
 
 ## 完整脚本，复制粘贴即用

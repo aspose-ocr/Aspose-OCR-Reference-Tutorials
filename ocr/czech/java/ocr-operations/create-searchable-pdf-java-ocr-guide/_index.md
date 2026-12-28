@@ -236,5 +236,3 @@ Odtud můžete dál zkoumat:
 Vyzkoušejte to, dolaďte nastavení podle svého hardware a nechte prohledávatelné PDF udělat těžkou práci za vás. Šťastné programování!  
 
 ---
-
-![Diagram vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "Příklad vytvoření prohledávatelného PDF"){: alt="workflow diagram prohledávatelného pdf"}

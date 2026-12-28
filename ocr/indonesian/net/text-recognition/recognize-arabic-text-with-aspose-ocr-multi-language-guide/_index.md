@@ -205,4 +205,3 @@ Selamat coding, semoga pipeline OCR Anda selalu akurat!
 --- 
 
 *Image illustration (optional)*  
-![contoh mengenali teks arab](https://example.com/arabic-ocr.png "Tangkapan layar yang menunjukkan OCR Arab beraksi")

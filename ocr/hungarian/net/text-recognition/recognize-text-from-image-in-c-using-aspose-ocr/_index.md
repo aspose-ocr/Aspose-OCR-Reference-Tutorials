@@ -217,8 +217,6 @@ A konzolon meg kell jelennie a felismert szövegnek, ami megerősíti, hogy a **
 
 ## Bónusz: Vizuális segédlet
 
-![Diagram, amely a PNG → Egyéni ONNX modell → Aspose OCR motor → Konzol kimenet folyamatát mutatja](https://example.com/ocr-flow.png "szöveg felismerése képről folyamatábra")
-
 *Alt szöveg:* *szöveg felismerése képről folyamatábra, amely bemutatja, hogyan dolgozza fel a PNG-t egy egyéni ONNX modell az Aspose OCR használatával.*
 
 ---

@@ -47,8 +47,6 @@ url: /el/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 
 Δεν απαιτούνται πρόσθετες βιβλιοθήκες—η Aspose αναλαμβάνει τη βαριά δουλειά.
 
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
-
 ## Βήμα 1 – Εγκατάσταση Aspose.OCR και Ρύθμιση του Έργου
 
 Πριν μπορέσουμε να **δημιουργήσουμε OCR engine**, η βιβλιοθήκη πρέπει να είναι διαθέσιμη.

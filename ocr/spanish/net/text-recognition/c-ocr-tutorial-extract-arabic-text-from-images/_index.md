@@ -205,5 +205,3 @@ Ahora tienes una base sólida para tareas de **reconocer texto de imagen**—ya 
 - Experimenta con pre‑procesamiento (contraste, binarización) usando `System.Drawing` o `ImageSharp` para mejorar la precisión en escaneos ruidosos.  
 
 ¿Tienes preguntas o una imagen complicada que se niega a cooperar? Deja un comentario y lo resolveremos juntos. ¡Feliz codificación y disfruta convirtiendo imágenes en texto buscable!  
-
-![tutorial c# ocr extrayendo texto árabe de la imagen](https://example.com/placeholder-image.jpg "tutorial c# ocr – extraer texto árabe de la imagen")

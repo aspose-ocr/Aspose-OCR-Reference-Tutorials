@@ -198,5 +198,3 @@ Je hebt nu een complete, end‑to‑end oplossing voor **how to OCR PDF** in C#.
 Volgende stappen? Probeer deze workflow te koppelen aan een document‑managementsysteem, of experimenteer met verschillende talen (`engine.Language = OcrLanguage.French;`). Je kunt ook batch‑verwerking van meerdere bestanden in een map onderzoeken—loop gewoon over de stappen met elke keer een nieuwe `engine`‑instantie.
 
 Veel programmeerplezier, en moge je PDF's altijd doorzoekbaar zijn! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

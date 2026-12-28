@@ -80,8 +80,6 @@ På en hög nivå ser processen ut så här:
 
 Below is a diagram that visualizes the flow.  
 
-![aspose ocr exempel arbetsflödesdiagram](https://example.com/ocr-workflow.png "aspose ocr exempel arbetsflöde")
-
 *Bildtext: aspose ocr example workflow som visar motor‑skapande, bild‑laddning, igenkänning, JSON‑konvertering och fil‑sparande.*
 
 ## Steg 1 – Skapa OCR‑motorn (Primär konfiguration)

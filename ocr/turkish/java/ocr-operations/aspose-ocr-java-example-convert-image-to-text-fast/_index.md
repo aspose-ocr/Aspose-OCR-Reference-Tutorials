@@ -218,5 +218,3 @@ Artık **tam bir aspose ocr java example**'a sahipsiniz; bu örnek **görüntüy
 Sırada ne var? Dil kodunu `"en"` olarak değiştirip İngilizce deneyin, farklı görüntü formatlarıyla oynayın veya Aspose OCR'i bir PDF kütüphanesiyle birleştirerek taranmış belgelerden doğrudan metin çekin. Ufkunuz geniş ve bu temelle Java'da sağlam, üretim‑ağırlıklı OCR boru hatları oluşturabilirsiniz.
 
 Sorularınız mı var ya da işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya yorum bırakın—mutlu kodlamalar!  
-
-![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

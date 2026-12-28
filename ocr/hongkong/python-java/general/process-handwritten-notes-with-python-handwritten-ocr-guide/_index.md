@@ -36,8 +36,6 @@ url: /zh-hant/python-java/general/process-handwritten-notes-with-python-handwrit
 
 *先決條件*：已安裝 Python 3.8+、有效的 Aspose OCR 授權（或免費試用），以及專案資料夾中名為 `handwritten_notes.jpg` 的圖像檔案。
 
-![手寫筆記範例](https://example.com/handwritten-notes.png "手寫筆記")
-
 *替代文字：手寫筆記 – 顯示已準備好進行 OCR 的手寫文字範例圖像。*
 
 ## 處理手寫筆記：設定 OCR 引擎

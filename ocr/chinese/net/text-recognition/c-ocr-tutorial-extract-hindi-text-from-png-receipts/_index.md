@@ -178,8 +178,6 @@ if (amountMatch.Success)
 
 ## 图片示例
 
-![c# ocr 教程读取 PNG 收据中的印地语文本](https://example.com/placeholder-image.png "c# ocr 教程 – 从 png 收据读取文本")
-
 *该截图展示了 OCR 转换前后的印地语收据。*
 
 ## 回顾：我们覆盖的内容

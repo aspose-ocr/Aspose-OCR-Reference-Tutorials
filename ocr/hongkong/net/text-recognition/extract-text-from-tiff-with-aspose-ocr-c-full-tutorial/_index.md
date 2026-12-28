@@ -246,5 +246,3 @@ A: 當然可以。將 `Console.WriteLine` 改成 `StreamWriter`，寫入 `fileNa
 ---
 
 *祝程式開發順利！若遇到任何問題，歡迎在下方留言，我會盡力協助你微調 OCR 流程。*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

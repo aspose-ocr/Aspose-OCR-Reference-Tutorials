@@ -37,8 +37,6 @@ url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 बस इतना ही। यदि आपके पास पहले से Visual Studio है, तो एक नया कंसोल प्रोजेक्ट खोलें और आप कॉपी‑पेस्ट करने के लिए तैयार हैं।
 
-![c# OCR ट्यूटोरियल उदाहरण जिसमें रसीद इमेज प्रोसेस हो रही है](https://example.com/placeholder.jpg "c# OCR ट्यूटोरियल उदाहरण")
-
 *(Alt text: c# OCR ट्यूटोरियल – रसीद इमेज प्रोसेसिंग का स्क्रीनशॉट)*
 
 ## चरण 1 – OCR इंजन बनाएं और कॉन्फ़िगर करें (c# OCR ट्यूटोरियल बुनियाद)

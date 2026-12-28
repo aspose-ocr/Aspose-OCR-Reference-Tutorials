@@ -199,7 +199,6 @@ Om du vill se den rengjorda bilden innan OCR kan du exportera den:
                  .save("cleaned_form.png");
 ```
 
-![exempel på hur man räta upp bild](https://example.com/cleaned_form.png "Resultat av hur man räta upp bild med Aspose OCR")
 [exempel på hur man räta upp bild](https://example.com/cleaned_form.png "Resultat av hur man räta upp bild med Aspose OCR")
 
 **Alt‑texten** innehåller huvudnyckelordet, vilket uppfyller SEO‑kravet och hjälper skärmläsare.

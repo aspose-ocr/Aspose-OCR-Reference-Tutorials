@@ -243,8 +243,6 @@ public class GpuOcrDemo {
 
 ---
 
-![GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법](https://example.com/images/gpu-ocr-pipeline.png "GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법")
-
 [GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법](https://example.com/images/gpu-ocr-pipeline.png "GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법")
 
 ---

@@ -221,8 +221,6 @@ Nu när du behärskar grunderna, fundera på att utöka arbetsflödet: lägg til
 
 Om du stöter på problem, lämna en kommentar nedan – lycka till med OCR‑andet!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## Vad bör du lära dig härnäst?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

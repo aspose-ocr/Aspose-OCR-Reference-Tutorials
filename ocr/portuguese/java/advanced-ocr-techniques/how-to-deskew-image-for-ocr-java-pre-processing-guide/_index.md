@@ -79,8 +79,6 @@ public class PreprocessDemo {
 
 > **Dica de especialista:** Se você estiver lidando com documentos que podem estar de cabeça‑para‑baixo, habilite a flag `setAutoRotate` no `DeskewFilter` (disponível em versões mais recentes do Aspose). Ela gira automaticamente 180° quando necessário.
 
-![Diagrama mostrando antes e depois da rotação – como desinclinar imagem](https://example.com/deskew-diagram.png "exemplo de como desinclinar imagem")
-
 *Texto alternativo da imagem: exemplo de como desinclinar imagem*
 
 ---

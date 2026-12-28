@@ -149,8 +149,6 @@ Meeting notes:
 
 ## त्वरित विज़ुअल रीकैप
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *ऊपर की इमेज एक सामान्य हस्तलिखित नोट दिखाती है जिसे हमारा स्क्रिप्ट साधारण टेक्स्ट में बदल सकता है।*
 
 ## पूर्ण कार्यशील उदाहरण (एक‑फ़ाइल स्क्रिप्ट)

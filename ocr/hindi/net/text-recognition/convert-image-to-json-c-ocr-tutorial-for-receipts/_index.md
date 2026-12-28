@@ -182,8 +182,6 @@ Custom JSON output:
 
 ## Visual Overview
 
-![इमेज फ़ाइल → OCR क्लाइंट → JSON प्रतिक्रिया → कस्टम पार्सिंग → अंतिम JSON आउटपुट का प्रवाह दिखाने वाला आरेख](https://example.com/ocr-flow-diagram.png "इमेज को JSON में बदलें")
-
 *Alt text:* *इमेज को JSON में बदलने का प्रवाह आरेख जो इस ट्यूटोरियल में कवर किए गए चरणों को दर्शाता है।*
 
 ## Recap

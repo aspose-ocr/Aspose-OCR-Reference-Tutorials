@@ -61,8 +61,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh
 
 **Prerequisites**: .NET 6 trở lên, Visual Studio 2022 (hoặc VS Code), và giấy phép Aspose.OCR (bản dùng thử miễn phí hoạt động cho việc thử nghiệm). Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![sơ đồ quy trình nhận dạng văn bản từ hình ảnh](https://example.com/ocr-workflow.png "sơ đồ quy trình nhận dạng văn bản từ hình ảnh")
-
 ## Cách nhận dạng văn bản từ hình ảnh trong ASP.NET Core
 
 Trọng tâm của giải pháp nằm trong một controller duy nhất. Dưới đây là **mã hoàn chỉnh, có thể chạy**; mọi import, mọi chỉ thị `using`, và mọi lời gọi async đều được bao gồm để bạn có thể sao chép‑dán trực tiếp vào một dự án ASP.NET Core Web API mới.

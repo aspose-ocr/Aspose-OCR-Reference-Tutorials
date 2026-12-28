@@ -213,8 +213,6 @@ string plainJson = JsonSerializer.Serialize(
 - **JSON 大小：** 若只需要文本，去掉 `Regions` 属性可显著减小负载。  
 - **版本检查：** 本教程在 Aspose.OCR 23.9.0 上测试通过；新版本保持相同的 API，但请始终查看发行说明以防止破坏性更改。
 
-![示例 OCR JSON 输出 – aspose ocr 示例](https://example.com/sample-ocr-json.png "aspose ocr 示例 JSON 预览")
-
 ## Conclusion
 
 我们完整演示了一个 **aspose ocr 示例**：读取图像、提取文本并使用纯 C# 将结果写入 JSON 文件。该方案自包含、可用于生产环境，并且易于扩展——无论是添加语言支持、调整置信度阈值，还是将 JSON 送入下游服务。

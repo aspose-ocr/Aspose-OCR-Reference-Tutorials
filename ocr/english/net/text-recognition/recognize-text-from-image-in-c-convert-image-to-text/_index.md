@@ -59,8 +59,6 @@ We’ll cover everything from installing the NuGet package to handling edge‑ca
 
 That’s it—no extra DLLs, no external services, just pure C#.
 
-![recognize text from image example](https://example.com/ocr-screenshot.png "recognize text from image example")
-
 *(The screenshot shows the console output after recognizing a sample JPG.)*
 
 ## Step 1: Install Aspose OCR via NuGet

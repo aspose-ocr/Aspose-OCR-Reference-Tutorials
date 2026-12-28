@@ -168,8 +168,6 @@ Jetzt, wo Sie **recognize text image** und **extract text from PNG** gemeistert 
 
 Haben Sie weitere Fragen zu OCR, GPU‑Beschleunigung oder Aspose‑Funktionen? Hinterlassen Sie gern einen Kommentar oder stöbern Sie in der offiziellen Aspose OCR‑Dokumentation für tiefere Anpassungsoptionen. Viel Spaß beim Coden! 🚀
 
-![wie man OCR verwendet Diagramm](https://example.com/images/ocr-gpu-diagram.png "wie man OCR verwendet Diagramm")
-
 ---
 
 **Zuletzt aktualisiert:** 2026-09-18  

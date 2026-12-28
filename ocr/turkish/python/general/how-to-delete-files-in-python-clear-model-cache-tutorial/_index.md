@@ -30,8 +30,6 @@ Hiç **dosyaları nasıl silinir** diye merak ettiniz mi, özellikle bir model �
 
 Bu rehberde, sadece **dosyaları nasıl silinir** öğretmekle kalmayıp aynı zamanda **clear model cache**, **list directory files python**, **filter files by extension** ve **delete file python** kavramlarını güvenli, çok platformlu bir şekilde açıklayan özlü, çalıştırmaya hazır bir çözüm göstereceğiz. Sonunda, herhangi bir projeye ekleyebileceğiniz tek satırlık bir betiğe ve kenar durumlarıyla başa çıkmak için birkaç ipucuya sahip olacaksınız.
 
-![dosyaları silme illüstrasyonu](https://example.com/clear-cache.png "Python'da dosyaları silme")
-
 ## Python'da Dosyaları Silme – Model Önbelleğini Temizleme
 
 ### Öğreticinin Kapsadığı Konular

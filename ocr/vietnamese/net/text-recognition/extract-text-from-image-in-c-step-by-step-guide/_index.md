@@ -60,8 +60,6 @@ Nếu có mục nào chưa quen, đừng lo. Cài đặt một gói NuGet chỉ 
 
 Dưới đây là sơ đồ nhanh minh họa luồng dữ liệu:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Hình chỉ mang tính minh hoạ; phần mã thực hiện phần lớn công việc.*
 
 ## Trích xuất Văn bản từ Hình ảnh – Các Khái niệm Cốt lõi

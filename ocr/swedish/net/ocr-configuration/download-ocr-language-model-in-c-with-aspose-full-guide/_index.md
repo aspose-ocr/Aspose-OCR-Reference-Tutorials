@@ -39,8 +39,6 @@ I den här handledningen går vi igenom en ren, end‑to‑end‑lösning med As
 
 Om du har dessa kan vi hoppa över delen “vad‑om‑jag‑inte‑har‑dem” och gå rakt på sak.
 
-![Diagram för nedladdning av OCR-språkmodell](https://example.com/ocr-download-diagram.png "Illustration av automatisk nedladdning av OCR-språkmodell")
-
 ## Steg 1 – Installera Aspose.OCR via NuGet
 
 Först, lägg till Aspose OCR‑biblioteket i ditt projekt. Öppna en terminal i din lösningsmapp och kör:

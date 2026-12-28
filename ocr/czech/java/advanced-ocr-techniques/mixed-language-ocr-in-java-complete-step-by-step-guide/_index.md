@@ -231,8 +231,6 @@ mixed-ocr-demo/
 
 Mít kompletní strukturu projektu v článku usnadňuje čtenářům zkopírovat strukturu do jejich IDE a spustit ji okamžitě.
 
-![výstup příkladu smíšeného jazykového OCR](https://example.com/assets/mixed-ocr-output.png "výstup příkladu smíšeného jazykového OCR")
-
 *Alternativní text obrázku:* výstup příkladu smíšeného jazykového OCR – ukazuje anglický a malajálamský text extrahovaný ze stejného obrázku.
 
 ## Shrnutí a další kroky

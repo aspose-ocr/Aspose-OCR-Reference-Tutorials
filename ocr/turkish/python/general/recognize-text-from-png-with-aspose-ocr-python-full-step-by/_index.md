@@ -271,8 +271,6 @@ Renkli arka planlar veya çok dilli belgelerle ilgili sorularınız mı var? Aş
 
 ---
 
-![recognize text from png example](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *Görüntü, betiğin bir PNG dosyasından çıkarılan metni terminal penceresinde gösterdiği bir ekran görüntüsü.*
 
 ## Sonraki Öğrenmeniz Gerekenler

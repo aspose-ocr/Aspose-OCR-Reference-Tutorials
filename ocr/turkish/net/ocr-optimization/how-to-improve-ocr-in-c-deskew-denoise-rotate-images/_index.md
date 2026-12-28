@@ -178,8 +178,6 @@ Artık doğruluğu artırmakla kalmayıp aynı zamanda daha büyük bir belge‑
 
 Aşağıda ham görüntüden temizlenmiş metne akışı gösteren hızlı bir diyagram bulunmaktadır.  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## Sıkça Sorulan Sorular

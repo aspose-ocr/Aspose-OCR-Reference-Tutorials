@@ -202,8 +202,6 @@ Zapisz to jako `SearchablePdfDemo.java`, dostosuj ścieżki plików, skompiluj p
 
 ## Przegląd wizualny
 
-![Utwórz przykład PDF przeszukiwalnego – kod Java konwertujący zeskanowany obraz na przeszukiwalny PDF](https://example.com/create-searchable-pdf.png)
-
 *Tekst alternatywny obrazu: „Przykład PDF przeszukiwalnego w Javie pokazujący przepływ pracy silnika OCR.”*
 
 ## Zakończenie

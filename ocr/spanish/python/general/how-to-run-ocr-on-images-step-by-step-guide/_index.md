@@ -195,5 +195,3 @@ Ahora sabes **cómo ejecutar OCR** en cualquier imagen, desde cargar la foto has
 ¿Listo para el siguiente reto? Prueba integrar **extract text from image** en una base de datos buscable, o experimenta con reglas de post‑procesamiento personalizadas para tu dominio. El cielo es el límite, y con el pipeline adecuado rara vez volverás a ver pasar un error tipográfico.
 
 ¡Feliz codificación! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

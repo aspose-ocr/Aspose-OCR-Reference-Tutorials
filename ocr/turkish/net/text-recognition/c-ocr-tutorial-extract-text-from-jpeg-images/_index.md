@@ -37,8 +37,6 @@ Bu rehberde size tamamen çalıştırılabilir bir çözüm sunacağız. **Gör�
 
 Hepsi bu. Visual Studio’nuz varsa yeni bir console projesi açın ve kopyala‑yapıştır yapmaya hazırsınız.
 
-![c# OCR tutorial örneği, işlenen bir fiş görüntüsü gösteriyor](https://example.com/placeholder.jpg "c# OCR tutorial örneği")
-
 *(Alt metin: c# OCR tutorial – OCR motorunun bir fiş görüntüsünü işlediği ekran görüntüsü)*
 
 ## Adım 1 – OCR Motorunu Oluştur ve Yapılandır (c# OCR tutorial temeli)

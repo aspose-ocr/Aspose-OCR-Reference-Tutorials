@@ -199,8 +199,6 @@ Dit kleine fragment laat zien hoe je ruwe OCR‑output omvormt tot gestructureer
 
 ## Illustratie
 
-![c# ocr tutorial die Hindi‑tekst uit PNG‑ontvangstbewijs leest](https://example.com/placeholder-image.png "c# ocr tutorial – tekst uit png‑bon lezen")
-
 *De screenshot toont een Hindi‑bon vóór en na OCR‑conversie.*
 
 ---

@@ -89,8 +89,6 @@ url: /hi/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 
 यदि आपके पास ये हैं, तो चलिए शुरू करते हैं।
 
-![इमेज कंट्रास्ट बढ़ाएँ Java OCR उदाहरण](https://example.com/ocr-contrast.png "इमेज कंट्रास्ट बढ़ाएँ")
-
 *छवि वैकल्पिक पाठ: इमेज कंट्रास्ट बढ़ाएँ Java OCR उदाहरण*
 
 ---

@@ -217,5 +217,3 @@ Du vet nu hur du **känner igen text från bild** med en **GPU‑accelererad OCR
 Nästa steg? Prova att kedja ihop den här koden med en PDF‑generator för att skapa sökbara PDF‑filer, eller mata de extraherade strängarna i en naturlig språk‑behandlingspipeline. Du kan också experimentera med `GpuMode.Auto` för att göra din app anpassningsbar till miljöer utan GPU.
 
 Lycka till med kodandet, och må dina OCR‑körningar bli blixtsnabba! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

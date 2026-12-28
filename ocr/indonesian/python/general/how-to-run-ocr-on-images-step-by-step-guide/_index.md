@@ -196,5 +196,3 @@ Anda kini mengetahui **cara menjalankan OCR** pada gambar apa pun, mulai dari me
 Siap untuk tantangan berikutnya? Coba integrasikan **extract text from image** ke dalam basis data yang dapat dicari, atau bereksperimen dengan aturan post‑processing khusus yang disesuaikan dengan domain Anda. Langit adalah batasnya, dan dengan pipeline yang tepat Anda hampir tidak akan lagi melihat typo lolos.
 
 Selamat coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

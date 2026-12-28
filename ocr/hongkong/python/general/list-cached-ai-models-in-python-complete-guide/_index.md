@@ -157,8 +157,6 @@ Model cache directory: /home/you/.cache/ai/models
 
 ## 視覺總結
 
-![說明如何列出已快取的 AI 模型、取得其名稱並定位快取目錄的圖示](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* 圖示說明使用 AI SDK 在 Python 中 **列出已快取的 AI 模型** 的流程。
 
 ## 處理邊緣情況與常見陷阱

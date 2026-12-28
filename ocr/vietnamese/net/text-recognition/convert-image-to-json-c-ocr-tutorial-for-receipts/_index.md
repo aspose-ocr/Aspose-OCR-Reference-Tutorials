@@ -182,8 +182,6 @@ Nếu bạn nhận được lỗi như *401 Unauthorized*, hãy kiểm tra lại
 
 ## Tổng Quan Trực Quan
 
-![Sơ đồ mô tả luồng từ tệp hình ảnh → client OCR → phản hồi JSON → phân tích tùy chỉnh → đầu ra JSON cuối cùng](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Văn bản thay thế:* *sơ đồ luồng chuyển đổi hình ảnh sang JSON minh họa các bước trong tutorial này.*
 
 ## Tóm Tắt

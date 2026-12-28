@@ -193,8 +193,6 @@ public static class CyrillicOcrDemo
 
 Rufen Sie `CyrillicOcrDemo.RecognizeCyrillic();` aus `Main()` auf und Sie sollten die extrahierten kyrillischen Zeichen in der Konsole sehen.
 
-![Beispiel für das Extrahieren von Text aus Bild](https://example.com/ocr-screenshot.png "Screenshot, der das Extrahieren von Text aus Bild mit Aspose OCR zeigt")
-
 *Image alt text: “Screenshot, der das Extrahieren von Text aus Bild mit Aspose OCR zeigt”* – this satisfies the image‑alt requirement for the primary keyword.
 
 ## Umgang mit häufigen Randfällen

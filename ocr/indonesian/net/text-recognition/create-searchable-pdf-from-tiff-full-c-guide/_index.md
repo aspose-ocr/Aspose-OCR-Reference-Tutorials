@@ -180,8 +180,6 @@ namespace SearchablePdfDemo
 
 ## Gambaran Visual  
 
-![Contoh membuat PDF yang dapat dicari dari TIFF](https://example.com/images/create-searchable-pdf.png "Contoh membuat PDF yang dapat dicari dari TIFF")  
-
 *Tangkapan layar menunjukkan PDF yang dibuka di Acrobat dengan bilah pencarian menyorot teks yang ditemukan.*  
 
 ---  

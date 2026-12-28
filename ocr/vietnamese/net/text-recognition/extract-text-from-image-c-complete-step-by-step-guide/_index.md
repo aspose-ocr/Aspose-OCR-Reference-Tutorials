@@ -40,8 +40,6 @@ Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế sử 
 
 **Yêu cầu trước** – bạn cần .NET 6 hoặc mới hơn, Visual Studio 2022 (hoặc bất kỳ trình soạn thảo nào bạn thích), và một file hình ảnh bạn muốn xử lý. Không cần kinh nghiệm OCR trước đó.
 
-![ví dụ trích xuất văn bản từ hình ảnh c#](https://example.com/placeholder.png "ảnh chụp màn hình trích xuất văn bản từ hình ảnh c#")
-
 ## Bước 1: Cài đặt Gói NuGet Aspose.OCR
 
 Trước khi viết bất kỳ mã nào, việc đầu tiên cần làm là thêm thư viện Aspose OCR vào dự án của bạn. Gói này bao gồm tất cả các mô hình gốc và cung cấp cho bạn một API C# sạch sẽ.

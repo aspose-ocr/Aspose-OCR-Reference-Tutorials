@@ -209,5 +209,3 @@ Vi har just demonstrerat ett rent **batch OCR images**‑arbetsflöde som **extr
 Redo för nästa steg? Prova att byta språk till franska, lägg till PDF‑till‑bild‑konvertering, eller lagra OCR‑texten i en databas. Mönstret förblir detsamma: initiera en gång, mata in en lista och låt Aspose göra det tunga arbetet parallellt.
 
 Har du frågor eller vill dela dina egna justeringar? Lämna en kommentar nedan, och lycka till med kodandet!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

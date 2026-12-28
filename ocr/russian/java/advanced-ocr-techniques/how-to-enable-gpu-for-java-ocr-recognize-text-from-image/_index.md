@@ -245,8 +245,6 @@ public class GpuOcrDemo {
 
 ---
 
-![Диаграмма, показывающая ускоренный GPU‑OCR конвейер — как включить GPU для Java OCR](https://example.com/images/gpu-ocr-pipeline.png "как включить gpu для Java OCR")
-
 [Диаграмма, показывающая ускоренный GPU‑OCR конвейер — как включить GPU для Java OCR](https://example.com/images/gpu-ocr-pipeline.png "как включить gpu для Java OCR")
 
 ---

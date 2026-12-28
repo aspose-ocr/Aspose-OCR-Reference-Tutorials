@@ -189,8 +189,6 @@ class Program
 
 以下は、実行に成功したときにコンソールに表示される出力のサンプルです。
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *画像は、認識されたカンナダ文字列がコンソールに出力されている様子を示しています。*
 
 ## 結論

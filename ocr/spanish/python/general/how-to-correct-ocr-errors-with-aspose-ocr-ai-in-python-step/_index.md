@@ -31,8 +31,6 @@ En este tutorial recorreremos una solución completa y ejecutable que muestra **
 
 > **Consejo profesional:** Si solo necesitas limpiar unas pocas palabras, el modelo rápido normalmente te ahorra tiempo y memoria de GPU. Reserva el modelo pesado para procesamiento masivo.
 
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
-
 ## Qué aprenderás
 
 - Cómo configurar **Aspose OCR AI** en un entorno Python nuevo.  

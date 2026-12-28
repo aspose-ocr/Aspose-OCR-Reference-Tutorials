@@ -46,8 +46,6 @@ W tym samouczku pokażemy Ci dokładnie, jak **wyodrębnić tekst z obrazu** prz
 
 Nie są wymagane dodatkowe biblioteki — Aspose zajmuje się ciężką pracą.
 
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
-
 ## Krok 1 – Zainstaluj Aspose.OCR i skonfiguruj projekt
 
 Zanim będziemy mogli **utworzyć silnik OCR**, biblioteka musi być dostępna.

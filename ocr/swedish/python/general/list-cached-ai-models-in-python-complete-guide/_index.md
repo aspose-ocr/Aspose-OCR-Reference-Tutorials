@@ -157,8 +157,6 @@ På Windows kan du se något i stil med `C:\Users\you\AppData\Local\ai\models`. 
 
 ## Visuell sammanfattning
 
-![Diagram som visar hur man listar cachade AI-modeller, hämtar deras namn och hittar cache‑katalogen](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* Diagram som illustrerar processen att **lista cachade AI-modeller** med AI SDK i Python.
 
 ---

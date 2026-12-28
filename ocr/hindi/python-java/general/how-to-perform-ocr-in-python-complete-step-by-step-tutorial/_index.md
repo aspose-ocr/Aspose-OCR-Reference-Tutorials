@@ -41,8 +41,6 @@ url: /hi/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![OCR करने का उदाहरण](https://example.com/ocr-demo.png "Python में OCR – पहचाना गया टेक्स्ट प्रदर्शित")  
-
 *छवि वैकल्पिक पाठ: Python में OCR – नमूना आउटपुट*  
 
 ## Step 1 – Activate a Trial License (No File Path Needed)  

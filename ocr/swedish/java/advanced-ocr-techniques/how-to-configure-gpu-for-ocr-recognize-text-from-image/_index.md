@@ -58,8 +58,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Proffstips:** Om du får *out‑of‑memory*-fel, sänk minnesgränsen eller dela upp stora bilder i rutor innan igenkänning.
 
-![diagram för hur man konfigurerar gpu](https://example.com/placeholder.png "Diagram som visar GPU‑konfigurationssteg – hur man konfigurerar gpu")
-
 ## Steg 2: Injicera GPU‑inställningar i OCR‑motorn
 
 Nu när vi har en `GpuSettings`‑instans måste vi överlämna den till `OcrEngine`. Här passar det **configure gpu settings** sekundära nyckelordet naturligt in.

@@ -39,8 +39,6 @@ url: /th/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full
 
 หากคุณมีทั้งหมดนี้แล้ว เราสามารถข้ามส่วน “ถ้าฉันไม่มี” ไปได้และเริ่มทำตามได้เลย
 
-![ภาพแผนผังการดาวน์โหลดโมเดลภาษา OCR](https://example.com/ocr-download-diagram.png "ภาพแสดงการดาวน์โหลดโมเดลภาษา OCR อัตโนมัติ")
-
 ## ขั้นตอนที่ 1 – ติดตั้ง Aspose.OCR ผ่าน NuGet
 
 ก่อนอื่นให้เพิ่มไลบรารี Aspose OCR ลงในโปรเจกต์ของคุณ เปิดเทอร์มินัลในโฟลเดอร์โซลูชันและรัน:

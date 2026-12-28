@@ -41,8 +41,6 @@ url: /el/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![πώς να εκτελέσετε OCR παράδειγμα](https://example.com/ocr-demo.png "πώς να εκτελέσετε OCR σε Python – εμφανιζόμενο αναγνωρισμένο κείμενο")  
-
 *Image alt text: πώς να εκτελέσετε OCR σε Python – δείγμα εξόδου*  
 
 ## Βήμα 1 – Ενεργοποίηση Δοκιμαστικής Άδειας (Χωρίς Διαδρομή Αρχείου)  

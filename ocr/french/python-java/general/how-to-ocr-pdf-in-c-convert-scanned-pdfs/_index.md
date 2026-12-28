@@ -198,5 +198,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **how
 Prochaines étapes ? Essayez d’enchaîner ce flux de travail avec un système de gestion documentaire, ou expérimentez avec différentes langues (`engine.Language = OcrLanguage.French;`). Vous pouvez également explorer le traitement par lots de plusieurs fichiers dans un dossier—il suffit de boucler sur les étapes avec une nouvelle instance `engine` à chaque fois.
 
 Bon codage, et que vos PDF soient toujours recherchables ! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")

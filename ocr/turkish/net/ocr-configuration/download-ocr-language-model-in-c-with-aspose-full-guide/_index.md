@@ -39,8 +39,6 @@ Bu öğreticide Aspose OCR for .NET kullanarak temiz, uçtan‑uca bir çözü
 
 Eğer bunlara sahipseniz, “eğer yoksa ne yaparım” kısmını atlayıp doğrudan başlayabiliriz.
 
-![OCR dil modeli indirme diyagramı](https://example.com/ocr-download-diagram.png "Otomatik OCR dil modeli indirme illüstrasyonu")
-
 ## Adım 1 – Aspose.OCR'ı NuGet Üzerinden Yükleyin
 
 Öncelikle Aspose OCR kütüphanesini projenize ekleyin. Çözüm klasörünüzde bir terminal açın ve şu komutu çalıştırın:

@@ -26,8 +26,6 @@ url: /zh-hant/python/general/how-to-delete-files-in-python-clear-model-cache-tut
 
 在本指南中，我們將示範一個簡潔、可直接執行的解決方案，不僅教導 **how to delete files**，還說明 **clear model cache**、**list directory files python**、**filter files by extension** 以及 **delete file python**，以安全、跨平台的方式執行。完成後，你將擁有一行程式碼可直接放入任何專案，並附上一些處理邊緣案例的技巧。
 
-![刪除檔案示意圖](https://example.com/clear-cache.png "在 Python 中刪除檔案")
-
 ## 如何在 Python 中刪除檔案 – 清除模型快取
 
 ### 本教學涵蓋內容

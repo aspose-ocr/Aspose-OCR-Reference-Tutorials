@@ -255,8 +255,6 @@ Give it a spin, tweak the DPI, swap language packs, or pipe the extracted text i
 
 Feel free to drop a comment if you hit any snags or want to share your own enhancements. Happy coding!  
 
-![Diagram toku vytváření prohledávatelného PDF](https://example.com/images/searchable-pdf-flow.png "Diagram toku vytváření prohledávatelného PDF")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

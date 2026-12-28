@@ -252,6 +252,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 ---
 
-![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "ดึงข้อความจาก TIFF ด้วย Python")
-
 *ข้อความแทนภาพ: ดึงข้อความจาก TIFF ด้วย Python*

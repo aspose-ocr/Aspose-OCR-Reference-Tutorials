@@ -235,5 +235,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 ลองทำดู ปรับตั้งค่าให้ตรงกับฮาร์ดแวร์ของคุณ แล้วให้ PDF ที่ค้นหาได้ทำงานหนักให้คุณเอง ขอให้เขียนโค้ดสนุก!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="แผนภาพการทำงานของการสร้าง PDF ที่ค้นหาได้"}

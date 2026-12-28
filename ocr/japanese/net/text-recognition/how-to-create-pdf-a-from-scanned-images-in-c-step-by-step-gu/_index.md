@@ -136,8 +136,6 @@ class Program
 }
 ```
 
-![スキャン画像から Aspose OCR を使用して PDF/A を作成する C# コード](https://example.com/placeholder-image.png "スキャン画像から Aspose OCR を使用して PDF/A を作成する C# コード")
-
 ### 期待される出力
 
 プログラムを実行すると確認メッセージが表示され、生成された `archived-document.pdf` は次の特性を持ちます：

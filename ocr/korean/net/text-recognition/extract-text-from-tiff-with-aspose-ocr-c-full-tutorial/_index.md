@@ -246,5 +246,3 @@ A: 물론 가능합니다. `Console.WriteLine`을 `StreamWriter`로 교체하고
 ---
 
 *즐거운 코딩 되세요! 문제가 발생하면 아래에 댓글을 남겨 주세요 – OCR 파이프라인을 미세 조정하는 데 최선을 다해 도와드리겠습니다.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

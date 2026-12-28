@@ -214,5 +214,3 @@ Neem de bovenstaande code, vervang de paden naar je eigen afbeeldingen, en begin
 Veel plezier met coderen, en voel je vrij om te experimenteren—OCR is verrassend vergevingsgezind zodra de engine correct is ingesteld!
 
 --- 
-
-![Diagram die offline OCR‑workflow toont – hoe OCR te gebruiken in een beveiligde omgeving](https://example.com/ocr-workflow.png "hoe OCR te gebruiken diagram")

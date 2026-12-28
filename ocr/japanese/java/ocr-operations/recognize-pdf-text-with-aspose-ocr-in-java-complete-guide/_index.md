@@ -37,8 +37,6 @@ url: /ja/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 
 以上です。重厚な OCR エンジンやネイティブバイナリは不要で、純粋な Java だけです。
 
-![スキャンされたページから Aspose OCR が pdf テキストを認識する様子を示す図](https://example.com/ocr-flow.png "スキャンされたページから Aspose OCR が pdf テキストを認識する様子を示す図")
-
 *Image alt text: スキャンされたページから Aspose OCR が pdf テキストを認識する様子を示す図.*
 
 ## ステップバイステップ実装

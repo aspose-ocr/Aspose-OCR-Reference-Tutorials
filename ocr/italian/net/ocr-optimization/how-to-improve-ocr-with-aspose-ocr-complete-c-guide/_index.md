@@ -42,8 +42,6 @@ In questo tutorial percorreremo un esempio pratico che mostra esattamente **come
 
 Nessun modello OCR aggiuntivo, nessuna API esterna—solo Aspose OCR e qualche riga di C#.
 
-![esempio di come migliorare l'OCR](https://example.com/placeholder.png "esempio di come migliorare l'OCR – dizionario personalizzato in azione")
-
 *Testo alternativo dell'immagine: “esempio di come migliorare l'OCR che mostra l'uso del dizionario personalizzato in Aspose OCR.”*
 
 ## Passo 1 – Configura il progetto e importa Aspose OCR

@@ -211,8 +211,6 @@ python automatic_language_detection_ocr.py
 
 ## Визуальный обзор
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* пример вывода автоматического определения языка, показывающий код обнаруженного языка и извлечённый многоязычный текст.
 
 ---

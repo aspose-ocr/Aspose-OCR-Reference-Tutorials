@@ -255,8 +255,6 @@ Deneyin, DPI’yi ayarlayın, dil paketlerini değiştirin veya çıkarılan met
 
 Herhangi bir sorunla karşılaşırsanız ya da kendi geliştirmelerinizi paylaşmak isterseniz yorum bırakın. İyi kodlamalar!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.

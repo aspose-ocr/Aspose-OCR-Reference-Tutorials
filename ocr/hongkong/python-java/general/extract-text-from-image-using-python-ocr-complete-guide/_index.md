@@ -186,8 +186,6 @@ Welcome to our multilingual brochure.
 
 隨意將 `multilang_page.png` 換成任何含有其他語言文字的圖片——得益於 **自動偵測語言 OCR**，腳本仍會回傳合理的語言標籤與對應文字。
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## 結論
 
 現在你已掌握 **如何從圖像中提取 OCR 文字**、如何啟用 **自動偵測語言 OCR**，以及如何以最少程式碼處理 **多語言圖像 OCR** 情境。只要建立 OCR 引擎實例、開啟自動語言偵測，並呼叫 `recognize_image`，就能可靠地取得語言標識與原始文字。

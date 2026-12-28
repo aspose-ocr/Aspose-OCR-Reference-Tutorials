@@ -187,8 +187,6 @@ Apa selanjutnya? Coba ganti whitelist dengan huruf kecil, bereksperimen dengan f
 
 Punya pertanyaan atau gambar aneh yang menolak bekerja? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.

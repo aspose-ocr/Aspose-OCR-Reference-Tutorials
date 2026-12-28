@@ -36,8 +36,6 @@ Pernah bertanya-tanya **bagaimana cara mengenali teks tulisan tangan** dalam fot
 
 Dalam tutorial ini kami akan membimbing Anda melalui contoh lengkap yang siap dijalankan yang menunjukkan secara tepat cara **mengubah foto tulisan tangan menjadi teks** menggunakan pustaka Python OCR yang populer. Tanpa referensi yang samar, hanya kode konkret, penjelasan, dan tip yang dapat Anda salin‑tempel hari ini.
 
-![ekstrak teks dari gambar tulisan tangan](https://example.com/placeholder-handwritten.jpg "ekstrak teks dari gambar tulisan tangan")
-
 ## Apa yang Anda Butuhkan
 
 Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut:

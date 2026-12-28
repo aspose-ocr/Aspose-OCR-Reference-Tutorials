@@ -220,8 +220,6 @@ class JsonResultDemo
 
 Unten finden Sie ein kurzes Diagramm, das den Datenfluss von Bilddatei → OCR‑Engine → JSON‑Ausgabe → Speicherung visualisiert. Es hilft, zu verstehen, wo jeder Schritt in einer größeren Pipeline liegt.
 
-![Diagramm zum OCR auf Bild Workflow](https://example.com/ocr-workflow.png "OCR auf Bild durchführen")
-
 *Alt‑Text: Diagramm, das zeigt, wie OCR auf Bild mit Aspose OCR durchgeführt, in JSON konvertiert und in einer Datei gespeichert wird.*
 
 ## Erweiterung des Beispiels

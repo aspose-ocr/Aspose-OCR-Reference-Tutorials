@@ -85,8 +85,6 @@ var imagePaths = new List<string>
 
 `YOUR_DIRECTORY` を実際のフォルダー パスに置き換えてください。動的に取得したい場合は `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` を使ってリストに流し込むこともできます。重要なのは、**PNG からテキストを抽出** するには正しいファイル名をキューに渡すだけという点です。
 
-![バッチ OCR ワークフロー](https://example.com/placeholder.png "PNG ファイルのコレクションに対してバッチ OCR を実行するフローを示す図")
-
 *画像代替テキスト: バッチ OCR ワークフロー図*
 
 ## C# OCR チュートリアル – 認識キューの設定

@@ -187,8 +187,6 @@ O que vem a seguir? Experimente trocar a whitelist por letras minúsculas, exper
 
 Tem perguntas ou uma imagem estranha que se recusa a cooperar? Deixe um comentário abaixo, e feliz codificação! 
 
-![Diagrama ilustrando as etapas para executar OCR em imagem usando Python](https://example.com/ocr-flow.png "Diagrama mostrando como executar OCR em imagem com um motor OCR Python")
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.

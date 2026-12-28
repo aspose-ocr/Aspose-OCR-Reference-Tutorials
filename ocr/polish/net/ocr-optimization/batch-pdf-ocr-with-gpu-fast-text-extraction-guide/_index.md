@@ -216,8 +216,6 @@ dotnet run
 
 Powinieneś zobaczyć liczbę znaków oraz wygenerowane pliki `.txt` pojawiające się obok każdego PDF.
 
-![Diagram przetwarzania Batch PDF OCR z GPU](https://example.com/image.png "Batch PDF OCR z GPU")
-
 *Tekst alternatywny obrazu: **Batch PDF OCR z GPU** diagram przetwarzania pokazujący PDF → GPU OCR → Wyjście tekstu.*
 
 ## Kolejne kroki i powiązane tematy

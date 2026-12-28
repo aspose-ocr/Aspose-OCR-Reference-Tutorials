@@ -209,8 +209,6 @@ python automatic_language_detection_ocr.py
 
 ## 시각적 개요
 
-![감지된 언어 코드와 추출된 다국어 텍스트를 보여주는 자동 언어 감지 예시 출력](https://example.com/auto-lang-detect.png "자동 언어 감지")
-
 *Alt text:* 감지된 언어 코드와 추출된 다국어 텍스트를 보여주는 자동 언어 감지 예시 출력.
 
 ---

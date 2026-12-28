@@ -49,8 +49,6 @@ Das war’s. Keine zusätzlichen OCR‑Engines, keine nativen DLLs, nur ein einz
 
 Im Folgenden zerlegen wir den Prozess in logische Schritte. Jeder Schritt hat eine klare Überschrift, ein Code‑Snippet und einen kurzen „Warum“-Absatz, damit Sie die Begründung hinter dem Aufruf verstehen.
 
-![Beispiel für Bildentzerrung](https://example.com/deskew-demo.png "Bildentzerrung")
-
 ---
 
 ### Schritt 1: OCR‑Engine einrichten

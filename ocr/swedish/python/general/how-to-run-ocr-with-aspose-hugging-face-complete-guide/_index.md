@@ -37,8 +37,6 @@ Good news: den här handledningen visar dig en färdig‑till‑körning‑lösn
 
 Det är allt—inga extra binärer, ingen manuell modellhantering. Låt oss dyka in.
 
-![exempel på hur man kör OCR](https://example.com/ocr-demo.png "exempel på hur man kör OCR")
-
 ## Steg 1: Importera Aspose OCR-klasser & konfigurera miljön
 
 We start by pulling the necessary classes from the Aspose OCR library. Importing everything up front keeps the script tidy and makes it easy to spot missing dependencies.

@@ -250,6 +250,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 ---
 
-![从 TIFF 文件到提取文本的 OCR 流程图](https://example.com/placeholder-image.png "使用 Python 提取 TIFF 文本")
-
 *图片替代文字：使用 Python 提取 TIFF 文本的 OCR 流程图*

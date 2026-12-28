@@ -68,8 +68,6 @@ PDF を **テキストに変換** したいと考えたことはありません�
 
 重い GUI ツールや手作業のコピーは不要です。CI パイプラインやデスクトップユーティリティにそのまま組み込める純粋なコードだけです。
 
-![Python OCR で PDF をテキストに変換](https://example.com/images/convert-pdf-to-text.png "Python OCR で PDF をテキストに変換")
-
 ## 前提条件
 
 作業を始める前に以下を用意してください。

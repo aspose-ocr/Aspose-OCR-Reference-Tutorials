@@ -233,5 +233,3 @@ Ta koden ovan, byt ut dina egna bildsökvägar och börja bygga funktioner som s
 Lycka till med kodandet, och experimentera gärna – OCR är förvånansvärt förlåtande när motorn väl är korrekt konfigurerad!
 
 --- 
-
-![Diagram som visar offline OCR‑arbetsflöde – hur man använder OCR i en säker miljö](https://example.com/ocr-workflow.png "hur man använder OCR‑diagram")

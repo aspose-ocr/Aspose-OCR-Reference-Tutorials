@@ -207,8 +207,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Abaixo está uma ilustração de espaço reservado mostrando a imagem original inclinada à esquerda e a versão desinclinada e denoizada à direita.
 
-![Como desinclinar imagem – antes e depois do processamento](https://example.com/deskew-before-after.png "exemplo de como desinclinar imagem")
-
 *Texto alternativo:* como desinclinar imagem – comparação visual da original vs. imagem processada.
 
 ## Conclusão

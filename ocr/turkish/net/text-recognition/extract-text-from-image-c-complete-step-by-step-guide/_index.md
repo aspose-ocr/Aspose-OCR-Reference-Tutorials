@@ -41,8 +41,6 @@ Bu öğreticide Aspose.OCR kütüphanesini kullanarak pratik bir çözüm üzeri
 
 **Önkoşullar** – .NET 6 veya üzeri, Visual Studio 2022 (veya tercih ettiğiniz herhangi bir editör) ve işlemek istediğiniz bir görüntü dosyasına ihtiyacınız var. Önceden OCR deneyimi gerekli değil.
 
-![görüntüden metin çıkarma c# örneği](https://example.com/placeholder.png "görüntüden metin çıkarma c# ekran görüntüsü")
-
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 
 Kod yazmaya başlamadan önce ilk yapmanız gereken, Aspose OCR kütüphanesini projenize eklemektir. Paket, tüm yerel modelleri içinde barındırır ve size temiz bir C# API’si sunar.

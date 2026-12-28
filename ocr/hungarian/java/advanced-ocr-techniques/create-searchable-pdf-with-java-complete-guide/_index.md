@@ -191,7 +191,6 @@ Ez a kis változtatás drámaian csökkentheti a feldolgozási időt nagy szerz�
 
 Az alábbi egyszerű diagram mutatja a folyamatot a beolvasott PDF-től a kereshető PDF-ig. Az alt szöveg tartalmazza az elsődleges kulcsszót, segítve a keresőmotorokat és az AI modelleket a kép kontextusának megértésében.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Teljes működő példa (másolás-beillesztés kész)

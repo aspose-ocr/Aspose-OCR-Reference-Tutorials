@@ -168,8 +168,6 @@ Nyní, když jste zvládli **rozpoznat textový obrázek** a **extrahovat text z
 
 Máte další otázky ohledně OCR, akcelerace GPU nebo funkcí Aspose? Neváhejte zanechat komentář nebo prozkoumat oficiální dokumentaci Aspose OCR pro podrobnější možnosti přizpůsobení. Šťastné kódování! 🚀
 
-![jak použít OCR diagram](https://example.com/images/ocr-gpu-diagram.png "jak použít OCR diagram")
-
 ---
 
 **Poslední aktualizace:** 2026-09-18  

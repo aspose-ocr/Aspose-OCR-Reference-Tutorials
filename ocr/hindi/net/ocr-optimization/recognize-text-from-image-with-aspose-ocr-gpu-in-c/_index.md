@@ -197,5 +197,3 @@ foreach (var pageResult in pages)
 आगे, आप OCR आउटपुट का **पोस्ट‑प्रोसेसिंग** (स्पेल‑चेकिंग, इनवॉइस नंबरों के लिए रेगेक्स एक्सट्रैक्शन आदि) देख सकते हैं या परिणाम को सर्चेबल आर्काइव्स के लिए डेटाबेस में इंटीग्रेट कर सकते हैं। यदि आप अन्य फ़ॉर्मैट्स के बारे में जिज्ञासु हैं, तो उसी पाइपलाइन में JPEG या PNG फ़ीड करने की कोशिश करें—API फ़ॉर्मैट‑अज्ञेय है।  
 
 GPU चयन, भाषा पैक्स, या इसे रोज़ाना सैकड़ों पेज तक स्केल करने के बारे में प्रश्न हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "Aspose OCR GPU इंजन का उपयोग करके इमेज से टेक्स्ट पहचानें")

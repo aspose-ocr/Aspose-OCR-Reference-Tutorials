@@ -215,8 +215,6 @@ System.out.println("Text saved to " + outputPath);
 
 有问题或遇到顽固的图像无法识别？在下方留言吧，祝编码愉快！
 
-![显示从图像文件 → InputStream → OcrEngine → 文本输出的流程图 – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text 流程图")
-
 ## 接下来该学习什么？
 
 以下教程紧密围绕本指南中展示的技术，提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。

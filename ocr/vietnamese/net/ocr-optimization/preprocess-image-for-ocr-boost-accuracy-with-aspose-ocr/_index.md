@@ -136,8 +136,6 @@ Thank you for your business!
 
 Nếu văn bản trông rối mắt, hãy kiểm tra lại độ phân giải của bản quét gốc (300 dpi là mức cơ bản tốt) và cân nhắc điều chỉnh độ mạnh của `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *Hình ảnh trên minh họa góc nhìn trước‑và‑sau của một trang quét sau khi áp dụng ba bộ lọc.*
 
 ## Mẹo bổ sung để Loại bỏ Nhiễu khỏi Tệp Quét

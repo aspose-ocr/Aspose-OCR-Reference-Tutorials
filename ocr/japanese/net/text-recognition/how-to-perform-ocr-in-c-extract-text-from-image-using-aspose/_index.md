@@ -189,5 +189,3 @@ namespace AsposeOcrDemo
 次は何をしますか？ 英語モデルを別の言語に置き換えてみる、異なる画像形式で実験する、あるいは JSON ペイロードを検索インデックスに統合するなど、可能性は無限です。この構成要素があれば、どんなテキスト抽出課題にも挑む準備が整いました。
 
 Happy coding, and may your OCR results be ever accurate! 
-
-![Aspose OCR ライブラリを使用した C# での OCR 実行を示す図](https://example.com/ocr-diagram.png)

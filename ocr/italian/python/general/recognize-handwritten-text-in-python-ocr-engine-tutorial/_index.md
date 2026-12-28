@@ -149,8 +149,6 @@ Se stai elaborando centinaia di note in batch, chiama `ocr_engine.dispose()` al 
 
 ## Riepilogo visivo rapido
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *L'immagine sopra mostra una tipica nota scritta a mano che il nostro script può trasformare in testo semplice.*
 
 ## Esempio completo funzionante (script a file unico)

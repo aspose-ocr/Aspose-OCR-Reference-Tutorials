@@ -60,8 +60,6 @@ Wir decken alles ab – von der Installation des NuGet‑Pakets bis hin zum Umga
 
 Das war’s – keine zusätzlichen DLLs, keine externen Dienste, nur reines C#.
 
-![Beispiel für das Erkennen von Text aus einem Bild](https://example.com/ocr-screenshot.png "Beispiel für das Erkennen von Text aus einem Bild")
-
 *(Der Screenshot zeigt die Konsolenausgabe nach dem Erkennen eines Beispiel‑JPGs.)*
 
 ## Schritt 1: Aspose OCR via NuGet installieren

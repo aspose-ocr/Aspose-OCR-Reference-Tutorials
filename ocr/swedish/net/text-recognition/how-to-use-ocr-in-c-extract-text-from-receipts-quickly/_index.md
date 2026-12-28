@@ -49,8 +49,6 @@ När du är klar har du ett självständigt program som extraherar texten från 
 
 Om du redan har dem, toppen – låt oss dyka ner.
 
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
-
 ## Steg 1: Installera Aspose.OCR och skapa ett nytt projekt
 
 Först och främst: du behöver biblioteket som faktiskt gör det tunga arbetet. Öppna en terminal i din projektmapp och kör:

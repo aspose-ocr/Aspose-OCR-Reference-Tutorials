@@ -164,8 +164,6 @@ Teraz, gdy opanowałeś **rozpoznawanie tekstu na obrazie** i **wyodrębnianie t
 
 Masz więcej pytań dotyczących OCR, przyspieszenia GPU lub funkcji Aspose? Śmiało zostaw komentarz lub zapoznaj się z oficjalną dokumentacją Aspose OCR, aby poznać bardziej zaawansowane opcje konfiguracji. Szczęśliwego kodowania! 🚀
 
-![diagram jak używać OCR](https://example.com/images/ocr-gpu-diagram.png "diagram jak używać OCR")
-
 ---
 
 **Ostatnia aktualizacja:** 2026-09-18  

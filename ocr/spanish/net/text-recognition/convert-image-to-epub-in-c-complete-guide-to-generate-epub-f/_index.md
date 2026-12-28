@@ -40,8 +40,6 @@ Sin herramientas externas, sin copiar‑pegar manualmente, solo unas cuantas lí
 
 > **Consejo profesional:** Mantén tus imágenes por debajo de 5 MB cada una; Aspose OCR maneja archivos más grandes, pero el uso de memoria aumenta rápidamente.
 
-![Flujo de trabajo para convertir imagen a ePub usando Aspose OCR](https://example.com/workflow.png "Flujo de trabajo para convertir imagen a ePub usando Aspose OCR")
-
 *Alt text: Flujo de trabajo para convertir imagen a ePub usando Aspose OCR*
 
 ## Paso 1 – Configurar el Motor OCR (Por Qué Importa)

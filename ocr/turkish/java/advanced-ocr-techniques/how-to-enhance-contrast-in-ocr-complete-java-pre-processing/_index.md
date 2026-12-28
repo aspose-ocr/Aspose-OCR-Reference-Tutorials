@@ -152,8 +152,6 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *If you run the code on your own image, you’ll notice the same dramatic lift in legibility.*
 
 ---

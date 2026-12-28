@@ -199,5 +199,3 @@ Ahora tienes una solución completa, de extremo a extremo, para **reconocer text
 A continuación, quizás quieras explorar el **post‑procesamiento** de la salida OCR (corrección ortográfica, extracción con expresiones regulares de números de factura, etc.) o integrar el resultado en una base de datos para archivos buscables. Si tienes curiosidad por otros formatos, prueba alimentar un JPEG o PNG al mismo pipeline; la API es independiente del formato.  
 
 ¿Tienes preguntas sobre la selección de GPU, paquetes de idioma o escalar esto a cientos de páginas al día? Deja un comentario abajo, ¡y feliz codificación!  
-
-![Diagrama que ilustra la canalización OCR donde un TIFF de alta resolución se alimenta al motor GPU, produciendo salida de texto reconocido – reconocer texto de imagen](https://example.com/ocr-pipeline.png "reconocer texto de imagen usando el motor GPU de Aspose OCR")

@@ -159,8 +159,6 @@ Wenn Sie wissen, dass der Großteil Ihrer Arbeit PDFs sind, können Sie dafür m
 
 ## Visueller Überblick (optional)
 
-![Diagramm zum Batch-OCR-Workflow](https://example.com/ocr-workflow.png "Diagramm zum Batch-OCR-Workflow")
-
 *Das Diagramm veranschaulicht den Ablauf von Dateierkennung → Batch‑Erstellung → parallele Ausführung → Ergebnisaggregation.*
 
 ## Vollständiges Skript zum Kopieren & Einfügen

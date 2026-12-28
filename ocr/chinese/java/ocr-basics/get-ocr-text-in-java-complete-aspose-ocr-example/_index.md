@@ -64,8 +64,6 @@ url: /zh/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 
 如果您需要从扫描文档中 **获取 OCR 文本**，并且想了解在 Java 项目中 **如何使用 OCR**，那么您来对地方了。无论是自动化发票处理、从多语言收据中提取数据，还是将手写表单转换为可搜索的文本，第一步都是将图像转换为可编辑的字符。本教程演示了一个使用 Aspose OCR for Java 构建的 **java OCR 示例**，展示如何 **加载图像 OCR**、配置语言设置，并通过几行代码 **提取扫描图像文本** 数据。
 
-![使用 Aspose OCR Java 从图像获取 OCR 文本的流程图](https://example.com/ocr-flowchart.png "获取 OCR 文本流程图")
-
 ## 快速答案
 - **什么库最适合 Java OCR？** Aspose OCR for Java 提供开箱即用的高精度、多语言支持。  
 - **需要多少行代码？** 大约 10 行代码即可加载图像、运行引擎并打印结果。  

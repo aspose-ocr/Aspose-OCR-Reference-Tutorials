@@ -48,8 +48,6 @@ If you’ve ever tried a vanilla OCR engine and got gibberish on handwritten not
 
 ---
 
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
-
 *Image alt text: how to run OCR workflow diagram*
 
 ---

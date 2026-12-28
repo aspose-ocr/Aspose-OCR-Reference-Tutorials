@@ -213,4 +213,3 @@ Prochaines étapes ? Essayez de remplacer `DenoiseFilter` par `GaussianBlurFil
 Bon codage, et que vos résultats OCR soient d'une clarté cristalline !  
 
 *Image illustrant le pipeline de prétraitement*  
-![flux de travail du prétraitement OCR d'image](https://example.com/ocr-workflow.png "flux de travail du prétraitement OCR d'image")

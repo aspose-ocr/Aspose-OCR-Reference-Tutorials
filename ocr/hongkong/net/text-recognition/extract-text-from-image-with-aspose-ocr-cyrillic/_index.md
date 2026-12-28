@@ -189,8 +189,6 @@ public static class CyrillicOcrDemo
 
 在 `Main()` 中呼叫 `CyrillicOcrDemo.RecognizeCyrillic();`，即可在主控台看到抽取出的西里爾字元。
 
-![從圖像提取文字範例](https://example.com/ocr-screenshot.png "使用 Aspose OCR 從圖像提取文字的螢幕截圖")
-
 *圖片替代文字： “使用 Aspose OCR 從圖像提取文字的螢幕截圖”* – 這符合主要關鍵字的圖片替代文字需求。
 
 ## 處理常見邊緣案例

@@ -252,6 +252,4 @@ Si buscas **convertir TIFF a texto** en una canalización de producción, consid
 
 ---
 
-![Diagrama que muestra el flujo OCR desde archivo TIFF hasta texto extraído](https://example.com/placeholder-image.png "Extraer texto de TIFF usando Python")
-
 *Texto alternativo de la imagen: Diagrama que muestra el flujo OCR desde archivo TIFF hasta texto extraído*

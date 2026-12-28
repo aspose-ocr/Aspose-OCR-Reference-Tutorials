@@ -198,8 +198,6 @@ Chacune de ces idées s'appuie sur les concepts de base de **ocr image to pdf**,
 
 ---
 
-![Diagramme montrant le flux de l'image numérisée → moteur OCR → PDF/A‑2b avec polices incorporées](https://example.com/flow-diagram.png "flux de travail create searchable pdf")
-
 *Texte alternatif de l'image : diagramme du flux de travail create searchable pdf illustrant l'OCR, l'incorporation des polices et la sortie PDF/A‑2b.*
 
 ### TL;DR

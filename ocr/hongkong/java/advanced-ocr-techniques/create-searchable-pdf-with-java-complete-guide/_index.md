@@ -181,7 +181,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ## 視覺概覽
 以下為簡易示意圖，說明從掃描 PDF 到可搜尋 PDF 的流程。替代文字包含主要關鍵字，有助搜尋引擎與 AI 模型了解圖像內容。
 
-![建立可搜尋 PDF 範例](https://example.com/images/create-searchable-pdf.png "建立可搜尋 PDF 工作流程")
 [建立可搜尋 PDF 範例](https://example.com/images/create-searchable-pdf.png "建立可搜尋 PDF 工作流程")
 
 ## 完整可執行範例（可直接複製貼上）

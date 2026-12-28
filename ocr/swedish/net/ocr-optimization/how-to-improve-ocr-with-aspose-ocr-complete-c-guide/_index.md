@@ -40,8 +40,6 @@ I den här handledningen går vi igenom ett praktiskt exempel som visar exakt **
 
 Inga extra OCR‑modeller, inga externa API:er – bara Aspose OCR och några rader C#.
 
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
-
 *Bildtext: “how to improve OCR example showing custom dictionary usage in Aspose OCR.”*
 
 ## Steg 1 – Skapa projektet och importera Aspose OCR

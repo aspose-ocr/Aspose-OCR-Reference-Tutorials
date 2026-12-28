@@ -249,5 +249,3 @@ Semua ekstensi ini kembali ke ide utama **ekstrak teks dari TIFF** secara efisie
 ---  
 
 *Selamat coding! Jika Anda menemukan hal aneh, tinggalkan komentar di bawah – saya akan berusaha membantu Anda menyempurnakan pipeline OCR.*  
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

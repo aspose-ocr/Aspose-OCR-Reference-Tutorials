@@ -168,8 +168,6 @@ Miután elsajátítottad a **szöveges kép** felismerését és a **szöveg kin
 
 Van még kérdésed az OCR‑ről, a GPU gyorsításról vagy az Aspose funkciókról? Nyugodtan hagyj megjegyzést, vagy böngészd a hivatalos Aspose OCR dokumentációt a mélyebb testreszabási lehetőségekért. Boldog kódolást! 🚀
 
-![hogyan használjunk OCR diagramot](https://example.com/images/ocr-gpu-diagram.png "hogyan használjunk OCR diagramot")
-
 ---
 
 **Legutóbb frissítve:** 2026-09-18  

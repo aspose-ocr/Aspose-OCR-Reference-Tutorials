@@ -58,8 +58,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="diagramme de mesure du temps d'inférence"}
-
 ## Étape 1 : Charger le modèle GGUF – Configurer le modèle HuggingFace
 
 La première chose dont vous avez besoin est un objet de configuration approprié qui indique à Aspose AI où récupérer le modèle et comment le traiter. C'est ici que nous **chargeons un modèle GGUF** et **configurons les paramètres du modèle huggingface**.

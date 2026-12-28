@@ -156,8 +156,6 @@ Batch result:
 
 ## 視覺概覽（可選）
 
-![批量 OCR 工作流程圖](https://example.com/ocr-workflow.png "批量 OCR 工作流程")
-
 *此圖示說明了從檔案發現 → 批次建立 → 平行執行 → 結果彙總的流程。*
 
 ## 完整腳本，直接複製貼上

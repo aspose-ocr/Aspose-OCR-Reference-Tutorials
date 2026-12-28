@@ -164,8 +164,6 @@ De eigenschap `Binary` bevat de ruwe PDF‑bytes. Je kunt ze ook direct streamen
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *Afbeeldings‑alt‑tekst: Diagram dat de OCR‑conversiestroom toont om een doorzoekbare PDF te maken, waarbij een gescande PDF wordt omgezet in een doorzoekbare PDF.*
 
 ---

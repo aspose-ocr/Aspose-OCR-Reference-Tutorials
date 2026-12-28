@@ -197,8 +197,6 @@ class Program
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Image alt text: create searchable pdf workflow diagram illustrating OCR, font embedding, and PDF/A‑2b output.*
 
 ---

@@ -210,5 +210,3 @@ Abbiamo appena mostrato un flusso pulito di **batch OCR images** che **extracts 
 Pronto per il passo successivo? Prova a cambiare la lingua in francese, aggiungi la conversione PDF‑to‑image o salva il testo OCR in un database. Il modello rimane lo stesso: inizializza una volta, fornisci una lista e lascia che Aspose faccia il lavoro pesante in parallelo.
 
 Hai domande o vuoi condividere le tue modifiche? Lascia un commento qui sotto, e buona programmazione! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

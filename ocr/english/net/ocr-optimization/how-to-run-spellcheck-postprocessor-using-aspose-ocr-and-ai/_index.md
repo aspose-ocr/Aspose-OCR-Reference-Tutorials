@@ -77,8 +77,6 @@ Before you start, make sure you have:
 
 You will finish with a runnable console application that prints the corrected OCR text to the console.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram showing how to run spellcheck postprocessor on OCR results using Aspose OCR"}
-
 ## Step 1: Install required NuGet packages
 
 Open your project folder in a terminal and execute:

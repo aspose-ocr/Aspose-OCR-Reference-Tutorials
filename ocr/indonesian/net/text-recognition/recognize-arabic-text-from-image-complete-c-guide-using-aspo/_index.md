@@ -78,8 +78,6 @@ Dalam tutorial ini kami akan menunjukkan secara tepat cara **recognize arabic te
 
 Tidak diperlukan pengalaman sebelumnya dengan OCR; cukup pemahaman dasar tentang C# dan lingkungan pengembangan .NET (Visual Studio, Rider, atau CLI). Mari kita mulai.
 
-![recognize arabic text from image using Aspose OCR](https://example.com/images/arabic-ocr.png "recognize arabic text from image using Aspose OCR")
-
 ## Prasyarat
 
 | Requirement | Reason |

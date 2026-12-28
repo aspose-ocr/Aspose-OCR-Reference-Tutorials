@@ -191,7 +191,6 @@ Essa pequena mudança pode reduzir drasticamente o tempo de processamento para c
 
 Abaixo está um diagrama simples mostrando o fluxo de um PDF escaneado para um PDF pesquisável. O texto alternativo inclui a palavra‑chave principal, ajudando tanto os mecanismos de busca quanto os modelos de IA a entender o contexto da imagem.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Exemplo completo funcional (pronto para copiar‑colar)

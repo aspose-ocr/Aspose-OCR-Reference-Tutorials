@@ -63,8 +63,6 @@ Bu kılavuzun sonunda bir Java programına sahip olacaksınız ki:
 
 Harici hizmet yok, gizli bir sihir yok—sadece bugün çalıştırabileceğiniz saf Java kodu.
 
-![Paralel OCR işleme mimarisinin diyagramı](https://example.com/parallel-ocr-diagram.png "Paralel OCR işleme mimarisi diyagramı")
-
 *Alt metin: Paralel OCR işleme mimarisi diyagramı, bir TIFF görüntüsünün sayfalarını işleyen birden fazla iş parçacığını gösterir.*
 
 ## Ön Koşullar

@@ -217,5 +217,3 @@ Artık **GPU‑hızlandırmalı OCR** boru hattı kullanarak **görüntüden met
 Sonraki adımlar? Bu kodu bir PDF oluşturucu ile zincirleyerek aranabilir PDF'ler üretin ya da çıkarılan metinleri doğal dil işleme (NLP) hattına besleyin. Ayrıca, GPU'suz ortamlara uyum sağlamak için `GpuMode.Auto` ile deneyler yapabilirsiniz.
 
 Keyifli kodlamalar ve OCR işlemlerinizin ışık hızında çalışması dileğiyle!
-
-![görüntüden metin tanıma örneği](https://example.com/ocr-demo.png "GPU‑hızlandırmalı OCR ile görüntüden metin tanıma")

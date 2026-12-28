@@ -49,8 +49,6 @@ Ha már próbáltál egy alap OCR motorral, és csak érthetetlen szöveget kapt
 
 ---
 
-![hogyan futtassunk OCR diagram](https://example.com/ocr-workflow.png "hogyan futtassunk OCR")
-
 *Image alt text: hogyan futtassunk OCR munkafolyamat diagram*
 
 ---

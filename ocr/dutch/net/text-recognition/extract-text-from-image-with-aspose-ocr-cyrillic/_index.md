@@ -195,8 +195,6 @@ public static class CyrillicOcrDemo
 
 Roep `CyrillicOcrDemo.RecognizeCyrillic();` aan vanuit `Main()` en je zou de geëxtraheerde Cyrillische tekens in de console moeten zien.
 
-![Tekst uit afbeelding extraheren voorbeeld](https://example.com/ocr-screenshot.png "Screenshot die laat zien hoe tekst uit afbeelding wordt geëxtraheerd met Aspose OCR")
-
 *Afbeeldingsalt‑tekst: “Screenshot die laat zien hoe tekst uit afbeelding wordt geëxtraheerd met Aspose OCR”* – dit voldoet aan de alt‑vereiste voor het primaire zoekwoord.
 
 ## Veelvoorkomende randgevallen afhandelen

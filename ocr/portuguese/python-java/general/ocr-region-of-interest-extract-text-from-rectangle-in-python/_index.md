@@ -220,8 +220,6 @@ Agora que você dominou o básico, considere estender o fluxo: adicione leitura 
 
 Se encontrar algum problema, deixe um comentário abaixo — boa extração de OCR!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## O que Você Deve Aprender a Seguir?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

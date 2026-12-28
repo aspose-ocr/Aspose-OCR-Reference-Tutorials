@@ -237,8 +237,6 @@ mixed-ocr-demo/
 
 Umieszczenie całej struktury projektu w artykule ułatwia czytelnikom skopiowanie układu do własnego IDE i natychmiastowe uruchomienie.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Tekst alternatywny obrazu:* wynik przykładu OCR wielojęzycznego – pokazuje wyodrębniony tekst po angielsku i malajalamie z tego samego zdjęcia.
 
 ## Podsumowanie i kolejne kroki

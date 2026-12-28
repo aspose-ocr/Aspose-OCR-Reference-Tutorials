@@ -81,8 +81,6 @@ Sebelum memulai, pastikan Anda memiliki:
 
 Anda akan selesai dengan aplikasi konsol yang dapat dijalankan dan mencetak teks OCR yang telah diperbaiki ke konsol.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram yang menunjukkan cara menjalankan postprocessor pemeriksaan ejaan pada hasil OCR menggunakan Aspose OCR"}
-
 ## Langkah 1: Instal paket NuGet yang diperlukan
 
 Buka folder proyek Anda di terminal dan jalankan:

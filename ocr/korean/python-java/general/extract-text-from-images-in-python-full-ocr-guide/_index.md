@@ -70,8 +70,6 @@ url: /ko/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 
 그게 전부입니다—무거운 의존성도, GPU도 필요 없고 순수 Python만 있으면 됩니다.
 
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
-
 *대체 텍스트: extract text from images demo screenshot*
 
 ## Step 1 – OCR 엔진 설정하기 (Primary Keyword in Action)

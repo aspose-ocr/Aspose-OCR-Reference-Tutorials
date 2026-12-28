@@ -136,8 +136,6 @@ Thank you for your business!
 
 Om texten ser förvrängd ut, dubbelkolla den ursprungliga skanningens upplösning (300 dpi är en bra baslinje) och överväg att justera `DenoiseFilter`‑styrkan.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *Bilden ovan illustrerar en före‑och‑efter‑vy av en skannad sida efter att de tre filtren har tillämpats.*
 
 ## Ytterligare tips för att ta bort brus från skanningsfiler

@@ -77,8 +77,6 @@ url: /th/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 
 คุณจะได้แอปพลิเคชันคอนโซลที่สามารถรันได้ซึ่งพิมพ์ข้อความ OCR ที่แก้ไขแล้วลงคอนโซล
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="แผนภาพแสดงวิธีการเรียกใช้ postprocessor ตรวจสอบการสะกดบนผลลัพธ์ OCR ด้วย Aspose OCR"}
-
 ## ขั้นตอนที่ 1: ติดตั้งแพ็กเกจ NuGet ที่จำเป็น
 
 เปิดโฟลเดอร์โปรเจกต์ของคุณในเทอร์มินัลและรันคำสั่ง:

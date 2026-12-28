@@ -39,8 +39,6 @@ Dlaczego to ważne? Ponieważ współczynniki pewności pozwalają automatycznie
 
 ---
 
-![Wyodrębnianie tekstu z PDF przy użyciu Aspose OCR](https://example.com/placeholder-image.jpg "wyodrębnianie tekstu z pdf")
-
 *Tekst alternatywny obrazu: „wyodrębnianie tekstu z pdf przy użyciu silnika Aspose OCR w Pythonie”*
 
 ## Krok 1 – Instalacja i import Aspose OCR

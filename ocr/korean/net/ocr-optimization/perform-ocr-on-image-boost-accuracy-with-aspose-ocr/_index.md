@@ -166,8 +166,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 아래는 전처리 전후를 간단히 보여주는 예시입니다(실제 결과는 다를 수 있습니다).
 
-![Perform OCR on Image result](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Alt text:* “이미지에서 OCR 수행 – 원본 잡음 스캔과 전처리된 버전 비교”.
 
 ---

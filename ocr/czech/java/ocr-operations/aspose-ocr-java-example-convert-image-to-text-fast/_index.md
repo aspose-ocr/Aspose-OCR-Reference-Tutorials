@@ -217,5 +217,3 @@ Nyní máte **kompletní aspose ocr java example**, který ukazuje, jak **přev�
 Co dál? Zkuste změnit kód jazyka na `"en"` pro angličtinu, experimentujte s různými formáty obrázků nebo zkombinujte Aspose OCR s PDF knihovnou, abyste získali text přímo ze skenovaných dokumentů. Možnosti jsou neomezené a s tímto základem jste připraveni vytvořit robustní OCR pipeline v Javě připravenou pro produkci.
 
 Máte otázky nebo obtížný obrázek, který ne spolupracuje? Zanechte komentář níže — šťastné kódování!  
-
-![aspose ocr java example výstup](https://example.com/placeholder.png "Snímek obrazovky výstupu konzole zobrazující ukrajinský text")

@@ -216,8 +216,6 @@ Ezek a finomhangolások biztosítják, hogy a **extract text from image** megbí
 
 ## Visual Result
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *A fenti képernyőkép egy PDF‑et mutat, ahol a kép látható, de a szövegréteg kereshető.*
 
 ## Conclusion

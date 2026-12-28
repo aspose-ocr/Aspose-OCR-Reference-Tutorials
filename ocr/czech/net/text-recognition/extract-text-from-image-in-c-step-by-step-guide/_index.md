@@ -58,8 +58,6 @@ Z vysoké úrovně proces vypadá takto:
 
 Níže je rychlý diagram, který ilustruje tok dat:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extrahovat text z obrázku pomocí Aspose OCR v C#"}
-
 *Diagram je pouze ilustrativní; kód provádí těžkou práci.*
 
 ## Extrahování textu z obrázku – základní pojmy

@@ -197,8 +197,6 @@ Powinieneś zobaczyć kod języka, po którym następuje wyodrębniony tekst, ta
 
 ## Przegląd wizualny
 
-![przykładowy wynik automatycznego wykrywania języka](https://example.com/auto-lang-detect.png "automatyczne wykrywanie języka")
-
 *Alt text:* przykładowy wynik automatycznego wykrywania języka pokazujący wykryty kod języka i wyodrębniony wielojęzyczny tekst.
 
 ## Zakończenie

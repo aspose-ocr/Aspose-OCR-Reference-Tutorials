@@ -159,8 +159,6 @@ Batch result:
 
 ## Οπτική Επισκόπηση (προαιρετικό)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Το διάγραμμα απεικονίζει τη ροή από την ανακάλυψη αρχείων → δημιουργία batch → παράλληλη εκτέλεση → συγκέντρωση αποτελεσμάτων.*
 
 ## Πλήρες Script που Μπορείτε να Αντιγράψετε‑Κολλήσετε

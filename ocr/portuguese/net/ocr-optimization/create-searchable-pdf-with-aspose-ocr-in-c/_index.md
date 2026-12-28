@@ -222,8 +222,6 @@ Este trecho comprova que você realmente **converte pdf para pesquisável**, nã
 
 ## Exemplo de imagem
 
-![Exemplo de saída de PDF pesquisável](https://example.com/images/searchable-pdf.png "Criar PDF pesquisável usando Aspose OCR")
-
 *Texto alternativo:* **exemplo de criar pdf pesquisável** mostrando antes (escaneado) e depois (pesquisável).
 
 ---

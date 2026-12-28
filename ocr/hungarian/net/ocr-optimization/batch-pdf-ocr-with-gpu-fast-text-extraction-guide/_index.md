@@ -220,8 +220,6 @@ dotnet run
 
 A karakterek számát és a generált `.txt` fájlokat a PDF‑ek mellett kell látnod.
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *Kép alt szöveg: **Batch PDF OCR GPU-val** feldolgozási diagram, amely a PDF → GPU OCR → Szöveg kimenetet mutatja.*
 
 ## Következő lépések és kapcsolódó témák

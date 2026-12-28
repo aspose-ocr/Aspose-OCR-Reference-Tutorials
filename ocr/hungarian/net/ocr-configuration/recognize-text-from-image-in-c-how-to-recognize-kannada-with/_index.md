@@ -193,8 +193,6 @@ A `result.Confidence` kiírásával is megtekintheted a bizalmi értékeket, ha 
 
 Alább egy gyors pillanatkép a konzolkimenetről, amelyet egy sikeres futtatás után látnod kell.
 
-![szövegfelismerés képről kimenet](https://example.com/ocr-output.png "szövegfelismerés képről példa")
-
 *A kép a konzolon megjelenő felismert Kannada sztringet mutatja.*
 
 ## Conclusion

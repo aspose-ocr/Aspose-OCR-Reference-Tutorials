@@ -198,5 +198,3 @@ Sie haben nun eine komplette End‑zu‑End‑Lösung, um **wie man PDF OCRt** i
 Nächste Schritte? Binden Sie diesen Workflow in ein Dokumenten‑Management‑System ein oder experimentieren Sie mit anderen Sprachen (`engine.Language = OcrLanguage.French;`). Sie können auch die Stapelverarbeitung mehrerer Dateien in einem Ordner ausprobieren – einfach die Schritte in einer Schleife mit einer frischen `engine`‑Instanz wiederholen.
 
 Viel Spaß beim Coden, und mögen Ihre PDFs immer durchsuchbar sein! 
-
-![Wie man PDF OCRt Beispiel, das Eingabe‑ und Ausgabedateien zeigt](https://example.com/ocr-pdf-demo.png "wie man pdf ocr macht")

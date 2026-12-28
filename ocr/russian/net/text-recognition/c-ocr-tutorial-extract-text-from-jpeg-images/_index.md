@@ -37,7 +37,6 @@ url: /ru/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 
 И всё. Если у вас уже установлен Visual Studio, откройте новый консольный проект — и можно копировать‑вставлять.
 
-![c# OCR tutorial example showing a receipt image being processed](https://example.com/placeholder.jpg "c# OCR tutorial example")
 *(Alt text: c# OCR tutorial – скриншот обработки изображения чека OCR‑движком)*
 
 ## Step 1 – Create and Configure the OCR Engine (c# OCR tutorial foundation)

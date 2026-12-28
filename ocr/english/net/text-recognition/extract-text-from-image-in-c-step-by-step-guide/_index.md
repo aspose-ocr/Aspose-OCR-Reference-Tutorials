@@ -58,8 +58,6 @@ At a high level the process looks like this:
 
 Below is a quick diagram that illustrates the data flow:
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *The diagram is purely illustrative; the code does the heavy lifting.*
 
 ## Extract Text from Image – Core Concepts

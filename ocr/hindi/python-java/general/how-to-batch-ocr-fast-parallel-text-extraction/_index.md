@@ -158,8 +158,6 @@ Batch result:
 
 ## Visual Overview (optional)
 
-![बैच OCR वर्कफ़्लो आरेख](https://example.com/ocr-workflow.png "बैच OCR वर्कफ़्लो आरेख")
-
 *यह आरेख फ़ाइल डिस्कवरी → बैच निर्माण → समानांतर निष्पादन → परिणाम एकत्रीकरण के प्रवाह को दर्शाता है।*
 
 ## Full Script You Can Copy‑Paste

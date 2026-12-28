@@ -170,8 +170,6 @@ Chắc chắn. Đặt logic tải và nhận dạng trong vòng lặp `foreach (
 
 ## Tổng quan trực quan
 
-![Diagram showing offline OCR flow – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *Hình minh họa nêu bật bốn giai đoạn chính được đề cập trong hướng dẫn này.*
 
 ## Kết luận

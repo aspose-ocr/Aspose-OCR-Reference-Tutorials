@@ -218,8 +218,6 @@ Simpan sebagai `SearchablePdfDemo.java`, sesuaikan jalur file, kompilasi dengan 
 
 ## Ikhtisar visual
 
-![Contoh pembuatan PDF yang dapat dicari – kode Java mengonversi gambar yang dipindai menjadi PDF yang dapat dicari](https://example.com/create-searchable-pdf.png)
-
 *Teks alt gambar: “Contoh PDF yang dapat dicari Java menampilkan alur kerja mesin OCR.”*
 
 ---

@@ -41,8 +41,6 @@ En este tutorial recorreremos una solución limpia, de extremo a extremo, usando
 
 Si ya los tienes, podemos omitir la parte de “¿y si no los tengo?” y sumergirnos directamente.
 
-![Diagrama de descarga de modelo de idioma OCR](https://example.com/ocr-download-diagram.png "Ilustración de la descarga automática del modelo de idioma OCR")
-
 ## Paso 1 – Instalar Aspose.OCR vía NuGet
 
 Primero, agrega la biblioteca Aspose OCR a tu proyecto. Abre una terminal en la carpeta de tu solución y ejecuta:

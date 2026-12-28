@@ -196,5 +196,3 @@ Je weet nu **hoe je OCR** uitvoert op elke afbeelding, van het laden van de afbe
 Klaar voor de volgende uitdaging? Probeer **tekst uit afbeelding extraheren** te integreren in een doorzoekbare database, of experimenteer met aangepaste post‑processing‑regels die zijn afgestemd op jouw domein. De mogelijkheden zijn eindeloos, en met de juiste pijplijn zie je zelden meer een typefout doorglippen.
 
 Happy coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")

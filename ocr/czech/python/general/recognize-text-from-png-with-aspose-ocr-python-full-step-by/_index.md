@@ -271,8 +271,6 @@ Máte otázky ohledně zpracování barevných pozadí nebo vícejazykových dok
 
 ---
 
-![příklad rozpoznání textu z png](https://example.com/ocr-png-screenshot.png "rozpoznání textu z png")
-
 *Obrázek ukazuje okno terminálu, kde skript vypisuje extrahovaný text z PNG souboru.*
 
 ## Co byste se měli naučit dál?

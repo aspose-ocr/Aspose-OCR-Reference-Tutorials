@@ -40,8 +40,6 @@ Passeremo in rassegna ogni passaggio—importare la libreria Aspose OCR, caricar
 
 ---
 
-![Esempio di note scritte a mano](https://example.com/handwritten-notes.png "note scritte a mano")
-
 *Testo alternativo: note scritte a mano – immagine di esempio che mostra testo scritto a mano pronto per OCR.*
 
 ## Processare Note Scritte a Mano: Configurare il Motore OCR

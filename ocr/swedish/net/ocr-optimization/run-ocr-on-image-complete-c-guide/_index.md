@@ -79,8 +79,6 @@ Inga externa tjänster krävs—bara ett lokalt bibliotek och en exempel‑kvitt
 
 Om du inte har ett GPU kommer koden helt enkelt att falla tillbaka till CPU‑läge—ingen fara.
 
-![Exempel på OCR på bild](https://example.com/ocr-output.png "OCR på bild – exempel på konsolutdata")
-
 *Alt text: Exempel på OCR på bild som visar igenkänd kvittotext.*
 
 ## Steg 1: Kör OCR på bild – Ställa in motorn

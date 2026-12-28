@@ -202,8 +202,6 @@ if __name__ == "__main__":
 
 A szkript futtatása meg kell, hogy jelenítse a nyugta tartalmát a konzolon, és létrehozza a `receipt_output.txt` fájlt ugyanazzal az adatával.
 
-![Python OCR tutorial – mintaszámla kimenet](https://example.com/receipt_output.png "python ocr tutorial példa")
-
 *Kép alternatív szövege:* **python ocr tutorial – mintaszámla kimenet**
 
 ## Összefoglalás és következő lépések

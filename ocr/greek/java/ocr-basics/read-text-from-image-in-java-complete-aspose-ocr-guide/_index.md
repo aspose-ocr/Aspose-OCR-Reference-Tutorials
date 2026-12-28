@@ -150,7 +150,6 @@ url: /el/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 
 Η εκτέλεση αυτού θα **αναγνωρίσει κείμενο από εικόνα** αρχεία, **convert image to text**, και τελικά **perform OCR on PNG** (ή οποιαδήποτε υποστηριζόμενη μορφή) ενώ γράφει τα πάντα στο `ocr-output.txt`.
 
-![διάβασμα κειμένου από εικόνα χρησιμοποιώντας Aspose OCR](https://example.com/placeholder-image.png "διάβασμα κειμένου από εικόνα χρησιμοποιώντας Aspose OCR")
 [διάβασμα κειμένου από εικόνα χρησιμοποιώντας Aspose OCR](https://example.com/placeholder-image.png "διάβασμα κειμένου από εικόνα χρησιμοποιώντας Aspose OCR")
 
 *Η παραπάνω εικόνα απλώς απεικονίζει την ιδέα της εξαγωγής κειμένου από μια εικόνα· η πραγματική εργασία OCR συμβαίνει στον κώδικα.*

@@ -191,7 +191,6 @@ Thay đổi nhỏ này có thể giảm đáng kể thời gian xử lý cho cá
 
 Dưới đây là một sơ đồ đơn giản hiển thị luồng từ PDF đã quét đến PDF có thể tìm kiếm. Văn bản thay thế (alt) bao gồm từ khóa chính, giúp cả công cụ tìm kiếm và mô hình AI hiểu ngữ cảnh hình ảnh.
 
-![Ví dụ tạo PDF có thể tìm kiếm](https://example.com/images/create-searchable-pdf.png "luồng công việc tạo PDF có thể tìm kiếm")
 [Ví dụ tạo PDF có thể tìm kiếm](https://example.com/images/create-searchable-pdf.png "luồng công việc tạo PDF có thể tìm kiếm")
 
 ## Ví dụ hoàn chỉnh (sẵn sàng sao chép‑dán)

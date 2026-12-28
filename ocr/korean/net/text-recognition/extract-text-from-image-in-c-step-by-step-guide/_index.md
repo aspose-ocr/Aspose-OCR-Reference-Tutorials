@@ -58,8 +58,6 @@ Before we dive in, make sure you have:
 
 다음은 데이터 흐름을 보여주는 간단한 다이어그램입니다:
 
-![Aspose OCR을 사용하여 C#에서 이미지에서 텍스트 추출](https://example.com/placeholder-image.png){.align-center alt="Aspose OCR을 사용하여 C#에서 이미지에서 텍스트 추출"}
-
 *이 다이어그램은 순수히 예시이며, 실제 작업은 코드가 수행합니다.*
 
 ## 이미지에서 텍스트 추출 – 핵심 개념

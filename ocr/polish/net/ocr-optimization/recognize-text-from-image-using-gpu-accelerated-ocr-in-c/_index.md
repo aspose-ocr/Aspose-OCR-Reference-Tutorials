@@ -217,5 +217,3 @@ Teraz wiesz, jak **rozpoznawać tekst z obrazu** przy użyciu **przyspieszonego 
 Kolejne kroki? Spróbuj połączyć ten kod z generatorem PDF, aby tworzyć przeszukiwalne PDF-y, lub przekazać wyodrębnione ciągi do pipeline przetwarzania języka naturalnego. Możesz także eksperymentować z `GpuMode.Auto`, aby aplikacja była dostosowana do środowisk bez GPU.
 
 Miłego kodowania i niech Twoje operacje OCR będą błyskawiczne! 
-
-![recognize text from image example](https://example.com/ocr-demo.png "recognize text from image using GPU‑accelerated OCR")

@@ -182,8 +182,6 @@ Most már van egy újrahasználható segédfüggvényed, amely **set license fil
 
 ## Vizualizált összefoglaló
 
-![Diagram, amely bemutatja, hogyan töltsd be az OCR licencet Pythonban és alkalmazz friss licencet újraindítás nélkül](https://example.com/images/load-ocr-license-diagram.png "OCR licenc betöltési munkafolyamat")
-
 *Alt text:* **Diagram, amely bemutatja, hogyan töltsd be az OCR licencet Pythonban** – a kép ábrázolja a folyamatot az első `set_license` hívástól a friss licenc alkalmazásáig és a validitás ellenőrzéséig.
 
 ---

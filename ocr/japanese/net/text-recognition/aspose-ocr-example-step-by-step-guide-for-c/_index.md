@@ -76,8 +76,6 @@ url: /ja/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 4. **シリアライズ** 結果を見やすいインデント付き JSON 文字列に変換します。  
 5. **書き込み** JSON をディスクに保存し、後で利用できるようにします。
 
-![Aspose OCR 例 ワークフロー図](https://example.com/ocr-workflow.png "Aspose OCR 例 ワークフロー")
-
 *画像の代替テキスト: エンジンの作成、画像のロード、認識、JSON への変換、ファイル保存を示す aspose ocr example workflow*
 
 ## ステップ 1 – OCR エンジンの作成（基本設定）

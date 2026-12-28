@@ -238,6 +238,4 @@ Nästa steg: kedja utdata till en CSV‑fil, skicka raderna till en relationsdat
 
 Har du frågor om hantering av lågupplösta kvitton eller hur du skalar detta till batch‑bearbetning? Lämna en kommentar nedan, och lycka till med kodandet!  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

@@ -180,8 +180,6 @@ Custom JSON output:
 
 ## 可视化概览
 
-![展示从图像文件 → OCR 客户端 → JSON 响应 → 自定义解析 → 最终 JSON 输出的流程图](https://example.com/ocr-flow-diagram.png "将图像转换为 JSON")
-
 *Alt text:* *展示本教程所涵盖步骤的将图像转换为 JSON 流程图*。
 
 ## 小结

@@ -206,8 +206,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Unten steht eine Platzhalter‑Illustration, die das ursprüngliche schiefe Bild links und die entneigte, entrauschte Version rechts zeigt.
 
-![Wie man ein Bild entneigt – vor und nach der Verarbeitung](https://example.com/deskew-before-after.png "Beispiel für Bildentneigung")
-
 *Alt‑Text:* Wie man ein Bild entneigt – visueller Vergleich von Original vs. verarbeitetem Bild.
 
 ## Fazit

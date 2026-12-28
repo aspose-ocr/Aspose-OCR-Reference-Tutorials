@@ -40,8 +40,6 @@ url: /pt/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 
 É isso — sem motores OCR extras, sem binários nativos, apenas um único JAR e uma licença.
 
-![como usar OCR exemplo](https://example.com/ocr-demo.png "Como usar OCR em Java – visão geral visual do processo")
-
 *Image alt text: como usar OCR em Java – visão geral visual do carregamento, reconhecimento e saída de texto.*
 
 ## Etapa 1: Configurar o Motor OCR – **Como Usar OCR** Corretamente

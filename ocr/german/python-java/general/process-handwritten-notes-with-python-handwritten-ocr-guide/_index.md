@@ -40,8 +40,6 @@ Wir gehen jeden Schritt durch – das Importieren der Aspose OCR‑Bibliothek, d
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt‑Text: handgeschriebene Notizen verarbeiten – Beispielbild, das handgeschriebenen Text für OCR zeigt.*
 
 ## Handgeschriebene Notizen verarbeiten: OCR‑Engine einrichten

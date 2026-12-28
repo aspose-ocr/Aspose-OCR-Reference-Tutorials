@@ -166,8 +166,6 @@ Maintenant que vous avez maîtrisé **reconnaître le texte d'image** et **extra
 
 Des questions supplémentaires sur l'OCR, l'accélération GPU ou les fonctionnalités Aspose ? N'hésitez pas à laisser un commentaire ou à explorer la documentation officielle d'Aspose OCR pour des options de personnalisation avancées. Bon codage ! 🚀
 
-![diagramme d'utilisation de l'OCR](https://example.com/images/ocr-gpu-diagram.png "diagramme d'utilisation de l'OCR")
-
 ---
 
 **Dernière mise à jour :** 2026-09-18  

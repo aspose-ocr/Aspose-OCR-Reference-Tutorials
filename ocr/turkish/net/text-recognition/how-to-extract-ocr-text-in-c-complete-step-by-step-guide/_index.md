@@ -244,5 +244,3 @@ Aspose.OCR görüntüler üzerinde çalışır, ancak Aspose.PDF ile her PDF say
 C# kullanarak bir görüntüden **OCR metni nasıl çıkarılır** öğrendiniz. OCR motorunu başlatarak, uygun dil modelini yükleyerek, bir PNG tanıyarak ve sonucu güzel biçimlendirilmiş JSON'a serileştirerek, herhangi bir belge‑dijitalleştirme projesi için sağlam bir temel oluşturmuş oldunuz. Bu **c# ocr tutorial** aynı zamanda **image'dan metin çıkarma**, **png'dış platformu.
 
 Bu rehberi faydalı bulduysanız, ekip arkadaşlarınızla paylaşın, depoyu yıldızlayın veya kendi OCR başarı hikayelerinizi yorum olarak bırakın. İyi kodlamalar!
-
-![ocr örneğini nasıl çıkarılır](https://example.com/ocr-demo.png "ocr örneğini nasıl çıkarılır")

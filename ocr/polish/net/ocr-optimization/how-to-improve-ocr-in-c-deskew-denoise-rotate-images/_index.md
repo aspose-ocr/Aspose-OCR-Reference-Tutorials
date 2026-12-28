@@ -176,8 +176,6 @@ Teraz masz kompletny **c# ocr example**, który nie tylko poprawia dokładność
 
 Poniżej znajduje się szybki diagram ilustrujący przepływ od surowego obrazu do oczyszczonego tekstu.  
 
-![przykład jak poprawić OCR – diagram przetwarzania wstępnego](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **przykład jak poprawić OCR – diagram przetwarzania wstępnego pokazujący kroki prostowania i odszumiania**
 
 ## Najczęściej zadawane pytania

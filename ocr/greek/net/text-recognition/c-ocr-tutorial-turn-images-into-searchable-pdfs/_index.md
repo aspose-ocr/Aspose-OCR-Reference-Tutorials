@@ -214,5 +214,3 @@ dotnet run
 - Προαιρετικά να γράψετε ένα αναζητήσιμο PDF (**image to pdf ocr**).  
 
 Όλα αυτά είναι εφικτά με λίγες γραμμές κώδικα, μια δωρεάν δοκιμή του Aspose.OCR και τον παραπάνω κώδικα. Δοκιμάστε το, προσαρμόστε τη λίστα γλωσσών και θα έχετε μια παραγωγική γραμμή OCR σε λίγα λεπτά.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

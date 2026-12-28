@@ -135,8 +135,6 @@ Thank you for your business!
 
 Ha a szöveg összekuszáltnak tűnik, ellenőrizd a eredeti beolvasott kép felbontását (300 dpi jó alap), és fontold meg a `DenoiseFilter` erősségének finomhangolását.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *A fenti kép egy beolvasott oldal elő‑ és utólagos nézetét mutatja a három szűrő alkalmazása után.*
 
 ## További tippek a Scan fájlok zajának eltávolításához

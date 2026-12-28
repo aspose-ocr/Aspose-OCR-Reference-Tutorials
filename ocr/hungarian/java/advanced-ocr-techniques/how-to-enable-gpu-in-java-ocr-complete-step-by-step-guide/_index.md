@@ -235,8 +235,6 @@ Mi a következő lépés? Próbálj ki nyelvi csomagokat, kísérletezz különb
 
 További kérdéseid vannak a GPU‑gyorsított OCR‑rel kapcsolatban, vagy segítségre van szükséged a beállítások finomhangolásában? Hagyj egy megjegyzést, és jó kódolást!
 
-![Hogyan engedélyezd a GPU‑t a Java OCR példában](https://example.com/images/gpu-ocr-java.png "Hogyan engedélyezd a GPU‑t a Java OCR")
-
 ## What Should You Learn Next?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira építenek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.

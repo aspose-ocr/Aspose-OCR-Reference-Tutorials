@@ -200,8 +200,6 @@ public class SearchablePdfDemo {
 
 ## विज़ुअल ओवरव्यू
 
-![Create searchable PDF example – Java code converting a scanned image to a searchable PDF](https://example.com/create-searchable-pdf.png)
-
 *छवि वैकल्पिक पाठ: “खोज योग्य PDF उदाहरण – स्कैन की गई छवि को खोज योग्य PDF में बदलता हुआ Java कोड।”*
 
 ## निष्कर्ष

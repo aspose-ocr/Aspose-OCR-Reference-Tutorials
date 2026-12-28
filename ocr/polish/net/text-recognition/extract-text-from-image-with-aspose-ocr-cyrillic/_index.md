@@ -192,8 +192,6 @@ public static class CyrillicOcrDemo
 
 Uruchom `CyrillicOcrDemo.RecognizeCyrillic();` z `Main()` i powinieneś zobaczyć wyodrębnione znaki cyrylicą wypisane w konsoli.
 
-![Przykład wyodrębniania tekstu z obrazu](https://example.com/ocr-screenshot.png "Zrzut ekranu pokazujący wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR")
-
 *Tekst alternatywny obrazu: „Zrzut ekranu pokazujący wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR”* — spełnia wymóg alt dla głównego słowa kluczowego.
 
 ## Obsługa typowych przypadków brzegowych

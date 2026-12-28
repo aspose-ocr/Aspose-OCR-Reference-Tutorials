@@ -238,6 +238,4 @@ public class TableExtractor {
 
 Есть вопросы о работе с низкокачественными чеками или масштабировании процесса для пакетной обработки? Оставляйте комментарий ниже, и удачной разработки!  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---

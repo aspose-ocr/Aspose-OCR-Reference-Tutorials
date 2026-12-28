@@ -42,8 +42,6 @@ Otóż rozwiązanie jest w rzeczywistości dość proste, gdy zrozumiesz dwa ele
 
 To wszystko. Żadnych dodatkowych SDK, żadnych kluczy do chmury – tylko dwa pakiety NuGet i obraz.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: przykład ładowania obrazu do OCR pokazujący zdjęcie paragonu poddawanego przetwarzaniu.*
 
 ## Krok 1: Ładowanie obrazu do OCR

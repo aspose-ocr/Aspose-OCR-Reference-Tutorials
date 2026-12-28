@@ -216,8 +216,6 @@ python automatic_language_detection_ocr.py
 
 ## Görsel Genel Bakış
 
-![otomatik dil algılama örnek çıktısı](https://example.com/auto-lang-detect.png "otomatik dil algılama")
-
 *Alt text:* otomatik dil algılama örnek çıktısı, algılanan dil kodunu ve çıkarılan çok dilli metni gösterir.
 
 ---

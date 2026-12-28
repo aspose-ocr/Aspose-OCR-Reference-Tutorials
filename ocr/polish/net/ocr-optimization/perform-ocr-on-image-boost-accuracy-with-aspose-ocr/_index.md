@@ -156,8 +156,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Poniżej znajduje się szybka ilustracja przed‑ i po (twój rzeczywisty wynik może się różnić).
 
-![Wynik OCR na obrazie](https://example.com/ocr-before-after.png "Wykonaj OCR na obrazie – przetworzone vs oryginalne")
-
 *Tekst alternatywny:* „Wykonaj OCR na obrazie – porównanie oryginalnego szumnego skanu i przetworzonej wersji gotowej do OCR”.
 
 ## ## Podsumowanie: Pełny działający przykład

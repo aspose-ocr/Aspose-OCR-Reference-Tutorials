@@ -223,8 +223,6 @@ Cet extrait montre que vous avez réellement **converti un pdf en format consult
 
 ## Exemple d’image
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Texte alternatif :* **exemple de création de pdf consultable** montrant la vue avant (numérisée) et après (consultable).
 
 ---

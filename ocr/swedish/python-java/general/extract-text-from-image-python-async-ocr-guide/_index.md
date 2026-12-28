@@ -36,8 +36,6 @@ Innan vi dyker ner, se till att du har:
 
 Inga ytterligare systemberoenden krävs; Aspose OCR paketerar allt du behöver.
 
-![Diagram som visar asynkron OCR‑flöde – extrahera text från bild med python](https://example.com/async-ocr-diagram.png "asynkron OCR‑flöde – extrahera text från bild med python")
-
 ## Steg 1 – Skapa den asynkrona hjälpfunktionen  
 
 Kärnan i lösningen är en `async`‑funktion som laddar en bild, startar OCR och sedan väntar på resultatet. Att hålla funktionen asynkron betyder att du kan köra andra koroutiner (t.ex. ladda ner fler filer) medan OCR‑motorn arbetar i bakgrunden.

@@ -40,8 +40,6 @@ url: /ru/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 
 И всё — никаких внешних сервисов, никаких громоздких консольных утилит. Поехали.
 
-![Пример создания поискового PDF](https://example.com/create-searchable-pdf.png "пример создания поискового pdf")
-
 ## Шаг 1 — Настройка проекта и установка Aspose.OCR
 
 Прежде чем писать код, создайте новый консольный проект и добавьте пакет Aspose.OCR:

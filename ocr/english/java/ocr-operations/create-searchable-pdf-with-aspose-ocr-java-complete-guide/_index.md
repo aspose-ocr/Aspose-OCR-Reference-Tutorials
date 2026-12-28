@@ -203,8 +203,6 @@ Save this as `SearchablePdfDemo.java`, adjust the file paths, compile with `java
 
 ## Visual overview
 
-![Create searchable PDF example – Java code converting a scanned image to a searchable PDF](https://example.com/create-searchable-pdf.png)
-
 *Image alt text: “Create searchable PDF Java example showing OCR engine workflow.”*
 
 ---

@@ -228,4 +228,3 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn chín
 --- 
 
 *Image illustration (optional)*  
-![ví dụ nhận dạng arabic text](https://example.com/arabic-ocr.png "Ảnh chụp màn hình cho thấy OCR Arabic đang hoạt động")

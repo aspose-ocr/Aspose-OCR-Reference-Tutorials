@@ -230,5 +230,3 @@ class Program
 祝编码愉快，尽情实验——一旦引擎配置妥当，OCR 的容错性出奇地好！
 
 --- 
-
-![离线 OCR 工作流示意图 – 在安全环境中如何使用 OCR](https://example.com/ocr-workflow.png "离线 OCR 工作流示意图")

@@ -191,5 +191,3 @@ Ahora tienes una solución clara, de extremo a extremo, para **cómo realizar OC
 ¿Qué sigue? Prueba cambiar el modelo de inglés por otro idioma, experimenta con diferentes formatos de imagen o integra la carga JSON en un índice de búsqueda. El cielo es el límite, y con estos bloques de construcción estás listo para abordar cualquier desafío de extracción de texto que se presente.
 
 ¡Feliz codificación, y que tus resultados de OCR sean siempre precisos! 
-
-![Diagrama que ilustra cómo realizar OCR en C# con la biblioteca Aspose OCR](https://example.com/ocr-diagram.png)

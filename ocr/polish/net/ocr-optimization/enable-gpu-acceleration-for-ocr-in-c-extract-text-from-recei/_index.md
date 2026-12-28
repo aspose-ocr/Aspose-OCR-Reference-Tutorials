@@ -220,5 +220,3 @@ Każdy z tych pomysłów opiera się na tej samej bazie — **załaduj obraz do 
 Przeszliśmy przez kompletną aplikację konsolową C#, która **włącza przyspieszenie GPU** dla Aspose.OCR, **ładuje obraz do OCR**, **wybiera urządzenie GPU**, a na końcu **wyodrębnia tekst z paragonu** poprzez **rozpoznawanie tekstu z obrazu**. Kod jest gotowy do uruchomienia, koncepcje zostały wyjaśnione, a Ty masz jasną ścieżkę do rozszerzenia rozwiązania o przetwarzanie wsadowe lub głębszą ekstrakcję danych.
 
 Wypróbuj to na własnych paragonach, dostosuj ustawienia języka i zobacz, jak rośnie wydajność. Jeśli napotkasz problemy, zostaw komentarz — powodzenia w kodowaniu! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu

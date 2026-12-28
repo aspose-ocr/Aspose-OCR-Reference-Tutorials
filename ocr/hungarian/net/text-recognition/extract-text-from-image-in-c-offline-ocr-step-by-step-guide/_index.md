@@ -166,8 +166,6 @@ Természetesen. A betöltési és felismerési logikát egy `foreach (var file i
 
 ## Vizuális áttekintés
 
-![Diagram a offline OCR folyamatról – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *Az illusztráció kiemeli a útmutatóban lefedett négy fő lépést.*
 
 ## Következtetés

@@ -46,8 +46,6 @@ Kami akan membahas semua yang Anda perlukan: mulai dari menginstal Aspose OCR Cl
 
 Jika Anda pernah mencoba mesin OCR standar dan mendapatkan teks tak terbaca pada catatan tulisan tangan, flag “handwritten OCR mode” adalah pengubah permainan yang Anda lewatkan. Dan berkat model Hugging Face, Anda juga akan mendapatkan penyempurnaan kelas profesional tanpa meninggalkan lingkungan Python Anda.
 
-![diagram alur cara menjalankan OCR](https://example.com/ocr-workflow.png "cara menjalankan OCR")
-
 *Image alt text: diagram alur cara menjalankan OCR*
 
 ## Langkah 1: Instal Paket yang Diperlukan

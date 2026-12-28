@@ -138,8 +138,6 @@ class Program
 }
 ```
 
-![Aspose OCR kullanarak taranmış görüntüden PDF/A oluşturmak için C# kodu](https://example.com/placeholder-image.png "Aspose OCR kullanarak taranmış görüntüden PDF/A oluşturmak için C# kodu")
-
 ### Beklenen Çıktı
 
 Program çalıştırıldığında bir onay satırı yazdırır ve ortaya çıkan `archived-document.pdf` dosyası:

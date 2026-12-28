@@ -200,7 +200,6 @@ Thank you for your purchase!
 Jika Anda mendapatkan string kosong, periksa kembali bahwa gambar berisi **recognizable text** (kontras jelas, bukan foto tanda yang buram). Aspose OCR bekerja paling baik dengan pemindaian berkualitas tinggi—pikirkan 300 dpi atau lebih.
 
 > **Contoh gambar**  
-> ![contoh output mengenali teks dari png](https://example.com/ocr-output.png "mengenali teks dari png – output konsol")
 
 ## Langkah 4: Kesulitan Umum Saat **extracting text from scanned pages**
 

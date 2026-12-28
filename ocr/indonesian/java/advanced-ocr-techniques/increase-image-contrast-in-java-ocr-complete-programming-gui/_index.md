@@ -89,8 +89,6 @@ Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis end‑to‑e
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "meningkatkan kontras gambar")
-
 *Teks alt gambar: contoh increase image contrast Java OCR*
 
 ---

@@ -199,8 +199,6 @@ Uruchom go, a natychmiast zobaczysz zarówno listę buforowanych modeli **i** lo
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – wyjście konsoli wyświetlające nazwy buforowanych modeli oraz ścieżkę katalogu pamięci podręcznej.*
 
 ## Conclusion

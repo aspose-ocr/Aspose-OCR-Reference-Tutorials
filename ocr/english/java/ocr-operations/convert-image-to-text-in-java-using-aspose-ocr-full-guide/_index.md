@@ -218,8 +218,6 @@ What’s next? Try feeding the OCR engine with PDFs, experiment with language se
 
 Got questions or a tricky image that refuses to cooperate? Drop a comment below, and happy coding! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.

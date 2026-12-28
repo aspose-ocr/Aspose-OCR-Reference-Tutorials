@@ -164,8 +164,6 @@ Nu när du har bemästrat **recognize text image** och **extract text from PNG**
 
 Har du fler frågor om OCR, GPU‑acceleration eller Aspose‑funktioner? Lämna gärna en kommentar eller utforska den officiella Aspose OCR‑dokumentationen för djupare anpassningsalternativ. Lycka till med kodandet! 🚀
 
-![how to use ocr diagram](https://example.com/images/ocr-gpu-diagram.png "how to use ocr diagram")
-
 ---
 
 **Last Updated:** 2026-09-18  

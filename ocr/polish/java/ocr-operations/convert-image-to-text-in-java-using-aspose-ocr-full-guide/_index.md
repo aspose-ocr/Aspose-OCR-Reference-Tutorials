@@ -216,8 +216,6 @@ Co dalej? Spróbuj podać silnikowi OCR pliki PDF, eksperymentuj z ustawieniami 
 
 Masz pytania lub trudny obraz, który odmawia współpracy? zostaw komentarz poniżej i szczęśliwego kodowania! 
 
-![Diagram przedstawiający przepływ od pliku obrazu → InputStream → OcrEngine → wyjście tekstowe – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram przepływu convert image to text")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

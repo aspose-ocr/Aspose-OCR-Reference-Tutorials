@@ -200,8 +200,6 @@ Spara detta som `SearchablePdfDemo.java`, justera filsökvägarna, kompilera med
 
 ## Visuell översikt
 
-![Skapa sökbar PDF‑exempel – Java‑kod som konverterar en skannad bild till en sökbar PDF](https://example.com/create-searchable-pdf.png)
-
 *Bildtext: “Skapa sökbar PDF Java‑exempel som visar OCR‑motorens arbetsflöde.”*
 
 ## Slutsats

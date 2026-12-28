@@ -84,8 +84,6 @@ Magas szinten a folyamat a következőképpen néz ki:
 
 Alább egy diagram látható, amely vizualizálja a folyamatot.  
 
-![aspose ocr példa munkafolyamat diagram](https://example.com/ocr-workflow.png "aspose ocr példa munkafolyamat")
-
 *Image alt text: aspose ocr példa munkafolyamat, amely bemutatja a motor létrehozását, a kép betöltését, a felismerést, a JSON konverziót és a fájl mentését.*
 
 ## 1. lépés – OCR motor létrehozása (Alap beállítás)

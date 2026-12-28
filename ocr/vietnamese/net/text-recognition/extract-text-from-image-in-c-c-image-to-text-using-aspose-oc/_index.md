@@ -48,8 +48,6 @@ Không cần tài liệu bên ngoài; mọi thứ bạn cần đều có trong c
 
 Nếu bạn đã có những thứ trên, hãy bắt đầu.
 
-![Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong C#](https://example.com/aspsoe-ocr-demo.png "trích xuất văn bản từ hình ảnh bằng Aspose OCR")
-
 ## Bước 1 – Tải Hình ảnh cho OCR
 
 Điều đầu tiên bạn phải làm là cung cấp cho engine OCR một đối tượng để đọc. Aspose OCR hỗ trợ nhiều định dạng, nhưng PNG là lựa chọn phổ biến cho ảnh chụp màn hình và đồ họa đã quét.

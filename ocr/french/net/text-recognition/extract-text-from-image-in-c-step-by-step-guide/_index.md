@@ -58,8 +58,6 @@ Si l’un de ces points vous semble inconnu, pas de panique. Installer un packag
 
 Voici un petit diagramme illustrant le flux de données :
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
-
 *Le diagramme est purement illustratif ; le code fait le travail lourd.*
 
 ## Concepts clés pour extraire du texte d’une image

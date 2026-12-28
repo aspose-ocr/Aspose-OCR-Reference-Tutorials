@@ -215,8 +215,6 @@ Tyto úpravy zajišťují, že **extract text from image** funguje spolehlivě n
 
 ## Vizuální výsledek
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Výše uvedený snímek ukazuje PDF, kde je obrázek viditelný, ale textová vrstva je prohledávatelná.*
 
 ## Závěr

@@ -239,5 +239,3 @@ Acabamos de **reconhecer texto de imagem** em C# do início ao fim: carregar o a
 O que vem a seguir? Experimente trocar o Aspose por outro motor (Tesseract, Microsoft OCR) e compare as pontuações de confiança, ou alimente o JSON em um banco de dados para relatórios de despesas. Você também pode expandir o aplicativo console para uma API Web ASP .NET Core que aceita uploads de imagens e devolve JSON instantaneamente.
 
 Tem perguntas sobre escalabilidade, tratamento de erros ou integração com Azure Functions? Deixe um comentário ou me avise no GitHub. Boa codificação, e que seu OCR esteja sempre nítido! 
-
-![Captura de tela da saída JSON do OCR – exemplo de reconhecer texto de imagem](https://example.com/ocr-example.png "exemplo de reconhecer texto de imagem")

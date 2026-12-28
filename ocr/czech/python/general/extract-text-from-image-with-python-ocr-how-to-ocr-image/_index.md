@@ -160,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Ukázkový výstup extrahování textu z obrázku](https://example.com/ocr-output.png "Ukázkový výstup extrahování textu z obrázku")
 
 > **Poznámka:** Volání `print` používá v moderním Pythonu ve výchozím nastavení kódování UTF‑8, takže byste měli vidět speciální znaky správně ve většině terminálů. Pokud získáte poškozený výstup, nastavte konzoli na UTF‑8 nebo zapište řetězec do souboru s `encoding='utf-8'`.
 

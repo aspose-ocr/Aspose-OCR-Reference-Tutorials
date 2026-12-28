@@ -30,8 +30,6 @@ Já se perguntou **como excluir arquivos** que você não precisa mais, especial
 
 Neste guia, mostraremos uma solução concisa e pronta‑para‑executar que não apenas ensina **como excluir arquivos**, mas também explica **clear model cache**, **list directory files python**, **filter files by extension** e **delete file python** de forma segura e multiplataforma. Ao final, você terá um script de uma linha que pode inserir em qualquer projeto, além de algumas dicas para lidar com casos extremos.
 
-![ilustração de como excluir arquivos](https://example.com/clear-cache.png "como excluir arquivos em Python")
-
 ## Como Excluir Arquivos em Python – Limpar Cache de Modelo
 
 ### O que o tutorial cobre

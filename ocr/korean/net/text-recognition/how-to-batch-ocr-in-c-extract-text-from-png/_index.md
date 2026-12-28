@@ -85,8 +85,6 @@ var imagePaths = new List<string>
 
 `YOUR_DIRECTORY`를 실제 폴더 경로로 교체하세요. 동적인 파일 집합이 있다면 `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")`을 사용해 결과를 리스트에 넣을 수도 있습니다. 핵심은 **PNG에서 텍스트 추출**이 올바른 파일명을 큐에 전달하는 것뿐입니다.
 
-![배치 OCR 워크플로우 다이어그램](https://example.com/placeholder.png "PNG 파일 컬렉션에 대한 배치 OCR을 설명하는 다이어그램")
-
 *이미지 대체 텍스트: 배치 OCR 워크플로우 다이어그램*
 
 ## C# OCR 튜토리얼 – RecognitionQueue 구성

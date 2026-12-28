@@ -70,8 +70,6 @@ I den här handledningen går vi igenom en praktisk lösning som inte bara **kon
 
 Inga tunga GUI‑verktyg, ingen manuell kopiering – bara ren kod som du kan slänga in i en CI‑pipeline eller ett skrivbordsverktyg.
 
-![Konvertera PDF till text med Python OCR](https://example.com/images/convert-pdf-to-text.png "Konvertera PDF till text med Python OCR")
-
 ## Förutsättningar
 
 Innan vi dyker ner, se till att du har:

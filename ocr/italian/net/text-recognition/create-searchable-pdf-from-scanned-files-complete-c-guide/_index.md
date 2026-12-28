@@ -255,8 +255,6 @@ Provala, modifica il DPI, cambia i pacchetti linguistici o indirizza il testo es
 
 Sentiti libero di lasciare un commento se incontri difficoltà o vuoi condividere i tuoi miglioramenti. Buona programmazione!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow diagram")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità API ed esplorare approcci di implementazione alternativi nei tuoi progetti.

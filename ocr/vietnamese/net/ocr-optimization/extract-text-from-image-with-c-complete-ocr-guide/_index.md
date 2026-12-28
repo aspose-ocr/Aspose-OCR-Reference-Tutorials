@@ -41,8 +41,6 @@ Chỉ vậy thôi. Không cần thư viện bổ sung, không cần framework x�
 
 ---
 
-![Sơ đồ mô tả pipeline OCR – tải ảnh, tiền xử lý, nhận dạng, xuất văn bản](https://example.com/ocr-pipeline.png "trích xuất văn bản từ hình ảnh bằng Aspose OCR")
-
 *Văn bản thay thế hình ảnh: extract text from image using Aspose OCR pipeline illustration.*
 
 ## Bước 1 – Tải ảnh cho OCR

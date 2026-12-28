@@ -164,8 +164,6 @@ Seeing is believing. Below is a placeholder illustration that compares the origi
 
 보는 것이 믿는 것입니다. 아래는 원본 파일과 처리된 버전을 비교하는 자리표시자 이미지입니다. alt‑text는 SEO를 위해 주요 키워드를 명시적으로 언급합니다.
 
-![OCR 전처리에서 대비를 향상시키는 방법을 보여주는 다이어그램 – 원본 vs. 향상된 이미지](https://example.com/contrast-demo.png "OCR 전처리에서 대비를 향상시키는 방법")
-
 *코드를 직접 이미지에 적용하면 가독성이 크게 향상되는 것을 확인할 수 있습니다.*
 
 ## 흔히 발생하는 문제와 해결 방법

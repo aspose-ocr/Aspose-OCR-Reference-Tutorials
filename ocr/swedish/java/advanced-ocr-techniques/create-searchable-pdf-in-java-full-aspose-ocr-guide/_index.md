@@ -188,8 +188,6 @@ Om du också behöver den råa texten—för indexering, analys eller bara för 
 
 Nedan är ett enkelt flödesdiagram som mappar varje steg till motsvarande kodblock. Det hjälper dig att visualisera hur indata‑PDF‑en färdas genom förbehandling, OCR och slutligen blir ett sökbart dokument.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
 *Alt‑texten innehåller huvudnyckelordet för att tillgodose bild‑SEO.*
 
 ---

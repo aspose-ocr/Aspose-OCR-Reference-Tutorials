@@ -191,7 +191,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 
 नीचे एक सरल डायग्राम है जो स्कैन किए गए PDF से सर्चेबल PDF तक का फ्लो दिखाता है। alt टेक्स्ट में मुख्य कीवर्ड शामिल है, जो सर्च इंजनों और AI मॉडल दोनों को इमेज कंटेक्स्ट समझने में मदद करता है।
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## पूर्ण कार्यशील उदाहरण (कॉपी‑पेस्ट तैयार)

@@ -35,8 +35,6 @@ url: /ja/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 
 以上です。余計なライブラリや重厚な画像処理フレームワークは不要です。Aspose.OCR には、最も一般的な問題をカバーする組み込みフィルタが付属しています。
 
-![OCRパイプラインを示す図 – 画像のロード、前処理、認識、テキスト出力](https://example.com/ocr-pipeline.png "Aspose OCR を使用した画像からテキストを抽出")
-
 *画像の代替テキスト: Aspose OCR パイプラインを使用した画像からテキストを抽出のイラストです。*
 
 ## ステップ1 – OCR用画像のロード

@@ -195,7 +195,6 @@ Jeśli chcesz zobaczyć wyczyszczony obraz przed OCR, możesz go wyeksportować:
                  .save("cleaned_form.png");
 ```
 
-![przykład prostowania obrazu](https://example.com/cleaned_form.png "Wynik prostowania obrazu przy użyciu Aspose OCR")
 [przykład prostowania obrazu](https://example.com/cleaned_form.png "Wynik prostowania obrazu przy użyciu Aspose OCR")
 
 **Tekst alternatywny** zawiera główne słowo kluczowe, spełniając wymóg SEO i pomagając czytnikom ekranu.

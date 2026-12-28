@@ -35,8 +35,6 @@ url: /hi/python-java/general/extract-text-from-image-python-async-ocr-guide/
 
 कोई अतिरिक्त सिस्टम डिपेंडेंसीज़ की ज़रूरत नहीं है; Aspose OCR सब कुछ बंडल कर देता है।
 
-![async OCR प्रवाह दर्शाता आरेख – इमेज से टेक्स्ट निकालें Python](https://example.com/async-ocr-diagram.png "async OCR प्रवाह दर्शाता आरेख – इमेज से टेक्स्ट निकालें Python")
-
 ## Step 1 – Set Up the Asynchronous Helper Function  
 
 समाधान का दिल एक `async` फ़ंक्शन है जो इमेज लोड करता है, OCR शुरू करता है, और फिर परिणाम की प्रतीक्षा करता है। फ़ंक्शन को asynchronous रखने से आप अन्य कोरूटीन (जैसे, और फ़ाइलें डाउनलोड करना) चला सकते हैं जबकि OCR इंजन बैकग्राउंड में काम कर रहा होता है।

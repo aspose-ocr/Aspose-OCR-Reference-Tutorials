@@ -239,6 +239,4 @@ Viel Spaß beim Coden, und möge Ihre Modell‑Liste stets aktuell sein!
 
 ---
 
-![Screenshot zum Auflisten von Modellen](https://example.com/images/how-to-list-models.png "Modelle auflisten")
-
 *Bild‑Alt‑Text:* **Screenshot zum Auflisten von Modellen** (erfüllt die Anforderung des Haupt‑Keywords).

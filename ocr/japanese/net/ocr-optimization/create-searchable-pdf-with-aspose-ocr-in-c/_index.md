@@ -219,8 +219,6 @@ else
 
 ## 画像例
 
-![検索可能な PDF 出力例](https://example.com/images/searchable-pdf.png "Aspose OCR を使用した検索可能な PDF の作成")
-
 *Alt text:* **create searchable pdf** の例で、前（スキャン）と後（検索可能）を示しています。
 
 ---

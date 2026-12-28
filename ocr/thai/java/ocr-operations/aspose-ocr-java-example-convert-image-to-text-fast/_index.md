@@ -215,5 +215,3 @@ public class UkrainianExample {
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนรหัสภาษาเป็น `"en"` สำหรับภาษาอังกฤษ, ทดลองกับรูปแบบไฟล์ต่าง ๆ, หรือผสาน Aspose OCR กับไลบรารี PDF เพื่อดึงข้อความโดยตรงจากเอกสารสแกน ไม่จำกัดอะไรเลย, และด้วยพื้นฐานนี้คุณพร้อมสร้างโซลูชัน OCR ระดับ production ใน Java แล้ว
 
 มีคำถามหรือรูปภาพที่ทำงานยาก? แสดงความคิดเห็นด้านล่าง—ขอให้เขียนโค้ดสนุก!  
-
-![aspose ocr java example output](https://example.com/placeholder.png "Screenshot of console output showing Ukrainian text")

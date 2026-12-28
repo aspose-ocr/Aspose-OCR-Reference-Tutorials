@@ -222,5 +222,3 @@ Probrali jsme **jak povolit OCR** v Javě pomocí Aspose, ukázali **rozpoznán�
 Jste připraveni na další krok? Zkuste zpracovat celý adresář PNG, experimentujte s různými jazykovými balíčky nebo připojte OCR výstup do vyhledávacího indexu. Možnosti jsou neomezené, jakmile zvládnete základy.
 
 Máte otázky nebo narazili na problém? Zanechte komentář a pojďme to společně vyřešit. Šťastné kódování!  
-
-![ilustrace jak povolit OCR](https://example.com/placeholder-image.png "jak povolit OCR v Javě s Aspose")

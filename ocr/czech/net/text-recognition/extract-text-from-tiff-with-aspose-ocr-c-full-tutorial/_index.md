@@ -248,5 +248,3 @@ Všechny tyto rozšíření se vážou k hlavní myšlence **extrahovat text z T
 ---
 
 *Šťastné programování! Pokud narazíte na nějaké problémy, zanechte komentář níže – udělám vše pro to, abych vám pomohl doladit OCR pipeline.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

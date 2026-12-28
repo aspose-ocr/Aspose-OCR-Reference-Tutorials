@@ -238,6 +238,4 @@ Boa codificação, e que sua lista de modelos esteja sempre atualizada!
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Texto alternativo da imagem:* **how to list models screenshot** (cumpre o requisito de palavra‑chave principal).

@@ -246,5 +246,3 @@ namespace TiffOcrDemo
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه – سأبذل قصارى جهدي لمساعدتك في تحسين خط أنابيب OCR.*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")

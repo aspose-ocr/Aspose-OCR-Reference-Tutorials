@@ -168,8 +168,6 @@ Thank you for your business!
 
 ## ビジュアルサマリー  
 
-![処理前のノイズがあるサンプル入力画像 – 画像ノイズ低減例](https://example.com/images/noisy-scan.png "画像ノイズ低減")
-
 [処理前のノイズがあるサンプル入力画像 – 画像ノイズ低減例](https://example.com/images/noisy-scan.png "画像ノイズ低減")
 
 上記の alt テキストには **主要キーワード** が含まれており、SEO を満たすと同時にアクセシビリティのために画像を説明しています。

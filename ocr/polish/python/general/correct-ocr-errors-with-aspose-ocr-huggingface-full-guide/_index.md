@@ -139,8 +139,6 @@ ai_processor.free_resources()
 
 Jeśli planujesz przetwarzać folder z obrazami, otocz cały przepływ pętlą `for` i wywołuj `free_resources()` po każdym pliku, aby uniknąć wycieków pamięci.
 
-![Diagram przepływu poprawiania błędów OCR](https://example.com/diagram.png "Diagram pokazujący pipeline poprawiania błędów OCR od ładowania obrazu do przetwarzania AI")
-
 *Tekst alternatywny obrazu: "Przegląd pipeline poprawiania błędów OCR"*
 
 ## Najczęściej zadawane pytania i przypadki brzegowe

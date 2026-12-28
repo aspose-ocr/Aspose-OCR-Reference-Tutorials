@@ -170,5 +170,3 @@ class Program
 언제든지 실험해 보세요: 언어 팩을 교체하거나 PDF 페이지를 입력하거나 코드를 더 큰 서비스에 연결하세요. 핵심 패턴은 동일합니다—엔진을 생성하고, 오프라인으로 설정하고, 올바른 언어를 선택하고, 인식하고, 출력을 읽습니다.  
 
 다른 스크립트 처리나 수백 개 이미지로 확장하는 것에 대한 질문이 있나요? 댓글을 남겨 주세요, 즐거운 코딩 되세요!  
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")

@@ -39,8 +39,6 @@ url: /ko/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 
 ---  
 
-![how to perform OCR example](https://example.com/ocr-demo.png "Python에서 OCR 수행 – 인식된 텍스트 표시")  
-
 *이미지 대체 텍스트: Python에서 OCR 수행 – 샘플 출력*  
 
 ## 1단계 – 체험판 라이선스 활성화 (파일 경로 필요 없음)  

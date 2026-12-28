@@ -37,8 +37,6 @@ Neste guia fornecemos uma solução completa, pronta‑para‑executar. Você ap
 
 É só isso. Se já tem o Visual Studio, abra um novo projeto de console e você está pronto para copiar‑colar.
 
-![exemplo de tutorial c# OCR mostrando uma imagem de recibo sendo processada](https://example.com/placeholder.jpg "exemplo de tutorial c# OCR")
-
 *(Texto alternativo: c# OCR tutorial – captura de tela do motor OCR processando uma imagem de recibo)*
 
 ## Passo 1 – Criar e Configurar o Motor OCR (fundação do tutorial c# OCR)

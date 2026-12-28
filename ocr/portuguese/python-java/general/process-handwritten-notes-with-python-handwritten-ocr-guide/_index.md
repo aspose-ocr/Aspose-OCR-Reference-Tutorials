@@ -40,8 +40,6 @@ Vamos percorrer cada passo — importando a biblioteca Aspose OCR, carregando um
 
 ---
 
-![Exemplo de notas manuscritas](https://example.com/handwritten-notes.png "processar notas manuscritas")
-
 *Texto alternativo: processar notas manuscritas – imagem de exemplo mostrando texto manuscrito pronto para OCR.*
 
 ## Processar Notas Manuscritas: Configurando o Motor OCR

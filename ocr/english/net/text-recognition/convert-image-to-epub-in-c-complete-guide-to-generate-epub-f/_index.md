@@ -39,8 +39,6 @@ No external tools, no manual copy‑pasting, just a few lines of C#.
 
 > **Pro tip:** Keep your images under 5 MB each; Aspose OCR handles larger files, but memory usage spikes quickly.
 
-![Workflow diagram for convert image to ePub using Aspose OCR](https://example.com/workflow.png "Workflow for convert image to ePub using Aspose OCR")
-
 *Alt text: Workflow for convert image to ePub using Aspose OCR*
 
 ## Step 1 – Set Up the OCR Engine (Why It Matters)

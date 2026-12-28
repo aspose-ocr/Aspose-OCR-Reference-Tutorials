@@ -38,8 +38,6 @@ In this tutorial we’ll show you exactly how to detect image language **and** e
 
 That’s it. If you already have those pieces, you can jump straight into the code.
 
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
-
 ## Step 1: Set Up the OCR Engine (detect image language)
 
 Creating an OCR engine instance is the first thing you do. Think of the engine as the brain that will look at the pixels, decide the language, and then read the characters.

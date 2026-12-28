@@ -219,5 +219,3 @@ Bài **c# ocr tutorial** này cho bạn biết cách:
 - Tùy chọn ghi ra PDF có thể tìm kiếm (**image to pdf ocr**).  
 
 Tất cả những điều trên đều có thể thực hiện chỉ với một vài dòng mã, bản dùng thử miễn phí của Aspose.OCR, và đoạn mã ở trên. Hãy thử, điều chỉnh danh sách ngôn ngữ, và bạn sẽ có một quy trình OCR sẵn sàng cho sản xuất trong vài phút.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

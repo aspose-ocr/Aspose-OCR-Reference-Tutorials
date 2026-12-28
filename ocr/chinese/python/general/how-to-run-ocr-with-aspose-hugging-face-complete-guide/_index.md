@@ -35,8 +35,6 @@ url: /zh/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 
 就这些——无需额外二进制文件，无需手动模型配置。让我们开始吧。
 
-![运行 OCR 示例](https://example.com/ocr-demo.png "运行 OCR 示例")
-
 ## 第一步：导入 Aspose OCR 类并设置环境
 
 我们首先从 Aspose OCR 库中导入所需的类。提前导入所有内容可以让脚本保持整洁，也便于快速发现缺失的依赖。

@@ -59,8 +59,6 @@ NuGet 패키지 설치부터 다중 페이지 PDF나 저해상도 이미지와 �
 
 그게 전부입니다—추가 DLL이나 외부 서비스 없이 순수 C#만 사용합니다.
 
-![이미지에서 텍스트 인식 예시](https://example.com/ocr-screenshot.png "이미지에서 텍스트 인식 예시")
-
 *(스크린샷은 샘플 JPG를 인식한 후 콘솔 출력 결과를 보여줍니다.)*
 
 ## Step 1: NuGet을 통해 Aspose OCR 설치

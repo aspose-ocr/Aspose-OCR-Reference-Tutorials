@@ -42,8 +42,6 @@ A verdade é que a solução é bastante simples depois que você entende as dua
 
 É só isso. Nenhum SDK extra, nenhuma chave de nuvem — apenas os dois pacotes NuGet e uma foto.
 
-![exemplo de carregamento de imagem para OCR](https://example.com/ocr-load.png "exemplo de carregamento de imagem para OCR")
-
 *Texto alternativo: exemplo de carregamento de imagem para OCR mostrando uma foto de recibo sendo processada.*
 
 ## Etapa 1: Carregar imagem para OCR

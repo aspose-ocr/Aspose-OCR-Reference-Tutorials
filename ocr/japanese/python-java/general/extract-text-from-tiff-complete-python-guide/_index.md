@@ -250,6 +250,4 @@ Python と Aspose OCR を使って **TIFF からテキストを抽出** する�
 
 ---
 
-![TIFF ファイルから抽出されたテキストへの OCR フローを示す図](https://example.com/placeholder-image.png "Python を使用した TIFF からテキスト抽出")
-
 *画像の代替テキスト: Python を使用した TIFF からテキスト抽出*

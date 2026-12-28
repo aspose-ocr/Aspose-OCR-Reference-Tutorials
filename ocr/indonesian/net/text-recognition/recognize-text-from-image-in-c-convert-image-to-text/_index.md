@@ -61,8 +61,6 @@ Kami akan membahas semuanya mulai dari menginstal paket NuGet hingga menangani k
 
 Itu saja—tanpa DLL tambahan, tanpa layanan eksternal, hanya C# murni.
 
-![contoh mengenali teks dari gambar](https://example.com/ocr-screenshot.png "contoh mengenali teks dari gambar")
-
 *(Tangkapan layar menunjukkan output konsol setelah mengenali JPG contoh.)*
 
 ## Langkah 1: Instal Aspose  OCR via NuGet

@@ -220,5 +220,3 @@ Var och en av dessa bygger på samma grund—**ladda bild för OCR**, **välja G
 Vi har gått igenom en komplett C#‑konsolapp som **aktiverar GPU-acceleration** för Aspose.OCR, **laddar bild för OCR**, **väljer GPU-enhet**, och slutligen **extraherar text från kvitto** genom att **läsa av text från bild**. Koden är klar att köras, koncepten är förklarade, och du har en tydlig väg att utöka lösningen för batch‑bearbetning eller djupare dataextraktion.
 
 Prova det med dina egna kvitton, justera språkinställningarna, och se prestandan skjuta i höjden. Om du stöter på problem, lämna gärna en kommentar—lycklig kodning! 
-
-![Diagram för att aktivera GPU-acceleration](https://example.com/gpu

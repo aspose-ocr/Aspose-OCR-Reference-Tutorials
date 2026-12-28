@@ -149,8 +149,6 @@ Meeting notes:
 
 ## Σύντομη Οπτική Ανασκόπηση
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *Η παραπάνω εικόνα δείχνει μια τυπική χειρόγραφη σημείωση που το script μας μπορεί να μετατρέψει σε απλό κείμενο.*
 
 ## Πλήρες Παράδειγμα Εργασίας (Script ενός Αρχείου)

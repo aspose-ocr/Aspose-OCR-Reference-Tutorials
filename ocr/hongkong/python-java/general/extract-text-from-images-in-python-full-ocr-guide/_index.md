@@ -68,8 +68,6 @@ url: /zh-hant/python-java/general/extract-text-from-images-in-python-full-ocr-gu
 
 就這樣——沒有繁重的相依套件，亦不需要 GPU，只要純 Python。
 
-![從圖片中擷取文字範例](https://example.com/ocr-demo.png "螢幕截圖顯示從圖片中擷取文字的輸出")
-
 *Alt text: 從圖片中擷取文字示範螢幕截圖*
 
 ## 第一步 – 設定 OCR 引擎 (Primary Keyword in Action)

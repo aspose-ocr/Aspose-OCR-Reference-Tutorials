@@ -197,8 +197,6 @@ Setiap ide ini dibangun di atas konsep inti **ocr image to pdf**, **recognize te
 
 ---
 
-![Diagram yang menunjukkan alur dari gambar yang dipindai → mesin OCR → PDF/A‑2b dengan font yang disematkan](https://example.com/flow-diagram.png "alur kerja create searchable pdf")
-
 *Teks alt gambar: alur kerja create searchable pdf yang menggambarkan OCR, penyematan font, dan output PDF/A‑2b.*
 
 ---

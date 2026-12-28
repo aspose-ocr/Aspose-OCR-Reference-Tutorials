@@ -220,5 +220,3 @@ Jede **dieser** Ideen baut auf derselben Grundlage auf – **Bild für OCR laden
 Wir haben eine vollständige C#‑Konsolenanwendung durchgangen, die **GPU‑Beschleunigung** für Aspose.OCR **aktiviert**, **Bild für OCR lädt**, **GPU‑Gerät auswählt** und schließlich **Text aus dem Beleg extrahiert**, indem sie **Text aus Bild erkennt**. Der Code ist einsatzbereit, die Konzepte sind erklärt, und Sie **haben einen klaren Weg**, die Lösung für Stapelverarbeitung oder tiefere Datenauswertung zu erweitern.
 
 Probieren Sie es mit **Ihren eigenen** Belegen aus, passen Sie die Spracheinstellungen an und **beobachten Sie den Leistungssprung**. Wenn Sie auf Probleme stoßen, hinterlassen Sie gerne einen Kommentar – happy coding! 
-
-![Diagramm zur Aktivierung der GPU‑Beschleunigung](https://example.com/gpu

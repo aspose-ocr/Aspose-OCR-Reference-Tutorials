@@ -41,8 +41,6 @@ Dans ce tutoriel, nous allons parcourir une solution propre, de bout en bout, en
 
 Si vous avez tout cela, nous pouvons passer outre la partie « et si je ne les avais pas » et plonger directement dans le vif du sujet.
 
-![Diagramme du téléchargement du modèle linguistique OCR](https://example.com/ocr-download-diagram.png "Illustration du téléchargement automatique du modèle linguistique OCR")
-
 ## Étape 1 – Installer Aspose.OCR via NuGet
 
 Tout d’abord, ajoutez la bibliothèque Aspose OCR à votre projet. Ouvrez un terminal dans le dossier de votre solution et exécutez :

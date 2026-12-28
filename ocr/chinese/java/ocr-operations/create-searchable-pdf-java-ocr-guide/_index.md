@@ -233,5 +233,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 动手尝试，依据硬件调优设置，让可搜索的 PDF 为你分担繁重的工作。祝编码愉快！
 
 ---
-
-![创建可搜索 PDF 工作流图](https://example.com/images/create-searchable-pdf.png "创建可搜索 PDF 示例"){: alt="创建可搜索 PDF 工作流图"}

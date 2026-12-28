@@ -87,8 +87,6 @@ var imagePaths = new List<string>
 
 Sostituisci `YOUR_DIRECTORY` con il percorso reale della cartella. Se hai un set dinamico, potresti anche usare `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` e inserire il risultato nella lista. Il punto chiave è che **estrarre testo da PNG** è semplicemente una questione di fornire i nomi dei file corretti alla coda.
 
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
-
 *Testo alternativo immagine: diagramma del flusso di lavoro OCR in batch*
 
 ## C# OCR tutorial – Configurare la coda di riconoscimento

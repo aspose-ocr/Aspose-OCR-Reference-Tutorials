@@ -39,8 +39,6 @@ Dalam tutorial ini kami akan menunjukkan secara tepat cara **mendeteksi bahasa g
 
 Itu saja. Jika Anda sudah memiliki semua komponen tersebut, Anda dapat langsung melompat ke kode.
 
-![deteksi bahasa gambar menggunakan Aspose OCR di C#](https://example.com/aspose-ocr-demo.png "deteksi bahasa gambar menggunakan Aspose OCR di C#")
-
 ## Langkah 1: Siapkan Mesin OCR (deteksi bahasa gambar)
 
 Membuat instance mesin OCR adalah hal pertama yang Anda lakukan. Anggap mesin sebagai otak yang akan melihat piksel, memutuskan bahasa, dan kemudian membaca karakter.

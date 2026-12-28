@@ -134,8 +134,6 @@ Thank you for your business!
 
 Pokud text vypadá poškozeně, zkontrolujte rozlišení původního skenu (300 dpi je dobrý výchozí bod) a zvažte úpravu síly `DenoiseFilter`.
 
-![příklad předzpracování obrázku pro OCR](https://example.com/images/preprocess-ocr.png "příklad předzpracování obrázku pro OCR")
-
 *Obrázek výše ilustruje před‑a‑po pohled na naskenovanou stránku po aplikaci tří filtrů.*
 
 ## Další tipy pro odstranění šumu ze skenovaných souborů

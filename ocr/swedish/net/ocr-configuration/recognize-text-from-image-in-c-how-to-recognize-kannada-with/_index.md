@@ -191,8 +191,6 @@ Du kan även dumpa förtroendesiffrorna genom att inspektera `result.Confidence`
 
 Nedan är en snabb ögonblicksbild av konsolutdata du bör förvänta dig efter en lyckad körning.
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *Bilden visar konsolen som skriver ut den igenkända Kannada‑strängen.*
 
 ## Slutsats

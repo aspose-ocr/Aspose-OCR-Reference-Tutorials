@@ -32,8 +32,6 @@ Ebben a tutorialban egy teljes, futtatható megoldáson keresztül mutatjuk be, 
 
 > **Pro tip:** Ha csak néhány szót kell megtisztítani, a gyors modell általában időt és GPU memóriát is megtakarít. A nehéz modellt a tömeges feldolgozáshoz tartsd meg.
 
-![Munkafolyamat diagram, amely bemutatja, hogyan javítsuk ki az OCR-t az Aspose OCR AI modellekkel](https://example.com/ocr-correction-workflow.png "Diagram, amely megmutatja, hogyan javítsuk ki az OCR-t az Aspose AI modellekkel")
-
 ## Amit megtanulsz
 
 - Hogyan állítsd be az **Aspose OCR AI**-t egy friss Python környezetben.  

@@ -162,8 +162,6 @@ Bạn sẽ thấy kết quả gần như giống hệt, với ít lỗi chính t
 
 ## Tóm Tắt Trực Quan
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt text: Screenshot of OCR engine output showing extracted text after applying filters.*
 
 ---

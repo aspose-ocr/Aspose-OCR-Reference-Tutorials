@@ -50,8 +50,6 @@ url: /zh-hant/python-java/general/create-searchable-pdf-from-scanned-image-full-
 
 Below is a high‑level flowchart of the steps we’ll implement.  
 
-![建立可搜尋 PDF 工作流程圖](https://example.com/flowchart.png "建立可搜尋 PDF 工作流程圖")
-
 *Alt text: 建立可搜尋 PDF 工作流程圖，顯示引擎初始化、影像載入、OCR 識別、PDF 轉換與檔案寫入。*
 
 ## 步驟 1：初始化 OCR 引擎 (how to ocr pdf)

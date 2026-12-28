@@ -38,8 +38,6 @@ url: /zh/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 
 就这些。无需额外的 SDK，也不需要云密钥——只需这两个 NuGet 包和一张图片。
 
-![加载图像进行 OCR 示例](https://example.com/ocr-load.png "加载图像进行 OCR 示例")
-
 *Alt 文本：加载图像进行 OCR 示例，显示正在处理的收据图片。*
 
 ## 第一步：加载用于 OCR 的图像

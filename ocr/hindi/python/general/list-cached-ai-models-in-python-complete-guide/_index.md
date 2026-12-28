@@ -161,8 +161,6 @@ Windows पर यह कुछ इस तरह दिख सकता है `
 
 ## दृश्य सारांश
 
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
-
 *Alt text:* AI SDK का उपयोग करके **कैश किए गए AI मॉडल की सूची** बनाने, उनके नाम प्राप्त करने, और कैश डायरेक्टरी का पता लगाने की प्रक्रिया को दर्शाता आरेख।
 
 ---

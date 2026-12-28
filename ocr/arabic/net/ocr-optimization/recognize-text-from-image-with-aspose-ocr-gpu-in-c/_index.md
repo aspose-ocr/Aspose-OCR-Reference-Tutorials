@@ -198,5 +198,3 @@ foreach (var pageResult in pages)
 في الخطوة التالية، قد ترغب في استكشاف **معالجة ما بعد OCR** (التدقيق الإملائي، استخراج أرقام الفواتير باستخدام regex، إلخ) أو دمج النتيجة في قاعدة بيانات لأرشفة قابلة للبحث. إذا كنت مهتمًا بصيغ أخرى، جرّب تمرير JPEG أو PNG عبر نفس الخطوط—الـ API لا يهمه نوع الصيغة.
 
 هل لديك أسئلة حول اختيار GPU، حزم اللغات، أو توسيع العملية لمئات الصفحات يوميًا؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!  
-
-![Diagram illustrating the OCR pipeline where a high‑resolution TIFF is fed into the GPU engine, producing recognized text output – recognize text from image](https://example.com/ocr-pipeline.png "recognize text from image using Aspose OCR GPU engine")

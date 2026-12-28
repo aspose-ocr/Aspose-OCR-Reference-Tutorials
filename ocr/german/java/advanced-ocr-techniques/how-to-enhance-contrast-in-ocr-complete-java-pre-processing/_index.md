@@ -154,8 +154,6 @@ Wenn das Ergebnis immer noch unscharf aussieht, sollten Sie die Parameter des `C
 
 Sehen heißt Glauben. Unten befindet sich eine Platzhalter‑Illustration, die die Originaldatei mit der verarbeiteten Version vergleicht. Der Alt‑Text erwähnt ausdrücklich das Haupt‑Keyword für SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Wenn Sie den Code mit Ihrem eigenen Bild ausführen, werden Sie die gleiche dramatische Verbesserung der Lesbarkeit bemerken.*
 
 ---

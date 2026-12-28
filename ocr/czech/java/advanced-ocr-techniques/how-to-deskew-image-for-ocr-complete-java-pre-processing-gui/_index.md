@@ -198,7 +198,6 @@ Pokud chcete vidět vyčištěný obrázek před OCR, můžete jej exportovat:
                  .save("cleaned_form.png");
 ```
 
-![příklad deskewování obrázku](https://example.com/cleaned_form.png "Výsledek deskewování obrázku pomocí Aspose OCR")
 [​příklad deskewování obrázku​](https://example.com/cleaned_form.png "Výsledek deskewování obrázku pomocí Aspose OCR")
 
 **Alt text** obsahuje primární klíčové slovo, splňuje SEO požadavek a pomáhá čtečkám obrazovky.

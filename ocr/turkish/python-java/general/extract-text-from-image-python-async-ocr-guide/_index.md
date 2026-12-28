@@ -37,8 +37,6 @@ Bu öğreticide, Aspose OCR’ın asenkron API’sini kullanarak **scanned image
 
 Ek sistem bağımlılıkları gerekmez; Aspose OCR ihtiyacınız olan her şeyi içinde barındırır.
 
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Adım 1 – Asenkron Yardımcı Fonksiyonu Oluşturma  
 
 Çözümün kalbi, bir görüntüyü yükleyen, OCR’u başlatan ve ardından sonucu bekleyen bir `async` fonksiyonudur. Fonksiyonun asenkron kalması, OCR motoru arka planda çalışırken diğer coroutine’leri (ör. daha fazla dosya indirme) çalıştırabilmenizi sağlar.

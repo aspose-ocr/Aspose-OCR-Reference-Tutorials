@@ -197,8 +197,6 @@ if __name__ == "__main__":
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – कंसोल आउटपुट जिसमें कैश्ड मॉडल नाम और कैश डायरेक्टरी पाथ दिखाया गया है।*
 
 ## Conclusion

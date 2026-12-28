@@ -189,8 +189,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![przykład prostowania obrazu](https://example.com/deskew-demo.png "przykład prostowania obrazu")
-
 *Tekst alternatywny obrazu:* **przykład prostowania obrazu** – pokazuje przed/po obróceniu TIFF skorygowanym przez AutoDeskewFilter.
 
 ## Podsumowanie

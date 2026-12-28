@@ -182,8 +182,6 @@ Pokud dostanete chybu jako *401 Unauthorized*, zkontrolujte, zda je váš API kl
 
 ## Vizualizace
 
-![Diagram zobrazující tok od souboru obrázku → OCR klient → JSON odpověď → vlastní parsování → finální JSON výstup](https://example.com/ocr-flow-diagram.png "převod obrázku na json")
-
 *Alt text:* *diagram převodu obrázku na json znázorňující kroky popsané v tomto tutoriálu.*
 
 ## Shrnutí

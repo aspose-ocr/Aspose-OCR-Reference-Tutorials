@@ -196,8 +196,6 @@ Run it and you’ll instantly see both the list of cached models **and** the loc
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – console output displaying cached model names and the cache directory path.*
 
 ## Conclusion

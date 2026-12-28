@@ -195,5 +195,3 @@ Teraz wiesz **jak uruchomić OCR** na dowolnym obrazie, od wczytania go, przez w
 Gotowy na kolejne wyzwanie? Spróbuj zintegrować **extract text from image** z bazą danych przeszukiwalną, lub poeksperymentuj z własnymi regułami post‑processingu dopasowanymi do Twojej dziedziny. Niebo jest granicą, a przy odpowiednim potoku rzadko zobaczysz kolejną literówkę.
 
 Szczęśliwego kodowania! 🚀
-
-![przykład jak uruchomić OCR](https://example.com/ocr-demo.png "przykład jak uruchomić OCR")

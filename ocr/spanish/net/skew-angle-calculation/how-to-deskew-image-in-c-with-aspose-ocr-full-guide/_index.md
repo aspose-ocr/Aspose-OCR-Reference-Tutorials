@@ -50,8 +50,6 @@ Eso es todo. No hay motores OCR adicionales, ni DLLs nativas, solo una única re
 
 A continuación desglosamos el proceso en pasos lógicos. Cada paso tiene un encabezado claro, un fragmento de código y un breve párrafo “por qué” para que comprendas la razón detrás de la llamada.
 
-![ejemplo de cómo corregir la inclinación de una imagen](https://example.com/deskew-demo.png "cómo corregir la inclinación de una imagen")
-
 ---
 
 ### Paso 1: Configurar el motor OCR

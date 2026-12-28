@@ -36,8 +36,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 
 Tidak ada ketergantungan sistem tambahan yang diperlukan; Aspose OCR sudah menyertakan semua yang Anda perlukan.
 
-![Diagram yang menunjukkan alur OCR async – ekstrak teks dari gambar python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## Langkah 1 – Siapkan Fungsi Pembantu Asinkron  
 
 Inti solusi adalah fungsi `async` yang memuat gambar, memulai OCR, dan kemudian menunggu hasilnya. Menjaga fungsi tetap asinkron berarti Anda dapat menjalankan coroutine lain (misalnya, mengunduh lebih banyak file) sementara mesin OCR bekerja di latar belakang.

@@ -259,8 +259,6 @@ Was kommt als Nächstes? Wechseln Sie die Sprache zu Französisch, experimentier
 
 Wenn Sie Probleme haben oder Ideen für Verbesserungen, hinterlassen Sie gern einen Kommentar unten. Viel Spaß beim Coden! 
 
-![Text aus Bild mit Aspose OCR in C# extrahieren](https://example.com/placeholder-image.png "Text aus Bild mit Aspose OCR in C#")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.

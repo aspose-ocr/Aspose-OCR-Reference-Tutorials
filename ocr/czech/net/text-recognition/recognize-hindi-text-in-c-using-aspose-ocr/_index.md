@@ -171,8 +171,6 @@ Uložte, sestavte (`dotnet build`) a spusťte (`dotnet run`). Konzole vytiskne h
 
 ## Vizualní přehled (volitelné)
 
-![diagram toku rozpoznání hindského textu](https://example.com/recognize-hindi-text-diagram.png "Diagram ukazující tok rozpoznání hindského textu pomocí Aspose OCR")
-
 *Alt text:* *diagram toku rozpoznání hindského textu* – obrázek ilustruje inicializaci enginu, nastavení jazyka, stažení zdrojů a extrakci textu.
 
 ---

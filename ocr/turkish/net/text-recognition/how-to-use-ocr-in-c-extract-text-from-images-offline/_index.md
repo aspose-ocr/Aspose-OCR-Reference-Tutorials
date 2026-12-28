@@ -234,5 +234,3 @@ Yukarıdaki kodu alın, kendi görüntü yollarınızı ekleyin ve arama yapıla
 İyi kodlamalar, deney yapmaktan çekinmeyin—motor kurulduğunda OCR şaşırtıcı derecede hoşgörülüdür!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "çevrimdışı OCR akış diyagramı – güvenli bir ortamda OCR nasıl kullanılır")

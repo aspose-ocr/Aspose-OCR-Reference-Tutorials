@@ -49,8 +49,6 @@ Eğer daha önce saf bir OCR motoru kullanıp el yazması notlarda anlamsız kar
 
 ---
 
-![OCR çalıştırma diyagramı](https://example.com/ocr-workflow.png "OCR nasıl çalıştırılır")
-
 *Görsel alt metni: OCR çalıştırma iş akışı diyagramı*
 
 ---

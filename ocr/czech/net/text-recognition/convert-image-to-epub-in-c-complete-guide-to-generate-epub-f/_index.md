@@ -40,8 +40,6 @@ V tomto tutoriálu projdeme praktické, end‑to‑end řešení, které nejen *
 
 > **Tip:** Udržujte své obrázky pod 5 MB každý; Aspose OCR zvládne i větší soubory, ale spotřeba paměti rychle roste.
 
-![Diagram pracovního postupu pro převod obrázku na ePub pomocí Aspose OCR](https://example.com/workflow.png "Diagram pracovního postupu pro převod obrázku na ePub pomocí Aspose OCR")
-
 *Alt text: Diagram pracovního postupu pro převod obrázku na ePub pomocí Aspose OCR*
 
 ## Krok 1 – Nastavení OCR enginu (Proč je to důležité)

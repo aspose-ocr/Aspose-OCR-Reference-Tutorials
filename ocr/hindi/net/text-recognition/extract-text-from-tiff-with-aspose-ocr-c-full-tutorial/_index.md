@@ -246,5 +246,3 @@ A: बिल्कुल। `Console.WriteLine` को `StreamWriter` से ब
 ---
 
 *कोडिंग का आनंद लें! यदि आपको कोई अजीब बात मिलती है, तो नीचे टिप्पणी छोड़ें – मैं OCR पाइपलाइन को फाइन‑ट्यून करने में पूरी मदद करूँगा।* 
-
-![Aspose OCR का उपयोग करके TIFF से टेक्स्ट निकालें](https://example.com/images/extract-text-from-tiff.png "Aspose OCR का उपयोग करके TIFF से टेक्स्ट निकालें")

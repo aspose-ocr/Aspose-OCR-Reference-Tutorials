@@ -165,8 +165,6 @@ La propriété `Binary` contient les octets bruts du PDF. Vous pourriez égaleme
 
 ---
 
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
-
 *Texte alternatif de l'image : Diagramme illustrant le flux de conversion OCR pour créer un PDF recherchable.*
 
 ---

@@ -229,8 +229,6 @@ Karakter sayılarını ve oluşturulan `.txt` dosyalarının her PDF’in yanın
 
 ---
 
-![GPU ile Toplu PDF OCR işleme diyagramı](https://example.com/image.png "GPU ile Toplu PDF OCR")
-
 *Görsel alt metni: **GPU ile Toplu PDF OCR** işleme diyagramı, PDF → GPU OCR → Metin çıktısı gösteriyor.*
 
 ---

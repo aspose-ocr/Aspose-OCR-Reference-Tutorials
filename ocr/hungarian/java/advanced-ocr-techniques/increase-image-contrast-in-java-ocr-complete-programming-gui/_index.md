@@ -90,8 +90,6 @@ Ebben az útmutatóban egy gyakorlati, vég‑től‑végig példán keresztül 
 
 Ha megvannak ezek, merüljünk el benne.
 
-![növelt kép kontraszt Java OCR példa](https://example.com/ocr-contrast.png "növelt kép kontraszt")
-
 *Kép alternatív szöveg: növelt kép kontraszt Java OCR példa*
 
 ---

@@ -189,5 +189,3 @@ Nyní už víte **jak používat Aspose** k provádění OCR v C#, od inicializa
 Klidně experimentujte: vyměňte jazykový balíček, načtěte PDF stránku nebo zapojte kód do větší služby. Základní vzorec zůstává stejný – vytvořte engine, nastavte ho offline, vyberte správný jazyk, rozpoznejte a přečtěte výstup.
 
 Máte otázky ohledně zpracování dalších skriptů nebo škálování na stovky obrázků? Zanechte komentář a šťastné programování!  
-
-![příklad použití aspose OCR](https://example.com/placeholder-image.png "příklad použití aspose OCR")

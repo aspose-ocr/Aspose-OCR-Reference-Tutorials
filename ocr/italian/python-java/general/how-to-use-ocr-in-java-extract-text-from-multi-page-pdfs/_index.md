@@ -48,8 +48,6 @@ Tutto qui—nessun motore OCR aggiuntivo, nessun binario nativo, solo un singolo
 
 ---
 
-![how to use ocr example](https://example.com/ocr-demo.png "Come usare OCR in Java – panoramica visiva del processo")
-
 *Testo alternativo immagine: come usare OCR in Java – panoramica visiva del caricamento, riconoscimento e output del testo.*
 
 ---

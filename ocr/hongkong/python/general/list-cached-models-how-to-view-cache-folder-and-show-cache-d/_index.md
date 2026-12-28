@@ -194,8 +194,6 @@ if __name__ == "__main__":
 
 ## 視覺概覽
 
-![列出快取模型截圖](https://example.com/images/list-cached-models.png "列出快取模型 – 顯示模型與快取路徑的主控台輸出")
-
 *Alt text:* *列出快取模型 – 主控台輸出顯示已快取模型名稱與快取目錄路徑。*
 
 ## 結論

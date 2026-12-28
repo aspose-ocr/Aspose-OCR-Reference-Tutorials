@@ -301,8 +301,6 @@ Klaar voor de volgende stap? Experimenteer met **Aspose OCR C#** om HTML of DOCX
 
 Happy coding, and may your ePub conversions be swift and spotless! 
 
-![Diagram showing the flow from image file → OCR engine → ePub output (alt text: convert image to epub workflow)](https://example.com/convert-image-to-epub-diagram.png)
-
 ## What Should You Learn Next?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)

@@ -135,8 +135,6 @@ Thank you for your business!
 
 ---
 
-![OCR 用画像前処理の例](https://example.com/images/preprocess-ocr.png "OCR 用画像前処理の例")
-
 *上図は、3 つのフィルターを適用した後のスキャンページのビフォーアフターを示しています。*
 
 ## スキャンファイルからノイズを除去するための追加ヒント

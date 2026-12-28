@@ -227,8 +227,6 @@ You should see the character counts and the generated `.txt` files appear beside
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *Image alt text: **Batch PDF OCR with GPU** processing diagram showing PDF → GPU OCR → Text output.*
 
 ---

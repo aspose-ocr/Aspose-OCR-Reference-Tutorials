@@ -37,8 +37,6 @@ PDF 텍스트를 **recognize pdf text** 해야 할 때, 속도와 정확성을 �
 
 그게 전부입니다. 무거운 OCR 엔진도, 네이티브 바이너리도 필요 없고 순수 Java만 있으면 됩니다.
 
-![Aspose OCR이 스캔된 페이지에서 pdf 텍스트를 인식하는 과정을 보여주는 다이어그램](https://example.com/ocr-flow.png "Aspose OCR이 스캔된 페이지에서 pdf 텍스트를 인식하는 과정을 보여주는 다이어그램")
-
 *이미지 대체 텍스트: Aspose OCR이 스캔된 페이지에서 pdf 텍스트를 인식하는 방식을 보여주는 다이어그램.*
 
 ## 단계별 구현

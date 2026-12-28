@@ -182,8 +182,6 @@ Jeśli otrzymasz błąd taki jak *401 Unauthorized*, sprawdź ponownie, czy Twó
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający przepływ od pliku obrazu → klient OCR → odpowiedź JSON → niestandardowe parsowanie → końcowy wynik JSON](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *diagram przepływu convert image to json ilustrujący kroki omówione w tym samouczku.*
 
 ## Podsumowanie

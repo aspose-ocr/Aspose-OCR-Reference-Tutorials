@@ -39,8 +39,6 @@ Gondoltad már, **hogyan OCR-elj PDF-et C#-ban**, amikor egy beolvasott szerződ
 
 Nem szükséges további könyvtár; az Aspose kezeli a PDF-parszolást és az OCR-t a háttérben.  
 
-![Diagram showing how a scanned PDF is turned into plain text – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
-
 ## 1. lépés: Az OCR motor inicializálása — Nyelv és beállítások megadása  
 
 Az első dolog, amit teszünk, egy `OcrEngine` példány létrehozása, és megadjuk, melyik nyelvet keresse. Az angol a leggyakoribb, de az Aspose tucatnyi nyelvet támogat; egyszerűen cseréld le az `OcrLanguage.English`-t arra, amire szükséged van.

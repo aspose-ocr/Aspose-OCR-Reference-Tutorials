@@ -225,5 +225,3 @@ You now have a solid foundation for **recognize image text** tasks—whether it�
 Got questions or a tricky image that refuses to cooperate? Drop a comment, and we’ll troubleshoot together. Happy coding, and enjoy turning pictures into searchable text!  
 
 ---
-
-![c# ocr tutorial 提取阿拉伯文文本的图片](https://example.com/placeholder-image.jpg "c# ocr tutorial – 从图像中提取阿拉伯文本")

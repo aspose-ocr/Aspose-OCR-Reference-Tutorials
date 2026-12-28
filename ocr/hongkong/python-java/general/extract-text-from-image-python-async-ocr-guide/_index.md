@@ -34,8 +34,6 @@ url: /zh-hant/python-java/general/extract-text-from-image-python-async-ocr-guide
 
 不需要額外的系統相依性；Aspose OCR 已將所有必要組件打包。
 
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
-
 ## 步驟 1 – 建立非同步輔助函式  
 
 解決方案的核心是一個 `async` 函式，負責載入圖像、啟動 OCR，然後等待結果。將函式設為非同步，可讓你在 OCR 引擎背景執行時，同時執行其他協程（例如下載更多檔案）。

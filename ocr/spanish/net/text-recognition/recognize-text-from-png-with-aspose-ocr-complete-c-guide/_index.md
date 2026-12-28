@@ -204,7 +204,6 @@ Thank you for your purchase!
 Si obtienes una cadena vacía, verifica que las imágenes contengan **texto reconocible** (contraste claro, no una fotografía de un letrero borroso). Aspose OCR funciona mejor con escaneos de alta calidad—piensa en 300 dpi o más.
 
 > **Ejemplo de imagen**  
-> ![ejemplo de salida de reconocimiento de texto de png](https://example.com/ocr-output.png "reconocer texto de png – salida de consola")
 
 ---
 

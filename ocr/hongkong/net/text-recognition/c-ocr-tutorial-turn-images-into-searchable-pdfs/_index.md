@@ -214,5 +214,3 @@ dotnet run
 - 可選擇寫入可搜尋的 PDF（**image to pdf ocr**）。  
 
 以上全部僅需幾行程式碼、免費的 Aspose.OCR 試用版，即可完成。試著執行、調整語言清單，你將在數分鐘內擁有可投入生產的 OCR 流程。
-
-![c# ocr 教程範例圖](https://example.com/placeholder-image.jpg "c# ocr 教程範例圖")

@@ -172,8 +172,6 @@ Tentu saja. Bungkus logika pemuatan dan pengenalan dalam loop `foreach (var file
 
 ## Gambaran Visual
 
-![Diagram yang menunjukkan alur OCR offline – ekstrak teks dari gambar → muat gambar untuk OCR → kenali teks dari png → output teks](https://example.com/ocr-flow.png "Alur kerja ekstrak teks dari gambar")
-
 *Ilustrasi ini menyoroti empat tahap utama yang dibahas dalam panduan ini.*
 
 ## Kesimpulan

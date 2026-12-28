@@ -164,8 +164,6 @@ Vous devriez obtenir quelque chose de très proche, avec peu de fautes d’ortho
 
 ## Résumé visuel
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Texte alternatif : Capture d’écran du résultat du moteur OCR montrant le texte extrait après l’application des filtres.*
 
 ---

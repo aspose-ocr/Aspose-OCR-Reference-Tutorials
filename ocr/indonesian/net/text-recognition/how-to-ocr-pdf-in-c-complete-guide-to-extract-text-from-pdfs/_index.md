@@ -39,8 +39,6 @@ Pernah bertanya‑tanya **bagaimana cara OCR PDF di C#** ketika Anda memiliki ko
 
 Tidak ada pustaka tambahan yang diperlukan; Aspose menangani parsing PDF dan OCR di balik layar.  
 
-![Diagram yang menunjukkan bagaimana PDF yang dipindai diubah menjadi teks biasa – ilustrasi proses cara OCR PDF](https://example.com/ocr-pdf-diagram.png "diagram cara ocr pdf")
-
 ## Langkah 1: Inisialisasi OCR Engine — Atur Bahasa dan Opsi  
 
 Hal pertama yang kami lakukan adalah membuat instance `OcrEngine` dan memberi tahu bahasa yang akan dikenali. Bahasa Inggris adalah yang paling umum, tetapi Aspose mendukung puluhan bahasa; cukup ganti `OcrLanguage.English` dengan bahasa yang Anda perlukan.

@@ -42,8 +42,6 @@ url: /el/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 
 Χωρίς επιπλέον μοντέλα OCR, χωρίς εξωτερικά API—μόνο Aspose OCR και λίγες γραμμές C#.
 
-![παράδειγμα βελτίωσης OCR](https://example.com/placeholder.png "παράδειγμα βελτίωσης OCR – προσαρμοσμένο λεξικό σε δράση")
-
 *Κείμενο εναλλακτικής εικόνας: “παράδειγμα βελτίωσης OCR που δείχνει τη χρήση προσαρμοσμένου λεξικού στο Aspose OCR.”*
 
 ## Βήμα 1 – Ρύθμιση του Έργου και Εισαγωγή του Aspose OCR

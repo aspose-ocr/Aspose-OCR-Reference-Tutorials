@@ -79,8 +79,6 @@ In deze tutorial laten we je precies zien hoe je **arabische tekst herkennen van
 
 Ervaring met OCR is niet vereist; alleen een basisbegrip van C# en een .NET‑ontwikkelomgeving (Visual Studio, Rider of de CLI). Laten we beginnen.
 
-![recognize arabic text from image using Aspose OCR](https://example.com/images/arabic-ocr.png "recognize arabic text from image using Aspose OCR")
-
 ## Vereisten
 
 | Vereiste | Reden |

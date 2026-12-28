@@ -213,5 +213,3 @@ Weź powyższy kod, zamień własne ścieżki do obrazów i zacznij budować fun
 Szczęśliwego kodowania i zachęcamy do eksperymentów — OCR jest zaskakująco wyrozumiały, gdy silnik jest poprawnie skonfigurowany!
 
 --- 
-
-![Diagram przedstawiający przepływ pracy OCR offline – jak używać OCR w bezpiecznym środowisku](https://example.com/ocr-workflow.png "diagram jak używać OCR")

@@ -194,8 +194,6 @@ public static class CyrillicOcrDemo
 
 `Main()` metodundan `CyrillicOcrDemo.RecognizeCyrillic();` çağrısı yapın ve konsolda çıkarılan Kiril karakterlerini göreceksiniz.
 
-![Görüntüden metin çıkarma örneği](https://example.com/ocr-screenshot.png "Aspose OCR kullanarak görüntüden metin çıkarma ekran görüntüsü")
-
 *Image alt text: “Aspose OCR kullanarak görüntüden metin çıkarma ekran görüntüsü”* – bu, birincil anahtar kelime için görsel‑alt gereksinimini karşılar.
 
 ## Handling Common Edge Cases

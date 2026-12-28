@@ -73,8 +73,6 @@ url: /zh-hant/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-asp
 
 您將完成一個可執行的主控台應用程式，將校正後的 OCR 文字輸出至主控台。
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="說明如何使用 Aspose OCR 在 OCR 結果上執行拼寫檢查後處理器的圖示"}
-
 ## 步驟 1：安裝必要的 NuGet 套件
 
 在終端機中開啟您的專案資料夾，並執行以下指令：

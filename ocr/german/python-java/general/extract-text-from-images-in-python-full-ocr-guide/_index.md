@@ -69,8 +69,6 @@ Keine externe Dokumentation nötig — alles, was Sie brauchen, finden Sie h
 
 Das war’s — keine schweren Abhängigkeiten, keine GPU‑Magie, nur reines Python.
 
-![Beispiel für Textauszug aus Bildern](https://example.com/ocr-demo.png "Screenshot, der die Ausgabe des Textauszugs aus Bildern zeigt")
-
 *Alt‑Text: Demo‑Screenshot zum Extrahieren von Text aus Bildern*
 
 ## Schritt 1 – OCR‑Engine einrichten (Primäres Schlüsselwort in Aktion)

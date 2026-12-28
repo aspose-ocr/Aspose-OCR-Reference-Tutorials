@@ -160,8 +160,6 @@ A: 是的——免費試用版可用於開發與測試，但正式上線需購�
 
 對 OCR、GPU 加速或 Aspose 功能有更多疑問嗎？歡迎留下評論或參閱官方 Aspose OCR 文件，了解更深入的客製化選項。祝開發愉快！🚀
 
-![how to use ocr diagram](https://example.com/images/ocr-gpu-diagram.png "how to use ocr diagram")
-
 ---
 
 **最後更新：** 2026-09-18  

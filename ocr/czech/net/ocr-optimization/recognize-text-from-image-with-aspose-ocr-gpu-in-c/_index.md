@@ -199,5 +199,3 @@ Nyní máte kompletní end‑to‑end řešení pro **rozpoznání textu z obrá
 Dále můžete zkusit **post‑processing** výstupu OCR (kontrola pravopisu, regex extrakce čísel faktur atd.) nebo integrovat výsledek do databáze pro prohledávatelné archivy. Pokud vás zajímají jiné formáty, zkuste do stejného pipeline vložit JPEG nebo PNG – API je nezávislé na formátu.  
 
 Máte otázky ohledně výběru GPU, jazykových balíčků nebo škálování na stovky stránek denně? Zanechte komentář níže a šťastné programování!  
-
-![Diagram znázorňující OCR pipeline, kde je vysoké rozlišení TIFF předáno GPU engine, který produkuje rozpoznaný textový výstup – rozpoznat text z obrázku](https://example.com/ocr-pipeline.png "rozpoznat text z obrázku pomocí Aspose OCR GPU engine")

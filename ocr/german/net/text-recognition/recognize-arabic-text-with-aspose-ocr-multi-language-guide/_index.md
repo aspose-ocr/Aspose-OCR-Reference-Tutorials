@@ -227,4 +227,3 @@ Viel Spaß beim Coden und möge Ihre OCR‑Pipeline stets präzise sein!
 --- 
 
 *Image illustration (optional)*  
-![recognize arabic text example](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")

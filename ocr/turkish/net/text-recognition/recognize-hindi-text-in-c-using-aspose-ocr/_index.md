@@ -171,8 +171,6 @@ Kaydedin, derleyin (`dotnet build`) ve çalıştırın (`dotnet run`). Konsol, H
 
 ## Görsel genel bakış (isteğe bağlı)
 
-![hindi metni tanıma akış diyagramı](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR ile Hindi metni tanıma akışını gösteren diyagram")
-
 *Alt metin:* *hindi metni tanıma akış diyagramı* – görüntü motor başlatmayı, dil ayarını, kaynak indirmeyi ve metin çıkarımını gösterir.
 
 ---

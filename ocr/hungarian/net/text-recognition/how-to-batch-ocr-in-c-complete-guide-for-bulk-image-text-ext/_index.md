@@ -41,8 +41,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható példán,
 
 **Előfeltételek** – Szükséged van .NET 6+ (vagy .NET Framework 4.7.2+), Visual Studio 2022 vagy bármely kedvenc IDE‑re, valamint egy érvényes Aspose.OCR licencre (az ingyenes próba verzió demókhoz megfelelő). Más harmadik‑fél könyvtár nem szükséges.
 
-![hogyan végezzünk kötegelt OCR diagram](https://example.com/ocr-flow.png "hogyan végezzünk kötegelt OCR folyamat diagram")
-
 ## 1. lépés: Az Aspose.OCR telepítése és új konzolos projekt létrehozása
 
 Kezdésként add hozzá az Aspose.OCR NuGet csomagot a projektedhez:

@@ -37,8 +37,6 @@ En este tutorial recorreremos un ejemplo completo y ejecutable que muestra cómo
 
 No requisitos complicados—solo .NET 6 (o posterior) y una licencia de Aspose OCR (la prueba gratuita funciona para pruebas). Vamos a sumergirnos.
 
-![Crear PDF buscable ejemplo](https://example.com/image.png "Crear PDF buscable ejemplo")
-
 ## Requisitos previos
 
 | Requisito | Por qué es importante |

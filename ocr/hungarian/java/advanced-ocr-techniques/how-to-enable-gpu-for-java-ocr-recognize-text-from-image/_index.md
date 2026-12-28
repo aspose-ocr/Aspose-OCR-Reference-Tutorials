@@ -245,8 +245,6 @@ Próbáld ki, finomítsd a kép előfeldolgozást, és kísérletezz kötegelt f
 
 ---
 
-![Diagram a GPU‑gyorsított OCR csővezetékről – hogyan engedélyezzük a GPU-t a Java OCR-hez](https://example.com/images/gpu-ocr-pipeline.png "hogyan engedélyezzük a GPU-t a Java OCR-hez")
-
 [Diagram a GPU‑gyorsított OCR csővezetékről – hogyan engedélyezzük a GPU-t a Java OCR-hez](https://example.com/images/gpu-ocr-pipeline.png "hogyan engedélyezzük a GPU-t a Java OCR-hez")
 
 ---

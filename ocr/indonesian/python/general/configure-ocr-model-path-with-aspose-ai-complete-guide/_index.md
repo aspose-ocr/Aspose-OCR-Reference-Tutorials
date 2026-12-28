@@ -57,8 +57,6 @@ pip install aspose-ocr-python-net
 
 Sekarang, mari kita mulai.
 
-![Cuplikan kode Python yang menunjukkan konfigurasi jalur model OCR dan pendaftaran post‑processor](https://example.com/placeholder-image.png){.align-center width=600 alt="Konfigurasikan jalur model OCR dalam Python menggunakan Aspose AI OCR"}
-
 ## Langkah 1: Impor Aspose AI OCR Helper – Menyiapkan Lingkungan
 
 Hal pertama yang Anda lakukan adalah membawa kelas `AsposeAI` ke dalam ruang lingkup. Kelas ini membungkus manajemen model berat dan logika pasca‑pemrosesan.

@@ -47,8 +47,6 @@ In diesem Tutorial zeigen wir Ihnen genau, wie Sie **Text aus Bild** mit Aspose.
 
 Weitere Bibliotheken sind nicht nötig – Aspose übernimmt das schwere Heben.
 
-![Beispiel für Textauszug aus Bild](https://example.com/ocr-result.png "Screenshot, der extrahierten Text zeigt – Text aus Bild extrahieren")
-
 ## Schritt 1 – Aspose.OCR installieren und Projekt einrichten
 
 Bevor wir **OCR‑Engine erstellen** können, muss die Bibliothek verfügbar sein.

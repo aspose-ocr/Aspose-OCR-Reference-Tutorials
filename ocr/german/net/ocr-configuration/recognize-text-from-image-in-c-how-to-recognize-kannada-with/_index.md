@@ -191,8 +191,6 @@ Sie können auch die Vertrauenswerte ausgeben, indem Sie `result.Confidence` ins
 
 Unten sehen Sie einen schnellen Schnappschuss der Konsolenausgabe, die Sie nach einem erfolgreichen Durchlauf erwarten können.
 
-![Texterkennung aus Bild Ausgabe](https://example.com/ocr-output.png "Texterkennung aus Bild Beispiel")
-
 *Das Bild zeigt die Konsole, die die erkannte Kannada‑Zeichenkette ausgibt.*
 
 ## Fazit

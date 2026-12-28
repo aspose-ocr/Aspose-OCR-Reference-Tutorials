@@ -145,8 +145,6 @@ Total         $4.45
 
 ## 可视化摘要
 
-![应用过滤器后 OCR 引擎输出的截图，显示提取的文本](https://example.com/ocr-output.png "使用过滤器后的 OCR 输出")
-
 *Alt text: 应用过滤器后 OCR 引擎输出的截图，显示提取的文本。*
 
 ## 常见问题与边缘情况

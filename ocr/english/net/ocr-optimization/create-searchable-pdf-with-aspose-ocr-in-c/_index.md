@@ -222,8 +222,6 @@ This snippet proves that you truly **convert pdf to searchable** format, not jus
 
 ## Image Example
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt text:* **create searchable pdf** example showing before (scanned) and after (searchable) view.
 
 ---

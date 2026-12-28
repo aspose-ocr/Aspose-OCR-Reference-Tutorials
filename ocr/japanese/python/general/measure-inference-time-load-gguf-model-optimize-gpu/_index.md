@@ -52,8 +52,6 @@ pip install asposeai  # replace with the actual package name if different
 
 ---
 
-![推論時間測定図](https://example.com/measure-inference-time.png){alt="推論時間測定図"}
-
 ## Step 1: GGUFモデルのロード – HuggingFaceモデルの設定
 
 最初に必要なのは、Aspose AI がモデルをどこから取得し、どのように扱うかを指示する適切な構成オブジェクトです。ここで **GGUFモデルをロード** し、**huggingfaceモデル** のパラメータを設定します。

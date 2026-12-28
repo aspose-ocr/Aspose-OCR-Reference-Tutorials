@@ -78,8 +78,6 @@ Megmutatjuk, hogyan konfigurálja az AI modellt, engedélyezi az automatikus let
 
 A végén egy futtatható konzolalkalmazást kap, amely kiírja a javított OCR szöveget a konzolra.
 
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram, amely bemutatja, hogyan futtassuk a spellcheck postprocesszort OCR eredményeken az Aspose OCR használatával"}
-
 ## 1. lépés: A szükséges NuGet csomagok telepítése
 
 Nyissa meg a projekt mappáját egy terminálban, és futtassa:

@@ -59,8 +59,6 @@ Haben Sie sich jemals gefragt, wie man **Bilder in Text** konvertiert, ohne jede
 
 In diesem Tutorial führen wir Sie durch eine praktische End‑to‑End‑Lösung, die Aspose OCRs `BatchRecognizer` verwendet, um **Batch‑OCR‑Verarbeitung** durchzuführen, an Fortschrittsereignisse anzuhängen und schließlich **den ersten Zeilentext** für jedes Bild auszugeben. Kein Schnickschnack, nur der Code, den Sie heute in eine Konsolen‑App einfügen und ausführen können.
 
-> ![Bilder in Text konvertieren mit Aspose OCR](https://example.com/convert-images-to-text.png "Illustration der Konvertierung von Bildern in Text mit Aspose OCR")
-
 ## Was Sie lernen werden
 
 - Wie man eine Aspose OCR‑Engine in einem C#‑Projekt einrichtet.  

@@ -222,8 +222,6 @@ Tento úryvek dokazuje, že skutečně **convert pdf to searchable** formát, ne
 
 ## Příklad obrázku
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alternativní text:* **create searchable pdf** příklad ukazující před (naskenovaný) a po (prohledávatelný) zobrazení.
 
 ---

@@ -31,8 +31,6 @@ I den här handledningen går vi igenom en komplett, körbar lösning som visar 
 
 > **Proffstips:** Om du bara behöver rensa upp några ord sparar den snabba modellen vanligtvis både tid och GPU‑minne. Spara den tunga modellen för massbearbetning.
 
-![Arbetsflödesdiagram som visar hur man korrigerar OCR med Aspose OCR AI-modeller](https://example.com/ocr-correction-workflow.png "Diagram som visar hur man korrigerar OCR med Aspose AI-modeller")
-
 ## Vad du kommer att lära dig
 
 - Hur du sätter upp **Aspose OCR AI** i en ny Python-miljö.  

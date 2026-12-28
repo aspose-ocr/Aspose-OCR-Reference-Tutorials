@@ -201,5 +201,3 @@ public class UkrainianExample {
 接下來可以做什麼？嘗試將語言代碼改為 `"en"` 以處理英文，實驗不同的圖像格式，或將 Aspose OCR 與 PDF 函式庫結合，直接從掃描文件中提取文字。只要有想像力，利用這個基礎，你就能在 Java 中構建穩健、可投入生產的 OCR 流程。
 
 有任何問題或遇到難以辨識的圖像嗎？在下方留言——祝開發愉快！  
-
-![aspose ocr java example 輸出](https://example.com/placeholder.png "顯示烏克蘭文字的主控台輸出截圖")

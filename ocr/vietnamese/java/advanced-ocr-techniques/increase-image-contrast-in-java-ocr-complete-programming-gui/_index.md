@@ -90,8 +90,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế, t�
 
 Nếu bạn đã có những thứ này, hãy bắt đầu.
 
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
-
 *Mô tả ảnh: increase image contrast Java OCR example*
 
 ---

@@ -177,8 +177,6 @@ namespace SearchablePdfDemo
 
 ## 視覺概覽
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *畫面顯示在 Acrobat 中開啟的 PDF，搜尋欄已高亮找到的文字。*
 
 ---

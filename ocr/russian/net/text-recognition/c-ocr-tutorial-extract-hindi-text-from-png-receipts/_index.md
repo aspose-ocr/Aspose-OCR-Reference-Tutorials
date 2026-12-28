@@ -178,8 +178,6 @@ if (amountMatch.Success)
 
 ## Иллюстрация
 
-![c# ocr tutorial чтение текста на хинди из PNG‑чека](https://example.com/placeholder-image.png "c# ocr tutorial – чтение текста из png‑чека")
-
 *Скриншот показывает чек на хинди до и после конвертации OCR.*
 
 ## Итоги: Что мы рассмотрели

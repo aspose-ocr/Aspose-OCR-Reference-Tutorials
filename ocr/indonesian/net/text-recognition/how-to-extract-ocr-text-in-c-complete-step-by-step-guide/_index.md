@@ -246,5 +246,3 @@ Anda baru saja mempelajari **cara mengekstrak OCR** teks dari gambar menggunakan
 Siap untuk langkah selanjutnya? Coba proses batch faktur yang dipindai menggunakan pipeline yang sama, bereksperimen dengan paket bahasa lain, atau integrasikan output JSON ke dalam basis data yang dapat dicari. Langit adalah batasnya, dan kode yang baru saja Anda tulis adalah landasan peluncurannya.
 
 Jika Anda menemukan panduan ini berguna, jangan ragu untuk membagikannya dengan rekan tim, memberi bintang pada repo, atau meninggalkan komentar dengan cerita sukses OCR Anda sendiri. Selamat coding! 
-
-![contoh cara mengekstrak ocr](https://example.com/ocr-demo.png "contoh cara mengekstrak ocr")

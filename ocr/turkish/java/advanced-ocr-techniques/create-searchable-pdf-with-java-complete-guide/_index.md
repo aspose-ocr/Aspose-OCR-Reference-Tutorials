@@ -192,7 +192,6 @@ Bu küçük değişiklik, sadece ilk birkaç sayfanın indekslenmesi gereken bü
 
 Aşağıda, taranmış bir PDF'den aranabilir bir PDF'ye akışı gösteren basit bir diyagram yer alıyor. Alt metin, ana anahtar kelimeyi içerir ve hem arama motorlarının hem de AI modellerinin görsel bağlamını anlamasına yardımcı olur.
 
-![Aranabilir PDF oluşturma örneği](https://example.com/images/create-searchable-pdf.png "aranabilir pdf iş akışı")
 [Aranabilir PDF oluşturma örneği](https://example.com/images/create-searchable-pdf.png "aranabilir pdf iş akışı")
 
 ## Tam çalışan örnek (kopyala‑yapıştır hazır)

@@ -230,6 +230,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 स्केलिंग, लाइसेंसिंग, या क्लाउड स्टोरेज के साथ इंटीग्रेशन के बारे में सवाल हैं? नीचे कमेंट करें, और कोडिंग का आनंद लें!  
 
-![TIFF फ़ाइल से निकाले गए टेक्स्ट तक OCR फ्लो दिखाता डायग्राम](https://example.com/placeholder-image.png "Python का उपयोग करके TIFF से टेक्स्ट निकालें")
-
 *Image alt text: TIFF फ़ाइल से निकाले गए टेक्स्ट तक OCR फ्लो दिखाता डायग्राम*

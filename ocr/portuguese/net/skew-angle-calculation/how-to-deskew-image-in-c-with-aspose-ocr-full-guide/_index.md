@@ -49,8 +49,6 @@ A boa notícia? Com Aspose OCR você pode corrigir a rotação, eliminar o ru�
 
 A seguir dividimos o processo em etapas lógicas. Cada etapa tem um título claro, um trecho de código e um pequeno parágrafo “por quê” para que você entenda o motivo da chamada.
 
-![exemplo de como desinclinar imagem](https://example.com/deskew-demo.png "como desinclinar imagem")
-
 ---
 
 ### Etapa 1: Configurar o Motor OCR

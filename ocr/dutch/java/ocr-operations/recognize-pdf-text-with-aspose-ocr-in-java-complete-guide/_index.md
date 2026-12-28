@@ -38,8 +38,6 @@ Het goede nieuws is dat Aspose OCR voor Java het een fluitje van een cent maakt 
 
 Dat is alles. Geen zware OCR‑engines, geen native binaries, alleen pure Java.
 
-![Diagram van OCR-proces dat pdf‑tekst herkent](https://example.com/ocr-flow.png "Diagram van OCR-proces dat pdf‑tekst herkent")
-
 *Afbeeldingsalt‑tekst: diagram dat laat zien hoe Aspose OCR pdf‑tekst herkent van gescande pagina's.*
 
 ## Stapsgewijze implementatie

@@ -41,8 +41,6 @@ Itu saja. Tanpa pustaka tambahan, tanpa kerangka kerja pemrosesan gambar yang be
 
 ---
 
-![Diagram menunjukkan alur OCR – muat gambar, pra‑pemrosesan, pengenalan, keluaran teks](https://example.com/ocr-pipeline.png "ekstrak teks dari gambar menggunakan Aspose OCR")
-
 *Teks alt gambar: ilustrasi alur pipeline Aspose OCR untuk mengekstrak teks dari gambar.*
 
 ## Langkah 1 – Muat Gambar untuk OCR

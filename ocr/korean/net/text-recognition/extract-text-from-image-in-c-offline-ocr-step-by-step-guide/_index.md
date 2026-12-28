@@ -164,8 +164,6 @@ PDF 라이브러리(Aspose.PDF 등)를 사용해 각 페이지를 이미지로 �
 
 ## 시각적 개요
 
-![Diagram showing offline OCR flow – extract text from image → load image for OCR → recognize text from png → output text](https://example.com/ocr-flow.png "Extract text from image workflow")
-
 *이 일러스트는 이 가이드에서 다루는 네 가지 주요 단계를 강조합니다.*
 
 ## 결론

@@ -192,8 +192,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![παράδειγμα διόρθωσης κλίσης εικόνας](https://example.com/deskew-demo.png "παράδειγμα διόρθωσης κλίσης εικόνας")
-
 *Κείμενο alt εικόνας:* **παράδειγμα διόρθωσης κλίσης εικόνας** – δείχνει πριν/μετά ενός περιστρεφόμενου TIFF που διορθώθηκε από το AutoDeskewFilter.
 
 ## Συμπέρασμα

@@ -39,8 +39,6 @@ We’ll walk through every step—importing the Aspose OCR library, loading a JP
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
-
 *Alt text: process handwritten notes – sample image showing handwritten text ready for OCR.*
 
 ## Process Handwritten Notes: Setting Up the OCR Engine

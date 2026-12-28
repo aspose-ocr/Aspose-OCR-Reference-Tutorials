@@ -44,8 +44,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutori
 
 不需要額外的函式庫——Aspose 已處理所有繁重工作。
 
-![從影像提取文字範例](https://example.com/ocr-result.png "螢幕截圖顯示提取的文字 – 從影像提取文字")
-
 ## 步驟 1 – 安裝 Aspose.OCR 並設定專案
 
 在我們能 **create OCR engine** 之前，必須先確保程式庫已可使用。

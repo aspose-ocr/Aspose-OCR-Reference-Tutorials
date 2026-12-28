@@ -189,5 +189,3 @@ Artık **Aspose**'u C# içinde OCR yapmak için nasıl kullanacağınızı biliy
 Denemekten çekinmeyin: dil paketini değiştirin, bir PDF sayfası besleyin ya da kodu daha büyük bir servise bağlayın. Temel desen aynı kalır—motoru oluşturun, çevrim dışı ayarlayın, doğru dili seçin, tanıyın ve çıktıyı okuyun.
 
 Diğer script'lerle ilgili sorularınız ya da yüzlerce görüntüyü ölçeklendirme konusundaki sorularınız mı var? Yorum bırakın, iyi kodlamalar!  
-
-![Aspose OCR kullanım örneği](https://example.com/placeholder-image.png "Aspose OCR kullanım örneği")

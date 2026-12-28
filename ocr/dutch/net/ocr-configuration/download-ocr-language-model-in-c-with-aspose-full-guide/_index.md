@@ -39,8 +39,6 @@ In deze tutorial lopen we een schone, end‑to‑end oplossing door met Aspose�
 
 Als je deze hebt, kunnen we het “wat‑als‑ik‑ze‑niet‑heb” gedeelte overslaan en meteen beginnen.
 
-![Diagram van OCR-taalmodel downloaden](https://example.com/ocr-download-diagram.png "Illustratie van automatische OCR-taalmodeldownload")
-
 ## Stap 1 – Installeer Aspose.OCR via NuGet
 
 Eerst voeg je de Aspose OCR‑bibliotheek toe aan je project. Open een terminal in je solution‑map en voer uit:

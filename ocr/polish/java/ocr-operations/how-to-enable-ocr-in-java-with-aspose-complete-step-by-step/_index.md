@@ -206,5 +206,3 @@ Omówiliśmy **jak włączyć OCR** w Javie przy użyciu Aspose, pokazaliśmy **
 Gotowy na kolejny krok? Spróbuj przetworzyć cały folder PNG‑ów, poeksperymentuj z różnymi pakietami językowymi lub podłącz wynik OCR do indeksu wyszukiwania. Niebo jest granicą, gdy opanujesz podstawy.
 
 Masz pytania lub napotkałeś problem? zostaw komentarz, a wspólnie znajdziemy rozwiązanie. Szczęśliwego kodowania!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")

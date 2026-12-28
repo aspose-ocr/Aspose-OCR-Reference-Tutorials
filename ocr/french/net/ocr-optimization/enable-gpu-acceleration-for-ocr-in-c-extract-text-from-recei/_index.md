@@ -220,5 +220,3 @@ Chacune de ces solutions repose sur la même base—**charger l’image pour l�
 Nous avons parcouru une application console C# complète qui **active l’accélération GPU** pour Aspose.OCR, **charge l’image pour l’OCR**, **sélectionne le dispositif GPU**, et enfin **extrait le texte du reçu** en **reconnaissant le texte à partir de l’image**. Le code est prêt à être exécuté, les concepts sont expliqués, et vous disposez d’une voie claire pour étendre la solution au traitement par lots ou à une extraction de données plus approfondie.
 
 Essayez-le avec vos propres reçus, ajustez les paramètres de langue, et observez le gain de performance. Si vous rencontrez des problèmes, n’hésitez pas à laisser un commentaire—bon codage ! 
-
-![Diagramme d'activation de l'accélération GPU](https://example.com/gpu

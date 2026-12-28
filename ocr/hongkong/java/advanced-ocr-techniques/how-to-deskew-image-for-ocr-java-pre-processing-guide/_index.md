@@ -76,8 +76,6 @@ public class PreprocessDemo {
 > 
 > **小技巧：** 若文件可能顛倒，請在 `DeskewFilter` 上啟用 `setAutoRotate` 旗標（較新版本的 Aspose 才有此功能）。它會在需要時自動翻轉 180°。
 
-![顯示旋轉前後對比的圖示 – 如何校正影像](https://example.com/deskew-diagram.png "如何校正影像範例")
-
 *Image alt text: 如何校正影像範例*
 
 ---

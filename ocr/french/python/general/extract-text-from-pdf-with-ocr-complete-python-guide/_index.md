@@ -39,8 +39,6 @@ Pourquoi est‑ce important ? Parce que les scores de confiance vous permettent 
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extract text from pdf")
-
 *Texte alternatif de l'image : “extraire du texte d'un pdf en utilisant le moteur Aspose OCR en Python”*
 
 ## Étape 1 – Installer et importer Aspose OCR

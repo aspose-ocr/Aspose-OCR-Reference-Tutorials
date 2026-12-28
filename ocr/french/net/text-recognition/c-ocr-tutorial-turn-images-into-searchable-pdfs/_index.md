@@ -222,5 +222,3 @@ Ce **tutoriel c# ocr** vous montre comment :
 Tout cela est réalisable avec quelques lignes de code, un essai gratuit d’Aspose.OCR, et le code ci‑dessus. Essayez, modifiez la liste des langues, et vous disposerez d’un pipeline OCR prêt pour la production en quelques minutes.
 
 ---
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")

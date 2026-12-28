@@ -234,8 +234,6 @@ Amount: 1,245.67
 
 यदि कोई समस्या आती है, तो नीचे टिप्पणी करें—हैप्पी OCRing!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## What Should You Learn Next?
 
 ## आगे आप क्या सीखें?

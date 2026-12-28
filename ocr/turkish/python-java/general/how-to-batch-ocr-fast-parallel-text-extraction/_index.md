@@ -159,8 +159,6 @@ Her blok, orijinal dosyanın düz‑metin temsilini içerir. **pdf ocr dönüş�
 
 ## Görsel Genel Bakış (isteğe bağlı)
 
-![toplu ocr iş akışı diyagramı](https://example.com/ocr-workflow.png "toplu ocr iş akışı")
-
 *Diyagram, dosya keşfinden → toplu oluşturma → paralel yürütme → sonuç birleştirme akışını gösterir.*
 
 ## Kopyala‑Yapıştırabileceğiniz Tam Betik

@@ -178,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Panoramica Visiva
 
-![Crea PDF ricercabile da esempio TIFF](https://example.com/images/create-searchable-pdf.png "Crea PDF ricercabile da esempio TIFF")
-
 *Lo screenshot mostra il PDF aperto in Acrobat con la barra di ricerca che evidenzia il testo trovato.*
 
 ---

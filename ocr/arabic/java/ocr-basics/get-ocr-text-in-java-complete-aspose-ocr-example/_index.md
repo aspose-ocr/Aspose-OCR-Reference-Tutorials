@@ -65,8 +65,6 @@ url: /ar/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 
 إذا كنت بحاجة إلى **get OCR text** من مستند ممسوح وتتساءل **how to use OCR** في مشروع جافا، فقد وصلت إلى المكان الصحيح. سواءً كنت تقوم بأتمتة معالجة الفواتير، أو استخراج البيانات من إيصالات متعددة اللغات، أو تحويل النماذج المكتوبة يدويًا إلى نص قابل للبحث، فإن الخطوة الأولى هي تحويل الصورة إلى أحرف قابلة للتحرير. يشرح هذا الدليل مثال **java OCR example** مبني باستخدام Aspose OCR for Java، موضحًا لك كيفية **load image OCR**، وتكوين إعدادات اللغة، و**extract text scanned image** ببضع أسطر من الشيفرة.
 
-![مخطط يوضح كيفية الحصول على نص OCR من صورة باستخدام Aspose OCR Java](https://example.com/ocr-flowchart.png "مخطط تدفق الحصول على نص OCR")
-
 ## إجابات سريعة
 - **What library works best for Java OCR?** يوفر Aspose OCR for Java دقة عالية ودعمًا متعدد اللغات مباشرةً.  
 - **How many lines of code are needed?** حوالي 10 أسطر لتحميل صورة، تشغيل المحرك، وطباعة النتيجة.  

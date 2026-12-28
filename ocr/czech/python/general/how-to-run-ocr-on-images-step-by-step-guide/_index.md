@@ -195,5 +195,3 @@ You now know **how to run OCR** on any picture, from loading the image to extrac
 Ready for the next challenge? Try integrating **extract text from image** into a searchable database, or experiment with custom post‑processing rules tailored to your domain. The sky’s the limit, and with the right pipeline you’ll rarely see a typo slip through again.
 
 Šťastné programování! 🚀
-
-![příklad jak spustit OCR](https://example.com/ocr-demo.png "příklad jak spustit OCR")

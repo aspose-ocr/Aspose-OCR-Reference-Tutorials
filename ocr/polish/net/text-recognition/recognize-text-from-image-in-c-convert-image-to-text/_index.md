@@ -60,8 +60,6 @@ Omówimy wszystko, od instalacji pakietu NuGet po obsługę przypadków brzegowy
 
 To wszystko—bez dodatkowych DLL‑ów, bez zewnętrznych usług, po prostu czysty C#.
 
-![przykład rozpoznawania tekstu z obrazu](https://example.com/ocr-screenshot.png "przykład rozpoznawania tekstu z obrazu")
-
 *(Zrzut ekranu pokazuje wyjście konsoli po rozpoznaniu przykładowego JPG.)*
 
 ## Krok 1: Zainstaluj Aspose  OCR za pomocą NuGet

@@ -39,8 +39,6 @@ Ebben az útmutatóban végigvezetünk a képfájl OCR-hez történő betöltés
 
 Ennyi. Nincs extra könyvtár, nincs nehéz képfeldolgozó keretrendszer. Az Aspose.OCR beépített szűrőkkel érkezik, amelyek lefedik a leggyakoribb problémákat.
 
-![Diagram a OCR csővezetékről – kép betöltése, előfeldolgozás, felismerés, szöveg kimenet](https://example.com/ocr-pipeline.png "képről szöveg kinyerése Aspose OCR használatával")
-
 *Kép alternatív szöveg: képről szöveg kinyerése Aspose OCR csővezeték illusztráció.*
 
 ## 1. lépés – Kép betöltése OCR-hez

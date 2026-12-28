@@ -253,8 +253,6 @@ Probieren Sie es aus, passen Sie die DPI an, tauschen Sie Sprachpakete aus oder 
 
 Hinterlassen Sie gern einen Kommentar, wenn Sie auf Probleme stoßen oder Ihre eigenen Verbesserungen teilen möchten. Viel Spaß beim Coden!  
 
-![Durchsuchbare PDF Ablaufdiagramm](https://example.com/images/searchable-pdf-flow.png "Durchsuchbare PDF Ablauf")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.

@@ -153,7 +153,6 @@ Nedan är det kompletta programmet som inkluderar valfria justeringar, batch‑b
 
 Att köra detta kommer att **recognize text from picture**‑filer, **convert image to text**, och slutligen **perform OCR on PNG** (eller något stödd format) samtidigt som allt skrivs till `ocr-output.txt`.
 
-![läsa text från bild med Aspose OCR](https://example.com/placeholder-image.png "läsa text från bild med Aspose OCR")
 [läsa text från bild med Aspose OCR](https://example.com/placeholder-image.png "läsa text från bild med Aspose OCR")
 
 *Bilden ovan illustrerar bara idén att extrahera text från en bild; det faktiska OCR‑arbetet sker i koden.*

@@ -38,8 +38,6 @@ url: /zh-hant/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-
 
 就這樣。無需額外 SDK，無需雲端金鑰——只需要這兩個 NuGet 套件與一張圖片。
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
-
 *Alt text: load image for ocr 範例，顯示收據圖片正在被處理。*
 
 ## 步驟 1：載入圖像進行 OCR

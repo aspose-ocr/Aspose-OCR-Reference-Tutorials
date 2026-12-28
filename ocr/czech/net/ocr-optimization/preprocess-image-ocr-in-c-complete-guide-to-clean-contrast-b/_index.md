@@ -199,4 +199,3 @@ Další kroky? Zkuste vyměnit `DenoiseFilter` za `GaussianBlurFilter`, pokud js
 Šťastné programování a ať jsou vaše OCR výsledky krystalicky čisté!  
 
 *Image illustrating the preprocessing pipeline*  
-![workflow předzpracování OCR obrázku](https://example.com/ocr-workflow.png "workflow předzpracování OCR obrázku")

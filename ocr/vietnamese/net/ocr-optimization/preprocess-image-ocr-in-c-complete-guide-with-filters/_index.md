@@ -137,8 +137,6 @@ Ngay cả khi tệp gốc bị xoay 10°, có nhiễu hạt và độ tương ph
 
 Dưới đây là một minh hoạ nhanh về pipeline tiền xử lý. Sơ đồ không bắt buộc để mã chạy, nhưng nó giúp hình dung luồng xử lý.
 
-![sơ đồ tiền xử lý OCR hình ảnh](https://example.com/ocr-pipeline.png "pipeline tiền xử lý OCR hình ảnh")
-
 *Văn bản thay thế: pipeline tiền xử lý OCR hình ảnh hiển thị các bước deskew, denoise, tăng độ tương phản và nhị phân thích ứng.*
 
 ## Các Câu Hỏi Thường Gặp & Lưu Ý  

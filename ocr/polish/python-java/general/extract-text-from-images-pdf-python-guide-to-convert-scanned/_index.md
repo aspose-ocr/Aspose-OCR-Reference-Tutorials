@@ -49,8 +49,6 @@ Jeśli kiedykolwiek patrzyłeś na stos zeskanowanych PDF‑ów i pomyślałeś:
 
 **Wymagania wstępne**: Python 3.8+, podstawowa znajomość `asyncio` lub `concurrent.futures` oraz biblioteka OCR udostępniająca klasę `OcrEngine` podobną do tej w przykładzie (np. Aspose.OCR, wrapper Tesseract lub własny wrapper). Nie wymaga skomplikowanej konfiguracji — wystarczy zainstalować bibliotekę i możesz zaczynać.
 
-![wyodrębnić tekst z obrazów pdf](https://example.com/placeholder.png "Zrzut ekranu wyniku OCR – wyodrębnić tekst z obrazów pdf")
-
 ## Wyodrębnianie tekstu z obrazów PDF – Konfiguracja silnika OCR
 
 Pierwszą rzeczą, której potrzebujesz, jest instancja silnika OCR skonfigurowana na język Twoich dokumentów. W naszym przypadku użyjemy francuskiego, ale możesz zamienić go na dowolny obsługiwany język.

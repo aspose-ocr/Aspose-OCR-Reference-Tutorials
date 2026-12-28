@@ -216,5 +216,3 @@ class PdfMultiPage
 여기서부터 배치 처리, 언어 설정, 또는 추출된 문자열을 다운스트림 분석에 파이프하는 등을 실험해볼 수 있습니다. 이 패턴은 확장 가능하며, 코드가 독립적이기 때문에 .NET 콘솔 앱이나 백그라운드 서비스 어디에든 복사‑붙여넣기 할 수 있습니다.
 
 암호화된 PDF 처리나 혼합 콘텐츠 파일에 대한 Aspose.PDF 통합 등에 대한 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

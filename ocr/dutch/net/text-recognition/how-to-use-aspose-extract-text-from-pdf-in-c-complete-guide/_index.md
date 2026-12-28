@@ -214,5 +214,3 @@ We hebben behandeld **how to use Aspose** om een meer‑pagina‑PDF te lezen, O
 Vanaf hier kun je experimenteren met batch‑verwerking, taalinstellingen, of het geëxtraheerde tekenreeks doorsturen naar downstream‑analytics. Het patroon schaalt, en omdat de code zelf‑voorzienend is, kun je het kopiëren‑plakken in elke .NET‑console‑applicatie of achtergrondservice.
 
 Heb je vragen over het verwerken van versleutelde PDF’s of het integreren met Aspose.PDF voor gemengde‑content bestanden? Laat een reactie achter, en happy coding! 
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")

@@ -220,8 +220,6 @@ Setelah menguasai dasar‑dasarnya, pertimbangkan memperluas alur kerja: tambahk
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat OCRing!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "contoh ocr region of interest")
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)

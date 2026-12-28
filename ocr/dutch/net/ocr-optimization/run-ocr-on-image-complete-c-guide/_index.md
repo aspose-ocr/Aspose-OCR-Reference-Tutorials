@@ -78,8 +78,6 @@ Geen externe services vereist—alleen een lokale bibliotheek en een voorbeeld�
 
 Als je geen GPU hebt, valt de code simpelweg terug op CPU‑modus—geen zorgen.
 
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
-
 *Alt‑tekst: Voorbeeldoutput van OCR op afbeelding die herkende kassabontekst toont.*
 
 ## Stap 1: OCR op afbeelding uitvoeren – Engine instellen

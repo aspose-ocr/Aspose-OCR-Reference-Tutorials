@@ -159,8 +159,6 @@ Jika Anda tahu sebagian besar beban kerja Anda adalah PDF, Anda dapat mengalokas
 
 ## Gambaran Visual (opsional)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Diagram ini menggambarkan alur dari penemuan file → pembuatan batch → eksekusi paralel → agregasi hasil.*
 
 ## Skrip Lengkap yang Dapat Anda Salin‑Tempel

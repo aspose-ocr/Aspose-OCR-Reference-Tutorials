@@ -237,6 +237,4 @@ A: ใช้ `list_remote()` เพื่อตรวจสอบว่า Aspos
 
 ---
 
-![ภาพหน้าจอการแสดงรายการโมเดล](https://example.com/images/how-to-list-models.png "วิธีแสดงรายการโมเดล")
-
 *Image alt text:* **ภาพหน้าจอการแสดงรายการโมเดล** (fulfills primary keyword requirement).

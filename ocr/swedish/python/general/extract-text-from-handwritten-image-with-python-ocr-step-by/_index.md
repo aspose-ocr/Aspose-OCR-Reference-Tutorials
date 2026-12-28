@@ -35,8 +35,6 @@ Har du någonsin undrat **hur man känner igen handskriven text** i ett foto du 
 
 I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra exempel som visar exakt hur du **konverterar handskriven foto till text** med ett populärt Python‑OCR‑bibliotek. Inga vaga referenser, bara konkret kod, förklaringar och tips du kan kopiera‑klistra idag.
 
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
-
 ## Vad du behöver
 
 Innan vi dyker ner, se till att du har följande:

@@ -190,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Nyugodtan cseréld le a `multilang_page.png`‑t bármely olyan képre, amely más nyelveken is tartalmaz szöveget – a **auto detect language OCR** köszönhetően a szkript továbbra is értelmes nyelvcímkét és a megfelelő szöveget adja vissza.
 
-![Kép szövegének kinyerése példa](https://example.com/ocr-sample.png "Kép szövegének kinyerése")
-
 ## Összegzés
 
 Most már pontosan tudod, **hogyan kell OCR‑szöveget kinyerni** egy képből, hogyan kell engedélyezni a **nyelv automatikus felismerését**, és hogyan kell kezelni a **többnyelvű kép‑OCR** helyzeteket minimális kóddal. Egy OCR motor példány létrehozásával, az automatikus nyelvfelismerés bekapcsolásával, és a `recognize_image` meghívásával megbízhatóan kinyerheted a nyelvi azonosítót és a nyers szöveget.

@@ -217,5 +217,3 @@ Ez a **c# ocr tutorial** megmutatja, hogyan:
 - Opcionálisan kereshető PDF írása (**image to pdf ocr**).  
 
 Mindez néhány sor kóddal, egy ingyenes Aspose.OCR próba verzióval és a fenti kóddal megvalósítható. Próbáld ki, finomítsd a nyelvi listát, és percek alatt egy termelés‑kész OCR csővezetéked lesz.
-
-![c# ocr tutorial példakép](https://example.com/placeholder-image.jpg "c# ocr tutorial példakép")

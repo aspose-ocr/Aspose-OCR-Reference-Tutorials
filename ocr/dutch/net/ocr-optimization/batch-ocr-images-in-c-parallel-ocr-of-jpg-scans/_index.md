@@ -210,5 +210,3 @@ We hebben zojuist een nette **batch OCR‑afbeeldingen**‑workflow gedemonstree
 Klaar voor de volgende stap? Probeer de taal naar Frans te wisselen, voeg PDF‑naar‑afbeelding‑conversie toe, of sla de OCR‑tekst op in een database. Het patroon blijft hetzelfde: initialiseert één keer, voedt een lijst, en laat Aspose het zware werk parallel doen.
 
 Heb je vragen of wil je je eigen tweaks delen? Laat een reactie achter, en happy coding! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")

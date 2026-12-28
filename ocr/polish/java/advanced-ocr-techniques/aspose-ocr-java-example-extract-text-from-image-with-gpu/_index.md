@@ -197,8 +197,6 @@ Od tego momentu możesz swobodnie eksperymentować z różnymi wartościami `Gpu
 
 Masz pytania lub potrzebujesz pomocy w dostosowaniu ustawień pamięci do swojego sprzętu? zostaw komentarz poniżej i powodzenia w kodowaniu!
 
-![Diagram przykładu Aspose OCR Java pokazujący przepływ od wejścia obrazu → OCR przyspieszonego GPU → wyjście tekstowe](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram przykładu aspose ocr java")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.

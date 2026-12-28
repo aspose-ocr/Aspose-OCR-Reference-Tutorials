@@ -259,8 +259,6 @@ Vad blir nästa steg? Prova att byta språk till franska, experimentera med `Reg
 
 Om du stöter på problem eller har idéer för förbättringar, lämna gärna en kommentar nedan. Lycka till med kodandet! 
 
-![Extrahera text från bild med Aspose OCR i C#](https://example.com/placeholder-image.png "Extrahera text från bild med Aspose OCR i C#")
-
 ## Vad bör du lära dig härnäst?
 
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
