@@ -55,7 +55,7 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje, ja
 ## Co budete potřebovat
 
 - **Python 3.8+** (kód funguje na jakékoli nedávné verzi)
-- **Aspose.OCR for Python via Java** balíček – nainstalujte jej pomocí `pip install aspose-ocr`
+- **Aspose.OCR for Python via Java** balíček – nainstalujte jej pomocí `pip install aspose-ocr-python-java`
 - Obrázkový soubor (např. `mixed_script.png`), který obsahuje text, který chcete extrahovat
 - Základní IDE nebo editor — VS Code, PyCharm nebo i jednoduchý textový editor postačí
 
@@ -67,7 +67,7 @@ Nejprve si nainstalujeme knihovnu na váš počítač a naimportujeme třídy, k
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

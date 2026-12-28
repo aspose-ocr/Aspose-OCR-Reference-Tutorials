@@ -76,7 +76,7 @@ url: /th/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guid
 เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

@@ -76,7 +76,7 @@ Asposeの事前経験は不要です。動作するPython 3環境と、読み�
 | 要件 | 重要な理由 |
 |------|------------|
 | Python 3.8+ | Aspose OCRのwheelは最新のインタプリタを対象としています |
-| `aspose-ocr` package (`pip install aspose-ocr`) | 重い処理を実行するコアライブラリです |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | 重い処理を実行するコアライブラリです |
 | A sample image (e.g., `receipt.tif`) | エンジンに入力するものが必要です |
 | Basic `json` knowledge | OCR出力をPythonのdictにパースします |
 

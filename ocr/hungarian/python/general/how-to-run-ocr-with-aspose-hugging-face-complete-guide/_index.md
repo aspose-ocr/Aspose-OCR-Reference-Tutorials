@@ -34,7 +34,7 @@ Jó hír: ez a tutorial egy azonnal futtatható megoldást mutat be, amely **Hug
 ## Amire szükséged lesz
 
 - Python 3.8+ (a kód f‑stringeket használ, ezért a régebbi verziók nem elegendőek)
-- `aspose-ocr` csomag (telepítsd a `pip install aspose-ocr` paranccsal)
+- `aspose-ocr` csomag (telepítsd a `pip install aspose-ocr-python-net` paranccsal)
 - Internetkapcsolat az első modellletöltéshez  
 - Egy mappa képes beolvasott fájlokkal (`.png`, `.jpg`, vagy `.tif`)
 

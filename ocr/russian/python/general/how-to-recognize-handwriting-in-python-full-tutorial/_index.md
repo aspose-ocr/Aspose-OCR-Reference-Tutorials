@@ -33,7 +33,7 @@ url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## Что понадобится
 
 - **Python 3.9+** (последняя стабильная версия работает лучше всего)  
-- **Aspose.OCR for Python via .NET** — установить с помощью `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** — установить с помощью `pip install aspose-ocr-python-net`  
 - **Рукописное изображение** (JPEG/PNG), которое вы хотите обработать  
 - Необязательно: виртуальное окружение для аккуратного управления зависимостями  
 
@@ -51,7 +51,7 @@ url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -147,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

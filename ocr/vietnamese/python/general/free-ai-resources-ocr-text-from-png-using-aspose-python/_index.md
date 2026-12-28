@@ -33,7 +33,7 @@ Chúng tôi sẽ đề cập đến mọi thứ bạn cần biết: các gói c�
 ## Những Gì Bạn Cần
 
 - **Python 3.9+** – mã sử dụng type hints nhưng vẫn hoạt động trên các phiên bản 3.x trước đó.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – động cơ OCR cốt lõi.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – động cơ OCR cốt lõi.  
 - **Internet access** lần đầu chạy script – nó sẽ tải mô hình từ Hugging Face.  
 - A **GPU** (optional) – chúng tôi sẽ đặt `gpu_layers=20` để mô hình chạy nhanh hơn nếu bạn có CUDA.
 

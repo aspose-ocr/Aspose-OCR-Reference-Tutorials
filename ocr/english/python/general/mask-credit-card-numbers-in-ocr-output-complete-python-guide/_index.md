@@ -38,7 +38,7 @@ In this tutorial we’ll walk through a real‑world scenario: running OCR on a 
 - Ways to extend the pattern for multiple card formats or international numbers.
 - Expected output and how to verify that the masking worked.
 
-> **Prerequisites** – You should have a working Python 3 environment, the Aspose.AI for OCR package installed (`pip install aspose-ocr`), and a sample image (e.g., `receipt.png`) that contains a credit‑card number. No other external services are required.
+> **Prerequisites** – You should have a working Python 3 environment, the Aspose.AI for OCR package installed (`pip install aspose-ocr-python-net`), and a sample image (e.g., `receipt.png`) that contains a credit‑card number. No other external services are required.
 
 ---
 

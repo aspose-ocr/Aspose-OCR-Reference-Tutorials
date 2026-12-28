@@ -39,7 +39,7 @@ Po zakończeniu tego przewodnika będziesz w stanie **rozpoznawać tekst z faktu
 ## Czego będziesz potrzebować
 
 - Python 3.9 lub nowszy (kod używa podpowiedzi typów, ale działa także w starszych wersjach 3.x)
-- pakiety `aspose-ocr` i `aspose-ai` (instaluj za pomocą `pip install aspose-ocr aspose-ai`)
+- pakiety `aspose-ocr` i `aspose-ai` (instaluj za pomocą `pip install aspose-ocr-python-net aspose-ai`)
 - GPU z obsługą CUDA jest opcjonalny; skrypt przełączy się na CPU, jeśli nie zostanie wykryty.
 - Przykładowy obraz, np. `sample_invoice.png`, umieszczony w folderze, do którego możesz odwołać się.
 

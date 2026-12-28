@@ -65,7 +65,7 @@ url: /th/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 เริ่มต้นด้วยการดึงแพคเกจ Aspose OCR จาก PyPI. เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง), ให้เปิดใช้งานมันก่อน. สิ่งนี้ทำให้การพึ่งพาแยกจากกันและหลีกเลี่ยงการชนกันของเวอร์ชัน.  

@@ -52,7 +52,7 @@ Si tienes eso, vamos a sumergirnos—sin rodeos, solo código práctico.
 Lo primero: necesitas la biblioteca Aspose OCR. El paquete está en PyPI, así que un solo comando `pip` hace el trabajo.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Ahora importa el módulo y cualquier ayuda que necesites.
@@ -151,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

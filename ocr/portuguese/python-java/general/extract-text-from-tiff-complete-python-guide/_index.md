@@ -49,7 +49,7 @@ Ao final, você terá um script pronto‑para‑executar que converte qualquer T
 Primeiro de tudo: você precisa do pacote `aspose-ocr`. Ele está hospedado no PyPI, então um simples `pip` install resolve.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv venv`) para manter as dependências isoladas. Isso evita conflitos de versão com outros projetos que você possa estar gerenciando.

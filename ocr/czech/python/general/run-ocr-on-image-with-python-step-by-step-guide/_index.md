@@ -52,7 +52,7 @@ Než začnete, ujistěte se, že máte:
 Požadované knihovny můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Použijte virtuální prostředí (`python -m venv .venv`) k izolaci závislostí.

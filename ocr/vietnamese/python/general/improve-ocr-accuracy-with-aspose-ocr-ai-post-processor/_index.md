@@ -81,7 +81,7 @@ Không cần các phụ thuộc nặng nề ngoài Aspose OCR và Aspose AI,
 
 ## Cải thiện Độ chính xác OCR – Quy trình đầy đủ
 
-Dưới đây là script hoàn chỉnh, có thể chạy được. Sao chép‑dán nó vào một file có tên `ocr_enhance.py` và chạy sau khi cài đặt các gói Aspose (`pip install aspose-ocr aspose-ai`). Mã được viết deliberately verbose: mỗi dòng đều có chú thích để bạn hiểu *tại sao* chúng ta làm điều đó, không chỉ *cái gì* chúng ta làm.
+Dưới đây là script hoàn chỉnh, có thể chạy được. Sao chép‑dán nó vào một file có tên `ocr_enhance.py` và chạy sau khi cài đặt các gói Aspose (`pip install aspose-ocr-python-net aspose-ai`). Mã được viết deliberately verbose: mỗi dòng đều có chú thích để bạn hiểu *tại sao* chúng ta làm điều đó, không chỉ *cái gì* chúng ta làm.
 
 ```python
 # ocr_enhance.py

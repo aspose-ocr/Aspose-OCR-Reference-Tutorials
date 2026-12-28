@@ -93,7 +93,7 @@ Se li hai già, ottimo—sei pronto a partire. Altrimenti, i passaggi di install
 Per prima cosa, scarica le librerie da PyPI. Il comando qui sotto installa sia il motore OCR sia l’aiuto AI in un’unica operazione.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Consiglio:* Usa un ambiente virtuale (`python -m venv .venv`) così i pacchetti rimangono isolati dalla tua installazione globale di Python.

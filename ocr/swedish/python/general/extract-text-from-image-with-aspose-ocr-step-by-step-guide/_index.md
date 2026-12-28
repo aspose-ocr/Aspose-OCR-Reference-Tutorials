@@ -50,7 +50,7 @@ Aspose OCR kombinerar en snabb, exakt igenkänningsmotor med en valfri AI‑post
 
 ### Steg 1: Installera Aspose OCR och AI‑postprocessorn
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

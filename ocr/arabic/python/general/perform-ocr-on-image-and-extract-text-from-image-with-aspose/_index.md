@@ -63,7 +63,7 @@ url: /ar/python/general/perform-ocr-on-image-and-extract-text-from-image-with-as
 ثبت SDK باستخدام:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## الخطوة 1: Perform OCR on image

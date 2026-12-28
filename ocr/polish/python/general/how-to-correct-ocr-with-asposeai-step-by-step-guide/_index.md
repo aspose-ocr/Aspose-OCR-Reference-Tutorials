@@ -42,7 +42,7 @@ W tym przewodniku przejdziemy przez wszystko, co musisz wiedzieć, aby **jak pop
 ### Wymagania wstępne
 
 - Python 3.8 lub nowszy.  
-- pakiet `aspose-ocr` (możesz go zainstalować poleceniem `pip install aspose-ocr`).  
+- pakiet `aspose-ocr` (możesz go zainstalować poleceniem `pip install aspose-ocr-python-net`).  
 - Umiarkowana karta GPU (opcjonalnie, ale zalecane dla kroku *ustawić warstwy GPU*).  
 - Plik obrazu (`invoice.png` w przykładzie), który chcesz poddać OCR.
 

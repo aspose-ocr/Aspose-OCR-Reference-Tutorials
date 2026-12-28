@@ -39,7 +39,7 @@ Bonne nouvelle : Aspose OCR associé à un modèle léger Aspose AI peut a
 ## Ce dont vous avez besoin
 
 - Python 3.9 ou plus récent (le code utilise des annotations de type mais fonctionne sur les versions 3.x antérieures)
-- Packages `aspose-ocr` et `aspose-ai` (installez avec `pip install aspose-ocr aspose-ai`)
+- Packages `aspose-ocr` et `aspose-ai` (installez avec `pip install aspose-ocr-python-net aspose-ai`)
 - Un GPU compatible CUDA est optionnel ; le script reviendra au CPU si aucun n’est détecté.
 - Une image d’exemple, par ex. `sample_invoice.png`, placée dans un dossier accessible.
 

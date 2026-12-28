@@ -40,7 +40,7 @@ url: /zh/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## 你需要的条件
 
 - Python 3.8+（代码在 3.9、3.10 及更高版本上均可运行）
-- 通过 `pip install aspose-ocr` 安装的 `aspose-ocr` 包
+- 通过 `pip install aspose-ocr-python-net` 安装的 `aspose-ocr` 包
 - 用于缓存模型文件的文件夹（例如 `./models`）
 - 可选的 OCR 引擎实例（`ocr`），能够生成原始结果对象
 - 对 Python 中的函数和字典有基本了解
@@ -48,7 +48,7 @@ url: /zh/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 如果上述内容有陌生的，请先暂停并安装该包——这并不困难，只需运行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 现在，让我们开始吧。

@@ -44,7 +44,7 @@ Inga externa tjänster, ingen dold magi—bara ren Python och Asposes eget API.
 ## Förutsättningar  
 
 * Python 3.8 eller nyare.  
-* `aspose-ocr`‑paketet – installera med `pip install aspose-ocr`.  
+* `aspose-ocr`‑paketet – installera med `pip install aspose-ocr-python-java`.  
 * En skannad PDF‑fil (eller en PDF som bara innehåller bilder).  
 * Grundläggande kunskap om Python‑skriptning.  
 

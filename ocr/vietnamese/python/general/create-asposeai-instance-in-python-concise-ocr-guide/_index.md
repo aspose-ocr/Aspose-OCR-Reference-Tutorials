@@ -77,7 +77,7 @@ Có những điều kiện tiên quyết này sẽ đảm bảo mã chạy mà k
 Điều đầu tiên cần làm là thêm SDK Aspose OCR chính thức vào môi trường của bạn. Gói này có tên `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tại sao điều này quan trọng:** Gói `aspose-ocr` wheel chứa lớp `AsposeAI` và tất cả các phụ thuộc gốc cần thiết cho OCR trên thiết bị. Bỏ qua bước này sẽ gây ra `ImportError` khi bạn cố gắng import `AsposeAI`.

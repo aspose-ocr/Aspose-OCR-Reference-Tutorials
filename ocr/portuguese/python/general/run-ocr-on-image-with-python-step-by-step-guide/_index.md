@@ -50,7 +50,7 @@ Processar documentos digitalizados, recibos ou capturas de tela frequentemente g
 Você pode instalar as bibliotecas necessárias com pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv .venv`) para manter as dependências isoladas.

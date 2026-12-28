@@ -83,7 +83,7 @@ url: /ar/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## تحسين دقة OCR – سير العمل الكامل
 
-فيما يلي السكريبت الكامل القابل للتنفيذ. انسخه والصقه في ملف اسمه `ocr_enhance.py` وشغله بعد تثبيت حزم Aspose (`pip install aspose-ocr aspose-ai`). الكود مفصل عن قصد: كل سطر مُعلّق لتفهم *لماذا* نقوم بذلك، وليس فقط *ماذا* نفعل.
+فيما يلي السكريبت الكامل القابل للتنفيذ. انسخه والصقه في ملف اسمه `ocr_enhance.py` وشغله بعد تثبيت حزم Aspose (`pip install aspose-ocr-python-net aspose-ai`). الكود مفصل عن قصد: كل سطر مُعلّق لتفهم *لماذا* نقوم بذلك، وليس فقط *ماذا* نفعل.
 
 ```python
 # ocr_enhance.py

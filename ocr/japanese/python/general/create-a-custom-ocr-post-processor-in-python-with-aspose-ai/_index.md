@@ -48,7 +48,7 @@ Python で **カスタム OCR ポストプロセッサ** ロジックを作成�
 コードを書く前に、公式の Aspose OCR AI パッケージを PyPI からインストールします:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 このパッケージには `AsposeAI` クラスが含まれており、モデル管理を行い、カスタムポストプロセッシング用のフックを提供します。

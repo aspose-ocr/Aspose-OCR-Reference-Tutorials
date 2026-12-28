@@ -36,7 +36,7 @@ Alla fine di questa guida avrai uno script pronto all’uso che estrae blocchi s
 ## Cosa ti servirà
 
 - **Python 3.8+** (il codice funziona con qualsiasi versione recente)  
-- **Aspose OCR for Python via .NET** – installa con `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – installa con `pip install aspose-ocr-python-java`  
 - Un’immagine di esempio (ad es. `invoice.png`) posizionata in una cartella a cui puoi fare riferimento  
 - Familiarità di base con le funzioni Python e la sintassi orientata agli oggetti  
 

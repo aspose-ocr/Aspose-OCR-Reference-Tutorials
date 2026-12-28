@@ -47,7 +47,7 @@ PNG 파일에서 **텍스트를 추출**해야 했지만 단일 스레드 OCR이
 Aspose 라이브러리는 다음 명령으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **프로 팁:** `pip list --outdated` 로 패키지를 최신 상태로 유지하면 최신 성능 개선을 바로 활용할 수 있습니다.

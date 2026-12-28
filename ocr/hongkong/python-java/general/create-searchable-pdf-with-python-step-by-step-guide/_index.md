@@ -57,14 +57,14 @@ url: /zh-hant/python-java/general/create-searchable-pdf-with-python-step-by-step
 ## 需要的環境
 
 - Python 3.9+（任何較新的版本皆可）
-- `aspose-ocr` 與 `aspose-pdf` 套件（使用 `pip install aspose-ocr aspose-pdf` 安裝）
+- `aspose-ocr` 與 `aspose-pdf` 套件（使用 `pip install aspose-ocr-python-java aspose-pdf` 安裝）
 - 一個掃描的影像檔（`.tif`、`.png`、`.jpg`，或僅含影像的 PDF 頁面）
 - 一點點記憶體（OCR 引擎相當輕量，筆記型電腦也能應付）
 
 > **小技巧：** 若你使用 Windows，最簡單的取得套件方式是以系統管理員身分在 PowerShell 視窗執行上述指令。
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 現在前置作業已完成，讓我們進入程式碼。

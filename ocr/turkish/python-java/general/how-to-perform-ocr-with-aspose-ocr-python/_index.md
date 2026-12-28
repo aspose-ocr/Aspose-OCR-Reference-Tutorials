@@ -79,7 +79,7 @@ Aspose ile ilgili önceden bir deneyime ihtiyacınız yok; sadece çalışan bir
 | Gereksinim | Neden Önemli |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR'nin tekerlekleri modern yorumlayıcıları hedefler |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Ağır işi yapan çekirdek kütüphane |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Ağır işi yapan çekirdek kütüphane |
 | A sample image (e.g., `receipt.tif`) | Motorun beslemesi için bir şeye ihtiyacımız var |
 | Basic `json` knowledge | OCR çıktısını bir Python sözlüğüne ayrıştıracağız |
 

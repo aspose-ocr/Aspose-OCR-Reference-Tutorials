@@ -50,7 +50,7 @@ Aspose OCR kết hợp một engine nhận dạng nhanh, chính xác với một
 
 ### Bước 1: Cài đặt Aspose OCR và bộ xử lý AI
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

@@ -38,7 +38,7 @@ Aan het einde van deze gids kun je **tekst van facturen** herkennen, veelvoorkom
 ## Wat je nodig hebt
 
 - Python 3.9 of nieuwer (de code gebruikt type‑hints maar werkt op eerdere 3.x‑versies)
-- `aspose-ocr` en `aspose-ai` pakketten (installeren via `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` en `aspose-ai` pakketten (installeren via `pip install aspose-ocr-python-net aspose-ai`)
 - Een CUDA‑enabled GPU is optioneel; het script valt terug op CPU als er geen wordt gevonden.
 - Een voorbeeldafbeelding, bijv. `sample_invoice.png`, geplaatst in een map die je kunt refereren.
 

@@ -64,7 +64,7 @@ Než se pustíme do práce, ujistěte se, že máte následující:
 - Balíček Aspose OCR nainstalovaný pomocí `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Obrázkový soubor, který chcete zpracovat – použijeme `sample-multi-lang.png` jako ukázku.

@@ -78,7 +78,7 @@ Không cần kinh nghiệm trước với Aspose; chỉ cần một môi trườ
 | Yêu cầu | Tại sao quan trọng |
 |-------------|----------------|
 | Python 3.8+ | Các gói wheels của Aspose OCR nhắm tới các interpreter hiện đại |
-| Gói `aspose-ocr` (`pip install aspose-ocr`) | Thư viện cốt lõi thực hiện các tác vụ nặng |
+| Gói `aspose-ocr` (`pip install aspose-ocr-python-java`) | Thư viện cốt lõi thực hiện các tác vụ nặng |
 | Một ảnh mẫu (ví dụ: `receipt.tif`) | Chúng ta cần một thứ để đưa vào engine |
 | Kiến thức cơ bản về `json` | Chúng ta sẽ phân tích đầu ra OCR thành một dict Python |
 

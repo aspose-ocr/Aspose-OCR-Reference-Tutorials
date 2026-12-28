@@ -43,7 +43,7 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 - Python 3.8 + installé sur votre machine.
 - Une licence Aspose OCR pour Python (ou une clé d'essai gratuite) – vous pouvez l'obtenir sur le site web d'Aspose.
-- Les packages `aspose-ocr` et `aspose-storage` installés via `pip install aspose-ocr aspose-storage`.
+- Les packages `aspose-ocr` et `aspose-storage` installés via `pip install aspose-ocr-python-java aspose-storage`.
 - Un fichier PNG ou tout autre image prise en charge que vous souhaitez traiter.
 
 Maintenant, plongeons‑y.

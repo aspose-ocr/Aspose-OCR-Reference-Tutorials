@@ -80,7 +80,7 @@ url: /el/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | Απαίτηση | Γιατί είναι σημαντικό |
 |----------|------------------------|
 | Python 3.8+ | Aspose OCR’s wheels target modern interpreters |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Πακέτο `aspose-ocr` που εκτελεί την κύρια λειτουργία |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Πακέτο `aspose-ocr` που εκτελεί την κύρια λειτουργία |
 | A sample image (e.g., `receipt.tif`) | Δείγμα εικόνας (π.χ., `receipt.tif`) |
 | Basic `json` knowledge | Βασικές γνώσεις `json` |
 

@@ -94,7 +94,7 @@ url: /el/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 Πρώτα, κατεβάστε τις βιβλιοθήκες από το PyPI. Η παρακάτω εντολή εγκαθιστά τόσο τη μηχανή OCR όσο και τον βοηθό AI με μία κίνηση.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Συμβουλή:* Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) ώστε τα πακέτα να παραμείνουν απομονωμένα από την παγκόσμια εγκατάσταση του Python.

@@ -57,7 +57,7 @@ Khi kết thúc, bạn sẽ có thể chèn đoạn mã này vào bất kỳ d�
 Đầu tiên, thêm thư viện vào môi trường của bạn. Gói chính thức là `aspose-ocr`. Chạy lệnh này một lần:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước khi cài đặt. Điều này đảm bảo gói không xung đột với các dự án khác.

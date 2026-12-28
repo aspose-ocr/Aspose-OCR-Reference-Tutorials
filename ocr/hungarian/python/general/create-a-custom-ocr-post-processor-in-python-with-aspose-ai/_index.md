@@ -50,7 +50,7 @@ Egy tipikus OCR csővezeték nyers szöveget ad vissza, amelyet gyakran tisztít
 Mielőtt bármilyen kódot írnál, telepítsd az hivatalos Aspose OCR AI csomagot a PyPI‑ról:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A csomag tartalmazza az `AsposeAI` osztályt, amely kezeli a modellkezelést és egy horgot biztosít az egyedi utófeldolgozáshoz.

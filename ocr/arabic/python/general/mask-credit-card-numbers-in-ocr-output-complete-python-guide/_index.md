@@ -39,7 +39,7 @@ url: /ar/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - طرق توسيع النمط لتعدد صيغ البطاقات أو الأرقام الدولية.
 - المخرجات المتوقعة وكيفية التحقق من أن الإخفاء تم بنجاح.
 
-> **المتطلبات المسبقة** – يجب أن يكون لديك بيئة Python 3 تعمل، وحزمة Aspose.AI for OCR مثبتة (`pip install aspose-ocr`)، وصورة نموذجية (مثلاً `receipt.png`) تحتوي على رقم بطاقة ائتمان. لا توجد خدمات خارجية أخرى مطلوبة.
+> **المتطلبات المسبقة** – يجب أن يكون لديك بيئة Python 3 تعمل، وحزمة Aspose.AI for OCR مثبتة (`pip install aspose-ocr-python-net`)، وصورة نموذجية (مثلاً `receipt.png`) تحتوي على رقم بطاقة ائتمان. لا توجد خدمات خارجية أخرى مطلوبة.
 
 ---
 

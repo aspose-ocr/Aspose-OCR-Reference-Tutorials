@@ -42,7 +42,7 @@ url: /ru/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **Требования** – Вам нужен Python 3.8+ и активная лицензия Aspose OCR (или бесплатный пробный период). Установите пакет с помощью:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Вот и всё. Погрузимся.

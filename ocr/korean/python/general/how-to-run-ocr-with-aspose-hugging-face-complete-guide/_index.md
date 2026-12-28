@@ -31,7 +31,7 @@ url: /ko/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ## 준비물
 
 - Python 3.8+ (코드가 f‑strings를 사용하므로 구버전은 동작하지 않음)
-- `aspose-ocr` 패키지 (`pip install aspose-ocr` 로 설치)
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-net` 로 설치)
 - 최초 모델 다운로드를 위한 인터넷 연결  
 - 이미지 스캔 폴더 (`.png`, `.jpg`, 또는 `.tif`)
 

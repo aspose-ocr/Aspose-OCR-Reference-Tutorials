@@ -44,7 +44,7 @@ Kami akan menelusuri contoh Python dunia nyata, menjelaskan mengapa setiap baris
 ## Apa yang Anda Butuhkan
 
 - Python 3.8+ (kode berfungsi pada 3.9, 3.10, dan yang lebih baru)
-- Paket `aspose-ocr` terpasang via `pip install aspose-ocr`
+- Paket `aspose-ocr` terpasang via `pip install aspose-ocr-python-net`
 - Sebuah folder tempat Anda ingin menyimpan cache berkas model (misalnya, `./models`)
 - Opsional, sebuah instance mesin OCR (`ocr`) yang dapat menghasilkan objek hasil mentah
 - Familiaritas dasar dengan fungsi dan kamus di Python
@@ -52,7 +52,7 @@ Kami akan menelusuri contoh Python dunia nyata, menjelaskan mengapa setiap baris
 Jika ada yang belum Anda kenal, jeda sejenak dan pasang paketnya dulu—tidak sulit, cukup jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Sekarang, mari kita mulai.

@@ -38,7 +38,7 @@ url: /el/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.9 ή νεότερο (ο κώδικας χρησιμοποιεί type hints αλλά λειτουργεί και σε παλαιότερες εκδόσεις 3.x)
-- Πακέτα `aspose-ocr` και `aspose-ai` (εγκατάσταση μέσω `pip install aspose-ocr aspose-ai`)
+- Πακέτα `aspose-ocr` και `aspose-ai` (εγκατάσταση μέσω `pip install aspose-ocr-python-net aspose-ai`)
 - Ένα GPU με υποστήριξη CUDA είναι προαιρετικό· το script θα επανέλθει σε CPU αν δεν βρεθεί GPU.
 - Μια εικόνα παραδείγματος, π.χ. `sample_invoice.png`, τοποθετημένη σε φάκελο που μπορείτε να αναφέρετε.
 

@@ -93,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR adalah pustaka komersial, tetapi disertakan dengan wheel bergaya NuGet yang dapat Anda unduh dari PyPI. Jalankan perintah berikut di dalam lingkungan virtual yang sudah diaktifkan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jika Anda mendapatkan error izin, tambahkan flag `--user` atau jalankan perintah dengan `sudo` (hanya untuk Linux/macOS). Setelah instalasi, Anda akan melihat sesuatu seperti:

@@ -78,7 +78,7 @@ url: /ar/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | المتطلب | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | إصدارات Aspose OCR تستهدف مفسرات حديثة |
-| حزمة `aspose-ocr` (`pip install aspose-ocr`) | المكتبة الأساسية التي تقوم بالمعالجة الثقيلة |
+| حزمة `aspose-ocr` (`pip install aspose-ocr-python-java`) | المكتبة الأساسية التي تقوم بالمعالجة الثقيلة |
 | صورة نموذجية (مثال: `receipt.tif`) | نحتاج شيئًا لتغذيته إلى المحرك |
 | معرفة أساسية بـ `json` | سنقوم بتحليل مخرجات OCR إلى قاموس Python |
 

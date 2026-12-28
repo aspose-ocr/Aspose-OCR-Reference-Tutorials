@@ -26,7 +26,7 @@ schemas:
   - name: Prerequisites
     text: '| Requirement | Why it matters | |-------------|----------------| | Python
       3.8+ | Aspose OCR’s wheels target modern interpreters. | | `aspose-ocr` package
-      (`pip install aspose-ocr`) | Provides the `OcrEngine`, `ImagePreprocessor`,
+      (`pip install aspose-ocr-python-java`) | Provides the `OcrEngine`, `ImagePreprocessor`,
       and filter classes. | | A sample image (e.g., `noisy-document.jpg`) |'
   - name: – Initialise the OCR Engine and Load Your Source Image
     text: '```python import aspose.ocr as ocr'
@@ -82,7 +82,7 @@ Bu rehberde, Aspose OCR for Python kullanarak **görüntüden metin çıkarma*
 | Gereksinim | Neden Önemli |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR’un tekerlekleri modern yorumlayıcıları hedefler. |
-| `aspose-ocr` paketi (`pip install aspose-ocr`) | `OcrEngine`, `ImagePreprocessor` ve filtre sınıflarını sağlar. |
+| `aspose-ocr` paketi (`pip install aspose-ocr-python-java`) | `OcrEngine`, `ImagePreprocessor` ve filtre sınıflarını sağlar. |
 | Örnek bir görüntü (ör. `noisy-document.jpg`) | Ön işlemeden elde edilen faydaları göstermek için kasıtlı olarak dağınık bir resim kullanacağız. |
 | Python fonksiyonlarına temel aşinalık | Betiğinizi kendi iş akışınıza uyarlamanıza yardımcı olur. |
 

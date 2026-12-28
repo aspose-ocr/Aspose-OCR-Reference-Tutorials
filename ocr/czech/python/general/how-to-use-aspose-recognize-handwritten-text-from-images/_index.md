@@ -34,7 +34,7 @@ V tomto tutoriálu vás provedeme převodem ručně psaného obrázku na čistý
 
 - Python 3.8 nebo novější (kód používá f‑stringy, takže starší verze nebudou stačit)
 - Aktivní licence Aspose OCR nebo dočasný evaluační klíč (balíček Handwritten je samostatný doplněk)
-- Balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr`
+- Balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr-python-net`
 - Ukázkový obrázek (`meeting.jpg`) obsahující čitelné ručně psané poznámky
 
 Pokud vám některá z těchto věcí není známá, nepanikařte — instalace balíčku a získání zkušebního klíče trvá jen minutu.
@@ -47,7 +47,7 @@ Nejprve si nainstalujeme knihovnu do systému a importujeme potřebné třídy.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

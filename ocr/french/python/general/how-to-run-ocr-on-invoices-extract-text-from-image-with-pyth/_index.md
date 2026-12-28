@@ -45,7 +45,7 @@ Avant de pouvoir **charger une image pour l'OCR**, nous devons nous assurer que 
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Astuce :** Si vous prévoyez d'utiliser l'accélération GPU, installez `torch` avec le support CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).

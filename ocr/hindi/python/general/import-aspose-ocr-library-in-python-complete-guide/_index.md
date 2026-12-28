@@ -73,7 +73,7 @@ url: /hi/python/general/import-aspose-ocr-library-in-python-complete-guide/
 सबसे पहले आपको वास्तविक Python पैकेज चाहिए। यदि आपने अभी तक इसे स्थापित नहीं किया है, तो चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 स्थापित होने के बाद, इम्पोर्ट सीधा‑सादा है:

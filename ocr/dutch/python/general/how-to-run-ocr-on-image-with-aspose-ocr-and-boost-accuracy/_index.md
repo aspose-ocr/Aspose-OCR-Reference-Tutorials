@@ -56,7 +56,7 @@ Er zijn geen extra systeem‑niveau afhankelijkheden vereist; de SDK regelt mode
 Het eerste wat je moet doen is de Aspose OCR‑bibliotheek aan je omgeving toevoegen. Het pakket wordt geleverd met het AI‑model en de post‑processor die je later nodig zult hebben.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Het uitvoeren van dit commando installeert `asposeocr`, dat de `AsposeAI`‑klasse levert die wordt gebruikt om **OCR‑model** instellingen te **configureren**, zoals automatische downloads en alleen‑CPU‑uitvoering.

@@ -43,7 +43,7 @@ Geen externe services, geen verborgen magie—alleen pure Python en de eigen API
 ## Vereisten  
 
 * Python 3.8 of nieuwer.  
-* `aspose-ocr`‑pakket – installeer met `pip install aspose-ocr`.  
+* `aspose-ocr`‑pakket – installeer met `pip install aspose-ocr-python-java`.  
 * Een gescande PDF‑bestand (of een PDF die alleen afbeeldingen bevat).  
 * Basiskennis van Python‑scripting.  
 

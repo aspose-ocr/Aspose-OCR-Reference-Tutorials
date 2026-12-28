@@ -57,7 +57,7 @@ url: /el/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-ste
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε το πακέτο Aspose.OCR. Διανέμεται μέσω PyPI, οπότε μια εντολή pip αρκεί.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον (συνετά προτεινόμενο), ενεργοποιήστε το πρώτα για να διατηρήσετε τις εξαρτήσεις απομονωμένες.
@@ -152,7 +152,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

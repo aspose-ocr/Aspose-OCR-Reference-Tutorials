@@ -31,7 +31,7 @@ url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## What You’ll Need
 
 - Python 3.8 이상 (코드에 타입 힌트가 포함되어 있으므로 최신 인터프리터 권장)
-- `asposeocrjava` 패키지 (`pip install aspose-ocr` 로 설치)
+- `asposeocrjava` 패키지 (`pip install aspose-ocr-python-java` 로 설치)
 - 샘플 이미지 – 예시로 `receipt_noisy.jpg` 같은 일반 매장 영수증 이미지
 - (선택) 의존성을 깔끔하게 관리하기 위한 가상 환경
 
@@ -43,7 +43,7 @@ url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

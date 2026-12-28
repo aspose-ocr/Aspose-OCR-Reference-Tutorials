@@ -44,7 +44,7 @@ La guía también cubre trampas comunes como archivos de modelo ausentes, selecc
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.  
-* Una licencia de Aspose OCR (o una clave de prueba) y el paquete `aspose-ocr` instalado mediante `pip install aspose-ocr`.  
+* Una licencia de Aspose OCR (o una clave de prueba) y el paquete `aspose-ocr` instalado mediante `pip install aspose-ocr-python-net`.  
 * Acceso a internet para la descarga opcional del modelo desde Hugging Face.  
 * Una GPU con soporte CUDA si planeas ejecutar capas en la GPU (opcional).
 
@@ -55,7 +55,7 @@ No necesitas bibliotecas adicionales para el paso de corrección ortográfica po
 Primero instala el SDK y luego importa las clases que gestionan el asistente AI y la configuración del modelo.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

@@ -38,7 +38,7 @@ A útmutató végére képes leszel **számlaképek szövegének felismerésére
 ## Amire szükséged lesz
 
 - Python 3.9 vagy újabb (a kód típusjelöléseket használ, de korábbi 3.x verziókon is működik)
-- `aspose-ocr` és `aspose-ai` csomagok (telepítés: `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` és `aspose-ai` csomagok (telepítés: `pip install aspose-ocr-python-net aspose-ai`)
 - A CUDA‑t támogató GPU opcionális; ha nincs, a szkript CPU‑ra vált.
 - Egy példakép, pl. `sample_invoice.png`, egy olyan mappában, amelyre hivatkozhatsz.
 

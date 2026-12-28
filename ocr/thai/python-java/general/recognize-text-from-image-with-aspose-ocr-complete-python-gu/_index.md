@@ -55,7 +55,7 @@ url: /th/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 ## สิ่งที่คุณต้องเตรียม
 
 - **Python 3.8+** (โค้ดทำงานได้กับเวอร์ชันล่าสุดใด ๆ)
-- แพคเกจ **Aspose.OCR for Python via Java** – ติดตั้งด้วย `pip install aspose-ocr`
+- แพคเกจ **Aspose.OCR for Python via Java** – ติดตั้งด้วย `pip install aspose-ocr-python-java`
 - ไฟล์ภาพ (เช่น `mixed_script.png`) ที่มีข้อความที่คุณต้องการดึง
 - IDE หรือโปรแกรมแก้ไขพื้นฐาน—VS Code, PyCharm, หรือแม้แต่โปรแกรมแก้ไขข้อความธรรมดาก็ใช้ได้
 
@@ -67,7 +67,7 @@ url: /th/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

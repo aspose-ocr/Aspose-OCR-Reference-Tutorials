@@ -31,7 +31,7 @@ url: /zh/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ## 你需要的环境
 
 - **Python 3.8+**（建议使用最新的稳定版本）
-- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr` 安装
+- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr-python-java` 安装
 - 一个 **license file** (`Aspose.OCR.Java.lic`)，如果已购买（免费试用可用于测试）
 - 你想要处理的图像（例如 `skewed_scanned_doc.jpg`）
 

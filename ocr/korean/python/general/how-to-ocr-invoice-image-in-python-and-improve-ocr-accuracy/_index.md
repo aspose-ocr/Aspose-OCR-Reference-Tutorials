@@ -52,7 +52,7 @@ Python 프로젝트에서 **ocr invoice image**가 필요하다면, 이 가이�
 Aspose OCR for Python은 PyPI를 통해 배포됩니다. `torch`(AI 모델에 필요)와 함께 pip로 설치합니다:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` 휠은 자동으로 CPU‑only 빌드를 선택하며, 이는 우리의 `gpu_layers=0` 설정과 일치합니다. GPU 드라이버가 필요 없으며, 설정은 가볍고 **free AI resources**‑친화적입니다.

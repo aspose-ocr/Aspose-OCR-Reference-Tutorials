@@ -50,7 +50,7 @@ Tipik bir OCR boru hattı, genellikle temizlik gerektiren ham metin döndürür�
 Kod yazmaya başlamadan önce, resmi Aspose OCR AI paketini PyPI’den kurun:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket, model yönetimini yapan ve özel post‑processing için bir kanca sağlayan `AsposeAI` sınıfını içerir.

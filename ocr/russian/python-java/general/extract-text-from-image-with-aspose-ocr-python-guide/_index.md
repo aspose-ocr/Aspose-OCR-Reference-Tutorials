@@ -43,7 +43,7 @@ url: /ru/python-java/general/extract-text-from-image-with-aspose-ocr-python-guid
 
 - Python 3.8 + установленный на вашем компьютере.  
 - Лицензия Aspose OCR для Python (или бесплатный пробный ключ) — её можно получить на сайте Aspose.  
-- Пакеты `aspose-ocr` и `aspose-storage`, установленные командой `pip install aspose-ocr aspose-storage`.  
+- Пакеты `aspose-ocr` и `aspose-storage`, установленные командой `pip install aspose-ocr-python-java aspose-storage`.  
 - PNG‑файл или любой другой поддерживаемый формат изображения, который вы хотите обработать.
 
 Теперь давайте погрузимся в детали.

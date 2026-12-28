@@ -74,7 +74,7 @@ Bu öğreticide, **create OCR engine python** nasıl oluşturulur, bir PNG’ye 
 İlk olarak, işi gerçekten yapan bir kütüphaneye ihtiyacımız var. Aspose OCR for Python via .NET, kutudan çıktığı gibi yüksek doğruluk sunan ticari bir seçenek, ancak aynı desen `pytesseract` gibi açık kaynak alternatifleriyle de çalışır. Örneği bağımsız tutmak için Aspose OCR kullanacağız.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **İpucu:** Windows'ta izin hataları alırsanız, komutu yükseltilmiş bir PowerShell'den çalıştırın veya sonuna `--user` ekleyin.

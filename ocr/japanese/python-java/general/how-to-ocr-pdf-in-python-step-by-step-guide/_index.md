@@ -41,7 +41,7 @@ Aspose OCRライブラリのインストールから各ページの認識テキ�
 最初に行うべきことは、Aspose OCRモジュールをマシンに導入することです。パッケージ名は `aspose-ocr` で、pipを使ってインストールできます：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用すると、依存関係が整理された状態を保てます。

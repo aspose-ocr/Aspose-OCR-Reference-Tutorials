@@ -76,7 +76,7 @@ url: /ko/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### 사전 요구 사항
 
 - Python 3.8 이상 설치  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr` 로 설치)  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-java` 로 설치)  
 - 읽고자 하는 텍스트가 포함된 샘플 이미지 (`technical_doc.png`)  
 - Python에 대한 기본 지식 – 별다른 사전 지식은 필요 없습니다.
 
@@ -90,7 +90,7 @@ url: /ko/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

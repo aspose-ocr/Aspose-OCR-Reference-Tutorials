@@ -33,7 +33,7 @@ Vous êtes-vous déjà demandé comment extraire le texte d’un reçu flou ou d
 ## Ce dont vous avez besoin
 
 - Python 3.8 ou plus récent (le code utilise des annotations de type, donc un interpréteur récent est recommandé)
-- Le package `asposeocrjava` installé via `pip install aspose-ocr`
+- Le package `asposeocrjava` installé via `pip install aspose-ocr-python-java`
 - Une image d’exemple – par exemple `receipt_noisy.jpg` contenant un reçu de magasin typique
 - (Facultatif) Un environnement virtuel pour garder les dépendances propres
 
@@ -45,7 +45,7 @@ Tout d’abord, assurez‑vous que le package Aspose OCR est disponible. Puis im
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -166,7 +166,7 @@ Voici le script complet qui réunit tous les éléments. Copiez‑collez‑le da
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

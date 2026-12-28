@@ -95,7 +95,7 @@ Ao final, você terá um padrão sólido que pode reutilizar para notas fiscais,
 Instale as bibliotecas com:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

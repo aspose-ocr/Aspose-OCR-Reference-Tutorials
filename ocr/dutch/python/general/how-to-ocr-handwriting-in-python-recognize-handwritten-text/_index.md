@@ -52,7 +52,7 @@ Voordat we in de code duiken, zorg dat je het volgende hebt:
 Je kunt de Aspose OCR‑bibliotheek installeren met pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** Als je binnen een virtuele omgeving werkt, activeer deze eerst (`python -m venv venv && source venv/bin/activate`) om je globale site‑packages schoon te houden.

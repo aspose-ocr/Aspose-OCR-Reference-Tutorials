@@ -33,7 +33,7 @@ url: /zh-hant/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## 需求環境
 
 - Python 3.9 或更新版本（範例在 3.11 上測試）  
-- `aspose-ocr` 套件（透過 `pip install aspose-ocr` 安裝）  
+- `aspose-ocr` 套件（透過 `pip install aspose-ocr-python-net` 安裝）  
 - 需要網路連線以下載 **在 Python 中下載 HuggingFace 模型** 步驟  
 - 如果想要加速，請使用相容 CUDA 的 GPU（非必須但建議）  
 

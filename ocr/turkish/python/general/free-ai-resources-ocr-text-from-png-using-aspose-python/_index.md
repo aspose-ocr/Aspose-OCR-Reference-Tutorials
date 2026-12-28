@@ -33,7 +33,7 @@ Gerekli paketler, adım adım kod, her parçanın neden önemli olduğu ve resmi
 ## Gereksinimler
 
 - **Python 3.9+** – kod tip ipuçları kullanıyor ancak daha eski 3.x sürümlerinde de çalışır.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – temel OCR motoru.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – temel OCR motoru.  
 - **Internet access** betiği ilk kez çalıştırdığınızda – model Hugging Face'ten çekilir.  
 - Bir **GPU** (isteğe bağlı) – `gpu_layers=20` ayarlayacağız, böylece CUDA varsa model daha hızlı çalışır.
 

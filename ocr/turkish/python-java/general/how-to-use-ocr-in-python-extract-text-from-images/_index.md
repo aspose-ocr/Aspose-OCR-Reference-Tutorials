@@ -62,7 +62,7 @@ Bu öğreticide, Aspose OCR kütüphanesinin kurulmasından bir PNG dosyasından
 - The Aspose OCR package installed via `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - İşlemek istediğiniz bir görüntü dosyası—demo olarak `sample-multi-lang.png` kullanalım.

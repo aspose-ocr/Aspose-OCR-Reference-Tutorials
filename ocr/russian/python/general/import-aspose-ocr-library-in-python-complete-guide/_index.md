@@ -73,7 +73,7 @@ url: /ru/python/general/import-aspose-ocr-library-in-python-complete-guide/
 Первое, что нужно, – сам пакет Python. Если вы ещё не установили его, выполните:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 После установки импорт выглядит просто:

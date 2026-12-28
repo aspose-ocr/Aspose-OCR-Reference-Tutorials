@@ -47,7 +47,7 @@ Tại sao lại quan trọng? Bởi vì điểm tin cậy cho phép bạn tự �
 Trước khi bất kỳ đoạn mã nào chạy, bạn cần thư viện. Aspose OCR được cung cấp dưới dạng wheel thuần Python, vì vậy một lệnh `pip` duy nhất đã đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Bây giờ nhập module. Dòng import có thể trông lạ (`aspose.ocr as aocr`) nhưng nó giúp giữ không gian tên gọn gàng.
@@ -200,7 +200,7 @@ Chạy script này sẽ in ra một từ mẫu cùng điểm tin cậy và tổn
 |----------|--------|
 | *PDF của tôi được bảo vệ bằng mật khẩu thì sao?* | Gọi `ocr_engine.load_image("file.pdf", password="secret")`. Engine sẽ giải mã trước khi raster hóa. |
 | *Có thể xử lý nhiều PDF cùng lúc không?* | Chắc chắn. Đặt lời gọi `extract_words` trong một vòng lặp qua danh sách các đường dẫn tệp. |
-| *Có cần cài đặt gói ngôn ngữ bổ sung không?* | Đối với PDF không phải tiếng Anh, cài đặt gói ngôn ngữ tương ứng (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Có cần cài đặt gói ngôn ngữ bổ sung không?* | Đối với PDF không phải tiếng Anh, cài đặt gói ngôn ngữ tương ứng (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Làm sao cải thiện điểm tin cậy thấp?* | Tiền xử lý các trang PDF (tăng DPI, áp dụng nhị phân hoá) trước khi tải, hoặc bật `ocr_engine.image_preprocessing = True`. |
 
 ## Bước Tiếp Theo – Vượt Qua Việc Trích xuất Cơ bản

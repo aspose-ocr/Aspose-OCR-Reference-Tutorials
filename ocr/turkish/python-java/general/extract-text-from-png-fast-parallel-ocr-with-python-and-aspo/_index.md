@@ -49,7 +49,7 @@ Bu öğreticide, Aspose OCR'un asenkron toplu modunu Python'un `ThreadPoolExecut
 Aspose kütüphanelerini şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro ipucu:** Paketlerinizi güncel tutun (`pip list --outdated`) böylece en son performans iyileştirmelerinden faydalanabilirsiniz.

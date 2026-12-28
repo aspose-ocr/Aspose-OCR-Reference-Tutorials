@@ -57,7 +57,7 @@ url: /el/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Το Aspose OCR για Python διανέμεται μέσω PyPI. Εγκαταστήστε το μαζί με το `torch` (απαιτείται για το μοντέλο AI) χρησιμοποιώντας pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Το `torch` wheel θα επιλέξει αυτόματα την έκδοση μόνο για CPU, η οποία ταιριάζει με τη ρύθμιση `gpu_layers=0`. Δεν απαιτείται οδηγός GPU, διατηρώντας την εγκατάσταση ελαφριά και πλήρως φιλική προς τις **free AI resources**.

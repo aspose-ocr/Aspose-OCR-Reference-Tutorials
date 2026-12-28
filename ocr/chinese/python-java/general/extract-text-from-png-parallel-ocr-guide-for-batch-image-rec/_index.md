@@ -52,7 +52,7 @@ url: /zh/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 首先，让我们把 OCR 库装到系统中。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 这行命令会拉取最新的 Aspose OCR 二进制文件及其 Python 绑定。如果出现权限错误，请尝试添加 `--user` 或使用虚拟环境。

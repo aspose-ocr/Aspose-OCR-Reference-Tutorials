@@ -60,14 +60,14 @@ V tomto tutoriálu projdeme čistým, programovým řešením, které vám umož
 ## Co budete potřebovat
 
 - Python 3.9+ (jakákoli novější verze funguje)
-- balíčky `aspose-ocr` a `aspose-pdf` (instalované pomocí `pip install aspose-ocr aspose-pdf`)
+- balíčky `aspose-ocr` a `aspose-pdf` (instalované pomocí `pip install aspose-ocr-python-java aspose-pdf`)
 - Naskenovaný obrázek (`.tif`, `.png`, `.jpg` nebo i PDF stránka, která je jen obrázek)
 - Mírné množství RAM (OCR engine je nenáročný; i notebook to zvládne)
 
 > **Tip:** Pokud používáte Windows, nejjednodušší způsob, jak získat balíčky, je spustit příkaz v oprávněném PowerShell okně.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Nyní, když jsou předpoklady za sebou, ponořme se do kódu.

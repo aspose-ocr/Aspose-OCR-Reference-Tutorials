@@ -57,7 +57,7 @@ url: /el/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη που επικοινωνεί με τη μηχανή OCR. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αυτή η εντολή φέρνει τα βασικά δυαδικά αρχεία OCR **και** το προαιρετικό runtime για AI inference. Αν χρησιμοποιείτε Windows, ίσως χρειαστείτε το Visual C++ redistributable — συνήθως ήδη εγκατεστημένο στα περισσότερα μηχανήματα προγραμματιστών.

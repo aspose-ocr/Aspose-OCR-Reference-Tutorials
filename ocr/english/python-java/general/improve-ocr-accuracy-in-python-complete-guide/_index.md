@@ -76,7 +76,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end example that s
 ### Prerequisites
 
 - Python 3.8 or newer installed on your machine.  
-- `aspose-ocr` package (install via `pip install aspose-ocr`).  
+- `aspose-ocr` package (install via `pip install aspose-ocr-python-java`).  
 - A sample image (`technical_doc.png`) that contains the text you want to read.  
 - Basic familiarity with Python—nothing fancy required.
 
@@ -90,7 +90,7 @@ First things first—let’s get the library into our environment and import the
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

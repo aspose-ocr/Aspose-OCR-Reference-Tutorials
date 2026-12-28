@@ -31,7 +31,7 @@ By the end of this guide you’ll have a ready‑to‑run script that reads any 
 ## What You’ll Need
 
 - Python 3.8 or newer (the code uses type hints, so a recent interpreter is best)
-- `asposeocrjava` package installed via `pip install aspose-ocr`
+- `asposeocrjava` package installed via `pip install aspose-ocr-python-java`
 - A sample image – for example `receipt_noisy.jpg` that contains a typical store receipt
 - (Optional) A virtual environment to keep dependencies tidy
 
@@ -43,7 +43,7 @@ First up, make sure the Aspose OCR package is available. Then import the classes
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ Below is the complete script that ties everything together. Copy‑paste it into
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

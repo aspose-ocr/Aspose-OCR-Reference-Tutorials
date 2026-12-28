@@ -34,7 +34,7 @@ Ebben az útmutatóban végigvezetünk a kézírásos kép tiszta, szerkeszthet�
 
 - Python 3.8 vagy újabb (a kód f‑stringeket használ, ezért a régebbi verziók nem elegendőek)
 - Aktív Aspose OCR licenc vagy ideiglenes értékelő kulcs (a Handwritten csomag egy külön kiegészítő)
-- A `aspose-ocr` csomag telepítve a `pip install aspose-ocr` paranccsal
+- A `aspose-ocr` csomag telepítve a `pip install aspose-ocr-python-net` paranccsal
 - Egy minta kép (`meeting.jpg`), amely tiszta kézírásos jegyzeteket tartalmaz
 
 Ha bármelyik is ismeretlennek tűnik, ne ess pánikba – a csomag telepítése és egy próbaverziós kulcs beszerzése csak egy percet vesz igénybe.
@@ -47,7 +47,7 @@ Először is szerezzük be a könyvtárat a rendszerünkre, és importáljuk a s
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

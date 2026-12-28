@@ -48,7 +48,7 @@ SDK kurulumundan kaynakların serbest bırakılmasına kadar her adımı adım a
 Başlamadan önce şunların yüklü olduğundan emin olun:
 
 - Python 3.8+  
-- Pip aracılığıyla Aspose OCR for Python (`pip install aspose-ocr`)  
+- Pip aracılığıyla Aspose OCR for Python (`pip install aspose-ocr-python-net`)  
 - İsteğe bağlı AI model indirmesi için internet erişimi  
 - Bilinen bir dizine yerleştirilmiş örnek fiş görüntüsü (`receipt.png`)  
 
@@ -57,7 +57,7 @@ Ek dış hizmetlere ihtiyaç yoktur; kod yerel olarak çalışır ve GPU katmanl
 ## Adım 1: Gerekli paketleri kurun
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 `aspose-ocr` paketi, **görüntü üzerinde OCR gerçekleştirmek** için kullanacağımız `OcrEngine` sınıfını ve `AsposeAI` post‑işlemcisini içerir.

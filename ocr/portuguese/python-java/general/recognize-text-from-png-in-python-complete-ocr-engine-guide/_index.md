@@ -72,7 +72,7 @@ Neste tutorial, percorreremos um exemplo prático que mostra como **create OCR e
 Primeiro de tudo: precisamos de uma biblioteca que realmente faça o trabalho pesado. Aspose OCR para Python via .NET é uma opção comercial que oferece alta precisão pronta para uso, mas o mesmo padrão funciona com alternativas de código aberto como `pytesseract`. Para manter o exemplo autocontido, usaremos Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Dica profissional:** Se encontrar erros de permissão no Windows, execute o comando a partir de um PowerShell elevado ou adicione `--user` ao final.

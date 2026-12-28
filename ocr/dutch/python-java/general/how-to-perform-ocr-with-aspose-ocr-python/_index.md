@@ -78,7 +78,7 @@ Er is geen voorafgaande ervaring met Aspose vereist; alleen een werkende Python�
 | Vereiste | Waarom het belangrijk is |
 |----------|--------------------------|
 | Python 3.8+ | De wheels van Aspose OCR richten zich op moderne interpreters |
-| `aspose-ocr` package (`pip install aspose-ocr`) | De kernbibliotheek die het zware werk doet |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | De kernbibliotheek die het zware werk doet |
 | Een voorbeeldafbeelding (bijv. `receipt.tif`) | We hebben iets nodig om aan de engine te voeren |
 | Basiskennis van `json` | We zullen de OCR‑output parseren naar een Python‑dict |
 

@@ -32,7 +32,7 @@ A útmutató végére egy kész‑használatra szánt szkriptet kapsz, amely bá
 ## Amire szükséged lesz
 
 - Python 3.8 vagy újabb (a kód típusjelöléseket használ, ezért a legújabb interpreter a legjobb)
-- `asposeocrjava` csomag telepítve a `pip install aspose-ocr` paranccsal
+- `asposeocrjava` csomag telepítve a `pip install aspose-ocr-python-java` paranccsal
 - Egy minta kép – például a `receipt_noisy.jpg`, amely egy tipikus bolt nyugtát tartalmaz
 - (Opcionális) Egy virtuális környezet a függőségek rendezett tartásához
 
@@ -44,7 +44,7 @@ Először is győződj meg róla, hogy az Aspose OCR csomag elérhető. Ezután 
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -165,7 +165,7 @@ Az alábbiakban a teljes szkript látható, amely mindent összekapcsol. Másold
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

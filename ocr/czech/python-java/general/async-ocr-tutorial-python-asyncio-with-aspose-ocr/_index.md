@@ -66,7 +66,7 @@ V následujících sekcích pokryjeme vše, co potřebujete: instalaci knihovny,
 Nejprve získáme balíček Aspose OCR z PyPI. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí (vřele doporučeno), nejprve jej aktivujte. Tím se izolují závislosti a předejdete konfliktům verzí.

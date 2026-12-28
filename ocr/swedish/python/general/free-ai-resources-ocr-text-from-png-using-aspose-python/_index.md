@@ -31,7 +31,7 @@ Vi kommer att täcka allt du behöver veta: de nödvändiga paketen, steg‑för
 ## Vad du behöver
 
 - **Python 3.9+** – koden använder typindikeringar men fungerar även på tidigare 3.x‑versioner.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – OCR‑motorn i kärnan.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – OCR‑motorn i kärnan.  
 - **Internet access** första gången du kör skriptet – den hämtar modellen från Hugging Face.  
 - En **GPU** (valfritt) – vi sätter `gpu_layers=20` så modellen kör snabbare om du har CUDA.
 

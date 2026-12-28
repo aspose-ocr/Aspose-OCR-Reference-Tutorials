@@ -44,7 +44,7 @@ Przejdziemy przez rzeczywisty przykład w Pythonie, wyjaśnimy, dlaczego każda 
 ## Czego będziesz potrzebować
 
 - Python 3.8+ (kod działa na 3.9, 3.10 i nowszych)
-- pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr`
+- pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr-python-net`
 - folder, w którym chcesz buforować pliki modelu (np. `./models`)
 - Opcjonalnie, instancja silnika OCR (`ocr`), która może zwrócić surowy obiekt wyniku
 - Podstawowa znajomość funkcji i słowników w Pythonie
@@ -52,7 +52,7 @@ Przejdziemy przez rzeczywisty przykład w Pythonie, wyjaśnimy, dlaczego każda 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, zatrzymaj się i najpierw zainstaluj pakiet — to nic trudnego, po prostu uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teraz zanurzmy się w temat.

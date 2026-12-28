@@ -91,7 +91,7 @@ url: /ar/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 أولاً، احصل على المكتبات من PyPI. الأمر أدناه يجلب كلًا من محرك OCR ومساعد AI في خطوة واحدة.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *نصيحة احترافية:* استخدم بيئة افتراضية (`python -m venv .venv`) لتبقى الحزم معزولة عن تثبيت بايثون العام لديك.

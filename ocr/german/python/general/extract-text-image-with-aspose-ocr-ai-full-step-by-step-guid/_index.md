@@ -95,7 +95,7 @@ Am Ende verfügen Sie über ein solides Muster, das Sie für Rechnungen, Quittun
 Installieren Sie die Bibliotheken mit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

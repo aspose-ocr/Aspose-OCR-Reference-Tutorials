@@ -48,7 +48,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực hành s�
 Trước khi chúng ta có thể **run OCR on PNG**, thư viện cần phải được cài đặt trên hệ thống của bạn.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Sử dụng môi trường ảo (`python -m venv venv`) để cô lập các phụ thuộc. Điều này ngăn xung đột phiên bản khi bạn làm việc với nhiều dự án.

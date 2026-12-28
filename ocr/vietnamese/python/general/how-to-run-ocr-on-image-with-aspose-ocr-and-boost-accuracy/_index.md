@@ -56,7 +56,7 @@ Không cần thêm bất kỳ phụ thuộc hệ thống nào; SDK sẽ tự đ�
 Điều đầu tiên bạn phải làm là thêm thư viện Aspose OCR vào môi trường của mình. Gói này đi kèm với mô hình AI và bộ xử lý hậu‑xử lý mà bạn sẽ cần sau này.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Chạy lệnh này sẽ cài đặt `asposeocr`, cung cấp lớp `AsposeAI` dùng để **cấu hình các thiết lập mô hình OCR** như tự động tải xuống và chạy chỉ trên CPU.

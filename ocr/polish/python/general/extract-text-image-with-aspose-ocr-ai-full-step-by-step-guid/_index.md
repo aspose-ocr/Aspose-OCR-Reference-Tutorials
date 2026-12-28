@@ -96,7 +96,7 @@ Pod koniec będziesz mieć solidny wzorzec, który możesz ponownie wykorzystać
 Zainstaluj biblioteki za pomocą:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

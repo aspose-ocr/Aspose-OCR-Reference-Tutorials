@@ -43,7 +43,7 @@ Trước khi chúng ta bắt đầu, hãy chắc chắn rằng bạn đã có:
 * Gói `aspose-ocr` đã được cài đặt qua pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước. Điều này giúp các phụ thuộc của bạn gọn gàng và tránh xung đột phiên bản.

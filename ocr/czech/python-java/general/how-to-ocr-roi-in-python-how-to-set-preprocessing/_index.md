@@ -35,7 +35,7 @@ Na konci tohoto průvodce budete mít připravený skript, který vytáhne konkr
 ## Co budete potřebovat
 
 - **Python 3.8+** (kód funguje na jakékoli nedávné verzi)  
-- **Aspose OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr-python-java`  
 - Ukázkový obrázek (např. `invoice.png`) umístěný ve složce, na kterou můžete odkazovat  
 - Základní znalost funkcí v Pythonu a objektově orientované syntaxe  
 

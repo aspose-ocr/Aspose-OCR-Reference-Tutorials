@@ -56,7 +56,7 @@ To je vše—žádné těžkopádné OCR enginy, žádné externí cloudové vol
 Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Balíček načte jádro OCR enginu plus lehkou `aspose.ocr` jmenný prostor, který budeme v celém tutoriálu používat.

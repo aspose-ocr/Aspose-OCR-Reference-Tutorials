@@ -41,7 +41,7 @@ Végigvezetünk minden szükséges lépésen: a könyvtár telepítésén, a beo
 * Python 3.9+ telepítve (a kód 3.8‑on is működik, de a 3.9+ a legújabb típusdefiníciós funkciókat biztosítja).
 * Egy modern OCR könyvtár – itt a **Aspose.OCR for Python via .NET**‑t használjuk, amely a `OcrEngine` osztályt teszi elérhetővé, ahogy az eredeti kódrészletben látható.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Egy mappa beolvasott oldalakkal (`page1.png`, `page2.png`, …). Bármilyen formátum, amit a Pillow megnyithat, működik, így a PDF‑ek, TIFF‑ek vagy BMP‑k is rendben vannak.
 * Egy kis kíváncsiság – ha még sosem automatizáltad a kép‑szöveg átalakítást, most meglátod, miért forradalmi a kötegelt OCR.

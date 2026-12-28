@@ -49,7 +49,7 @@ url: /el/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python
 Μπορείτε να εγκαταστήσετε τις βιβλιοθήκες Aspose με:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Κρατήστε τα πακέτα σας ενημερωμένα (`pip list --outdated`) για να επωφεληθείτε από τις τελευταίες βελτιώσεις απόδοσης.

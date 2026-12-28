@@ -77,7 +77,7 @@ url: /ru/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### Предварительные требования
 
 - Python 3.8 или новее, установленный на вашем компьютере.  
-- Пакет `aspose-ocr` (установить через `pip install aspose-ocr`).  
+- Пакет `aspose-ocr` (установить через `pip install aspose-ocr-python-java`).  
 - Пример изображения (`technical_doc.png`), содержащего текст, который вы хотите прочитать.  
 - Базовое знакомство с Python — ничего сложного не требуется.
 
@@ -91,7 +91,7 @@ url: /ru/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

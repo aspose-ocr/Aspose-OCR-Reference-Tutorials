@@ -31,7 +31,7 @@ Good news: this tutorial shows you a ready‑to‑run solution that **uses a Hug
 ## What You’ll Need
 
 - Python 3.8+ (the code uses f‑strings, so older versions won’t cut it)
-- `aspose-ocr` package (install via `pip install aspose-ocr`)
+- `aspose-ocr` package (install via `pip install aspose-ocr-python-net`)
 - Internet access for the first‑time model download  
 - A folder of image scans (`.png`, `.jpg`, or `.tif`)
 

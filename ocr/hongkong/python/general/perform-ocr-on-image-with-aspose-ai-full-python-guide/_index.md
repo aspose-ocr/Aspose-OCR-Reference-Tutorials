@@ -71,7 +71,7 @@ url: /zh-hant/python/general/perform-ocr-on-image-with-aspose-ai-full-python-gui
 - Python 3.8 或更新版本（程式碼使用型別提示，但非必須）。  
 - 透過 `pip` 安裝 `aspose-ocr` 與 `aspose-ai` 套件。  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - 一張範例圖像（PNG、JPG 或 TIFF），放在可參考的位置，例如 `sample_invoice.png`。  
 - （可選）具備 CUDA 支援的 GPU 以及相應驅動程式，若想使用 **GPU 加速**。

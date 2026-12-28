@@ -91,7 +91,7 @@ PNGファイルから**テキストを認識**したいと思ったことはあ�
 まず、PyPI からライブラリを取得します。以下のコマンドで OCR エンジンと AI ヘルパーの両方を一度にインストールできます。
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* 仮想環境（`python -m venv .venv`）を使用すると、パッケージがグローバルの Python インストールから分離されます。

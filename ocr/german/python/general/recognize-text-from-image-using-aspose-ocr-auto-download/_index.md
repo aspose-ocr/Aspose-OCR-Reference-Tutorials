@@ -57,7 +57,7 @@ Vorkenntnisse im Bereich Machine‑Learning‑Modelle sind nicht erforderlich; S
 Zuerst benötigen Sie die Bibliothek, die mit der OCR‑Engine kommuniziert. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Dieser einzelne Befehl lädt die Kern‑OCR‑Binärdateien **und** die optionale KI‑Inference‑Runtime herunter. Unter Windows benötigen Sie möglicherweise das Visual C++‑Redistributable – das ist in der Regel bereits auf den meisten Entwickler‑Maschinen vorhanden.

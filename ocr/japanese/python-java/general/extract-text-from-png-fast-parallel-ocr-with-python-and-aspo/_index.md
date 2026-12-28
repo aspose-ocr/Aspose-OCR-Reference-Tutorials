@@ -46,7 +46,7 @@ PNGファイルから **テキストを抽出** したいけれど、シング�
 Aspose ライブラリは以下でインストールできます:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **プロのコツ:** パッケージは常に最新に保ちましょう（`pip list --outdated`）ことで、最新のパフォーマンス改善を享受できます。

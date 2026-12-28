@@ -44,7 +44,7 @@ Al final de este tutorial tendrás un único script de Python reutilizable que c
 ### Requisitos previos
 
 - Python 3.8+ instalado en tu máquina.  
-- Paquete `aspose-ocr` (`pip install aspose-ocr`).  
+- Paquete `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - Opcional: una GPU con al menos 4 GB de VRAM si deseas **establecer capas GPU**; de lo contrario el código recurre automáticamente a la CPU.  
 
 ---

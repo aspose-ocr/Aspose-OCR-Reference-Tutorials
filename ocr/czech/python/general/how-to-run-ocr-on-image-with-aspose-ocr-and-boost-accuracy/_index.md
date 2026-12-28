@@ -53,7 +53,7 @@ Zpracování naskenovaných faktur je častý problém – surové OCR často vr
 Prvním krokem je přidat knihovnu Aspose OCR do vašeho prostředí. Balíček obsahuje AI model a post‑processor, který budete později potřebovat.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Spuštěním tohoto příkazu nainstalujete `asposeocr`, který poskytuje třídu `AsposeAI` používanou k **konfiguraci OCR modelu** nastavení, jako jsou automatické stahování a spuštění pouze na CPU.

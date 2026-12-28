@@ -34,7 +34,7 @@ url: /ko/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 이상 (코드에 f‑strings가 사용되므로 이전 버전은 동작하지 않음)
 - 활성화된 Aspose OCR 라이선스 또는 임시 평가 키 (Handwritten 패키지는 별도 애드온)
-- `pip install aspose-ocr` 로 설치한 `aspose-ocr` 패키지
+- `pip install aspose-ocr-python-net` 로 설치한 `aspose-ocr` 패키지
 - 명확한 손글씨가 포함된 샘플 이미지 (`meeting.jpg`)
 
 이 중 익숙하지 않은 것이 있더라도 걱정 마세요—패키지 설치와 체험 키 발급은 1분이면 충분합니다.
@@ -47,7 +47,7 @@ url: /ko/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

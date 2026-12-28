@@ -50,7 +50,7 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang *
 Anda dapat menginstal pustaka Aspose OCR dengan pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tip pro:** Jika Anda bekerja di dalam lingkungan virtual, aktifkan terlebih dahulu (`python -m venv venv && source venv/bin/activate`) untuk menghindari pencemaran paket situs global Anda.

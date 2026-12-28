@@ -52,7 +52,7 @@ url: /th/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 เริ่มจากขั้นตอนแรก—มาติดตั้งไลบรารี OCR บนระบบของคุณกัน  
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 ## ขั้นตอนที่ 2: โหลดภาพสำหรับ OCR – ฟังก์ชัน worker

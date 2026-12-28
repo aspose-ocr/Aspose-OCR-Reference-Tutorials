@@ -33,7 +33,7 @@ Copriamo tutto ciò che devi sapere: i pacchetti richiesti, il codice passo‑pe
 ## Cosa ti servirà
 
 - **Python 3.9+** – il codice utilizza type hints ma funziona anche su versioni 3.x precedenti.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – il motore OCR principale.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – il motore OCR principale.  
 - **Accesso a Internet** la prima volta che esegui lo script – scarica il modello da Hugging Face.  
 - Una **GPU** (opzionale) – imposteremo `gpu_layers=20` così il modello gira più velocemente se hai CUDA.
 

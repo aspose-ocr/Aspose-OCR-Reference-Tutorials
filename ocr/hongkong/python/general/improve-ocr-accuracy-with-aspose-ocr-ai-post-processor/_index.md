@@ -79,7 +79,7 @@ url: /zh-hant/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-proces
 
 ## 提升 OCR 準確度 – 完整工作流程
 
-以下是完整、可直接執行的腳本。將它複製貼上至名為 `ocr_enhance.py` 的檔案，並在安裝 Aspose 套件後執行（`pip install aspose-ocr aspose-ai`）。程式碼刻意寫得較為詳細：每一行都有註解，讓你了解 *為什麼* 這樣做，而不只是 *做了什麼*。
+以下是完整、可直接執行的腳本。將它複製貼上至名為 `ocr_enhance.py` 的檔案，並在安裝 Aspose 套件後執行（`pip install aspose-ocr-python-net aspose-ai`）。程式碼刻意寫得較為詳細：每一行都有註解，讓你了解 *為什麼* 這樣做，而不只是 *做了什麼*。
 
 ```python
 # ocr_enhance.py

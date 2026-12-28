@@ -46,7 +46,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be az Aspose.
 Mielőtt **OCR‑t futtathatnánk PNG-n**, a könyvtárnak telepítve kell lennie a rendszereden.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak legyenek. Megakadályozza a verzióütközéseket, ha több projektet kezelsz egyszerre.

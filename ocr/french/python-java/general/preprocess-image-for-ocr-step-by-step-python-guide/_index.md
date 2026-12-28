@@ -27,7 +27,7 @@ schemas:
   - name: Prerequisites
     text: '| Requirement | Why it matters | |-------------|----------------| | Python
       3.8+ | Aspose OCR’s wheels target modern interpreters. | | `aspose-ocr` package
-      (`pip install aspose-ocr`) | Provides the `OcrEngine`, `ImagePreprocessor`,
+      (`pip install aspose-ocr-python-java`) | Provides the `OcrEngine`, `ImagePreprocessor`,
       and filter classes. | | A sample image (e.g., `noisy-document.jpg`) |'
   - name: – Initialise the OCR Engine and Load Your Source Image
     text: '```python import aspose.ocr as ocr'
@@ -83,7 +83,7 @@ Dans ce guide, nous parcourrons un exemple complet, de bout en bout, qui **extra
 | Exigence | Pourquoi c'est important |
 |----------|---------------------------|
 | Python 3.8+ | Les roues d’Aspose OCR ciblent les interprètes modernes. |
-| paquet `aspose-ocr` (`pip install aspose-ocr`) | Fournit `OcrEngine`, `ImagePreprocessor` et les classes de filtres. |
+| paquet `aspose-ocr` (`pip install aspose-ocr-python-java`) | Fournit `OcrEngine`, `ImagePreprocessor` et les classes de filtres. |
 | Une image d’exemple (par ex., `noisy-document.jpg`) | Nous utiliserons une photo volontairement désordonnée pour montrer les gains du prétraitement. |
 | Familiarité de base avec les fonctions Python | Vous aide à adapter le script à votre propre pipeline. |
 

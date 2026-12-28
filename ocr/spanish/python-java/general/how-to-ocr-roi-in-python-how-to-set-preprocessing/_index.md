@@ -35,7 +35,7 @@ Al final de esta guía tendrás un script listo‑para‑ejecutar que extrae blo
 ## Lo que necesitarás
 
 - **Python 3.8+** (el código funciona en cualquier versión reciente)  
-- **Aspose OCR for Python via .NET** – instálalo con `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – instálalo con `pip install aspose-ocr-python-java`  
 - Una imagen de ejemplo (p. ej., `invoice.png`) colocada en una carpeta a la que puedas referenciar  
 - Familiaridad básica con funciones de Python y sintaxis orientada a objetos  
 

@@ -46,7 +46,7 @@ url: /ar/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - `aspose-ocr` و `aspose-storage` الحزم، يمكنك تثبيتها عبر pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **نصيحة احترافية:** إذا كنت تستخدم بيئة افتراضية، فعّلها أولاً—هذا يحافظ على تنظيم الاعتمادات.

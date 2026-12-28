@@ -44,7 +44,7 @@ url: /ru/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * Пакет `aspose-ocr`, установленный через pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Если вы используете виртуальное окружение (настоятельно рекомендуется), сначала активируйте его. Это поможет поддерживать зависимости в порядке и избежать конфликтов версий.

@@ -78,7 +78,7 @@ Aspose에 대한 사전 경험은 필요하지 않으며, Python 3 환경과 �
 | 요구 사항 | 중요한 이유 |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR의 휠이 최신 인터프리터를 대상으로 함 |
-| `aspose-ocr` 패키지 (`pip install aspose-ocr`) | 핵심 라이브러리로 실제 OCR 작업을 수행 |
+| `aspose-ocr` 패키지 (`pip install aspose-ocr-python-java`) | 핵심 라이브러리로 실제 OCR 작업을 수행 |
 | 샘플 이미지 (예: `receipt.tif`) | 엔진에 전달할 이미지가 필요 |
 | 기본 `json` 지식 | OCR 출력물을 Python dict로 파싱할 예정 |
 

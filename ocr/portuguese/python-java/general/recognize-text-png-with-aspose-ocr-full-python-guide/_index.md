@@ -48,7 +48,7 @@ Nenhuma experiência prévia com Aspose é necessária—apenas uma instalação
 - Pacotes `aspose-ocr` e `aspose-storage`, que podem ser instalados via pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Dica de especialista:** Se você estiver usando um ambiente virtual, ative‑o primeiro—isso mantém suas dependências organizadas.

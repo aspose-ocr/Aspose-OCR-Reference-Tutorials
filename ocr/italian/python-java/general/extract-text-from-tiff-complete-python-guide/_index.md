@@ -49,7 +49,7 @@ Al termine avrai uno script pronto all’uso che trasforma qualsiasi TIFF in tes
 Prima di tutto: ti serve il pacchetto `aspose-ocr`. È disponibile su PyPI, quindi un semplice `pip` install è sufficiente.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Usa un ambiente virtuale (`python -m venv venv`) per tenere le dipendenze isolate. Evita conflitti di versione con altri progetti che potresti gestire.

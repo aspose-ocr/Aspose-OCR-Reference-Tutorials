@@ -50,7 +50,7 @@ Pokud to máte, pojďme se ponořit—žádné zbytečnosti, jen praktický kód
 Nejprve potřebujete knihovnu Aspose OCR. Balíček je na PyPI, takže jediný příkaz `pip` stačí.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nyní importujte modul a všechny potřebné pomocníky.
@@ -149,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

@@ -44,7 +44,7 @@ Valódi Python példán keresztül fogunk haladni, elmagyarázzuk, miért fontos
 ## Amire szükséged lesz
 
 - Python 3.8+ (a kód működik 3.9, 3.10 és újabb verziókon)
-- `aspose-ocr` csomag telepítve a `pip install aspose-ocr` paranccsal
+- `aspose-ocr` csomag telepítve a `pip install aspose-ocr-python-net` paranccsal
 - Egy mappa, ahol a modell fájlokat gyorsítótárazni szeretnéd (pl. `./models`)
 - Opcionálisan egy OCR motor példány (`ocr`), amely nyers eredményobjektumot tud előállítani
 - Alapvető ismeretek a függvényekről és szótárakról Pythonban
@@ -52,7 +52,7 @@ Valódi Python példán keresztül fogunk haladni, elmagyarázzuk, miért fontos
 Ha bármelyik ismeretlennek tűnik, állj meg és telepítsd először a csomagot – semmi gond, csak futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Most merüljünk bele.

@@ -49,7 +49,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 เมื่อติดตั้งแพคเกจเรียบร้อยแล้ว คุณสามารถเริ่มเขียนสคริปต์ได้

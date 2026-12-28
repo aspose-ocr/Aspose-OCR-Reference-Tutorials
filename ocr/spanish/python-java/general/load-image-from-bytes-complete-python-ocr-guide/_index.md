@@ -43,7 +43,7 @@ Todo lo que necesitas es una instalación reciente de Python (se recomienda 3.9+
 | Requisito | Razón |
 |-------------|--------|
 | Python 3.9 o más reciente | Sintaxis moderna, mejor manejo de `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Proporciona la clase `OcrEngine` usada en el ejemplo |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Proporciona la clase `OcrEngine` usada en el ejemplo |
 | `requests` library | Simplifica la descarga de la imagen desde un endpoint remoto |
 | Internet connection (for the image URL) | La demo extrae una imagen de ejemplo de `example.com` |
 
@@ -164,7 +164,7 @@ Ejecutar el script imprime el resultado de **extract text from image**, que lueg
 | `OcrEngine` raises `FileNotFoundError` | El flujo de bytes está vacío (quizá un 404) | Verifica la URL y comprueba `response.status_code` |
 | Garbled characters in output | La imagen no está en un formato soportado o está muy comprimida | Convierte la imagen a PNG/JPEG antes del OCR, o aumenta DPI usando `engine.setResolution(300)` |
 | Low confidence scores | Calidad de imagen pobre (desenfoque, bajo contraste) | Pre‑procesa con OpenCV (`cv2.threshold`) antes de alimentar el flujo |
-| `ImportError: No module named asposeocrjava` | Paquete no instalado | `pip install aspose-ocr` y asegura que estás usando el entorno virtual correcto |
+| `ImportError: No module named asposeocrjava` | Paquete no instalado | `pip install aspose-ocr-python-java` y asegura que estás usando el entorno virtual correcto |
 
 ### Extensión al Procesamiento por Lotes
 

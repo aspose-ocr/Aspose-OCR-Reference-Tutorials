@@ -31,7 +31,7 @@ Goed nieuws: deze tutorial laat je een kant‑klaar oplossing zien die **een Hug
 ## Wat je nodig hebt
 
 - Python 3.8+ (de code gebruikt f‑strings, dus oudere versies komen niet vol)
-- `aspose-ocr` package (installeren via `pip install aspose-ocr`)
+- `aspose-ocr` package (installeren via `pip install aspose-ocr-python-net`)
 - Internettoegang voor de eerste modeldownload  
 - Een map met afbeeldingsscans (`.png`, `.jpg` of `.tif`)
 

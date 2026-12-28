@@ -43,7 +43,7 @@ Pokud už to máte, skvělé – pojďme na to. Pokud ne, instalace balíčku 
 První věc, kterou musíte udělat, je získat modul Aspose OCR na svůj počítač. Balíček se jmenuje `aspose-ocr` a můžete jej nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby vaše závislosti zůstaly přehledné.

@@ -48,7 +48,7 @@ Python에서 **맞춤형 OCR 후처리** 로직을 만들어야 한다면, 이 �
 코드를 작성하기 전에 PyPI에서 공식 Aspose OCR AI 패키지를 설치하세요:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이 패키지는 모델 관리를 담당하고 맞춤형 후처리를 위한 훅을 제공하는 `AsposeAI` 클래스를 포함합니다.

@@ -53,7 +53,7 @@ I den här handledningen går vi igenom ett **python ocr example** som **convert
 Innan någon kod körs behöver du Aspose.OCR‑paketet. Det distribueras via PyPI, så ett enda pip‑kommando räcker.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Proffstips:** Om du arbetar i en virtuell miljö (starkt rekommenderat), aktivera den först för att hålla beroenden isolerade.
@@ -148,7 +148,7 @@ När vi sätter ihop allt, här är det kompletta, fristående skriptet som du k
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

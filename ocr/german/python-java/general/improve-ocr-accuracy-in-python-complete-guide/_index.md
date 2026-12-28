@@ -78,7 +78,7 @@ In diesem Tutorial führen wir Sie durch ein praktisches End‑to‑End‑Beispi
 ### Voraussetzungen
 
 - Python 3.8 oder neuer auf Ihrem Rechner installiert.  
-- `aspose-ocr`‑Paket (Installation über `pip install aspose-ocr`).  
+- `aspose-ocr`‑Paket (Installation über `pip install aspose-ocr-python-java`).  
 - Ein Beispielbild (`technical_doc.png`), das den zu lesenden Text enthält.  
 - Grundlegende Kenntnisse in Python – nichts Besonderes erforderlich.
 
@@ -92,7 +92,7 @@ Zuerst einmal – wir holen die Bibliothek in unsere Umgebung und importieren di
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

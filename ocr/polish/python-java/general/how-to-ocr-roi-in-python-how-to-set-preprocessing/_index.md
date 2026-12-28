@@ -36,7 +36,7 @@ Po zakończeniu tego przewodnika będziesz mieć gotowy do uruchomienia skrypt, 
 ## Czego będziesz potrzebować
 
 - **Python 3.8+** (kod działa na każdej nowszej wersji)  
-- **Aspose OCR for Python via .NET** – zainstaluj przy pomocy `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – zainstaluj przy pomocy `pip install aspose-ocr-python-java`  
 - Przykładowy obraz (np. `invoice.png`) umieszczony w folderze, do którego możesz odwołać się  
 - Podstawowa znajomość funkcji Pythona i składni obiektowo‑zorientowanej  
 

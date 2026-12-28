@@ -77,7 +77,7 @@ Aspose AI OCR Python 라이브러리는 OCR 통합을 간단하게 만들지만,
 먼저 공식 Aspose OCR SDK를 환경에 추가합니다. 패키지 이름은 `aspose-ocr`입니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Why this matters:** `aspose-ocr` 휠에는 `AsposeAI` 클래스와 장치 내 OCR에 필요한 모든 네이티브 종속성이 포함되어 있습니다. 이 단계를 건너뛰면 `AsposeAI`를 import하려 할 때 `ImportError`가 발생합니다.

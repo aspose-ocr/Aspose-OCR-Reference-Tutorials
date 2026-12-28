@@ -48,7 +48,7 @@ url: /zh-hant/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 你可以使用 pip 安裝所需的函式庫：
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** 使用虛擬環境（`python -m venv .venv`）以保持相依套件的獨立性。

@@ -48,7 +48,7 @@ Bu öğreticide, **el yazısı notunu** görüntülerini düz metinlere dönüş
 | Sanal ortamlarla temel aşinalık (isteğe bağlı ama önerilir) | Bağımlılıkları düzenli tutar |
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro ipucu:** Sanal bir ortam içinde çalışıyorsanız, önce onu etkinleştirin (`python -m venv venv && source venv/bin/activate`) global site‑paketlerinizi kirletmemek için.

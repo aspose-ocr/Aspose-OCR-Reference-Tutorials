@@ -62,7 +62,7 @@ url: /ru/python/general/perform-ocr-on-image-and-extract-text-from-image-with-as
 Установите SDK с помощью:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Шаг 1: Выполнить OCR на изображении

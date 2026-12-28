@@ -40,7 +40,7 @@ In diesem Tutorial gehen wir ein reales Szenario durch: OCR auf ein Beleg‑Bild
 - Möglichkeiten, das Muster für mehrere Kartenformate oder internationale Nummern zu erweitern.
 - Erwartete Ausgabe und wie man überprüft, dass die Maskierung funktioniert hat.
 
-> **Voraussetzungen** – Sie sollten eine funktionierende Python 3‑Umgebung haben, das Aspose.AI‑für‑OCR‑Paket installiert haben (`pip install aspose-ocr`), und ein Beispielbild (z. B. `receipt.png`) besitzen, das eine Kreditkartennummer enthält. Keine weiteren externen Dienste sind erforderlich.
+> **Voraussetzungen** – Sie sollten eine funktionierende Python 3‑Umgebung haben, das Aspose.AI‑für‑OCR‑Paket installiert haben (`pip install aspose-ocr-python-net`), und ein Beispielbild (z. B. `receipt.png`) besitzen, das eine Kreditkartennummer enthält. Keine weiteren externen Dienste sind erforderlich.
 
 ---
 

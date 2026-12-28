@@ -33,7 +33,7 @@ Do końca tego przewodnika będziesz mieć działający skrypt, który odczytuje
 ## Czego będziesz potrzebować
 
 - **Python 3.8+** (najlepiej najnowsza stabilna wersja)
-- **Aspose.OCR for Python via .NET** – instalacja za pomocą `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – instalacja za pomocą `pip install aspose-ocr-python-java`
 - Plik **license** (`Aspose.OCR.Java.lic`), jeśli posiadasz licencję (bezpłatna wersja próbna wystarczy do testów)
 - Obraz, który chcesz przetworzyć (np. `skewed_scanned_doc.jpg`)
 

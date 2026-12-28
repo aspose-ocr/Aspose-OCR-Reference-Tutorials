@@ -64,7 +64,7 @@ url: /zh-hant/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-pro
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr` 套件負責初始字元辨識，而 `aspose-ai` 提供後處理引擎，可**提升 OCR 準確度**並產生**結構化 OCR 輸出**。

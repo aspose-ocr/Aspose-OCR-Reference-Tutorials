@@ -67,7 +67,7 @@ Pertama, buat lingkungan virtual dan instal paket yang diperlukan:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Paket `aspose-ocr` melakukan pengenalan karakter awal, sementara `aspose-ai` menyediakan mesin post‑processing yang **meningkatkan akurasi OCR** dan menghasilkan **output OCR terstruktur**.

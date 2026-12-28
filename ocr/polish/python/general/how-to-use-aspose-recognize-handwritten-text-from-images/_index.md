@@ -34,7 +34,7 @@ W tym samouczku przeprowadzimy Cię przez konwersję obrazu odręcznego na czyst
 
 - Python 3.8 lub nowszy (kod używa f‑strings, więc starsze wersje nie wystarczą)
 - Aktywna licencja Aspose OCR lub tymczasowy klucz ewaluacyjny (pakiet Handwritten jest oddzielnym dodatkiem)
-- Pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr`
+- Pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr-python-net`
 - Przykładowy obraz (`meeting.jpg`) zawierający wyraźne odręczne notatki
 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, nie panikuj — instalacja pakietu i uzyskanie klucza próbnego zajmuje tylko chwilę.
@@ -47,7 +47,7 @@ Najpierw pobierzmy bibliotekę na nasz system i zaimportujmy niezbędne klasy.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

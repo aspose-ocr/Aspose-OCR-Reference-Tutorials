@@ -42,7 +42,7 @@ V tomto průvodci projdeme praktickým příkladem, který ukazuje **jak zlepši
 **Předpoklady** – Potřebujete Python 3.8+ a aktivní Aspose OCR licenci (nebo bezplatnou zkušební verzi). Nainstalujte balíček pomocí:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A to je vše. Pojďme na to.

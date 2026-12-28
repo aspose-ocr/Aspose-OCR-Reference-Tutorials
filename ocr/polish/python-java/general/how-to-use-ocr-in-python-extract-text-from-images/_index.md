@@ -66,7 +66,7 @@ Zanim zanurkujemy, upewnij się, że masz następujące elementy:
 - Pakiet Aspose OCR zainstalowany za pomocą `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Plik obrazu, który chcesz przetworzyć — użyjmy `sample-multi-lang.png` jako przykładu.

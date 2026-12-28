@@ -40,7 +40,7 @@ Recorreremos todo lo que necesitas: instalar la biblioteca, cargar una carpeta c
 * Python 3.9+ instalado (el código también funciona en 3.8, pero 3.9+ te brinda las funciones de tipado más recientes).
 * Una biblioteca OCR moderna—aquí usamos **Aspose.OCR for Python via .NET**, que expone la clase `OcrEngine` mostrada en el fragmento original.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Una carpeta con páginas escaneadas (`page1.png`, `page2.png`, …). Cualquier formato que Pillow pueda abrir funcionará, así que PDFs, TIFF o BMP también son válidos.
 * Un poco de curiosidad—si nunca has automatizado la conversión de imagen a texto, estás a punto de ver por qué el OCR por lotes es un cambio de juego.

@@ -93,7 +93,7 @@ Bu gereksinimlere zaten sahipseniz, harika—başlamaya hazırsınız. Yoksa, a�
 İlk olarak kütüphaneleri PyPI’dan alın. Aşağıdaki komut OCR motorunu ve AI yardımcı paketini tek seferde çeker.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *İpucu:* Paketlerin global Python kurulumunuzdan izole kalması için sanal ortam (`python -m venv .venv`) kullanın.

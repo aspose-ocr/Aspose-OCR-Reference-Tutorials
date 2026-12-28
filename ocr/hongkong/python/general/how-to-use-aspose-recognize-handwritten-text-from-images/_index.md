@@ -32,7 +32,7 @@ url: /zh-hant/python/general/how-to-use-aspose-recognize-handwritten-text-from-i
 
 - Python 3.8 或更新版本（程式碼使用 f‑strings，較舊版本無法執行）
 - 有效的 Aspose OCR 授權或臨時評估金鑰（Handwritten 套件為獨立附加元件）
-- 透過 `pip install aspose-ocr` 安裝的 `aspose-ocr` 套件
+- 透過 `pip install aspose-ocr-python-net` 安裝的 `aspose-ocr` 套件
 - 一張包含清晰手寫筆記的範例圖像（`meeting.jpg`）
 
 如果上述項目對你來說陌生，別慌——安裝套件與取得試用金鑰只需要一分鐘。
@@ -45,7 +45,7 @@ url: /zh-hant/python/general/how-to-use-aspose-recognize-handwritten-text-from-i
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

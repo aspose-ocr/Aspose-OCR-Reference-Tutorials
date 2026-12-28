@@ -77,7 +77,7 @@ url: /ar/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 الخطوة الأولى هي إضافة SDK الرسمي لـ Aspose OCR إلى بيئتك. اسم الحزمة هو `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **لماذا هذا مهم:** حزمة `aspose-ocr` تحتوي على الفئة `AsposeAI` وجميع الاعتمادات الأصلية المطلوبة لـ OCR على الجهاز. تخطي هذه الخطوة يؤدي إلى حدوث `ImportError` عند محاولة استيراد `AsposeAI`.

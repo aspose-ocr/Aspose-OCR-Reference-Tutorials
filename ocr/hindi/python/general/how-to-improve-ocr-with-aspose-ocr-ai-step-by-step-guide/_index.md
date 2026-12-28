@@ -42,7 +42,7 @@ url: /hi/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **Prerequisites** – आपको Python 3.8+ और एक सक्रिय Aspose OCR लाइसेंस (या फ्री ट्रायल) चाहिए। पैकेज को इस कमांड से इंस्टॉल करें:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 बस इतना ही। चलिए शुरू करते हैं।

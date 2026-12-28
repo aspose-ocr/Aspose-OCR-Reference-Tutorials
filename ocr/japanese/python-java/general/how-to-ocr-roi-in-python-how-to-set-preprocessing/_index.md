@@ -33,7 +33,7 @@ url: /ja/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ## 必要なもの
 
 - **Python 3.8+**（コードは最近のバージョンで動作します）  
-- **Aspose OCR for Python via .NET** – `pip install aspose-ocr` でインストール  
+- **Aspose OCR for Python via .NET** – `pip install aspose-ocr-python-java` でインストール  
 - サンプル画像（例: `invoice.png`）を参照できるフォルダーに配置  
 - Python の関数とオブジェクト指向構文に関する基本的な知識  
 

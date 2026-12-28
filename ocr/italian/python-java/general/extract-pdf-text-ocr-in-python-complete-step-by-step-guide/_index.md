@@ -56,7 +56,7 @@ In questo tutorial percorreremo un **python ocr example** che **convert pdf to t
 Prima di eseguire qualsiasi codice, è necessario il pacchetto Aspose.OCR. È distribuito tramite PyPI, quindi un unico comando pip è sufficiente.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Consiglio professionale:** se lavori all'interno di un ambiente virtuale (altamente consigliato), attivalo prima per mantenere le dipendenze isolate.
@@ -151,7 +151,7 @@ Mettendo tutto insieme, ecco lo script completo e autonomo che puoi copiare‑in
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

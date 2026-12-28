@@ -72,7 +72,7 @@ In this tutorial we’ll walk through the exact steps to get the **Aspose OCR** 
 The first thing you need is the actual Python package. If you haven’t installed it yet, run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Once installed, the import is straightforward:

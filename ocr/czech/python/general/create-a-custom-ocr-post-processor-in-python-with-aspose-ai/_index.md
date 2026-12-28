@@ -50,7 +50,7 @@ Typický OCR pipeline vrací surový text, který často vyžaduje úpravy —
 Než napíšete jakýkoli kód, nainstalujte oficiální balíček Aspose OCR AI z PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Balíček obsahuje třídu `AsposeAI`, která spravuje modely a poskytuje háček pro vlastní post‑processing.

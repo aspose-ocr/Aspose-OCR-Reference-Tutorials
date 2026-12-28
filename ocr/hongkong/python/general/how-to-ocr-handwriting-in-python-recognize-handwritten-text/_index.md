@@ -47,7 +47,7 @@ url: /zh-hant/python/general/how-to-ocr-handwriting-in-python-recognize-handwrit
 你可以使用 pip 安裝 Aspose OCR 函式庫：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **專業提示：** 若你在虛擬環境中工作，請先啟動它 (`python -m venv venv && source venv/bin/activate`) 以免污染全域 site‑packages。

@@ -42,7 +42,7 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch alles, was Sie wissen m
 ### Voraussetzungen
 
 - Python 3.8 oder neuer.  
-- `aspose-ocr`‑Paket (Sie können es mit `pip install aspose-ocr` installieren).  
+- `aspose-ocr`‑Paket (Sie können es mit `pip install aspose-ocr-python-net` installieren).  
 - Eine bescheidene GPU (optional, aber empfohlen für den Schritt *set gpu layers*).  
 - Eine Bilddatei (`invoice.png` im Beispiel), die Sie OCR‑verarbeiten möchten.
 

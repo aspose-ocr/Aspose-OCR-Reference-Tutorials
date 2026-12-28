@@ -35,7 +35,7 @@ Kết thúc hướng dẫn, bạn sẽ có một script sẵn sàng chạy để
 ## Những gì bạn cần
 
 - **Python 3.8+** (code hoạt động trên bất kỳ phiên bản gần đây nào)  
-- **Aspose OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr-python-java`  
 - Một hình ảnh mẫu (ví dụ: `invoice.png`) đặt trong thư mục bạn có thể tham chiếu  
 - Kiến thức cơ bản về hàm Python và cú pháp hướng đối tượng  
 

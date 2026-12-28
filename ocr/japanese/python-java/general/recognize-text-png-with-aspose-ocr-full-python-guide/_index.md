@@ -44,7 +44,7 @@ Aspose の事前知識は不要です。基本的な Python 環境と画像フ�
 - `aspose-ocr` と `aspose-storage` パッケージ（pip でインストール可能）
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **プロのコツ:** 仮想環境を使用している場合は、まずそれをアクティベートしてください。依存関係が整理されます。

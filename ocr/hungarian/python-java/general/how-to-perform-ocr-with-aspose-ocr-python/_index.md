@@ -80,7 +80,7 @@ Nem szükséges előzetes Aspose tapasztalat; elegendő egy működő Python 3
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR‑s kerékcsomagok modern interpretereket céloznak |
-| `aspose-ocr` package (`pip install aspose-ocr`) | A fő könyvtár, amely a nehéz feladatot végzi |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | A fő könyvtár, amely a nehéz feladatot végzi |
 | Minta kép (pl. `receipt.tif`) | Szükségünk van valamire, amit betáplálhatunk a motorba |
 | Alap `json` ismeretek | A OCR kimenetet egy Python dict‑be fogjuk elemezni |
 

@@ -48,7 +48,7 @@ Mengapa ini penting? Karena skor kepercayaan memungkinkan Anda menyaring hasil b
 Sebelum kode apa pun dijalankan, Anda memerlukan pustaka tersebut. Aspose OCR tersedia sebagai wheel murni‑Python, sehingga satu perintah `pip` sudah cukup.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Sekarang impor modulnya. Baris impor mungkin terlihat aneh (`aspose.ocr as aocr`) tetapi itu menjaga namespace tetap rapi.
@@ -201,7 +201,7 @@ Menjalankan skrip ini akan mencetak contoh kata dengan kepercayaannya serta tota
 |------------|---------|
 | *Bagaimana jika PDF saya dilindungi password?* | Panggil `ocr_engine.load_image("file.pdf", password="secret")`. Mesin akan mendekripsi sebelum meraster. |
 | *Bisakah saya memproses banyak PDF sekaligus?* | Tentu saja. Bungkus pemanggilan `extract_words` dalam loop yang iterasi daftar path file. |
-| *Apakah saya perlu menginstal paket bahasa tambahan?* | Untuk PDF non‑English, instal paket bahasa yang sesuai (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Apakah saya perlu menginstal paket bahasa tambahan?* | Untuk PDF non‑English, instal paket bahasa yang sesuai (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Bagaimana cara meningkatkan skor kepercayaan yang rendah?* | Pra‑proses halaman PDF (tingkatkan DPI, terapkan binarisasi) sebelum memuat, atau aktifkan `ocr_engine.image_preprocessing = True`. |
 
 ## Langkah Selanjutnya – Melampaui Ekstraksi Dasar

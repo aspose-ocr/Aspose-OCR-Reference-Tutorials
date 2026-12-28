@@ -76,7 +76,7 @@ Nếu bất kỳ mục nào trong số này còn lạ, đừng hoảng sợ — 
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

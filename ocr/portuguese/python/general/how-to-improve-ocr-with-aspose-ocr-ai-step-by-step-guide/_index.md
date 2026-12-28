@@ -41,7 +41,7 @@ Neste guia vamos percorrer um exemplo prático que mostra **como melhorar ocr** 
 **Pré‑requisitos** – Você precisa de Python 3.8+ e de uma licença ativa do Aspose OCR (ou um teste gratuito). Instale o pacote com:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 É só isso. Vamos começar.

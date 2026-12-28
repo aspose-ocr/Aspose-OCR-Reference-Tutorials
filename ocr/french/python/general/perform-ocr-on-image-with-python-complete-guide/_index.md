@@ -36,7 +36,7 @@ Dans ce tutoriel, nous allons parcourir une solution unique, de bout en bout, qu
 ## Ce dont vous avez besoin
 
 - Python 3.9 ou plus récent (l'exemple a été testé sur 3.11)  
-- paquet `aspose-ocr` (installer via `pip install aspose-ocr`)  
+- paquet `aspose-ocr` (installer via `pip install aspose-ocr-python-net`)  
 - Une connexion Internet pour l'étape **download HuggingFace model python**  
 - Un GPU compatible CUDA si vous souhaitez le gain de vitesse (optionnel mais recommandé)  
 

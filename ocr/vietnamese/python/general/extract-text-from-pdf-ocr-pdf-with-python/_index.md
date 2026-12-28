@@ -45,7 +45,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Đầu tiên, cài đặt gói Aspose OCR từ PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nếu bạn có tệp giấy phép (`Aspose.OCR.lic`), đặt nó vào thư mục gốc dự án và kích hoạt như sau:

@@ -55,7 +55,7 @@ url: /el/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 Πρώτα, προσθέστε τη βιβλιοθήκη στο περιβάλλον σας. Το επίσημο πακέτο είναι `aspose-ocr`. Εκτελέστε αυτό μία φορά:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πριν την εγκατάσταση. Αυτό εξασφαλίζει ότι το πακέτο δεν θα συγκρουστεί με άλλα έργα.

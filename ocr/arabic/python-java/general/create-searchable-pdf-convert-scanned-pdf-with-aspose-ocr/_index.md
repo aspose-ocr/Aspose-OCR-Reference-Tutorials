@@ -41,7 +41,7 @@ url: /ar/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspo
 ## المتطلبات المسبقة  
 
 * Python 3.8 أو أحدث.  
-* `aspose-ocr` package – install with `pip install aspose-ocr`.  
+* `aspose-ocr` package – install with `pip install aspose-ocr-python-java`.  
 * ملف PDF ممسوح ضوئيًا (أو PDF يحتوي على صور فقط).  
 * إلمام أساسي ببرمجة بايثون.  
 

@@ -58,7 +58,7 @@ W tym samouczku przeprowadzimy Cię przez **python ocr example**, które **conve
 Zanim uruchomisz jakikolwiek kod, potrzebujesz pakietu Aspose.OCR. Jest on dystrybuowany przez PyPI, więc wystarczy jedno polecenie pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Porada:** Jeśli pracujesz w wirtualnym środowisku (gorąco zalecane), najpierw je aktywuj, aby utrzymać zależności w izolacji.
@@ -153,7 +153,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

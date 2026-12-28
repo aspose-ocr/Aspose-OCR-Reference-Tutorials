@@ -93,7 +93,7 @@ If you already have these, great—you’re ready to roll. If not, the installat
 First, grab the libraries from PyPI. The command below pulls both the OCR engine and the AI helper in one go.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* Use a virtual environment (`python -m venv .venv`) so the packages stay isolated from your global Python install.

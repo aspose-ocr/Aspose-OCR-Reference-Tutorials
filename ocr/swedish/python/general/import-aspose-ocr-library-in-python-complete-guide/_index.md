@@ -73,7 +73,7 @@ I den här handledningen går vi igenom de exakta stegen för att få **Aspose O
 Det första du behöver är själva Python‑paketet. Om du ännu inte har installerat det, kör:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 När det är installerat är importen enkel:

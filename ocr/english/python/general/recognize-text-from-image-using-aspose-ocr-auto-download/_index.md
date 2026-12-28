@@ -56,7 +56,7 @@ No prior experience with machine‑learning models is required; just a basic Pyt
 First things first, you need the library that talks to the OCR engine. Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 That single command pulls in the core OCR binaries **and** the optional AI inference runtime. If you’re on Windows you might need the Visual C++ redistributable—usually already present on most developer machines.

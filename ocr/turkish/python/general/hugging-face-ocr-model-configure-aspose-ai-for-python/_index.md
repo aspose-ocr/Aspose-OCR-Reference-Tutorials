@@ -42,7 +42,7 @@ Kılavuz ayrıca eksik model dosyaları, GPU katman seçimi ve sonrası‑işlem
 ## Önkoşullar
 
 * Python 3.8 veya daha yeni bir sürüm yüklü olmalı.
-* Bir Aspose OCR lisansı (veya deneme anahtarı) ve `aspose-ocr` paketi `pip install aspose-ocr` ile kurulmuş olmalı.
+* Bir Aspose OCR lisansı (veya deneme anahtarı) ve `aspose-ocr` paketi `pip install aspose-ocr-python-net` ile kurulmuş olmalı.
 * Hugging Face'ten isteğe bağlı model indirme için internete erişim.
 * Katmanları GPU'da çalıştırmayı planlıyorsanız CUDA destekli bir GPU (isteğe bağlı).
 
@@ -53,7 +53,7 @@ Yazım‑denetimi adımı için ek bir kütüphane gerekmez; çünkü Hugging 
 İlk olarak SDK'yı kurun ve ardından AI yardımcı programını ve model yapılandırmasını yöneten sınıfları içe aktarın.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

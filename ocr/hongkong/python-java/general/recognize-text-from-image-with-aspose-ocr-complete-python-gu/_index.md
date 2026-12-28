@@ -53,7 +53,7 @@ url: /zh-hant/python-java/general/recognize-text-from-image-with-aspose-ocr-comp
 ## 需要的環境
 
 - **Python 3.8+**（程式碼在任何近期版本皆可執行）
-- **Aspose.OCR for Python via Java** 套件 ─ 以 `pip install aspose-ocr` 安裝
+- **Aspose.OCR for Python via Java** 套件 ─ 以 `pip install aspose-ocr-python-java` 安裝
 - 一張圖像檔（例如 `mixed_script.png`），內含你想擷取的文字
 - 基本的 IDE 或編輯器──VS Code、PyCharm，或簡單的文字編輯器皆可
 
@@ -65,7 +65,7 @@ url: /zh-hant/python-java/general/recognize-text-from-image-with-aspose-ocr-comp
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

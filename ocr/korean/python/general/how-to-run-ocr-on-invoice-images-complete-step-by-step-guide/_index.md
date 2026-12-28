@@ -44,7 +44,7 @@ url: /ko/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-g
 필요한 라이브러리는 다음과 같이 설치합니다:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **팁:** GPU에서 LLM을 실행하려면 CUDA 지원 `torch`를 설치하세요 (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).

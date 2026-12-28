@@ -43,7 +43,7 @@ The guide also covers common pitfalls such as missing model files, GPU layer sel
 Before you start, make sure you have:
 
 * Python 3.8 or newer installed.
-* An Aspose OCR license (or a trial key) and the `aspose-ocr` package installed via `pip install aspose-ocr`.
+* An Aspose OCR license (or a trial key) and the `aspose-ocr` package installed via `pip install aspose-ocr-python-net`.
 * Access to the internet for optional model download from Hugging Face.
 * A GPU with CUDA support if you plan to run layers on the GPU (optional).
 
@@ -54,7 +54,7 @@ You do not need any additional libraries for the spell‑check step because the 
 First install the SDK and then import the classes that manage the AI helper and model configuration.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

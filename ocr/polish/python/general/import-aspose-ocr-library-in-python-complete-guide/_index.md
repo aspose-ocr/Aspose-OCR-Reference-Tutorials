@@ -73,7 +73,7 @@ W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby uruchomić pakiet
 Pierwszą rzeczą, której potrzebujesz, jest właściwy pakiet Pythona. Jeśli jeszcze go nie zainstalowałeś, uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Po instalacji import jest prosty:

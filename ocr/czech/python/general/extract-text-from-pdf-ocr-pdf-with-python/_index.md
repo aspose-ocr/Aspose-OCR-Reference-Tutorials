@@ -45,7 +45,7 @@ A to je vše — žádné těžké externí závislosti, žádné gymnastiky
 Nejprve nainstalujte balíček Aspose OCR z PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Pokud máte soubor licence (`Aspose.OCR.lic`), umístěte jej do kořenového adresáře projektu a aktivujte jej takto:

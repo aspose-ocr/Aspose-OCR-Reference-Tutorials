@@ -54,7 +54,7 @@ url: /ko/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 먼저 라이브러리를 환경에 추가합니다. 공식 패키지는 `aspose-ocr` 입니다. 한 번만 실행하면 됩니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 가상 환경을 사용하고 있다면 (강력히 권장) 설치 전에 활성화하세요. 이렇게 하면 패키지가 다른 프로젝트와 충돌하지 않습니다.

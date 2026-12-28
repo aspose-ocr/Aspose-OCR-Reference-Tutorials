@@ -38,7 +38,7 @@ Na konci tohoto průvodce budete schopni **rozpoznat text z faktur** na obrázc�
 ## Co budete potřebovat
 
 - Python 3.9 nebo novější (kód používá typové nápovědy, ale funguje i na starších verzích 3.x)
-- balíčky `aspose-ocr` a `aspose-ai` (instalace pomocí `pip install aspose-ocr aspose-ai`)
+- balíčky `aspose-ocr` a `aspose-ai` (instalace pomocí `pip install aspose-ocr-python-net aspose-ai`)
 - GPU s podporou CUDA je volitelný; skript přejde na CPU, pokud žádný GPU nenajde.
 - Ukázkový obrázek, např. `sample_invoice.png`, umístěný ve složce, na kterou můžete odkazovat.
 

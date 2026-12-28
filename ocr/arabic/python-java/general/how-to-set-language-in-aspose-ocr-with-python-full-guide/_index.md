@@ -70,7 +70,7 @@ url: /ar/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-
 أولًا، تحتاج إلى وجود المكتبة على جهازك. افتح الطرفية ونفّذ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 إذا كان لديك رخصة، ضع الملف `Aspose.OCR.Java.lic` (نعم، رخصة Java تعمل مع Python) في مكان آمن وحمّله هكذا:

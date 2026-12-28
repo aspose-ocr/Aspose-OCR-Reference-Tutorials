@@ -38,7 +38,7 @@ url: /zh/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **先决条件** – 需要 Python 3.8+ 和有效的 Aspose OCR 许可证（或免费试用）。使用以下命令安装包：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 就这么简单。让我们开始吧。

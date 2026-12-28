@@ -60,7 +60,7 @@ Dat is alles—geen zware OCR‑engines, geen externe cloud‑calls, alleen een 
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Het pakket haalt de core OCR‑engine op plus de lichte `aspose.ocr`‑namespace die we door de hele tutorial heen gebruiken.

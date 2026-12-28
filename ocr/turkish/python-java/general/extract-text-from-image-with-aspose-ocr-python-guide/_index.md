@@ -43,7 +43,7 @@ Bu öğreticide, Aspose OCR kullanarak **görüntüden metin çıkarma** işle
 
 - Makinenizde Python 3.8 + yüklü olmalı.
 - Bir Aspose OCR for Python lisansı (veya ücretsiz deneme anahtarı) – lisansı Aspose web sitesinden alabilirsiniz.
-- `aspose-ocr` ve `aspose-storage` paketlerini `pip install aspose-ocr aspose-storage` komutuyla kurmuş olmalısınız.
+- `aspose-ocr` ve `aspose-storage` paketlerini `pip install aspose-ocr-python-java aspose-storage` komutuyla kurmuş olmalısınız.
 - İşlemek istediğiniz bir PNG ya da desteklenen başka bir görüntü dosyası.
 
 Şimdi, derinlemesine inceleyelim.

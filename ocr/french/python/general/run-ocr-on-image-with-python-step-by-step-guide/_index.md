@@ -52,7 +52,7 @@ Le traitement de documents numérisés, de reçus ou de captures d’écran prod
 Vous pouvez installer les bibliothèques requises avec pip :
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv .venv`) pour isoler les dépendances.

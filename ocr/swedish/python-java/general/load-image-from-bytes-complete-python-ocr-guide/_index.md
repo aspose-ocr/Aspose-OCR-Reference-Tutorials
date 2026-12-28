@@ -43,7 +43,7 @@ Allt du behöver är en aktuell Python‑installation (3.9+ rekommenderas) och e
 | Krav | Orsak |
 |-------------|--------|
 | Python 3.9 or newer | Modern syntax, bättre hantering av `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Tillhandahåller `OcrEngine`‑klassen som används i exemplet |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Tillhandahåller `OcrEngine`‑klassen som används i exemplet |
 | `requests` library | Förenklar nedladdning av bilden från en fjärr‑endpoint |
 | Internet connection (for the image URL) | Demo‑exemplet hämtar en exempelbild från `example.com` |
 
@@ -164,7 +164,7 @@ När du kör skriptet skrivs resultatet av **extract text from image** ut, vilke
 | `OcrEngine` raises `FileNotFoundError` | Byte‑strömmen är tom (kanske en 404) | Verifiera URL‑en och kontrollera `response.status_code` |
 | Garbled characters in output | Bilden är i ett format som inte stöds eller är kraftigt komprimerad | Konvertera bilden till PNG/JPEG före OCR, eller öka DPI med `engine.setResolution(300)` |
 | Low confidence scores | Dålig bildkvalitet (suddig, låg kontrast) | Förbehandla med OpenCV (`cv2.threshold`) innan du matar in strömmen |
-| `ImportError: No module named asposeocrjava` | Paketet är inte installerat | `pip install aspose-ocr` och säkerställ att du använder rätt virtuella miljö |
+| `ImportError: No module named asposeocrjava` | Paketet är inte installerat | `pip install aspose-ocr-python-java` och säkerställ att du använder rätt virtuella miljö |
 
 ### Utöka till batch‑bearbetning
 

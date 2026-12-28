@@ -40,7 +40,7 @@ Kami akan membahas semua yang Anda perlukan: menginstal pustaka, memuat seluruh 
 * Python 3.9+ terinstal (kode ini juga berfungsi pada 3.8, tetapi 3.9+ memberikan fitur typing terbaru).
 * Sebuah pustaka OCR modern—di sini kami menggunakan **Aspose.OCR for Python via .NET**, yang mengekspos kelas `OcrEngine` seperti yang ditunjukkan dalam cuplikan asli.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Sebuah folder berisi halaman yang dipindai (`page1.png`, `page2.png`, …). Apa pun yang dapat dibuka Pillow akan berfungsi, jadi PDF, TIFF, atau BMP juga dapat digunakan.
 * Sedikit rasa ingin tahu—jika Anda belum pernah mengotomatisasi image‑to‑text sebelumnya, Anda akan segera melihat mengapa batch OCR menjadi pengubah permainan.

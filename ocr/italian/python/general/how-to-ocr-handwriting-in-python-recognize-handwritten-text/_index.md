@@ -52,7 +52,7 @@ In questo tutorial passeremo in rassegna un esempio completo, pronto‑all'uso, 
 Puoi installare la libreria Aspose OCR con pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Consiglio professionale:** se lavori all'interno di un ambiente virtuale, attivalo prima (`python -m venv venv && source venv/bin/activate`) per evitare di inquinare i tuoi site‑packages globali.

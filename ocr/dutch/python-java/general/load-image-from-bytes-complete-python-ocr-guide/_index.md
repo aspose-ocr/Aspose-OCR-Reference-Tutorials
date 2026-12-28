@@ -44,7 +44,7 @@ Alles wat je nodig hebt is een recente Python‑installatie (3.9+ aanbevolen) en
 | Vereiste | Reden |
 |----------|-------|
 | Python 3.9 of nieuwer | Moderne syntaxis, betere `io.BytesIO`‑afhandeling |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Biedt de `OcrEngine`‑klasse die in het voorbeeld wordt gebruikt |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Biedt de `OcrEngine`‑klasse die in het voorbeeld wordt gebruikt |
 | `requests` library | Vereenvoudigt het downloaden van de afbeelding van een externe endpoint |
 | Internetverbinding (voor de afbeelding‑URL) | De demo haalt een voorbeeldafbeelding op van `example.com` |
 
@@ -165,7 +165,7 @@ Het uitvoeren van het script print het **extract text from image**‑resultaat, 
 | `OcrEngine` raises `FileNotFoundError` | De byte‑stream is leeg (mogelijk een 404) | Controleer de URL en kijk naar `response.status_code` |
 | Garbled characters in output | Afbeelding is niet in een ondersteund formaat of is sterk gecomprimeerd | Converteer de afbeelding naar PNG/JPEG vóór OCR, of verhoog de DPI met `engine.setResolution(300)` |
 | Low confidence scores | Slechte beeldkwaliteit (blur, laag contrast) | Pre‑process met OpenCV (`cv2.threshold`) vóór je de stream doorgeeft |
-| `ImportError: No module named asposeocrjava` | Package niet geïnstalleerd | `pip install aspose-ocr` en zorg dat je de juiste virtuele omgeving gebruikt |
+| `ImportError: No module named asposeocrjava` | Package niet geïnstalleerd | `pip install aspose-ocr-python-java` en zorg dat je de juiste virtuele omgeving gebruikt |
 
 ### Uitbreiden naar batch‑verwerking
 

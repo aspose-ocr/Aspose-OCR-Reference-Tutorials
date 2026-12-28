@@ -55,7 +55,7 @@ Python에서 **이미지에 OCR을 실행**해야 한다면, 이 가이드는 �
 먼저 Aspose OCR 라이브러리를 환경에 추가해야 합니다. 이 패키지는 이후에 사용할 AI 모델과 후처리기를 포함하고 있습니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이 명령을 실행하면 `asposeocr`가 설치되며, 자동 다운로드 및 CPU 전용 실행과 같은 **OCR 모델 구성** 설정에 사용되는 `AsposeAI` 클래스를 제공합니다.

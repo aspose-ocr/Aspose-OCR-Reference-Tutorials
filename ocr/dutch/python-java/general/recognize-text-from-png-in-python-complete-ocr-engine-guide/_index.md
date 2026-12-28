@@ -74,7 +74,7 @@ In deze tutorial lopen we stap voor stap door een praktisch voorbeeld dat laat z
 Allereerst hebben we een bibliotheek nodig die het zware werk doet. Aspose OCR for Python via .NET is een commerciële optie die direct hoge nauwkeurigheid biedt, maar hetzelfde patroon werkt met open‑source alternatieven zoals `pytesseract`. Om het voorbeeld zelf‑voorzienend te houden gebruiken we Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Als je op Windows permissiefouten krijgt, voer het commando dan uit vanuit een verhoogde PowerShell of voeg `--user` toe aan het einde.

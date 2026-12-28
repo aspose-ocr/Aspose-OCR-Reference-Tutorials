@@ -75,7 +75,7 @@ Jika ada yang terdengar tidak familiar, jangan panik—menginstal SDK hanya satu
 Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

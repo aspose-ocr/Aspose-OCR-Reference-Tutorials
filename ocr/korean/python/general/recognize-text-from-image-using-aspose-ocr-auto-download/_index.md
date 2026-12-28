@@ -56,7 +56,7 @@ url: /ko/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 먼저 OCR 엔진과 통신할 라이브러리가 필요합니다. 터미널을 열고 다음을 실행하세요:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이 단일 명령은 핵심 OCR 바이너리 **와** 선택적인 AI 추론 런타임을 모두 가져옵니다. Windows 환경이라면 Visual C++ 재배포 가능 패키지가 필요할 수 있는데, 대부분의 개발자 머신에는 이미 설치되어 있습니다.

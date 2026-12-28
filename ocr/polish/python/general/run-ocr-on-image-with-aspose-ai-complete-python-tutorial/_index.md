@@ -58,7 +58,7 @@ To wszystko — bez ciężkich silników OCR, bez zewnętrznych wywołań do chm
 Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Pakiet pobiera rdzeniowy silnik OCR oraz lekką przestrzeń nazw `aspose.ocr`, której będziemy używać w całym samouczku.

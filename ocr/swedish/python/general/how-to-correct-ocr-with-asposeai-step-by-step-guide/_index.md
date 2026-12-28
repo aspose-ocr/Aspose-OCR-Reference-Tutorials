@@ -42,7 +42,7 @@ I den här guiden går vi igenom allt du behöver veta för att **hur man korrig
 ### Förutsättningar
 
 - Python 3.8 eller nyare.  
-- `aspose-ocr`‑paketet (du kan installera det via `pip install aspose-ocr`).  
+- `aspose-ocr`‑paketet (du kan installera det via `pip install aspose-ocr-python-net`).  
 - Ett blygsamt GPU (valfritt, men rekommenderas för *set gpu layers*-steget).  
 - En bildfil (`invoice.png` i exemplet) som du vill OCR:a.
 

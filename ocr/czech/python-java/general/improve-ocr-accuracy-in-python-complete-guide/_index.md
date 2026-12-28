@@ -76,7 +76,7 @@ V tomto tutoriálu projdeme praktickým, end‑to‑end příkladem, který vám
 ### Požadavky
 
 - Python 3.8 nebo novější nainstalovaný na vašem počítači.  
-- Balíček `aspose-ocr` (instalace pomocí `pip install aspose-ocr`).  
+- Balíček `aspose-ocr` (instalace pomocí `pip install aspose-ocr-python-java`).  
 - Vzorek obrázku (`technical_doc.png`), který obsahuje text, který chcete přečíst.  
 - Základní znalost Pythonu – nic složitého není potřeba.
 
@@ -90,7 +90,7 @@ Nejprve si přidejme knihovnu do našeho prostředí a importujme potřebné kom
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

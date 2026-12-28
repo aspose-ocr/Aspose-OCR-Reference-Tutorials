@@ -43,7 +43,7 @@ url: /el/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να αποκτήσετε το module Aspose OCR στον υπολογιστή σας. Το πακέτο ονομάζεται `aspose-ocr`, και μπορείτε να το εγκαταστήσετε μέσω pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) ώστε οι εξαρτήσεις σας να παραμένουν οργανωμένες.

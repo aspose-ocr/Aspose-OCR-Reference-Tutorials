@@ -78,7 +78,7 @@ url: /hi/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 पहला कदम लाइब्रेरी को अपने वातावरण में जोड़ना है। Aspose एक शुद्ध‑Python पैकेज प्रदान करता है जिसे pip के माध्यम से इंस्टॉल किया जा सकता है।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** वर्चुअल एनवायरनमेंट (`python -m venv venv`) का उपयोग करें ताकि डिपेंडेंसीज़ को अन्य प्रोजेक्ट्स से अलग रखा जा सके।
@@ -206,7 +206,7 @@ for page_path in ["page1.png", "page2.png", "page3.png"]:
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 

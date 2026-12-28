@@ -43,7 +43,7 @@ url: /th/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ก่อนเริ่มทำงาน โปรดตรวจสอบว่าคุณมี:
 
 * ติดตั้ง Python 3.8 หรือใหม่กว่า
-* ใบอนุญาต Aspose OCR (หรือคีย์ทดลอง) และแพคเกจ `aspose-ocr` ที่ติดตั้งผ่าน `pip install aspose-ocr`
+* ใบอนุญาต Aspose OCR (หรือคีย์ทดลอง) และแพคเกจ `aspose-ocr` ที่ติดตั้งผ่าน `pip install aspose-ocr-python-net`
 * การเข้าถึงอินเทอร์เน็ตสำหรับการดาวน์โหลดโมเดลจาก Hugging Face (เป็นตัวเลือก)
 * GPU ที่รองรับ CUDA หากคุณวางแผนจะรันเลเยอร์บน GPU (เป็นตัวเลือก)
 
@@ -54,7 +54,7 @@ url: /th/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ก่อนอื่นให้ติดตั้ง SDK แล้วนำเข้าคลาสที่จัดการ AsposeAI helper และการกำหนดค่าโมเดล
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

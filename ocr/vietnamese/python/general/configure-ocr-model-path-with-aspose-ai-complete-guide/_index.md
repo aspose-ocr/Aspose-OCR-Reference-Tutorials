@@ -44,7 +44,7 @@ Chúng tôi sẽ đi qua một ví dụ Python thực tế, giải thích tại 
 ## Những gì bạn cần
 
 - Python 3.8+ (mã chạy trên 3.9, 3.10 và các phiên bản mới hơn)
-- Gói `aspose-ocr` được cài đặt qua `pip install aspose-ocr`
+- Gói `aspose-ocr` được cài đặt qua `pip install aspose-ocr-python-net`
 - Một thư mục nơi bạn muốn lưu bộ nhớ đệm các tệp mô hình (ví dụ: `./models`)
 - Tùy chọn, một thể hiện engine OCR (`ocr`) có thể tạo ra đối tượng kết quả thô
 - Kiến thức cơ bản về hàm và từ điển trong Python
@@ -52,7 +52,7 @@ Chúng tôi sẽ đi qua một ví dụ Python thực tế, giải thích tại 
 Nếu bất kỳ mục nào ở trên nghe lạ, hãy tạm dừng và cài đặt gói trước—không có gì khó, chỉ cần chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Bây giờ, chúng ta cùng bắt đầu.

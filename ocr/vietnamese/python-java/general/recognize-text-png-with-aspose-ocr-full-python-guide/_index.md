@@ -48,7 +48,7 @@ Không cần kinh nghiệm trước với Aspose—chỉ cần một cài đặt
 - Các gói `aspose-ocr` và `aspose-storage`, bạn có thể cài đặt qua pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Nếu bạn đang sử dụng môi trường ảo, hãy kích hoạt nó trước—điều này giúp các phụ thuộc của bạn gọn gàng hơn.

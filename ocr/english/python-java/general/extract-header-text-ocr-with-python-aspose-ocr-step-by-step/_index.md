@@ -54,7 +54,7 @@ By the end you’ll be able to drop this code into any project that needs to **e
 First, add the library to your environment. The official package is `aspose-ocr`. Run this once:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 If you’re using a virtual environment (highly recommended), activate it before installing. This ensures the package won’t clash with other projects.

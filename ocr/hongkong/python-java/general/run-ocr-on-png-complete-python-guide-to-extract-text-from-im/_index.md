@@ -42,7 +42,7 @@ url: /zh-hant/python-java/general/run-ocr-on-png-complete-python-guide-to-extrac
 在我們能 **在 PNG 上執行 OCR** 之前，必須先在系統上安裝此函式庫。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **小技巧：** 使用虛擬環境（`python -m venv venv`）來隔離相依套件。若同時處理多個專案，可避免版本衝突。

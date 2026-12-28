@@ -45,7 +45,7 @@ Nếu bạn đã có những thứ này, tuyệt vời — hãy bắt đầu. N�
 Điều đầu tiên bạn phải làm là đưa mô-đun Aspose OCR vào máy của mình. Gói này có tên `aspose-ocr`, và bạn có thể cài đặt nó qua pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để các phụ thuộc của bạn luôn gọn gàng.

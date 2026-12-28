@@ -33,7 +33,7 @@ Bu rehberin sonunda, taranmış bir JPEG dosyasını okuyup otomatik olarak temi
 ## What You’ll Need
 
 - **Python 3.8+** (en yeni kararlı sürüm en iyisidir)
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` ile kurun
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-java` ile kurun
 - Satın aldıysanız bir **lisans dosyası** (`Aspose.OCR.Java.lic`) (deneme sürümü test için yeterli)
 - İşlemek istediğiniz bir görüntü (ör. `skewed_scanned_doc.jpg`)
 

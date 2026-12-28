@@ -66,7 +66,7 @@ Först, skapa en virtuell miljö och installera de nödvändiga paketen:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr`‑paketet utför den initiala teckenigenkänningen, medan `aspose-ai` tillhandahåller post‑processormotorn som **förbättrar OCR‑noggrannhet** och producerar **strukturerad OCR‑utdata**.

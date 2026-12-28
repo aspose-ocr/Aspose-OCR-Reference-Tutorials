@@ -32,7 +32,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## What You’ll Need
 
 - Python 3.8 ή νεότερη (ο κώδικας χρησιμοποιεί type hints, οπότε ένας πρόσφατος διερμηνέας είναι καλύτερος)
-- Πακέτο `asposeocrjava` εγκατεστημένο μέσω `pip install aspose-ocr`
+- Πακέτο `asposeocrjava` εγκατεστημένο μέσω `pip install aspose-ocr-python-java`
 - Ένα δείγμα εικόνας – για παράδειγμα `receipt_noisy.jpg` που περιέχει μια τυπική απόδειξη καταστήματος
 - (Προαιρετικά) Ένα εικονικό περιβάλλον για να διατηρήσετε τις εξαρτήσεις οργανωμένες
 
@@ -44,7 +44,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -165,7 +165,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

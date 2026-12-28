@@ -41,7 +41,7 @@ url: /zh/python-java/general/extract-text-from-image-with-aspose-ocr-python-guid
 
 - 已在机器上安装 Python 3.8 或更高版本。
 - 拥有 Aspose OCR for Python 许可证（或免费试用密钥）——可从 Aspose 官网获取。
-- 通过 `pip install aspose-ocr aspose-storage` 安装 `aspose-ocr` 与 `aspose-storage` 包。
+- 通过 `pip install aspose-ocr-python-java aspose-storage` 安装 `aspose-ocr` 与 `aspose-storage` 包。
 - 准备一张 PNG 或其他受支持的图像文件供处理。
 
 现在，让我们开始吧。

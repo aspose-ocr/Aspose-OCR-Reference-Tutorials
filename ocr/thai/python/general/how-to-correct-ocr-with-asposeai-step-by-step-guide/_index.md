@@ -40,7 +40,7 @@ url: /th/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า.  
-- แพคเกจ `aspose-ocr` (คุณสามารถติดตั้งได้โดยใช้ `pip install aspose-ocr`).  
+- แพคเกจ `aspose-ocr` (คุณสามารถติดตั้งได้โดยใช้ `pip install aspose-ocr-python-net`).  
 - GPU ขนาดปานกลาง (ไม่บังคับ แต่แนะนำสำหรับขั้นตอน *set gpu layers*).  
 - ไฟล์ภาพ (`invoice.png` ในตัวอย่าง) ที่คุณต้องการทำ OCR.
 

@@ -42,7 +42,7 @@ url: /ko/python/general/basic-ocr-python-convert-tiff-to-text/
 ### 사전 요구 사항
 
 - Python 3.8+이 머신에 설치되어 있음.  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr`).  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-net`).  
 - 옵션: **set GPU layers**를 사용하려면 최소 4 GB VRAM을 가진 GPU가 필요합니다; 그렇지 않으면 코드는 자동으로 CPU로 전환됩니다.  
 
 ---

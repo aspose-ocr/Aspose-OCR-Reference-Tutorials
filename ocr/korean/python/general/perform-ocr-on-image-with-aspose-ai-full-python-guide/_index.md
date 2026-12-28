@@ -69,7 +69,7 @@ url: /ko/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 - Python 3.8 이상 (코드에 타입 힌트가 사용되지만 선택 사항입니다).  
 - `aspose-ocr` 및 `aspose-ai` 패키지를 `pip`으로 설치합니다.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - `sample_invoice.png`와 같이 참조할 수 있는 위치에 놓인 샘플 이미지(PNG, JPG, 또는 TIFF).  
 - (선택) **GPU 가속**을 원한다면 CUDA 지원 GPU와 적절한 드라이버가 필요합니다.

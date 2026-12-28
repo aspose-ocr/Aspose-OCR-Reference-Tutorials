@@ -55,7 +55,7 @@ Al crear un hilo por cada archivo, permitimos que el sistema operativo programe 
 Primero lo primero—pongamos la biblioteca OCR en tu sistema.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Esa única línea descarga los últimos binarios de Aspose OCR y sus enlaces para Python. Si encuentras un error de permisos, intenta añadir `--user` o usar un entorno virtual.

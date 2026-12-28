@@ -52,7 +52,7 @@ Aspose OCR menggabungkan mesin pengenalan yang cepat dan akurat dengan AI postâ€
 
 ### Langkah 1: Instal Aspose OCR dan AI postâ€‘processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

@@ -36,7 +36,7 @@ A végére egy kész‑futásra alkalmas szkriptet kapsz, amely konkrét blokkok
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód bármely friss verzión működik)  
-- **Aspose OCR for Python via .NET** – telepítsd a `pip install aspose-ocr` paranccsal  
+- **Aspose OCR for Python via .NET** – telepítsd a `pip install aspose-ocr-python-java` paranccsal  
 - Egy minta kép (pl. `invoice.png`) egy olyan mappában, amelyre hivatkozhatsz  
 - Alapvető ismeretek a Python függvényekről és az objektum‑orientált szintaxisról  
 

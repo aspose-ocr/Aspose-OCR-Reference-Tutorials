@@ -50,7 +50,7 @@ url: /ru/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose
 Перед написанием кода установите официальный пакет Aspose OCR AI из PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Инициализируйте экземпляр AsposeAI

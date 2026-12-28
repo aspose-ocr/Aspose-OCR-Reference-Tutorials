@@ -52,7 +52,7 @@ Aspose OCR сочетает быстрый, точный движок распо
 
 ### Шаг 1: Установить Aspose OCR и AI‑постобработчик
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

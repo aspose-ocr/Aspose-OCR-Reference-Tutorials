@@ -76,7 +76,7 @@ PNG 이미지를 편집 가능한 텍스트로 변환하는 **python OCR 튜토�
 첫 번째 단계는 라이브러리를 환경에 추가하는 것입니다. Aspose는 pip을 통해 설치할 수 있는 순수 Python 패키지를 제공합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 다른 프로젝트와 의존성을 분리할 수 있습니다.
@@ -204,7 +204,7 @@ for page_path in ["page1.png", "page2.png", "page3.png"]:
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 

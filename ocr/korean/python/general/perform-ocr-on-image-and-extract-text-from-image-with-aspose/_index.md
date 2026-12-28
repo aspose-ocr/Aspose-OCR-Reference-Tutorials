@@ -58,7 +58,7 @@ The steps work with any raster image (PNG, JPEG, BMP) and require only the `aspo
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## 1단계: 이미지에서 OCR 수행

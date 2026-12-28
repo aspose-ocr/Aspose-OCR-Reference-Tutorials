@@ -77,7 +77,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế, từ đ�
 ### Yêu Cầu Trước
 
 - Python 3.8 hoặc mới hơn đã được cài đặt trên máy của bạn.  
-- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr`).  
+- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr-python-java`).  
 - Một hình mẫu (`technical_doc.png`) chứa văn bản bạn muốn đọc.  
 - Kiến thức cơ bản về Python—không cần gì phức tạp.
 
@@ -91,7 +91,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế, từ đ�
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

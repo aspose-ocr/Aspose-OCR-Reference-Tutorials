@@ -54,7 +54,7 @@ Prima di iniziare, assicurati di avere:
 Puoi installare le librerie necessarie con pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Suggerimento:** Usa un ambiente virtuale (`python -m venv .venv`) per mantenere le dipendenze isolate.

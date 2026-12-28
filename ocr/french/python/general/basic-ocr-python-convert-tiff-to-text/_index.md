@@ -44,7 +44,7 @@ Si vous avez déjà eu du mal à **convertir TIFF en texte** parce que la sortie
 ### Prérequis
 
 - Python 3.8+ installé sur votre machine.  
-- Le package `aspose-ocr` (`pip install aspose-ocr`).  
+- Le package `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - Optionnel : un GPU avec au moins 4 Go de VRAM si vous souhaitez **définir les couches GPU** ; sinon le code revient automatiquement au CPU.
 
 ---

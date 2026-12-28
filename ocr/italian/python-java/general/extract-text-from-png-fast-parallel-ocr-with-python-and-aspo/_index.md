@@ -49,7 +49,7 @@ In questo tutorial ti mostreremo una soluzione completa, pronta‑all‑uso, che
 Puoi installare le librerie Aspose con:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Consiglio professionale:** Mantieni i pacchetti aggiornati (`pip list --outdated`) per beneficiare degli ultimi miglioramenti di performance.

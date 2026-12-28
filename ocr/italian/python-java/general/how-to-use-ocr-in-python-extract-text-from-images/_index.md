@@ -65,7 +65,7 @@ Prima di immergerci, assicurati di avere quanto segue:
 - Il pacchetto Aspose OCR installato tramite `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Un file immagine che desideri elaborare—usiamo `sample-multi-lang.png` come demo.

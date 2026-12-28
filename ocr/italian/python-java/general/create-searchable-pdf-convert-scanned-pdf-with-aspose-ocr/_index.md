@@ -43,7 +43,7 @@ Nessun servizio esterno, nessuna magia nascosta—solo puro Python e l'API di As
 ## Prerequisiti  
 
 * Python 3.8 o versioni successive.  
-* Pacchetto `aspose-ocr` – installalo con `pip install aspose-ocr`.  
+* Pacchetto `aspose-ocr` – installalo con `pip install aspose-ocr-python-java`.  
 * Un file PDF scansionato (o un PDF che contiene solo immagini).  
 * Familiarità di base con lo scripting Python.  
 

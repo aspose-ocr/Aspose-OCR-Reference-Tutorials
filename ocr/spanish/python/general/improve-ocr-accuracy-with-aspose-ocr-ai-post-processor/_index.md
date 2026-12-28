@@ -81,7 +81,7 @@ No se requieren dependencias pesadas más allá de Aspose OCR y Aspose AI, y
 
 ## Mejorar la Precisión del OCR – Flujo de Trabajo Completo
 
-A continuación se muestra el script completo y ejecutable. Copia‑pegalo en un archivo llamado `ocr_enhance.py` y ejecútalo después de instalar los paquetes de Aspose (`pip install aspose-ocr aspose-ai`). El código es deliberadamente detallado: cada línea está comentada para que comprendas *por qué* lo hacemos, no solo *qué* hacemos.
+A continuación se muestra el script completo y ejecutable. Copia‑pegalo en un archivo llamado `ocr_enhance.py` y ejecútalo después de instalar los paquetes de Aspose (`pip install aspose-ocr-python-net aspose-ai`). El código es deliberadamente detallado: cada línea está comentada para que comprendas *por qué* lo hacemos, no solo *qué* hacemos.
 
 ```python
 # ocr_enhance.py

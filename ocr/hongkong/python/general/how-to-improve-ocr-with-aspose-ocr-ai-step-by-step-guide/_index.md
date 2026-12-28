@@ -38,7 +38,7 @@ url: /zh-hant/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-
 **先備條件** – 需要 Python 3.8 以上以及有效的 Aspose OCR 授權（或免費試用）。使用以下指令安裝套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 就這樣，開始吧。

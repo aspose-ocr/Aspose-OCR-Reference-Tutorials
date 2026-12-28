@@ -54,7 +54,7 @@ Genom att skapa en tråd för varje fil låter vi operativsystemet schemalägga 
 Först och främst—låt oss få OCR‑biblioteket på ditt system.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Den enda raden hämtar de senaste Aspose OCR‑binärerna och dess Python‑bindningar. Om du får ett behörighetsfel, prova att lägga till `--user` eller använda en virtuell miljö.

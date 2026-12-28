@@ -72,7 +72,7 @@ url: /el/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη στο μηχάνημά σας. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Αν έχετε άδεια, τοποθετήστε το `Aspose.OCR.Java.lic` (ναι, η άδεια Java λειτουργεί και για Python) σε ασφαλές μέρος και φορτώστε την ως εξής:

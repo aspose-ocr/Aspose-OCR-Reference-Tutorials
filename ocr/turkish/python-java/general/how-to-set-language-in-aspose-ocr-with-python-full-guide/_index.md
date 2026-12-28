@@ -73,7 +73,7 @@ Ağır framework'ler, Docker akrobatikası yok—sadece saf Python ve Aspose OCR
 İlk olarak, kütüphaneyi makinenize yüklemeniz gerekir. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bir lisansınız varsa, `Aspose.OCR.Java.lic` dosyasını (evet, Java lisansı Python için de çalışır) güvenli bir yere koyun ve aşağıdaki gibi yükleyin:

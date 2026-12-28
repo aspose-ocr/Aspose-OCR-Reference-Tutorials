@@ -58,7 +58,7 @@ url: /el/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Το πακέτο φέρνει τη βασική μηχανή OCR μαζί με το ελαφρύ namespace `aspose.ocr` που θα χρησιμοποιούμε σε όλο τον οδηγό.

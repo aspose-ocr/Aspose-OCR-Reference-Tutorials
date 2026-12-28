@@ -42,7 +42,7 @@ url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## สิ่งที่คุณต้องมี
 
 - Python 3.8+ (โค้ดทำงานบน 3.9, 3.10, และรุ่นใหม่กว่า)
-- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr`
+- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr-python-net`
 - โฟลเดอร์ที่คุณต้องการเก็บแคชไฟล์โมเดล (เช่น `./models`)
 - ตัวเลือก: อินสแตนซ์ OCR engine (`ocr`) ที่สามารถสร้างอ็อบเจ็กต์ผลลัพธ์ดิบได้
 - ความคุ้นเคยพื้นฐานกับฟังก์ชันและดิกชันนารีใน Python
@@ -50,7 +50,7 @@ url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 หากมีรายการใดที่คุณไม่คุ้นเคย, ให้หยุดและติดตั้งแพ็กเกจก่อน—ไม่ยากเลย, เพียงรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ตอนนี้, มาเริ่มกันเลย.

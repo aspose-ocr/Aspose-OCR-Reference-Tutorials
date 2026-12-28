@@ -44,7 +44,7 @@ url: /th/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ก่อนที่โค้ดใดจะทำงาน คุณต้องมีไลบรารีนี้ Aspose OCR มีรูปแบบ wheel แบบ pure‑Python ดังนั้นคำสั่ง `pip` เพียงคำสั่งเดียวก็ทำงานได้  
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ตอนนี้ให้ทำการ import โมดูล บรรทัด import อาจดูแปลก (`aspose.ocr as aocr`) แต่ช่วยให้ namespace สะอาดขึ้น  
@@ -197,7 +197,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *ถ้า PDF ของฉันมีการป้องกันด้วยรหัสผ่าน?* | เรียก `ocr_engine.load_image("file.pdf", password="secret")`. Engine จะถอดรหัสก่อนทำ rasterizing |
 | *ฉันสามารถประมวลผลหลาย PDF พร้อมกันได้หรือไม่?* | แน่นอน. ห่อการเรียก `extract_words` ไว้ในลูปที่วนผ่านรายการพาธไฟล์ |
-| *ฉันต้องติดตั้งแพ็คเกจภาษาเพิ่มเติมหรือไม่?* | สำหรับ PDF ที่ไม่ใช่ภาษาอังกฤษ ให้ติดตั้งแพ็คเกจภาษาที่เหมาะสม (`pip install aspose-ocr‑lang‑<lang>`) |
+| *ฉันต้องติดตั้งแพ็คเกจภาษาเพิ่มเติมหรือไม่?* | สำหรับ PDF ที่ไม่ใช่ภาษาอังกฤษ ให้ติดตั้งแพ็คเกจภาษาที่เหมาะสม (`pip install aspose-ocr-python-net‑lang‑<lang>`) |
 | *ฉันจะปรับปรุงคะแนนความเชื่อมั่นต่ำได้อย่างไร?* | เตรียมหน้าของ PDF ก่อนโหลด (เพิ่ม DPI, ทำ binarization) หรือเปิด `ocr_engine.image_preprocessing = True` |
 
 ## ขั้นตอนต่อไป – ขยายการสกัดพื้นฐาน

@@ -78,7 +78,7 @@ Ebben a tutorialban egy gyakorlati, vég‑től‑végig példán keresztül mut
 ### Előfeltételek
 
 - Python 3.8 vagy újabb telepítve a gépeden.  
-- `aspose-ocr` csomag (telepítés: `pip install aspose-ocr`).  
+- `aspose-ocr` csomag (telepítés: `pip install aspose-ocr-python-java`).  
 - Egy minta kép (`technical_doc.png`), amely a beolvasni kívánt szöveget tartalmazza.  
 - Alapvető Python ismeretek – semmi különös nem szükséges.
 
@@ -92,7 +92,7 @@ Először is, hozzuk be a könyvtárat a környezetünkbe, és importáljuk a sz
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

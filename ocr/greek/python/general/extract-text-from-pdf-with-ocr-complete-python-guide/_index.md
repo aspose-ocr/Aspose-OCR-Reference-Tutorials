@@ -48,7 +48,7 @@ url: /el/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 Πριν τρέξει οποιοσδήποτε κώδικας, χρειάζεστε τη βιβλιοθήκη. Το Aspose OCR διανέμεται ως pure‑Python wheel, οπότε μια εντολή `pip` κάνει τη δουλειά.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Τώρα εισάγουμε το module. Η γραμμή εισαγωγής μπορεί να φαίνεται παράξενη (`aspose.ocr as aocr`) αλλά κρατά το namespace καθαρό.
@@ -201,7 +201,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *Τι γίνεται αν το PDF μου είναι προστατευμένο με κωδικό;* | Καλέστε `ocr_engine.load_image("file.pdf", password="secret")`. Η μηχανή θα αποκρυπτογραφήσει πριν το rasterize. |
 | *Μπορώ να επεξεργαστώ πολλά PDFs σε batch;* | Απολύτως. Τυλίξτε την κλήση `extract_words` σε έναν βρόχο πάνω σε μια λίστα διαδρομών αρχείων. |
-| *Πρέπει να εγκαταστήσω επιπλέον language packs;* | Για PDFs που δεν είναι αγγλικά, εγκαταστήστε το αντίστοιχο language pack (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Πρέπει να εγκαταστήσω επιπλέον language packs;* | Για PDFs που δεν είναι αγγλικά, εγκαταστήστε το αντίστοιχο language pack (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Πώς βελτιώνω σκορ χαμηλής εμπιστοσύνης;* | Προεπεξεργαστείτε τις σελίδες PDF (αυξήστε DPI, εφαρμόστε binarization) πριν τη φόρτωση, ή ενεργοποιήστε `ocr_engine.image_preprocessing = True`. |
 
 ## Επόμενα Βήματα – Πέρα από τη Βασική Εξαγωγή

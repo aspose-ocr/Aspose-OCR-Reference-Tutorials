@@ -42,7 +42,7 @@ Panduan ini juga mencakup jebakan umum seperti file model yang hilang, pemilihan
 ## Prasyarat
 
 * Python 3.8 atau lebih baru terinstal.
-* Lisensi Aspose OCR (atau kunci percobaan) dan paket `aspose-ocr` terinstal melalui `pip install aspose-ocr`.
+* Lisensi Aspose OCR (atau kunci percobaan) dan paket `aspose-ocr` terinstal melalui `pip install aspose-ocr-python-net`.
 * Akses internet untuk mengunduh model opsional dari Hugging Face.
 * GPU dengan dukungan CUDA jika Anda berencana menjalankan lapisan pada GPU (opsional).
 
@@ -53,7 +53,7 @@ Anda tidak memerlukan perpustakaan tambahan untuk langkah pemeriksaan ejaan kare
 Pertama instal SDK lalu impor kelas yang mengelola AI helper dan konfigurasi model.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

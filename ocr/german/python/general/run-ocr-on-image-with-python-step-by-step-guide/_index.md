@@ -54,7 +54,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie:
 Sie können die erforderlichen Bibliotheken mit pip installieren:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv .venv`), um Abhängigkeiten isoliert zu halten.

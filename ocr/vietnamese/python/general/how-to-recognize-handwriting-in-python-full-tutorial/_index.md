@@ -33,7 +33,7 @@ Chúng ta sẽ bao phủ mọi thứ từ cài đặt thư viện đến việc 
 ## Những Gì Bạn Cần Chuẩn Bị
 
 - **Python 3.9+** (phiên bản ổn định mới nhất hoạt động tốt nhất)  
-- **Aspose.OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr-python-net`  
 - Một **hình ảnh viết tay** (JPEG/PNG) mà bạn muốn xử lý  
 - Tùy chọn: môi trường ảo để giữ các phụ thuộc gọn gàng  
 
@@ -51,7 +51,7 @@ Nếu bạn đã có những mục trên, hãy bắt đầu.
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -147,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

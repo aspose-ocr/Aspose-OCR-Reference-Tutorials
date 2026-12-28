@@ -47,7 +47,7 @@ Bu öğreticide Aspose.OCR Python paketini kullanarak uygulamalı bir örnek üz
 **PNG üzerinde OCR çalıştırma** öncesinde kütüphanenin sisteminizde bulunması gerekir.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın. Bu, birden fazla projeyle uğraşırken sürüm çakışmalarını önler.

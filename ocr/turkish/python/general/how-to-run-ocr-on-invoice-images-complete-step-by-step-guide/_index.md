@@ -43,7 +43,7 @@ Bu öğreticide, bilmeniz gereken her şeyi adım adım göstereceğiz: bir fatu
 Gerekli kütüphaneleri şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro ipucu:** LLM'yi GPU'da çalıştırmayı planlıyorsanız, CUDA desteğiyle `torch` kurun (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).

@@ -64,7 +64,7 @@ url: /ar/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ثبت الـ SDK باستخدام:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **نصيحة احترافية:** قم بتشغيل التثبيت داخل بيئة افتراضية لعزل الاعتمادات.

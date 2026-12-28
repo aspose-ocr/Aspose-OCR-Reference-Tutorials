@@ -39,7 +39,7 @@ Ebben az útmutatóban egy valós példán keresztül vezetünk végig: OCR futt
 - Módszerek a minta kiterjesztésére több kártyaformátum vagy nemzetközi számok esetén.
 - Várható kimenet és hogyan ellenőrizheted, hogy a maszkolás működött.
 
-> **Előfeltételek** – Rendelkezned kell egy működő Python 3 környezettel, az Aspose.AI for OCR csomaggal telepítve (`pip install aspose-ocr`), és egy mintaképpel (pl. `receipt.png`), amely tartalmaz egy hitelkártya-számot. Más külső szolgáltatás nem szükséges.
+> **Előfeltételek** – Rendelkezned kell egy működő Python 3 környezettel, az Aspose.AI for OCR csomaggal telepítve (`pip install aspose-ocr-python-net`), és egy mintaképpel (pl. `receipt.png`), amely tartalmaz egy hitelkártya-számot. Más külső szolgáltatás nem szükséges.
 
 ---
 

@@ -49,7 +49,7 @@ url: /ar/python-java/general/extract-text-from-tiff-complete-python-guide/
 أولاً: تحتاج إلى حزمة `aspose-ocr`. هي مستضافة على PyPI، لذا يكفي أمر `pip` لتثبيتها.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع تعارض الإصدارات مع مشاريع أخرى قد تكون تديرها.

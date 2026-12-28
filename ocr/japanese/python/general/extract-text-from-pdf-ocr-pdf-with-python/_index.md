@@ -43,7 +43,7 @@ Before we dive in, make sure you have:
 まず、PyPI から Aspose OCR パッケージをインストールします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ライセンスファイル（`Aspose.OCR.lic`）を持っている場合は、プロジェクトのルートに配置し、以下のように有効化します。

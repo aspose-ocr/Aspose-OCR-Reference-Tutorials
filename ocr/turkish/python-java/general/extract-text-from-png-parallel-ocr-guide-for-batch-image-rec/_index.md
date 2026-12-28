@@ -54,7 +54,7 @@ Her dosya için bir iş parçacığı oluşturduğumuzda, işletim sisteminin bu
 İlk iş olarak—OCR kütüphanesini sisteminize alalım.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bu tek satır, en son Aspose OCR ikili dosyalarını ve Python bağlamalarını çeker. İzin hatası alırsanız, `--user` eklemeyi veya bir sanal ortam kullanmayı deneyin.

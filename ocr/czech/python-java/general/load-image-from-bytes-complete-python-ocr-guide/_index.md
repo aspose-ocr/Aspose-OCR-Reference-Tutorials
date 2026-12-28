@@ -43,7 +43,7 @@ Vše, co potřebujete, je aktuální instalace Pythonu (doporučeno 3.9+) a akti
 | Požadavek | Důvod |
 |-------------|--------|
 | Python 3.9 nebo novější | Moderní syntaxe, lepší práce s `io.BytesIO` |
-| `asposeocrjava` balíček (instalace přes `pip install aspose-ocr`) | Poskytuje třídu `OcrEngine` použité v příkladu |
+| `asposeocrjava` balíček (instalace přes `pip install aspose-ocr-python-java`) | Poskytuje třídu `OcrEngine` použité v příkladu |
 | Knihovna `requests` | Zjednodušuje stahování obrázku ze vzdáleného konce |
 | Internetové připojení (pro URL obrázku) | Demo načítá ukázkový obrázek z `example.com` |
 
@@ -164,7 +164,7 @@ Spuštěním skriptu se vytiskne výsledek **extract text from image**, který m
 | `OcrEngine` vyvolá `FileNotFoundError` | Bajtový stream je prázdný (možná 404) | Ověřte URL a zkontrolujte `response.status_code` |
 | Zkreslené znaky ve výstupu | Obrázek není v podporovaném formátu nebo je silně komprimovaný | Převeďte obrázek na PNG/JPEG před OCR, nebo zvýšte DPI pomocí `engine.setResolution(300)` |
 | Nízké skóre důvěry | Špatná kvalita obrázku (rozmazání, nízký kontrast) | Předzpracujte pomocí OpenCV (`cv2.threshold`) před předáním streamu |
-| `ImportError: No module named asposeocrjava` | Balíček není nainstalován | `pip install aspose-ocr` a ujistěte se, že používáte správné virtuální prostředí |
+| `ImportError: No module named asposeocrjava` | Balíček není nainstalován | `pip install aspose-ocr-python-java` a ujistěte se, že používáte správné virtuální prostředí |
 
 ### Rozšíření pro dávkové zpracování
 

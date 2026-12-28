@@ -57,7 +57,7 @@ Nem szükséges előzetes tapasztalat a gépi tanulási modellekkel; elegendő e
 Először is szükséged van arra a könyvtárra, amely a OCR motorral kommunikál. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ez az egyetlen parancs letölti a core OCR binárisokat **és** a opcionális AI inference runtime‑ot. Windows alatt előfordulhat, hogy a Visual C++ redistributable‑ra lesz szükség – általában már telepítve van a legtöbb fejlesztői gépen.

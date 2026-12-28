@@ -43,7 +43,7 @@ I den här handledningen går vi igenom ett komplett, körbart exempel som visar
 
 - Python 3.8 + installerat på din maskin.
 - En Aspose OCR för Python‑licens (eller en gratis provnyckel) – du kan hämta den från Aspose‑webbplatsen.
-- Paketen `aspose-ocr` och `aspose-storage` installerade via `pip install aspose-ocr aspose-storage`.
+- Paketen `aspose-ocr` och `aspose-storage` installerade via `pip install aspose-ocr-python-java aspose-storage`.
 - En PNG‑ eller annan stödd bildfil som du vill bearbeta.
 
 Nu, låt oss dyka ner.

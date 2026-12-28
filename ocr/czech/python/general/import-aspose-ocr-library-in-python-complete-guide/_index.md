@@ -73,7 +73,7 @@ V tomto tutoriálu projdeme přesně kroky, jak dostat balíček **Aspose OCR** 
 Prvním, co potřebujete, je skutečný Python balíček. Pokud jste jej ještě nenainstalovali, spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Po instalaci je import jednoduchý:

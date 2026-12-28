@@ -53,7 +53,7 @@ Az Aspose OCR egy gyors, pontos felismerő motorral kombinálja az opcionális A
 
 ### 1. lépés: Aspose OCR és az AI post‑processzor telepítése
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

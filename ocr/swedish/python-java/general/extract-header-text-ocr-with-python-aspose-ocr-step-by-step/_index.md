@@ -54,7 +54,7 @@ När du är klar kan du enkelt klistra in den här koden i vilket projekt som he
 Först lägger du till biblioteket i din miljö. Det officiella paketet heter `aspose-ocr`. Kör detta en gång:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Om du använder ett virtuellt miljö (starkt rekommenderat), aktivera den innan du installerar. Detta säkerställer att paketet inte krockar med andra projekt.

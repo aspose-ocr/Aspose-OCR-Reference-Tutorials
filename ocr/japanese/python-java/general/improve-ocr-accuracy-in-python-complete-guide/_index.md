@@ -74,7 +74,7 @@ url: /ja/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### 前提条件
 
 - Python 3.8 以上がインストールされていること  
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）  
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-java` でインストール）  
 - 読み取り対象のテキストが含まれるサンプル画像（`technical_doc.png`）  
 - Python の基本的な知識 – 特別なスキルは不要です
 
@@ -88,7 +88,7 @@ url: /ja/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

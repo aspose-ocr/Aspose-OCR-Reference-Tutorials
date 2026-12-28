@@ -73,7 +73,7 @@ Neste tutorial vamos percorrer os passos exatos para colocar o pacote **Aspose O
 A primeira coisa que você precisa é o pacote Python real. Se ainda não o instalou, execute:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Depois de instalado, a importação é simples:

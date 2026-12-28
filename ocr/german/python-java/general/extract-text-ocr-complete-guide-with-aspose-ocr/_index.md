@@ -33,7 +33,7 @@ Am Ende dieses Leitfadens haben Sie ein ausführbares Skript, das ein gescanntes
 ## Was Sie benötigen
 
 - **Python 3.8+** (die neueste stabile Version funktioniert am besten)
-- **Aspose.OCR for Python via .NET** – Installation mit `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – Installation mit `pip install aspose-ocr-python-java`
 - Eine **Lizenzdatei** (`Aspose.OCR.Java.lic`), falls Sie eine erworben haben (die kostenlose Testversion funktioniert zum Testen)
 - Ein Bild, das Sie verarbeiten möchten (z. B. `skewed_scanned_doc.jpg`)
 

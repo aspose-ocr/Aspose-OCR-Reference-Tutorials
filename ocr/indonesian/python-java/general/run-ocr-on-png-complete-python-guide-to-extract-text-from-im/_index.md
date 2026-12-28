@@ -49,7 +49,7 @@ Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis menggunakan 
 Sebelum kita dapat **run OCR on PNG**, pustaka harus sudah terpasang di sistem Anda.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga dependensi terisolasi. Ini mencegah bentrok versi jika Anda mengelola banyak proyek.

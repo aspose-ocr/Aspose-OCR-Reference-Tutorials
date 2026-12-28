@@ -67,7 +67,7 @@ url: /th/python-java/general/create-license-instance-in-python-step-by-step-guid
 ก่อนที่เราจะ **create license instance** ไลบรารีต้องถูกติดตั้งก่อน เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **เคล็ดลับ:** หากคุณใช้ virtual environment (แนะนำอย่างยิ่ง) ให้เปิดใช้งานก่อน สิ่งนี้จะทำให้การจัดการ dependencies ของคุณเป็นระเบียบและป้องกันการชนกันของเวอร์ชัน

@@ -70,7 +70,7 @@ PNGファイルから**テキストを認識**したいことはありません�
 まずは実際に処理を行うライブラリが必要です。Aspose OCR for Python via .NET は商用オプションで、箱から出すだけで高精度を実現しますが、`pytesseract` のようなオープンソース代替でも同様のパターンが使えます。例を自己完結させるため、ここでは Aspose OCR を使用します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** Windows で権限エラーが出た場合は、管理者権限で PowerShell を起動するか、コマンド末尾に `--user` を付けて実行してください。

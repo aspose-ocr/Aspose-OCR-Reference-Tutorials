@@ -70,7 +70,7 @@ url: /zh/python-java/general/recognize-text-from-png-in-python-complete-ocr-engi
 首先，我们需要一个真正能完成繁重工作的大库。Aspose OCR for Python via .NET 是一款商业选项，开箱即具备高准确率，但同样的模式也适用于开源替代品，如 `pytesseract`。为了让示例自包含，我们这里使用 Aspose OCR。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **小技巧：** 在 Windows 上若遇到权限错误，请在提升权限的 PowerShell 中运行该命令，或在末尾添加 `--user`。

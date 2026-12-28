@@ -72,7 +72,7 @@ Pokud jste někdy zírali na rozmazaný snímek obrazovky a přemýšleli, zda j
 Nejprve potřebujete mít knihovnu na svém počítači. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Pokud máte licenci, umístěte `Aspose.OCR.Java.lic` (ano, Java licence funguje i pro Python) na bezpečné místo a načtěte ji takto:

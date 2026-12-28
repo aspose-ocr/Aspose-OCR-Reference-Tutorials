@@ -44,7 +44,7 @@ Ha már megvannak, nagyszerű—kezdjünk bele. Ha még nincs, a csomag telepít
 Az első dolog, amit meg kell tenned, hogy az Aspose OCR modult a gépedre telepítsd. A csomag neve `aspose-ocr`, és pip‑pel telepítheted:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségeid rendezettek maradjanak.

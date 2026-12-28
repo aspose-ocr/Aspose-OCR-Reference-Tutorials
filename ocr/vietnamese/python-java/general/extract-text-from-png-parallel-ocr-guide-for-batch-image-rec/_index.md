@@ -55,7 +55,7 @@ Bằng cách tạo một luồng cho mỗi tệp, chúng ta cho phép hệ đi�
 Đầu tiên, hãy đưa thư viện OCR vào hệ thống của bạn.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Dòng lệnh duy nhất này sẽ tải về các binary mới nhất của Aspose OCR và các binding Python của nó. Nếu gặp lỗi quyền, hãy thử thêm `--user` hoặc sử dụng môi trường ảo.

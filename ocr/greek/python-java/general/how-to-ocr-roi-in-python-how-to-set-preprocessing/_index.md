@@ -36,7 +36,7 @@ url: /el/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ## Τι Θα Χρειαστεί
 
 - **Python 3.8+** (ο κώδικας λειτουργεί σε οποιαδήποτε πρόσφατη έκδοση)  
-- **Aspose OCR for Python via .NET** – εγκαταστήστε το με `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – εγκαταστήστε το με `pip install aspose-ocr-python-java`  
 - Ένα δείγμα εικόνας (π.χ., `invoice.png`) τοποθετημένο σε φάκελο που μπορείτε να αναφέρετε  
 - Βασική εξοικείωση με συναρτήσεις Python και αντικειμενοστραφή σύνταξη  
 

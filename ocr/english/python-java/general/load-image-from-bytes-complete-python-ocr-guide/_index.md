@@ -43,7 +43,7 @@ All you need is a recent Python (3.9+ recommended) installation and an active As
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 or newer | Modern syntax, better `io.BytesIO` handling |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Provides the `OcrEngine` class used in the example |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Provides the `OcrEngine` class used in the example |
 | `requests` library | Simplifies downloading the image from a remote endpoint |
 | Internet connection (for the image URL) | The demo pulls a sample image from `example.com` |
 
@@ -164,7 +164,7 @@ Running the script prints the **extract text from image** result, which you can 
 | `OcrEngine` raises `FileNotFoundError` | The byte stream is empty (maybe a 404) | Verify the URL and check `response.status_code` |
 | Garbled characters in output | Image is not in a supported format or is heavily compressed | Convert the image to PNG/JPEG before OCR, or increase DPI using `engine.setResolution(300)` |
 | Low confidence scores | Poor image quality (blur, low contrast) | Pre‑process with OpenCV (`cv2.threshold`) before feeding the stream |
-| `ImportError: No module named asposeocrjava` | Package not installed | `pip install aspose-ocr` and ensure you’re using the correct virtual environment |
+| `ImportError: No module named asposeocrjava` | Package not installed | `pip install aspose-ocr-python-java` and ensure you’re using the correct virtual environment |
 
 ### Extending to Batch Processing
 

@@ -68,7 +68,7 @@ Keine Vorkenntnisse mit Aspose OCR sind erforderlich, nur eine funktionierende P
 Bevor wir eine **license instance** **erstellen** können, muss die Bibliothek selbst vorhanden sein. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Wenn Sie eine virtuelle Umgebung verwenden (dringend empfohlen), aktivieren Sie diese zuerst. So bleiben Ihre Abhängigkeiten übersichtlich und Versionskonflikte werden vermieden.

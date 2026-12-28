@@ -73,7 +73,7 @@ Geen externe services, geen API‑sleutels—slechts een paar regels Python en d
 - Python 3.8 of nieuwer (de code gebruikt type‑hints, maar die zijn optioneel).  
 - `aspose-ocr` en `aspose-ai` pakketten geïnstalleerd via `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Een voorbeeldafbeelding (PNG, JPG of TIFF) ergens geplaatst die je kunt refereren, bv. `sample_invoice.png`.  
 - (Optioneel) Een CUDA‑enabled GPU en de juiste drivers als je **GPU‑versnelling** wilt.

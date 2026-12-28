@@ -52,7 +52,7 @@ url: /ar/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose
 قبل كتابة أي كود، قم بتثبيت حزمة Aspose OCR AI الرسمية من PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 تتضمن الحزمة الفئة `AsposeAI`، التي تدير النماذج وتوفر نقطة توصيل للمعالجة المخصصة بعد OCR.

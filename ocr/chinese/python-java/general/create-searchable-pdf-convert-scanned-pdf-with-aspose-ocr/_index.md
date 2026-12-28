@@ -39,7 +39,7 @@ url: /zh/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspo
 ## 先决条件  
 
 * Python 3.8 或更高版本。  
-* `aspose-ocr` 包 – 使用 `pip install aspose-ocr` 安装。  
+* `aspose-ocr` 包 – 使用 `pip install aspose-ocr-python-java` 安装。  
 * 一个扫描的 PDF 文件（或仅包含图像的 PDF）。  
 * 对 Python 脚本有基本了解。  
 

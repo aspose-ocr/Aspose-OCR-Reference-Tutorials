@@ -50,7 +50,7 @@ Taranmış belgeler, makbuzlar veya ekran görüntüleri işlemek genellikle gü
 Gerekli kütüphaneleri pip ile kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın (`python -m venv .venv`).

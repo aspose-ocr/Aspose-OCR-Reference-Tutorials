@@ -36,7 +36,7 @@ By the end of this guide you’ll be able to **recognize text from invoice** ima
 ## What You’ll Need
 
 - Python 3.9 or newer (the code uses type hints but works on earlier 3.x versions)
-- `aspose-ocr` and `aspose-ai` packages (install via `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` and `aspose-ai` packages (install via `pip install aspose-ocr-python-net aspose-ai`)
 - A CUDA‑enabled GPU is optional; the script will fall back to CPU if none is found.
 - An example image, e.g., `sample_invoice.png`, placed in a folder you can reference.
 

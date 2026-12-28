@@ -55,7 +55,7 @@ Bu bölümü tamamladığınızda, faturalar, makbuzlar veya öngörülebilir bi
 İlk olarak, kütüphaneyi ortamınıza ekleyin. Resmi paket `aspose-ocr`. Bunu bir kez çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), kurulumdan önce onu etkinleştirin. Böylece paket diğer projelerle çakışmaz.

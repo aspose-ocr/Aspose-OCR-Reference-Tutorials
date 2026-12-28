@@ -39,7 +39,7 @@ url: /hi/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - कई कार्ड फ़ॉर्मेट या अंतरराष्ट्रीय नंबरों के लिए पैटर्न को कैसे विस्तारित करें।
 - अपेक्षित आउटपुट और यह कैसे सत्यापित करें कि मास्किंग काम कर रहा है।
 
-> **Prerequisites** – आपके पास एक कार्यशील Python 3 वातावरण, Aspose.AI for OCR पैकेज इंस्टॉल (`pip install aspose-ocr`), और एक सैंपल इमेज (जैसे `receipt.png`) होनी चाहिए जिसमें क्रेडिट‑कार्ड नंबर हो। अन्य कोई बाहरी सेवा आवश्यक नहीं है।
+> **Prerequisites** – आपके पास एक कार्यशील Python 3 वातावरण, Aspose.AI for OCR पैकेज इंस्टॉल (`pip install aspose-ocr-python-net`), और एक सैंपल इमेज (जैसे `receipt.png`) होनी चाहिए जिसमें क्रेडिट‑कार्ड नंबर हो। अन्य कोई बाहरी सेवा आवश्यक नहीं है।
 
 ---
 

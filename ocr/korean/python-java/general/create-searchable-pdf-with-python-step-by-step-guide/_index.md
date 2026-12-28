@@ -58,14 +58,14 @@ url: /ko/python-java/general/create-searchable-pdf-with-python-step-by-step-guid
 ## 필요 사항
 
 - Python 3.9+ (최근 버전이면 모두 사용 가능)
-- `aspose-ocr` 및 `aspose-pdf` 패키지 (`pip install aspose-ocr aspose-pdf` 로 설치)
+- `aspose-ocr` 및 `aspose-pdf` 패키지 (`pip install aspose-ocr-python-java aspose-pdf` 로 설치)
 - 스캔 이미지 파일 (`.tif`, `.png`, `.jpg` 또는 이미지만 포함된 PDF 페이지)
 - 적당한 양의 RAM (OCR 엔진은 가볍고 노트북에서도 충분히 처리 가능)
 
 > **Pro tip:** Windows 환경이라면 관리자 권한으로 PowerShell을 실행한 뒤 위 명령을 실행하는 것이 가장 간편합니다.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 이제 사전 준비가 끝났으니 코드로 들어가 보겠습니다.

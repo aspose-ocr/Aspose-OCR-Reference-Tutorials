@@ -75,7 +75,7 @@ Tanpa layanan eksternal, tanpa kunci API—hanya beberapa baris Python dan kekua
 - Python 3.8 atau lebih baru (kode menggunakan type hints tetapi bersifat opsional).  
 - Paket `aspose-ocr` dan `aspose-ai` diinstal melalui `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Gambar contoh (PNG, JPG, atau TIFF) ditempatkan di suatu lokasi yang dapat Anda referensikan, misalnya `sample_invoice.png`.  
 - (Opsional) GPU yang mendukung CUDA dan driver yang sesuai jika Anda menginginkan **GPU acceleration**.

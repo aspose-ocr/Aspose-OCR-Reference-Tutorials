@@ -29,7 +29,7 @@ url: /zh-hant/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-gu
 ## 需要的環境
 
 - Python 3.8+（程式碼使用 f‑string，較舊版本無法執行）
-- `aspose-ocr` 套件（透過 `pip install aspose-ocr` 安裝）
+- `aspose-ocr` 套件（透過 `pip install aspose-ocr-python-net` 安裝）
 - 首次下載模型時需要網路連線  
 - 一個放置影像掃描檔的資料夾（`.png`、`.jpg` 或 `.tif`）
 

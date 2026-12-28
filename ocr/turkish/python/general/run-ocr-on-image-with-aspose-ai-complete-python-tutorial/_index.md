@@ -59,7 +59,7 @@ Hepsi bu—ağır OCR motorları, dış bulut çağrıları yok, sadece tek bir 
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket, çekirdek OCR motorunu ve öğreticide kullanacağımız hafif `aspose.ocr` ad alanını getirir.

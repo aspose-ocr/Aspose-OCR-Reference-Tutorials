@@ -54,7 +54,7 @@ Dengan membuat thread untuk setiap file, kita membiarkan sistem operasi menjadwa
 Langkah pertama—mari kita pasang pustaka OCR ke sistem Anda.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Baris tunggal itu mengunduh biner Aspose OCR terbaru beserta binding Python-nya. Jika Anda mengalami kesalahan izin, coba tambahkan `--user` atau gunakan lingkungan virtual.

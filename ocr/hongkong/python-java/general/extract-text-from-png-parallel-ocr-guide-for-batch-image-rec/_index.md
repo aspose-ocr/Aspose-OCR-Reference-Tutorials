@@ -52,7 +52,7 @@ url: /zh-hant/python-java/general/extract-text-from-png-parallel-ocr-guide-for-b
 首先，先把 OCR 函式庫安裝到你的系統上。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 這一行會下載最新的 Aspose OCR 二進位檔及其 Python 綁定。如果遇到權限錯誤，請嘗試加上 `--user` 或使用虛擬環境。

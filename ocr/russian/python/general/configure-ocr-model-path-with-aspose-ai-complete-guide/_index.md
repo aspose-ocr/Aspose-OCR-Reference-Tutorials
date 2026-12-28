@@ -44,7 +44,7 @@ url: /ru/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## Что вам понадобится
 
 - Python 3.8+ (код работает на 3.9, 3.10 и новее)
-- Пакет `aspose-ocr`, установленный командой `pip install aspose-ocr`
+- Пакет `aspose-ocr`, установленный командой `pip install aspose-ocr-python-net`
 - Папка, в которой вы хотите кэшировать файлы модели (например, `./models`)
 - При желании, экземпляр OCR‑движка (`ocr`), который может возвращать объект сырого результата
 - Базовое знакомство с функциями и словарями в Python
@@ -52,7 +52,7 @@ url: /ru/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 Если что‑то из этого вам незнакомо, сделайте паузу и установите пакет — ничего сложного, просто выполните:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Теперь давайте погрузимся в детали.

@@ -33,7 +33,7 @@ Vous avez déjà eu besoin d'**extraire du texte ocr** d'un scan incliné sans c
 ## Ce dont vous avez besoin
 
 - **Python 3.8+** (la dernière version stable fonctionne le mieux)
-- **Aspose.OCR for Python via .NET** – installez-le avec `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – installez-le avec `pip install aspose-ocr-python-java`
 - Un **fichier de licence** (`Aspose.OCR.Java.lic`) si vous en avez acheté un (l'essai gratuit suffit pour les tests)
 - Une image à traiter (par ex. `skewed_scanned_doc.jpg`)
 

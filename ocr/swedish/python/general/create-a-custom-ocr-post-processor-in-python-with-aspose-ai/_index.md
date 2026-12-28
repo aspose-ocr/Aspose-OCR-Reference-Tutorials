@@ -50,7 +50,7 @@ En typisk OCR‑pipeline returnerar råtext som ofta kräver rengöring—stavni
 Innan du skriver någon kod, installera det officiella Aspose OCR AI‑paketet från PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Initiera AsposeAI‑instansen

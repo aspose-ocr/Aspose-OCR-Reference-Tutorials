@@ -49,7 +49,7 @@ Am Ende haben Sie ein einsatzbereites Skript, das jede TIFF‑Datei in Klartext 
 Zuerst benötigen Sie das `aspose-ocr`‑Paket. Es ist auf PyPI verfügbar, also reicht ein einfacher `pip`‑Installationsbefehl.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), um Abhängigkeiten zu isolieren. Das verhindert Versionskonflikte mit anderen Projekten, die Sie möglicherweise gleichzeitig betreiben.

@@ -67,7 +67,7 @@ Nem szükséges előzetes tapasztalat az Aspose OCR-rel, csak egy működő Pyth
 Mielőtt **licencpéldányt hozhatnánk létre**, a könyvtárnak jelen kell lennie. Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Ha virtuális környezetet használsz (erősen ajánlott), először aktiváld azt. Így rendezett maradnak a függőségek, és elkerülheted a verzióütközéseket.

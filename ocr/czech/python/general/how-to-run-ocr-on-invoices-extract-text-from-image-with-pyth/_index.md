@@ -42,7 +42,7 @@ Než budeme moci **načíst obrázek pro OCR**, musíme zajistit, že jsou potř
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Tip:** Pokud plánujete využít akceleraci GPU, nainstalujte `torch` s podporou CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).

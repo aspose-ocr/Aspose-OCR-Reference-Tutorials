@@ -33,7 +33,7 @@ Al termine di questa guida avrai uno script pronto all'uso che legge qualsiasi f
 ## Cosa Ti Serve
 
 - Python 3.8 o versioni successive (il codice usa type hints, quindi è consigliato un interprete recente)
-- Pacchetto `asposeocrjava` installato con `pip install aspose-ocr`
+- Pacchetto `asposeocrjava` installato con `pip install aspose-ocr-python-java`
 - Un'immagine di esempio – ad esempio `receipt_noisy.jpg` che contiene una tipica ricevuta di negozio
 - (Opzionale) Un ambiente virtuale per tenere ordinate le dipendenze
 
@@ -45,7 +45,7 @@ Per prima cosa, assicurati che il pacchetto Aspose OCR sia disponibile. Poi impo
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -166,7 +166,7 @@ Di seguito lo script completo che mette insieme tutti i passaggi. Copialo in un 
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

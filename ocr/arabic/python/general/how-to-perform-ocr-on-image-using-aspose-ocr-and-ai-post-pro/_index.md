@@ -50,7 +50,7 @@ url: /ar/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 - تثبيت Python 3.8+  
-- Aspose OCR for Python عبر pip (`pip install aspose-ocr`)  
+- Aspose OCR for Python عبر pip (`pip install aspose-ocr-python-net`)  
 - اتصال بالإنترنت لتنزيل نموذج الذكاء الاصطناعي الاختياري  
 - صورة إيصال تجريبية (`receipt.png`) موجودة في مسار معروف  
 
@@ -59,7 +59,7 @@ url: /ar/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## الخطوة 1: تثبيت الحزم المطلوبة
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 حزمة `aspose-ocr` تحتوي على كل من الفئة `OcrEngine` ومعالج ما بعد المعالجة `AsposeAI` الذي سنستخدمه **لإجراء OCR على صورة**.

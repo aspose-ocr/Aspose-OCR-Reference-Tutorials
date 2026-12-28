@@ -76,7 +76,7 @@ Ayrı bir OCR motoruna veya harici ikili dosyalara **ihtiyacınız** yok—Aspos
 İlk adım, kütüphaneyi ortamınıza eklemektir. Aspose, pip aracılığıyla kurulabilen saf bir Python paketi sunar.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro ipucu:** Bağımlılıkları diğer projelerden izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın.
@@ -204,7 +204,7 @@ Tüm adımları bir araya koymak, kopyalayıp yapıştırıp çalıştırabilece
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 

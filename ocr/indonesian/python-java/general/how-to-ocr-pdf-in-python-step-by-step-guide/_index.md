@@ -45,7 +45,7 @@ Jika semua sudah ada, bagus—mari kita mulai. Jika belum, menginstal paketnya s
 Hal pertama yang harus Anda lakukan adalah mendapatkan modul Aspose OCR ke mesin Anda. Paketnya bernama `aspose-ocr`, dan Anda dapat menginstalnya via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) agar dependensi Anda tetap rapi.

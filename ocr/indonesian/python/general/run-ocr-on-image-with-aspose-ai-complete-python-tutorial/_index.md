@@ -58,7 +58,7 @@ Itu saja—tanpa mesin OCR berat, tanpa panggilan cloud eksternal, hanya satu in
 Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket ini mengunduh mesin OCR inti serta namespace ringan `aspose.ocr` yang akan kami gunakan sepanjang tutorial.

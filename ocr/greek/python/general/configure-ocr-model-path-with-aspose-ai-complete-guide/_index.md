@@ -44,7 +44,7 @@ url: /el/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.8+ (ο κώδικας λειτουργεί σε 3.9, 3.10 και νεότερες εκδόσεις)
-- Πακέτο `aspose-ocr` εγκατεστημένο μέσω `pip install aspose-ocr`
+- Πακέτο `aspose-ocr` εγκατεστημένο μέσω `pip install aspose-ocr-python-net`
 - Ένας φάκελος όπου θέλετε να αποθηκεύσετε προσωρινά τα αρχεία του μοντέλου (π.χ., `./models`)
 - Προαιρετικά, ένα αντικείμενο μηχανής OCR (`ocr`) που μπορεί να παράγει ένα ακατέργαστο αντικείμενο αποτελέσματος
 - Βασική εξοικείωση με συναρτήσεις και λεξικά στην Python
@@ -52,7 +52,7 @@ url: /el/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 Αν κάποιο από αυτά σας φαίνεται άγνωστο, κάντε παύση και εγκαταστήστε το πακέτο πρώτα—δεν είναι μεγάλο θέμα, απλώς τρέξτε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Τώρα, ας βουτήξουμε.

@@ -31,7 +31,7 @@ Na konci tohoto průvodce budete mít připravený skript, který načte jakýko
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější (kód používá typové nápovědy, takže je nejlepší použít aktuální interpret)
-- `asposeocrjava` balíček nainstalovaný pomocí `pip install aspose-ocr`
+- `asposeocrjava` balíček nainstalovaný pomocí `pip install aspose-ocr-python-java`
 - Ukázkový obrázek — například `receipt_noisy.jpg`, který obsahuje typickou účtenku z obchodu
 - (Volitelně) Virtuální prostředí pro udržení závislostí v pořádku
 
@@ -43,7 +43,7 @@ Nejprve se ujistěte, že je balíček Aspose OCR k dispozici. Pak importujte t�
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ Níže je kompletní skript, který spojuje vše dohromady. Zkopírujte jej do s
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

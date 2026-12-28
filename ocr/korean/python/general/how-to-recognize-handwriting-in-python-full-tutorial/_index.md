@@ -32,7 +32,7 @@ url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## 준비물
 
 - **Python 3.9+** (최신 안정 버전 권장)  
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` 로 설치  
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-net` 로 설치  
 - 처리하고 싶은 **손글씨 이미지** (JPEG/PNG)  
 - 선택 사항: 의존성을 깔끔하게 관리할 수 있는 가상 환경  
 
@@ -50,7 +50,7 @@ url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -146,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

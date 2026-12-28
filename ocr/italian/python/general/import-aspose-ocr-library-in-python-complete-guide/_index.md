@@ -74,7 +74,7 @@ In questo tutorial percorreremo passo passo le istruzioni per far funzionare il 
 La prima cosa di cui hai bisogno è il pacchetto Python vero e proprio. Se non lo hai ancora installato, esegui:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Una volta installato, l'import è semplice:

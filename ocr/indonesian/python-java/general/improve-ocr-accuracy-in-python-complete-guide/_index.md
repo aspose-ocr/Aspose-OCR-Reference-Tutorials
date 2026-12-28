@@ -77,7 +77,7 @@ Dalam tutorial ini kami akan menelusuri contoh praktis end‑to‑end yang menun
 ### Prasyarat
 
 - Python 3.8 atau lebih baru terpasang di mesin Anda.  
-- Paket `aspose-ocr` (pasang lewat `pip install aspose-ocr`).  
+- Paket `aspose-ocr` (pasang lewat `pip install aspose-ocr-python-java`).  
 - Gambar contoh (`technical_doc.png`) yang berisi teks yang ingin Anda baca.  
 - Familiaritas dasar dengan Python—tidak diperlukan hal yang rumit.
 
@@ -91,7 +91,7 @@ Langkah pertama—mari kita tambahkan pustaka ke lingkungan dan mengimpor kompon
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

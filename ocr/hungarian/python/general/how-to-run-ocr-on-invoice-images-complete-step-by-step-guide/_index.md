@@ -46,7 +46,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 A szükséges könyvtárak telepíthetők a következővel:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Ha GPU‑n szeretnéd futtatni az LLM‑et, telepítsd a `torch`‑ot CUDA‑támogatással (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).

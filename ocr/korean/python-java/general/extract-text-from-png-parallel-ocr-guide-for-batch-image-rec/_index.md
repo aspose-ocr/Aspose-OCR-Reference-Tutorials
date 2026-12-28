@@ -52,7 +52,7 @@ PNG 처리 작업은 CPU‑집약적입니다. OCR 엔진은 픽셀 데이터를
 먼저 OCR 라이브러리를 시스템에 설치합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 위 한 줄로 최신 Aspose OCR 바이너리와 Python 바인딩을 가져옵니다. 권한 오류가 발생하면 `--user` 옵션을 추가하거나 가상 환경을 사용해 보세요.

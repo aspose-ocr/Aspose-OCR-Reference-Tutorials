@@ -93,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR ticari bir kütüphane, ancak PyPI'dan çekebileceğiniz ücretsiz bir NuGet‑stili tekerlek (wheel) ile birlikte gelir. Etkinleştirilmiş sanal ortam içinde aşağıdaki komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Eğer izin hatası alırsanız, `--user` bayrağını ekleyin veya komutu `sudo` ile çalıştırın (sadece Linux/macOS). Kurulumdan sonra aşağıdakine benzer bir şey görmelisiniz:

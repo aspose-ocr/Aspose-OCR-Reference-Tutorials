@@ -52,7 +52,7 @@ Python에서 **이미지에 OCR을 실행**해야 할 경우, 이 가이드는 �
 필요한 라이브러리는 pip으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **팁:** 가상 환경(`python -m venv .venv`)을 사용하면 의존성을 격리할 수 있습니다.

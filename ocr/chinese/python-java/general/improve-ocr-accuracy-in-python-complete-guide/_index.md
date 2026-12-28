@@ -74,7 +74,7 @@ url: /zh/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### 前置条件
 
 - 已在机器上安装 Python 3.8 或更高版本。  
-- `aspose-ocr` 包（通过 `pip install aspose-ocr` 安装）。  
+- `aspose-ocr` 包（通过 `pip install aspose-ocr-python-java` 安装）。  
 - 包含待读取文本的示例图像（`technical_doc.png`）。  
 - 对 Python 有基本了解——无需高级技巧。
 
@@ -88,7 +88,7 @@ url: /zh/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

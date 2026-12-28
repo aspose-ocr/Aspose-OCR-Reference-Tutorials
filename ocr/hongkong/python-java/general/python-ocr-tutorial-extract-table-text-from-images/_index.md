@@ -48,7 +48,7 @@ url: /zh-hant/python-java/general/python-ocr-tutorial-extract-table-text-from-im
 First things first: you need the Aspose OCR library. The package is on PyPI, so a single `pip` command does the trick.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Now import the module and any helpers you’ll need.
@@ -147,7 +147,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

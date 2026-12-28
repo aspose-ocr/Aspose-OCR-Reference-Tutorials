@@ -40,7 +40,7 @@ url: /zh-hant/python/general/basic-ocr-python-convert-tiff-to-text/
 ### Prerequisites
 
 - 已在機器上安裝 Python 3.8+。  
-- `aspose-ocr` 套件（`pip install aspose-ocr`）。  
+- `aspose-ocr` 套件（`pip install aspose-ocr-python-net`）。  
 - 可選：若想 **set GPU layers**，需具備至少 4 GB VRAM 的 GPU；否則程式會自動回退至 CPU。
 
 ---

@@ -79,7 +79,7 @@ url: /ru/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | Требование | Почему это важно |
 |-------------|----------------|
 | Python 3.8+ | Колёса Aspose OCR ориентированы на современные интерпретаторы |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Основная библиотека, выполняющая тяжёлую работу |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Основная библиотека, выполняющая тяжёлую работу |
 | A sample image (e.g., `receipt.tif`) | Пример изображения (например, `receipt.tif`) |
 | Basic `json` knowledge | Базовые знания `json` |
 

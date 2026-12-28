@@ -73,7 +73,7 @@ No external services, no API keys—just a few lines of Python and the power of 
 - Python 3.8 or newer (the code uses type hints but they’re optional).  
 - `aspose-ocr` and `aspose-ai` packages installed via `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - A sample image (PNG, JPG, or TIFF) placed somewhere you can reference, e.g., `sample_invoice.png`.  
 - (Optional) A CUDA‑enabled GPU and the appropriate drivers if you want **GPU acceleration**.

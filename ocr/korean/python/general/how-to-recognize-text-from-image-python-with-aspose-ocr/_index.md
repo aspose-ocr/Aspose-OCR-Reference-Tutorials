@@ -62,7 +62,7 @@ No external scripts are required—everything is contained in the code sample be
 SDK를 다음과 같이 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **팁:** 가상 환경 내에서 설치하면 종속성을 격리할 수 있습니다.

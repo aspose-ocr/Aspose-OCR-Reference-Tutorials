@@ -48,7 +48,7 @@ url: /el/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## Προαπαιτούμενα
 
 - Python 3.8+ εγκατεστημένο  
-- Aspose OCR για Python μέσω pip (`pip install aspose-ocr`)  
+- Aspose OCR για Python μέσω pip (`pip install aspose-ocr-python-net`)  
 - Πρόσβαση στο Internet για τη λήψη του προαιρετικού μοντέλου AI  
 - Ένα δείγμα εικόνας από απόδειξη (`receipt.png`) τοποθετημένο σε γνωστό φάκελο  
 
@@ -57,7 +57,7 @@ url: /el/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## Βήμα 1: Εγκατάσταση των απαιτούμενων πακέτων
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Το πακέτο `aspose-ocr` περιέχει τόσο την κλάση `OcrEngine` όσο και τον `AsposeAI` post‑processor που θα χρησιμοποιήσουμε για να **perform OCR on image** αρχεία.

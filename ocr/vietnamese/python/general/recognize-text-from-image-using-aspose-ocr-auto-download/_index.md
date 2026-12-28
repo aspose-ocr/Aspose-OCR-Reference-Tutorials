@@ -56,7 +56,7 @@ Không cần kinh nghiệm trước về các mô hình machine‑learning; ch�
 Đầu tiên, bạn cần thư viện giao tiếp với engine OCR. Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Lệnh duy nhất này sẽ tải về các binary OCR cốt lõi **và** runtime AI inference tùy chọn. Nếu bạn đang dùng Windows, có thể cần cài đặt Visual C++ redistributable—thường đã có sẵn trên hầu hết máy developer.

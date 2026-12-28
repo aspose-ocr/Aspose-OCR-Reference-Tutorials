@@ -74,7 +74,7 @@ SDK 설치부터 장기 실행 애플리케이션에서 리소스를 해제하�
 터미널을 열고 다음을 실행합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

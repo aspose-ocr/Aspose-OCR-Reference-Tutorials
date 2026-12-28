@@ -41,7 +41,7 @@ url: /ko/python-java/general/extract-text-from-image-with-aspose-ocr-python-guid
 
 - Python 3.8 이상 설치
 - Aspose OCR for Python 라이선스(또는 무료 체험 키) – Aspose 웹사이트에서 획득 가능
-- `aspose-ocr`와 `aspose-storage` 패키지를 `pip install aspose-ocr aspose-storage` 로 설치
+- `aspose-ocr`와 `aspose-storage` 패키지를 `pip install aspose-ocr-python-java aspose-storage` 로 설치
 - 처리하려는 PNG 또는 기타 지원 이미지 파일
 
 그럼 바로 시작해 보겠습니다.

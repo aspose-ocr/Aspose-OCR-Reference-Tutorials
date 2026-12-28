@@ -45,7 +45,7 @@ Wenn Sie das bereits haben, super – los geht’s. Wenn nicht, die Installation
 Das Erste, was Sie tun müssen, ist das Aspose OCR‑Modul auf Ihren Rechner zu holen. Das Paket heißt `aspose-ocr` und Sie können es über pip installieren:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), damit Ihre Abhängigkeiten ordentlich bleiben.

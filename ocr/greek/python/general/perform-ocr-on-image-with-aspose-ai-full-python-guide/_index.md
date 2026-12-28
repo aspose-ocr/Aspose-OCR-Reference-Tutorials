@@ -73,7 +73,7 @@ url: /el/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 - Python 3.8 ή νεότερη (ο κώδικας χρησιμοποιεί type hints αλλά είναι προαιρετικά).  
 - Πακέτα `aspose-ocr` και `aspose-ai` εγκατεστημένα μέσω `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Μια δείγμα εικόνας (PNG, JPG ή TIFF) τοποθετημένη κάπου που μπορείτε να αναφέρετε, π.χ., `sample_invoice.png`.  
 - (Προαιρετικό) Ένα GPU με υποστήριξη CUDA και οι κατάλληλοι οδηγοί αν θέλετε **GPU acceleration**.

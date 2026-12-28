@@ -39,7 +39,7 @@ url: /hi/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * Python 3.9+ स्थापित हो (कोड 3.8 पर भी काम करता है, लेकिन 3.9+ आपको नवीनतम टाइपिंग फीचर देता है)।
 * एक आधुनिक OCR लाइब्रेरी—यहाँ हम **Aspose.OCR for Python via .NET** का उपयोग करते हैं, जो मूल स्निपेट में दिखाए गए `OcrEngine` क्लास को एक्सपोज़ करता है।  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * स्कैन किए हुए पेजों की एक फ़ोल्डर (`page1.png`, `page2.png`, …)। जो भी Pillow खोल सकता है, वह काम करेगा, इसलिए PDFs, TIFFs, या BMPs भी ठीक हैं।
 * थोड़ी सी जिज्ञासा—यदि आपने पहले कभी image‑to‑text ऑटोमेट नहीं किया है, तो आप देखेंगे कि बैच OCR क्यों एक गेम‑चेंजर है।

@@ -48,7 +48,7 @@ Chúng ta sẽ đi qua từng bước, từ cài đặt SDK đến giải phóng
 Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 
 - Python 3.8+ được cài đặt  
-- Aspose OCR for Python qua pip (`pip install aspose-ocr`)  
+- Aspose OCR for Python qua pip (`pip install aspose-ocr-python-net`)  
 - Kết nối Internet để tải mô hình AI tùy chọn  
 - Một hình ảnh biên lai mẫu (`receipt.png`) đặt trong thư mục đã biết  
 
@@ -57,7 +57,7 @@ Không cần dịch vụ bên ngoài nào khác; mã chạy cục bộ và sử 
 ## Bước 1: Cài đặt các gói cần thiết
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Gói `aspose-ocr` chứa cả lớp `OcrEngine` và bộ xử lý hậu‑xử lý `AsposeAI` mà chúng ta sẽ dùng để **thực hiện OCR trên hình ảnh**.

@@ -47,7 +47,7 @@ In this tutorial you’ll discover:
 우선 먼저: `aspose-ocr` 패키지가 필요합니다. PyPI에 호스팅되어 있으므로 간단한 `pip` 설치만으로 해결됩니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하여 의존성을 격리하세요. 이렇게 하면 동시에 진행 중인 다른 프로젝트와의 버전 충돌을 방지할 수 있습니다.

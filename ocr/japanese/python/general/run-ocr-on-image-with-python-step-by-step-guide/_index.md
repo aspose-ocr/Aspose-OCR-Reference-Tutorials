@@ -51,7 +51,7 @@ url: /ja/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 必要なライブラリは pip でインストールできます。
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **プロのコツ:** 依存関係を分離するために仮想環境 (`python -m venv .venv`) を使用しましょう。

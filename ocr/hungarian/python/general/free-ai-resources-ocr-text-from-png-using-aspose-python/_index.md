@@ -33,7 +33,7 @@ Mindent lefedünk, ami szükséges: a szükséges csomagok, lépés‑ről‑lé
 ## Amire szükséged lesz
 
 - **Python 3.9+** – a kód típusjelöléseket használ, de korábbi 3.x verziókon is működik.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – a fő OCR motor.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – a fő OCR motor.  
 - **Internetkapcsolat** az első futtatáskor – a modell a Hugging Face‑ről töltődik le.  
 - **GPU** (opcionális) – beállítjuk a `gpu_layers=20`‑at, hogy a modell gyorsabban fusson, ha van CUDA.
 

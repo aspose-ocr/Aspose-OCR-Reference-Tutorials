@@ -45,7 +45,7 @@ Eğer bunlar zaten elinizdeyse harika—başlayalım. Yoksa paketi kurmak çok k
 İlk yapmanız gereken Aspose OCR modülünü makinenize getirmek. Paketin adı `aspose-ocr` ve pip ile kurulabilir:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **İpucu:** Bağımlılıklarınızı düzenli tutmak için bir sanal ortam (`python -m venv venv`) kullanın.

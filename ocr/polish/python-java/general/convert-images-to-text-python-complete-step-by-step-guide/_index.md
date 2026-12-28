@@ -93,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR jest biblioteką komercyjną, ale dostarcza darmowe koło w stylu NuGet, które możesz pobrać z PyPI. Uruchom następujące polecenie w aktywowanym środowisku wirtualnym:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jeśli napotkasz błąd uprawnień, dodaj flagę `--user` lub uruchom polecenie z `sudo` (tylko Linux/macOS). Po instalacji powinieneś zobaczyć coś podobnego:

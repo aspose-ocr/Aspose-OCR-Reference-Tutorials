@@ -37,7 +37,7 @@ url: /zh/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * 已安装 Python 3.9+（代码在 3.8 也能运行，但 3.9+ 提供最新的类型特性）。
 * 一个现代的 OCR 库——这里我们使用 **Aspose.OCR for Python via .NET**，它公开了原始代码片段中展示的 `OcrEngine` 类。  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * 一个包含扫描页的文件夹（`page1.png`、`page2.png`，…）。只要 Pillow 能打开的格式都可以，因此 PDF、TIFF 或 BMP 也可以。
 * 一点点好奇心——如果你从未自动化过 image‑to‑text，你即将看到批量 OCR 为什么是游戏规则的改变者。

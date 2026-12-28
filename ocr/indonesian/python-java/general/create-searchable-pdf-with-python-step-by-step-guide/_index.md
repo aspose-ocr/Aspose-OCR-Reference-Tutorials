@@ -60,14 +60,14 @@ Dalam tutorial ini kami akan membahas solusi yang bersih dan programatis yang me
 ## Apa yang Anda Butuhkan
 
 - Python 3.9+ (versi terbaru apa pun dapat digunakan)
-- `aspose-ocr` dan `aspose-pdf` packages (diinstal via `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` dan `aspose-pdf` packages (diinstal via `pip install aspose-ocr-python-java aspose-pdf`)
 - File gambar yang dipindai (`.tif`, `.png`, `.jpg`, atau bahkan halaman PDF yang hanya berupa gambar)
 - Jumlah RAM yang cukup (mesin OCR ringan; bahkan laptop dapat menangani)
 
 > **Pro tip:** Jika Anda menggunakan Windows, cara termudah untuk mendapatkan paket-paket tersebut adalah menjalankan perintah di jendela PowerShell yang dijalankan dengan hak istimewa.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Sekarang prasyarat sudah selesai, mari kita selami kode.

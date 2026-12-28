@@ -34,7 +34,7 @@ Wir decken alles ab, von der Installation der Bibliothek bis zum Anpassen von Co
 ## Was Sie benötigen
 
 - **Python 3.9+** (die neueste stabile Version funktioniert am besten)  
-- **Aspose.OCR for Python via .NET** – installieren Sie es mit `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installieren Sie es mit `pip install aspose-ocr-python-net`  
 - Ein **handgeschriebenes Bild** (JPEG/PNG), das Sie verarbeiten möchten  
 - Optional: eine virtuelle Umgebung, um Abhängigkeiten sauber zu halten  
 
@@ -52,7 +52,7 @@ Zuerst benötigen wir die OCR‑Engine selbst. Aspose bietet eine klare API, die
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -148,7 +148,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

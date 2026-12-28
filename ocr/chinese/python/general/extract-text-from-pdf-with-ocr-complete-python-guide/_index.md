@@ -46,7 +46,7 @@ url: /zh/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 在运行任何代码之前，需要先安装库。Aspose OCR 以纯 Python wheel 形式发布，只需一条 `pip` 命令即可完成。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 现在导入模块。导入语句可能看起来有点奇怪（`aspose.ocr as aocr`），但它可以保持命名空间整洁。
@@ -199,7 +199,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *我的 PDF 有密码保护怎么办？* | 调用 `ocr_engine.load_image("file.pdf", password="secret")`。引擎会在栅格化前先解密。 |
 | *能批量处理多个 PDF 吗？* | 完全可以。将 `extract_words` 调用放在遍历文件路径列表的循环中即可。 |
-| *是否需要额外安装语言包？* | 对于非英文 PDF，需要安装对应语言包（`pip install aspose-ocr‑lang‑<lang>`）。 |
+| *是否需要额外安装语言包？* | 对于非英文 PDF，需要安装对应语言包（`pip install aspose-ocr-python-net‑lang‑<lang>`）。 |
 | *如何提升低置信度分数？* | 在加载前对 PDF 页面进行预处理（提高 DPI、二值化），或启用 `ocr_engine.image_preprocessing = True`。 |
 
 ## 后续步骤 – 超越基础提取

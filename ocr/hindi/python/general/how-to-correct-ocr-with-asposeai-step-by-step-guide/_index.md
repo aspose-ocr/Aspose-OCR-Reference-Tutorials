@@ -42,7 +42,7 @@ url: /hi/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### पूर्वापेक्षाएँ
 
 - Python 3.8 या नया।  
-- `aspose-ocr` पैकेज (आप इसे `pip install aspose-ocr` से इंस्टॉल कर सकते हैं)।  
+- `aspose-ocr` पैकेज (आप इसे `pip install aspose-ocr-python-net` से इंस्टॉल कर सकते हैं)।  
 - एक मध्यम GPU (वैकल्पिक, लेकिन *set gpu layers* चरण के लिए अनुशंसित)।  
 - एक इमेज फ़ाइल (`invoice.png` उदाहरण में) जिसे आप OCR करना चाहते हैं।
 

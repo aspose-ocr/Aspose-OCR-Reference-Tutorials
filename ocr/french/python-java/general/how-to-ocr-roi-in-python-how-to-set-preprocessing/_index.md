@@ -37,7 +37,7 @@ Bonne nouvelle ? Avec Aspose OCR, vous pouvez indiquer au moteur **où cherc
 ## Ce dont vous aurez besoin
 
 - **Python 3.8+** (le code fonctionne avec n’importe quelle version récente)  
-- **Aspose OCR for Python via .NET** – installez-le avec `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – installez-le avec `pip install aspose-ocr-python-java`  
 - Une image d’exemple (par ex., `invoice.png`) placée dans un dossier que vous pouvez référencer  
 - Une connaissance de base des fonctions Python et de la syntaxe orientée objet  
 

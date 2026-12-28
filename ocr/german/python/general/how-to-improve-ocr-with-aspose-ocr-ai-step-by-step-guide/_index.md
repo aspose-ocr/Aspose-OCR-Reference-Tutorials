@@ -42,7 +42,7 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch ein praxisnahes Beispie
 **Voraussetzungen** – Sie benötigen Python 3.8+ und eine aktive Aspose OCR‑Lizenz (oder eine kostenlose Testversion). Installieren Sie das Paket mit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Das war’s. Lassen Sie uns loslegen.

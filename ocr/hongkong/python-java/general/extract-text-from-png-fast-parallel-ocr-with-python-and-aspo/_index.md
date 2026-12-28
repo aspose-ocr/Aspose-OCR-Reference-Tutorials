@@ -45,7 +45,7 @@ url: /zh-hant/python-java/general/extract-text-from-png-fast-parallel-ocr-with-p
 你可以使用以下指令安裝 Aspose 函式庫：
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **小技巧：** 定期更新套件（`pip list --outdated`）以獲得最新的效能改進。

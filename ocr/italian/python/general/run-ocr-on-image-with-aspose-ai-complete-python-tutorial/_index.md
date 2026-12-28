@@ -58,7 +58,7 @@ Tutto qui—nessun motore OCR pesante, nessuna chiamata a servizi cloud esterni,
 Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Il pacchetto scarica il motore OCR core più lo spazio dei nomi leggero `aspose.ocr` che utilizzeremo durante tutto il tutorial.

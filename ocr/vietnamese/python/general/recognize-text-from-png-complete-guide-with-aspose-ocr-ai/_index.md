@@ -94,7 +94,7 @@ Nếu bạn đã có những thứ này, tuyệt vời — bạn đã sẵn sàn
 Đầu tiên, lấy các thư viện từ PyPI. Lệnh dưới đây sẽ tải cả engine OCR và trợ giúp AI trong một lần.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* Sử dụng môi trường ảo (`python -m venv .venv`) để các gói được cô lập khỏi cài đặt Python toàn cục của bạn.

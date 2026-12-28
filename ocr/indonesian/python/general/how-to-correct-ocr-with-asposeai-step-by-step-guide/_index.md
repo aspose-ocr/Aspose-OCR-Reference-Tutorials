@@ -42,7 +42,7 @@ Dalam panduan ini kami akan membahas semua yang perlu Anda ketahui untuk **how t
 ### Prasyarat
 
 - Python 3.8 atau lebih baru.  
-- Paket `aspose-ocr` (Anda dapat menginstalnya via `pip install aspose-ocr`).  
+- Paket `aspose-ocr` (Anda dapat menginstalnya via `pip install aspose-ocr-python-net`).  
 - GPU yang cukup (opsional, namun disarankan untuk langkah *set gpu layers*).  
 - File gambar (`invoice.png` pada contoh) yang ingin Anda OCR.
 

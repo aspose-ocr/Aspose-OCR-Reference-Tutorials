@@ -38,7 +38,7 @@ Alla fine di questa guida sarai in grado di **riconoscere testo da immagini di f
 ## Di cosa avrai bisogno
 
 - Python 3.9 o versioni successive (il codice usa type hints ma funziona anche su versioni 3.x precedenti)
-- Pacchetti `aspose-ocr` e `aspose-ai` (installali con `pip install aspose-ocr aspose-ai`)
+- Pacchetti `aspose-ocr` e `aspose-ai` (installali con `pip install aspose-ocr-python-net aspose-ai`)
 - Una GPU abilitata CUDA è opzionale; lo script tornerà alla CPU se non ne trova una.
 - Un'immagine di esempio, ad es. `sample_invoice.png`, posizionata in una cartella a cui puoi fare riferimento.
 

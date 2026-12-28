@@ -57,7 +57,7 @@ Ebben a tutorialban egy gyakorlati példán keresztül mutatjuk be, hogyan **sz�
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód bármely friss verzión működik)
-- **Aspose.OCR for Python via Java** csomag – telepítsd a `pip install aspose-ocr` paranccsal
+- **Aspose.OCR for Python via Java** csomag – telepítsd a `pip install aspose-ocr-python-java` paranccsal
 - Egy képfájl (pl. `mixed_script.png`), amely a kinyerni kívánt szöveget tartalmazza
 - Egy egyszerű IDE vagy szerkesztő – VS Code, PyCharm vagy akár egy egyszerű szövegszerkesztő is megfelel
 
@@ -69,7 +69,7 @@ Először is telepítsük a könyvtárat, majd importáljuk a szükséges osztá
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

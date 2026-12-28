@@ -46,7 +46,7 @@ V tomto tutoriálu projdeme praktickým příkladem pomocí balíčku Aspose.OCR
 Než budeme moci **spustit OCR na PNG**, musí být knihovna nainstalována ve vašem systému.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolované. Zabrání to konfliktům verzí, pokud pracujete na více projektech.

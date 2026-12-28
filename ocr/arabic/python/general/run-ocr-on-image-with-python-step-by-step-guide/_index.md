@@ -52,7 +52,7 @@ url: /ar/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 يمكنك تثبيت المكتبات المطلوبة باستخدام pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv .venv`) لعزل الاعتمادات.

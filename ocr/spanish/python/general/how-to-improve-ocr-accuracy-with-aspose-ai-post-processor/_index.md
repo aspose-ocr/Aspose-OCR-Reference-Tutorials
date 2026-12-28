@@ -66,7 +66,7 @@ Primero, crea un entorno virtual e instala los paquetes requeridos:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 El paquete `aspose-ocr` realiza el reconocimiento de caracteres inicial, mientras que `aspose-ai` proporciona el motor de post‑procesamiento que **mejora la precisión del OCR** y produce **salida estructurada del OCR**.

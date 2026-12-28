@@ -54,7 +54,7 @@ PDFのテキストを **extract pdf text OCR** したいと思ったことはあ
 コードを実行する前に、Aspose.OCR パッケージを入手する必要があります。PyPI で配布されているので、pip コマンド一つで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、まず仮想環境を有効化して依存関係を分離してください。
@@ -149,7 +149,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

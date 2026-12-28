@@ -54,7 +54,7 @@ Vytvořením vlákna pro každý soubor necháme operační systém naplánovat 
 Nejprve—dostaňme OCR knihovnu na váš systém.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Tento jediný řádek stáhne nejnovější binárky Aspose OCR a jeho Pythonové vazby. Pokud narazíte na chybu oprávnění, zkuste přidat `--user` nebo použít virtuální prostředí.

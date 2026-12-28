@@ -33,7 +33,7 @@ Probereme vše od instalace knihovny až po ladění prahových hodnot důvěry 
 ## Co budete potřebovat
 
 - **Python 3.9+** (nejnovější stabilní verze funguje nejlépe)  
-- **Aspose.OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr-python-net`  
 - **Obrázek s ručním písmem** (JPEG/PNG), který chcete zpracovat  
 - Volitelné: virtuální prostředí pro udržení závislostí v pořádku  
 
@@ -51,7 +51,7 @@ Nejprve potřebujeme samotný OCR engine. Aspose poskytuje čisté API, které o
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -147,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

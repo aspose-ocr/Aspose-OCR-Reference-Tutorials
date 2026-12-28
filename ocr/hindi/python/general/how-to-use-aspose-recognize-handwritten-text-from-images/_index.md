@@ -34,7 +34,7 @@ url: /hi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 या नया (कोड f‑strings का उपयोग करता है, इसलिए पुराने संस्करण काम नहीं करेंगे)
 - एक सक्रिय Aspose OCR लाइसेंस या अस्थायी इवैल्यूएशन की (Handwritten पैकेज एक अलग ऐड‑ऑन है)
-- `aspose-ocr` पैकेज `pip install aspose-ocr` के माध्यम से स्थापित किया गया
+- `aspose-ocr` पैकेज `pip install aspose-ocr-python-net` के माध्यम से स्थापित किया गया
 - एक सैंपल इमेज (`meeting.jpg`) जिसमें स्पष्ट हस्तलिखित नोट्स हों
 
 यदि इनमें से कोई भी चीज़ अपरिचित लगती है, तो घबराएँ नहीं—पैकेज स्थापित करना और ट्रायल की प्राप्त करना केवल एक मिनट लेता है।
@@ -47,7 +47,7 @@ url: /hi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

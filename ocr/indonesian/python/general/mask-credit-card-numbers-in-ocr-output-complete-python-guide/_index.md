@@ -39,7 +39,7 @@ Dalam tutorial ini kami akan membahas skenario dunia nyata: menjalankan OCR pada
 - Cara memperluas pola untuk berbagai format kartu atau nomor internasional.
 - Output yang diharapkan dan cara memverifikasi bahwa penyamaran berhasil.
 
-> **Prasyarat** – Anda harus memiliki lingkungan Python 3 yang berfungsi, paket Aspose.AI for OCR terpasang (`pip install aspose-ocr`), dan contoh gambar (misalnya `receipt.png`) yang berisi nomor kartu kredit. Tidak ada layanan eksternal lain yang diperlukan.
+> **Prasyarat** – Anda harus memiliki lingkungan Python 3 yang berfungsi, paket Aspose.AI for OCR terpasang (`pip install aspose-ocr-python-net`), dan contoh gambar (misalnya `receipt.png`) yang berisi nomor kartu kredit. Tidak ada layanan eksternal lain yang diperlukan.
 
 ---
 

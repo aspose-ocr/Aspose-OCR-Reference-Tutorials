@@ -50,7 +50,7 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua một ví d
 Bạn có thể cài đặt thư viện Aspose OCR bằng pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong môi trường ảo, hãy kích hoạt nó trước (`python -m venv venv && source venv/bin/activate`) để tránh làm bẩn các site‑packages toàn cục của bạn.

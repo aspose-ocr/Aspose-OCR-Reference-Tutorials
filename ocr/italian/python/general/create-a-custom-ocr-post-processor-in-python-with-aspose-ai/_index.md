@@ -50,7 +50,7 @@ Una tipica pipeline OCR restituisce testo grezzo che spesso richiede pulizia—c
 Prima di scrivere qualsiasi codice, installa il pacchetto ufficiale Aspose OCR AI da PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Inizializza l'istanza AsposeAI

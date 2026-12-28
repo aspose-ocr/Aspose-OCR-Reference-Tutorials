@@ -92,7 +92,7 @@ url: /zh-hant/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-
 使用以下指令安裝函式庫：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

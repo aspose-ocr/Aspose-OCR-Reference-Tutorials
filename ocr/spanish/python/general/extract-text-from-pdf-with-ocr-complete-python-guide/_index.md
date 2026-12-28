@@ -46,7 +46,7 @@ Los requisitos previos son mínimos: Python 3.8+, una biblioteca Aspose OCR 
 Antes de que se ejecute cualquier código necesitas la biblioteca. Aspose OCR se distribuye como una rueda (wheel) pura de Python, por lo que un solo comando `pip` hace el trabajo.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ahora importa el módulo. La línea de importación puede parecer extraña (`aspose.ocr as aocr`) pero mantiene el espacio de nombres ordenado.
@@ -199,7 +199,7 @@ Ejecutar este script imprime una palabra de ejemplo con su confianza y el recuen
 |----------|----------|
 | *¿Qué pasa si mi PDF está protegido con contraseña?* | Llama a `ocr_engine.load_image("file.pdf", password="secret")`. El motor descifrará antes de rasterizar. |
 | *¿Puedo procesar varios PDFs en lote?* | Por supuesto. Envuelve la llamada `extract_words` en un bucle sobre una lista de rutas de archivo. |
-| *¿Necesito instalar paquetes de idioma adicionales?* | Para PDFs que no sean en inglés, instala el paquete de idioma correspondiente (`pip install aspose-ocr‑lang‑<lang>`). |
+| *¿Necesito instalar paquetes de idioma adicionales?* | Para PDFs que no sean en inglés, instala el paquete de idioma correspondiente (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *¿Cómo mejorar puntuaciones de baja confianza?* | Preprocesa las páginas del PDF (aumenta DPI, aplica binarización) antes de cargar, o habilita `ocr_engine.image_preprocessing = True`. |
 
 ## Próximos pasos – Más allá de la extracción básica

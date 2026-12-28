@@ -94,7 +94,7 @@ I slutet har du ett robust mönster som du kan återanvända för fakturor, kvit
 Installera biblioteken med:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

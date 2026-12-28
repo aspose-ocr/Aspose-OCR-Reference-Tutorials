@@ -56,7 +56,7 @@ Po zakończeniu będziesz mógł wkleić ten kod do dowolnego projektu, który w
 Najpierw dodaj bibliotekę do swojego środowiska. Oficjalny pakiet to `aspose-ocr`. Uruchom to raz:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jeśli używasz wirtualnego środowiska (bardzo zalecane), aktywuj je przed instalacją. Dzięki temu pakiet nie będzie kolidował z innymi projektami.

@@ -53,7 +53,7 @@ url: /ar/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Aspose OCR للبايثون موزع عبر PyPI. قم بتثبيته مع `torch` (المطلوب لنموذج AI) باستخدام pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 ستختار حزمة `torch` تلقائيًا نسخة CPU‑only، مما يتوافق مع إعدادنا `gpu_layers=0`. لا حاجة إلى برنامج تشغيل GPU، مما يجعل الإعداد خفيفًا ومتوافقًا تمامًا مع **free AI resources**.

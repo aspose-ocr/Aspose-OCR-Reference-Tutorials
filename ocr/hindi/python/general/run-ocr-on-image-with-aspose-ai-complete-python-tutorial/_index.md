@@ -57,7 +57,7 @@ url: /hi/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 पैकेज कोर OCR इंजन के साथ हल्का `aspose.ocr` नेमस्पेस भी लाता है जिसे हम पूरे ट्यूटोरियल में उपयोग करेंगे।

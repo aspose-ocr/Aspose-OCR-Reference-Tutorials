@@ -47,7 +47,7 @@ Provedeme vás každým krokem, od instalace SDK až po uvolnění prostředků,
 Než začnete, ujistěte se, že máte:
 
 - Python 3.8+ nainstalovaný  
-- Aspose OCR pro Python prostřednictvím pip (`pip install aspose-ocr`)  
+- Aspose OCR pro Python prostřednictvím pip (`pip install aspose-ocr-python-net`)  
 - Přístup k internetu pro volitelné stažení AI modelu  
 - Ukázkový obrázek účtenky (`receipt.png`) umístěný v známém adresáři  
 
@@ -56,7 +56,7 @@ Než začnete, ujistěte se, že máte:
 ## Krok 1: Instalace požadovaných balíčků
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Balíček `aspose-ocr` obsahuje jak třídu `OcrEngine`, tak post‑processor `AsposeAI`, které použijeme k **provádění OCR na obrázku**.

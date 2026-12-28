@@ -71,7 +71,7 @@ url: /zh/python/general/import-aspose-ocr-library-in-python-complete-guide/
 首先需要获取实际的 Python 包。如果尚未安装，请运行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 安装完成后，导入非常直接：

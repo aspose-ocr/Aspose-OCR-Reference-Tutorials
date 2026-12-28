@@ -44,7 +44,7 @@ url: /th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ ติดตั้งแล้ว  
-- Aspose OCR สำหรับ Python ผ่าน pip (`pip install aspose-ocr`)  
+- Aspose OCR สำหรับ Python ผ่าน pip (`pip install aspose-ocr-python-net`)  
 - การเข้าถึงอินเทอร์เน็ตสำหรับการดาวน์โหลดโมเดล AI ที่เป็นตัวเลือก  
 - ภาพใบเสร็จตัวอย่าง (`receipt.png`) วางไว้ในไดเรกทอรีที่รู้จัก  
 
@@ -53,7 +53,7 @@ url: /th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจที่จำเป็น
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 แพคเกจ `aspose-ocr` มีทั้งคลาส `OcrEngine` และ `AsposeAI` post‑processor ที่เราจะใช้เพื่อ **perform OCR on image** ไฟล์

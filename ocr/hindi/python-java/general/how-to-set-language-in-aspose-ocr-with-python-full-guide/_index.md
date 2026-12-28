@@ -72,7 +72,7 @@ Python का उपयोग करके Aspose OCR में भाषा स
 सबसे पहले, आपको अपने मशीन पर लाइब्रेरी चाहिए। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 यदि आपके पास लाइसेंस है, तो `Aspose.OCR.Java.lic` (हां, Java लाइसेंस Python के लिए भी काम करता है) को सुरक्षित जगह पर रखें और इस तरह लोड करें:

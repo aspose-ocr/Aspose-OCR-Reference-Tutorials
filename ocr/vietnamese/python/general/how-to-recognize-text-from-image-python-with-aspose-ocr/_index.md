@@ -65,7 +65,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Cài đặt SDK bằng:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Mẹo chuyên nghiệp:** Chạy lệnh cài đặt trong môi trường ảo để giữ các phụ thuộc riêng biệt.

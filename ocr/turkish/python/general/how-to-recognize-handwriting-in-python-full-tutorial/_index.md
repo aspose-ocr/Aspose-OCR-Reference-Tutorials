@@ -33,7 +33,7 @@ Kütüphanenin kurulumu, dağınık el yazısı scriptleri için güven skorlar�
 ## Gerekenler
 
 - **Python 3.9+** (en yeni kararlı sürüm en iyisidir)  
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` ile kurun  
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-net` ile kurun  
 - İşlemek istediğiniz bir **el yazısı görüntüsü** (JPEG/PNG)  
 - İsteğe bağlı: Bağımlılıkları düzenli tutmak için bir sanal ortam  
 
@@ -51,7 +51,7 @@ Bu öğelere sahipseniz, başlayalım.
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -147,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

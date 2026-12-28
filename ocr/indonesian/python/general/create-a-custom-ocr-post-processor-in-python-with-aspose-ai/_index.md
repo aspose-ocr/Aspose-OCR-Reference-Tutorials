@@ -50,7 +50,7 @@ Pipeline OCR tipikal mengembalikan teks mentah yang sering memerlukan pembersiha
 Sebelum menulis kode apa pun, instal paket resmi Aspose OCR AI dari PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Inisialisasi instance AsposeAI

@@ -31,7 +31,7 @@ url: /ar/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ## ما الذي ستحتاجه
 
 - Python 3.8+ (الكود يستخدم f‑strings، لذا الإصدارات الأقدم لن تعمل)
-- حزمة `aspose-ocr` (تثبيت عبر `pip install aspose-ocr`)
+- حزمة `aspose-ocr` (تثبيت عبر `pip install aspose-ocr-python-net`)
 - اتصال بالإنترنت لتنزيل النموذج للمرة الأولى  
 - مجلد يحتوي على مسحات صور (`.png`، `.jpg` أو `.tif`)
 

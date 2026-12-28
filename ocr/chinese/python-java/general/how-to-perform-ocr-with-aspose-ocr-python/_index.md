@@ -76,7 +76,7 @@ url: /zh/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | 要求 | 为什么重要 |
 |------|------------|
 | Python 3.8+ | Aspose OCR 的 wheel 包针对现代解释器 |
-| `aspose-ocr` 包（`pip install aspose-ocr`） | 执行核心 OCR 功能的库 |
+| `aspose-ocr` 包（`pip install aspose-ocr-python-java`） | 执行核心 OCR 功能的库 |
 | 示例图像（例如 `receipt.tif`） | 需要提供给引擎的输入 |
 | 基础 `json` 知识 | 我们将把 OCR 输出解析为 Python dict |
 

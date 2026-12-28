@@ -92,7 +92,7 @@ url: /ru/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 Сначала получим библиотеки из PyPI. Команда ниже скачивает и OCR‑движок, и вспомогательный AI‑компонент за один раз.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* Используйте виртуальное окружение (`python -m venv .venv`), чтобы пакеты оставались изолированными от глобальной установки Python.

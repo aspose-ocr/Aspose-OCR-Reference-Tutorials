@@ -64,7 +64,7 @@ Dalam tutorial ini kami akan membahas seluruh proses—dari menginstal pustaka A
 - Paket Aspose OCR yang diinstal melalui `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - File gambar yang ingin Anda proses—misalnya gunakan `sample-multi-lang.png` sebagai demo.

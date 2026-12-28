@@ -46,7 +46,7 @@ PNG 파일에 **OCR을 실행**해야 하는데 어떤 라이브러리를 사용
 **PNG에서 OCR 실행**하기 전에 라이브러리를 시스템에 설치해야 합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **프로 팁:** 가상 환경(`python -m venv venv`)을 사용하면 의존성을 격리할 수 있습니다. 여러 프로젝트를 동시에 다룰 때 버전 충돌을 방지해 줍니다.

@@ -49,7 +49,7 @@ pipeline OCR ปกติจะคืนค่าข้อความดิบ�
 ก่อนเขียนโค้ดใด ๆ ให้ติดตั้งแพคเกจ Aspose OCR AI อย่างเป็นทางการจาก PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 แพคเกจนี้รวมคลาส `AsposeAI` ซึ่งจัดการโมเดลและให้ hook สำหรับการ post‑processing แบบกำหนดเอง

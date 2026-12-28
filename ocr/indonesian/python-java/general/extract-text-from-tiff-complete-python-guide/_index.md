@@ -49,7 +49,7 @@ Pada akhir tutorial, Anda akan memiliki skrip siap‑jalankan yang mengubah TIFF
 Hal pertama yang harus dilakukan: Anda memerlukan paket `aspose-ocr`. Paket ini tersedia di PyPI, jadi cukup dengan perintah `pip` saja.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) untuk menjaga ketergantungan tetap terisolasi. Ini mencegah bentrok versi dengan proyek lain yang mungkin sedang Anda kerjakan.

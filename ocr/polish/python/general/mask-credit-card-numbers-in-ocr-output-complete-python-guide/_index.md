@@ -40,7 +40,7 @@ W tym tutorialu przejdziemy przez realistyczny scenariusz: uruchomienie OCR na o
 - Sposoby rozszerzenia wzorca dla wielu formatów kart lub numerów międzynarodowych.
 - Oczekiwany wynik i jak zweryfikować, że maskowanie zadziałało.
 
-> **Prerequisites** – Powinieneś mieć działające środowisko Python 3, zainstalowany pakiet Aspose.AI for OCR (`pip install aspose-ocr`) oraz przykładowy obraz (np. `receipt.png`) zawierający numer karty kredytowej. Nie są wymagane żadne inne usługi zewnętrzne.
+> **Prerequisites** – Powinieneś mieć działające środowisko Python 3, zainstalowany pakiet Aspose.AI for OCR (`pip install aspose-ocr-python-net`) oraz przykładowy obraz (np. `receipt.png`) zawierający numer karty kredytowej. Nie są wymagane żadne inne usługi zewnętrzne.
 
 ---
 

@@ -41,7 +41,7 @@ url: /ja/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * `aspose-ocr` パッケージが pip でインストールされていること：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 仮想環境を使用している場合（強く推奨）、まずそれをアクティブにしてください。これにより依存関係が整理され、バージョン衝突を防げます。

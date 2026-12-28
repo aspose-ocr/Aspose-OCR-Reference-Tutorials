@@ -45,7 +45,7 @@ Không có dịch vụ bên ngoài, không có phép màu ẩn—chỉ Python th
 ## Yêu cầu trước  
 
 * Python 3.8 hoặc mới hơn.  
-* Gói `aspose-ocr` – cài đặt bằng `pip install aspose-ocr`.  
+* Gói `aspose-ocr` – cài đặt bằng `pip install aspose-ocr-python-java`.  
 * Một file PDF đã quét (hoặc PDF chỉ chứa hình ảnh).  
 * Kiến thức cơ bản về lập trình Python.  
 

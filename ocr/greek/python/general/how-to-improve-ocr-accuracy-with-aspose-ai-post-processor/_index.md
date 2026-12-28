@@ -70,7 +70,7 @@ url: /el/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processo
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Το πακέτο `aspose-ocr` εκτελεί την αρχική αναγνώριση χαρακτήρων, ενώ το `aspose-ai` παρέχει τη μηχανή μετά‑επεξεργασίας που **βελτιώνει την ακρίβεια OCR** και παράγει **δομημένη έξοδο OCR**.

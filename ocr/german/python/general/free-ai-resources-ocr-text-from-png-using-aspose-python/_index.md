@@ -33,7 +33,7 @@ Wir behandeln alles, was Sie wissen müssen: die erforderlichen Pakete, Schritt�
 ## Was Sie benötigen
 
 - **Python 3.9+** – der Code verwendet Typ‑Hints, funktioniert aber auch mit früheren 3.x‑Versionen.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – die Kern‑OCR‑Engine.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – die Kern‑OCR‑Engine.  
 - **Internet access** beim ersten Ausführen des Skripts – es lädt das Modell von Hugging Face herunter.  
 - Eine **GPU** (optional) – wir setzen `gpu_layers=20`, damit das Modell schneller läuft, wenn Sie CUDA haben.
 

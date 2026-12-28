@@ -74,7 +74,7 @@ SDK のインストールから長時間稼働するアプリでのリソース�
 ターミナルを開いて次を実行します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

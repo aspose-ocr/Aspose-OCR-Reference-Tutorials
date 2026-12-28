@@ -42,7 +42,7 @@ In questa guida percorreremo un esempio pratico che mostra **come migliorare l'o
 **Prerequisiti** – Hai bisogno di Python 3.8+ e di una licenza attiva Aspose OCR (o di una prova gratuita). Installa il pacchetto con:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Tutto qui. Immergiamoci.

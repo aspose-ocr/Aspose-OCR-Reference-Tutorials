@@ -47,7 +47,7 @@ Na konci budete mít připravený skript, který převádí jakýkoli TIFF na pr
 Nejprve potřebujete balíček `aspose-ocr`. Je dostupný na PyPI, takže stačí jednoduchý `pip` install.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolované. Zabrání to konfliktům verzí s ostatními projekty, které můžete mít.

@@ -55,7 +55,7 @@ Creando un thread per ogni file, lasciamo al sistema operativo di programmare qu
 First things first—let’s get the OCR library onto your system.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Quella singola riga scarica gli ultimi binari di Aspose OCR e i relativi binding Python. Se incontri un errore di permessi, prova ad aggiungere `--user` o a usare un ambiente virtuale.

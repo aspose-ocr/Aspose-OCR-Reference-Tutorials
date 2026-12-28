@@ -70,7 +70,7 @@ url: /zh-hant/python-java/general/how-to-set-language-in-aspose-ocr-with-python-
 首先，您需要在機器上安裝此程式庫。開啟終端機並執行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 如果您已有授權檔，請將 `Aspose.OCR.Java.lic`（是的，Java 授權同樣適用於 Python）放在安全的位置，然後這樣載入：

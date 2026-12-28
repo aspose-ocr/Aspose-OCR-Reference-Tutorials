@@ -33,7 +33,7 @@ A útmutató végére egy futtatható szkriptet kapsz, amely beolvassa a beolvas
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a legújabb stabil kiadás működik a legjobban)
-- **Aspose.OCR for Python via .NET** – telepítés: `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – telepítés: `pip install aspose-ocr-python-java`
 - A **license file** (`Aspose.OCR.Java.lic`), ha megvásároltad (az ingyenes próba a teszteléshez megfelelő)
 - Egy kép, amelyet feldolgozni szeretnél (pl. `skewed_scanned_doc.jpg`)
 

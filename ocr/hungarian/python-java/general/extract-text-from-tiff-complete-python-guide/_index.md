@@ -49,7 +49,7 @@ A végére egy kész‑futó szkriptet kapsz, amely bármely TIFF‑et egyszerű
 Először is szükséged van az `aspose-ocr` csomagra. A PyPI‑n elérhető, így egy egyszerű `pip` install megoldja.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak maradjanak. Ez megakadályozza a verzióütközéseket más, esetleg párhuzamosan futó projektekkel.

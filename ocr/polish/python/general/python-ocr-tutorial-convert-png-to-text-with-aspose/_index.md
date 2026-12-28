@@ -78,7 +78,7 @@ Nie potrzebujesz osobnego silnika OCR ani zewnętrznych binarek — Aspose OCR z
 Pierwszy krok to dodanie biblioteki do swojego środowiska. Aspose udostępnia czysty pakiet Python, który można zainstalować za pomocą pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Wskazówka:** Użyj wirtualnego środowiska (`python -m venv venv`), aby utrzymać zależności odizolowane od innych projektów.
@@ -206,7 +206,7 @@ Połączenie wszystkich kroków daje samodzielny program, który możesz skopiow
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 

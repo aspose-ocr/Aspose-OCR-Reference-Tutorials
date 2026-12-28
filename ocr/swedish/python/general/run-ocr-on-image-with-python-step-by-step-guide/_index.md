@@ -50,7 +50,7 @@ Att bearbeta skannade dokument, kvitton eller skärmbilder ger ofta brusig text.
 Du kan installera de nödvändiga biblioteken med pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Proffstips:** Använd en virtuell miljö (`python -m venv .venv`) för att hålla beroenden isolerade.

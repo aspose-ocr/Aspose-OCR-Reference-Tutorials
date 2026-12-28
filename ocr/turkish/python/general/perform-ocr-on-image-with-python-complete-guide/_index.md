@@ -34,7 +34,7 @@ Bu öğreticide, **downloads a HuggingFace model in Python** yapan, Aspose OCR
 ## Gereksinimler
 
 - Python 3.9 ve üzeri (örnek 3.11 üzerinde test edilmiştir)  
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurulur)  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net` ile kurulur)  
 - **download HuggingFace model python** adımı için bir internet bağlantısı  
 - Hız artışı istiyorsanız CUDA uyumlu bir GPU (isteğe bağlı ancak önerilir)  
 

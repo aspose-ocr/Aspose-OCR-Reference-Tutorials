@@ -93,7 +93,7 @@ Pokud už máte vše připravené, skvělé — můžete začít. Pokud ne, n�
 Nejprve stáhněte knihovny z PyPI. Níže uvedený příkaz stáhne jak OCR engine, tak AI pomocníka najednou.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Tip:* Použijte virtuální prostředí (`python -m venv .venv`), aby balíčky zůstaly izolovány od vašeho globálního Python instalace.

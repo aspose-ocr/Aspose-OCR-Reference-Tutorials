@@ -45,7 +45,7 @@ De gids behandelt ook veelvoorkomende valkuilen, zoals ontbrekende modelbestande
 Voordat je begint, zorg dat je het volgende hebt:
 
 * Python 3.8 of nieuwer geïnstalleerd.
-* Een Aspose OCR‑licentie (of een trial‑sleutel) en het `aspose-ocr`‑pakket geïnstalleerd via `pip install aspose-ocr`.
+* Een Aspose OCR‑licentie (of een trial‑sleutel) en het `aspose-ocr`‑pakket geïnstalleerd via `pip install aspose-ocr-python-net`.
 * Toegang tot internet voor optionele model‑download van Hugging Face.
 * Een GPU met CUDA‑ondersteuning als je lagen op de GPU wilt draaien (optioneel).
 
@@ -56,7 +56,7 @@ Je hebt geen extra bibliotheken nodig voor de spell‑check stap, omdat het LLM 
 Installeer eerst de SDK en importeer vervolgens de klassen die de AI‑helper en modelconfiguratie beheren.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

@@ -42,7 +42,7 @@ Bu rehberde, **how to improve ocr** adım adım gösteren uygulamalı bir örnek
 **Prerequisites** – Python 3.8+ ve aktif bir Aspose OCR lisansına (veya ücretsiz deneme sürümüne) ihtiyacınız var. Paketi şu şekilde kurun:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Hepsi bu. Hadi başlayalım.

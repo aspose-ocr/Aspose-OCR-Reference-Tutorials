@@ -39,7 +39,7 @@ Khi kết thúc hướng dẫn này, bạn sẽ có thể **nhận dạng văn b
 ## Những gì bạn cần
 
 - Python 3.9 hoặc mới hơn (code sử dụng type hints nhưng vẫn hoạt động trên các phiên bản 3.x cũ hơn)
-- `aspose-ocr` và `aspose-ai` packages (cài đặt bằng `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` và `aspose-ai` packages (cài đặt bằng `pip install aspose-ocr-python-net aspose-ai`)
 - GPU hỗ trợ CUDA là tùy chọn; script sẽ chuyển sang CPU nếu không tìm thấy.
 - Một hình ảnh mẫu, ví dụ `sample_invoice.png`, đặt trong thư mục bạn có thể tham chiếu.
 

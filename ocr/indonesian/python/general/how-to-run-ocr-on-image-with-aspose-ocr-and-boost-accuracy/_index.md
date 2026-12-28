@@ -54,7 +54,7 @@ Tidak ada dependensi tingkat sistem tambahan yang diperlukan; SDK menangani peng
 Hal pertama yang harus Anda lakukan adalah menambahkan pustaka Aspose OCR ke lingkungan Anda. Paket ini menyertakan model AI dan post‑processor yang akan Anda perlukan nanti.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Menjalankan perintah ini menginstal `asposeocr`, yang menyediakan kelas `AsposeAI` yang digunakan untuk **mengonfigurasi model OCR** seperti pengunduhan otomatis dan eksekusi hanya CPU.

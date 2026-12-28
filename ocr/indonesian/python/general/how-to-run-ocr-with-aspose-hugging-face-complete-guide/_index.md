@@ -32,7 +32,7 @@ Kabar baik: tutorial ini menunjukkan solusi siap‑jalankan yang **menggunakan m
 ## Apa yang Anda Butuhkan
 
 - Python 3.8+ (kode menggunakan f‑strings, jadi versi yang lebih lama tidak akan cukup)
-- `aspose-ocr` package (pasang via `pip install aspose-ocr`)
+- `aspose-ocr` package (pasang via `pip install aspose-ocr-python-net`)
 - Akses internet untuk unduhan model pertama kali  
 - Folder berisi pemindaian gambar (`.png`, `.jpg`, atau `.tif`)
 

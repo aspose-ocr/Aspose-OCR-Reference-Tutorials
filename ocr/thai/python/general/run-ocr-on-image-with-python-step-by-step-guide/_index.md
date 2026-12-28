@@ -48,7 +48,7 @@ url: /th/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 * ความคุ้นเคยพื้นฐานกับฟังก์ชันของ Python และโค้ดเชิงวัตถุ
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv .venv`) เพื่อแยกการพึ่งพาออกจากกัน

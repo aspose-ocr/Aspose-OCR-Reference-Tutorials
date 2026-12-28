@@ -49,7 +49,7 @@ Ebben a bemutatóban egy teljes, azonnal futtatható megoldást mutatunk be, ame
 Az Aspose könyvtárak telepítéséhez használd:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tipp:** Tartsd naprakészen a csomagjaidat (`pip list --outdated`), hogy a legújabb teljesítményjavulásokat élvezd.

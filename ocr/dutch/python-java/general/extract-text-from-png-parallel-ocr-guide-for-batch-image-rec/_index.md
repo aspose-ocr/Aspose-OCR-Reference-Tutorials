@@ -54,7 +54,7 @@ Door voor elk bestand een thread te starten, laten we het besturingssysteem die 
 Allereerst—laten we de OCR‑bibliotheek op je systeem krijgen.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Die enkele regel haalt de nieuwste Aspose OCR‑binaries en de Python‑bindings op. Als je een permissiefout krijgt, probeer dan `--user` toe te voegen of een virtuele omgeving te gebruiken.

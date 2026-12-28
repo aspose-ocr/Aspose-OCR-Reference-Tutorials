@@ -54,7 +54,7 @@ By spawning a thread for every file, we let the operating system schedule those 
 First things first—let’s get the OCR library onto your system.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 That single line pulls the latest Aspose OCR binaries and its Python bindings. If you hit a permission error, try adding `--user` or using a virtual environment.

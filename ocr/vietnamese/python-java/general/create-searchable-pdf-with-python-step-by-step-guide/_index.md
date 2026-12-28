@@ -60,14 +60,14 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp lập trìn
 ## Những gì bạn cần
 
 - Python 3.9+ (bất kỳ phiên bản mới nào cũng hoạt động)
-- `aspose-ocr` và `aspose-pdf` packages (cài đặt bằng `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` và `aspose-pdf` packages (cài đặt bằng `pip install aspose-ocr-python-java aspose-pdf`)
 - Một tệp ảnh đã quét (`.tif`, `.png`, `.jpg`, hoặc thậm chí một trang PDF chỉ chứa hình ảnh)
 - Một lượng RAM vừa đủ (engine OCR nhẹ; ngay cả laptop cũng xử lý được)
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang dùng Windows, cách dễ nhất để lấy các gói là chạy lệnh trong cửa sổ PowerShell được nâng quyền.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Bây giờ các điều kiện tiên quyết đã được giải quyết, chúng ta hãy đi sâu vào mã.

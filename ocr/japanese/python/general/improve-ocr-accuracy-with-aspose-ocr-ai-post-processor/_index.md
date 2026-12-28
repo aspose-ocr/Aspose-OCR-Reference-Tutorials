@@ -80,7 +80,7 @@ url: /ja/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## OCR 精度向上 – フルワークフロー
 
-以下は完全に実行可能なスクリプトです。`ocr_enhance.py` という名前のファイルにコピー＆ペーストし、Aspose パッケージをインストールした後に実行してください（`pip install aspose-ocr aspose-ai`）。コードは意図的に冗長に書かれており、各行にコメントが付いているので **何を** しているかだけでなく **なぜ** それをしているのかが分かります。
+以下は完全に実行可能なスクリプトです。`ocr_enhance.py` という名前のファイルにコピー＆ペーストし、Aspose パッケージをインストールした後に実行してください（`pip install aspose-ocr-python-net aspose-ai`）。コードは意図的に冗長に書かれており、各行にコメントが付いているので **何を** しているかだけでなく **なぜ** それをしているのかが分かります。
 
 ```python
 # ocr_enhance.py

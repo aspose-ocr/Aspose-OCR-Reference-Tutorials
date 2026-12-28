@@ -45,7 +45,7 @@ Harici hizmetler yok, gizli bir sihir yok—sadece saf Python ve Aspose'un kendi
 ## Önkoşullar  
 
 * Python 3.8 ve üzeri.  
-* `aspose-ocr` paketi – `pip install aspose-ocr` ile kurun.  
+* `aspose-ocr` paketi – `pip install aspose-ocr-python-java` ile kurun.  
 * Taranmış bir PDF dosyası (veya yalnızca görüntüler içeren bir PDF).  
 * Python betikleme konusunda temel bilgi.  
 

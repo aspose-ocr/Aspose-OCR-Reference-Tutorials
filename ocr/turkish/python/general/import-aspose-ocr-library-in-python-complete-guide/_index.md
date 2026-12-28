@@ -73,7 +73,7 @@ Bu öğreticide **Aspose OCR** paketini nasıl kurup çalıştıracağınızı a
 İlk olarak gerçek Python paketine ihtiyacınız var. Henüz kurmadıysanız şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Kurulum tamamlandıktan sonra import işlemi basittir:

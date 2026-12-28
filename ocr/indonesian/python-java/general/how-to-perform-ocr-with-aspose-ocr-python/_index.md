@@ -78,7 +78,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose; cukup lingkungan Python 
 | Persyaratan | Mengapa penting |
 |-------------|-----------------|
 | Python 3.8+ | Aspose OCR’s wheels target modern interpreters |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Perpustakaan inti yang melakukan pekerjaan berat |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Perpustakaan inti yang melakukan pekerjaan berat |
 | Sebuah gambar contoh (misalnya `receipt.tif`) | Kita memerlukan sesuatu untuk dimasukkan ke mesin |
 | Pengetahuan dasar `json` | Kita akan mengurai output OCR menjadi dict Python |
 

@@ -56,7 +56,7 @@ url: /hi/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 सबसे पहले, आपको वह लाइब्रेरी चाहिए जो OCR इंजन से बात करती है। टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 यह एकल कमांड कोर OCR बाइनरी **और** वैकल्पिक AI इन्फ़रेंस रनटाइम को पुल करता है। यदि आप Windows पर हैं तो आपको Visual C++ redistributable की ज़रूरत पड़ सकती है—आमतौर पर अधिकांश डेवलपर मशीनों पर पहले से मौजूद होता है।

@@ -94,7 +94,7 @@ Na konci budete mít solidní vzor, který můžete znovu použít pro faktury, 
 Nainstalujte knihovny pomocí:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

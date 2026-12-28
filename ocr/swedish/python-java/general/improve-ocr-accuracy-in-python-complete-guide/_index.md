@@ -77,7 +77,7 @@ I den här handledningen går vi igenom ett praktiskt, end‑to‑end‑exempel 
 ### Förutsättningar
 
 - Python 3.8 eller nyare installerat på din maskin.  
-- `aspose-ocr`‑paketet (installera via `pip install aspose-ocr`).  
+- `aspose-ocr`‑paketet (installera via `pip install aspose-ocr-python-java`).  
 - En exempelbild (`technical_doc.png`) som innehåller den text du vill läsa.  
 - Grundläggande kunskap om Python — inget avancerat krävs.
 
@@ -91,7 +91,7 @@ First things first—let’s get the library into our environment and import the
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

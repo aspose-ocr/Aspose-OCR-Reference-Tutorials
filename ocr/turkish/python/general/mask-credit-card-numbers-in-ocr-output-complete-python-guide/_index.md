@@ -39,7 +39,7 @@ Bu öğreticide gerçek bir senaryoyu adım adım inceleyeceğiz: bir fiş gör�
 - Birden fazla kart formatı veya uluslararası numaralar için deseni genişletme yolları.
 - Beklenen çıktı ve maskenin doğru çalıştığını nasıl doğrulayacağınız.
 
-> **Önkoşullar** – Çalışan bir Python 3 ortamına, Aspose.AI for OCR paketinin kurulmuş olmasına (`pip install aspose-ocr`), ve içinde bir kredi kartı numarası bulunan örnek bir görüntüye (ör. `receipt.png`) sahip olmalısınız. Başka bir dış hizmete ihtiyaç yok.
+> **Önkoşullar** – Çalışan bir Python 3 ortamına, Aspose.AI for OCR paketinin kurulmuş olmasına (`pip install aspose-ocr-python-net`), ve içinde bir kredi kartı numarası bulunan örnek bir görüntüye (ör. `receipt.png`) sahip olmalısınız. Başka bir dış hizmete ihtiyaç yok.
 
 ---
 

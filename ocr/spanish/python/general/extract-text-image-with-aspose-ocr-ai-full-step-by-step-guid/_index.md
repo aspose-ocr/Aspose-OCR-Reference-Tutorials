@@ -95,7 +95,7 @@ Al final tendrás un patrón sólido que podrás reutilizar para facturas, recib
 Instala las librerías con:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

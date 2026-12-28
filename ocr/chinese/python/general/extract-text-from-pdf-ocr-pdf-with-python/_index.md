@@ -41,7 +41,7 @@ url: /zh/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 首先，从 PyPI 安装 Aspose OCR 包：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 如果你有许可证文件 (`Aspose.OCR.lic`)，请将其放在项目根目录，并按如下方式激活：

@@ -31,7 +31,7 @@ Good news: den här handledningen visar dig en färdig‑till‑körning‑lösn
 ## Vad du behöver
 
 - Python 3.8+ (koden använder f‑strings, så äldre versioner räcker inte)
-- `aspose-ocr`-paketet (installera via `pip install aspose-ocr`)
+- `aspose-ocr`-paketet (installera via `pip install aspose-ocr-python-net`)
 - Internetåtkomst för den första modellnedladdningen  
 - En mapp med bildskanningar (`.png`, `.jpg` eller `.tif`)
 

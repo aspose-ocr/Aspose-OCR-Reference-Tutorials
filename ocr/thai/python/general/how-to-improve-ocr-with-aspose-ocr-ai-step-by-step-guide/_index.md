@@ -40,7 +40,7 @@ url: /th/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **ข้อกำหนดเบื้องต้น** – คุณต้องมี Python 3.8+ และไลเซนส์ Aspose OCR ที่ใช้งานได้ (หรือทดลองฟรี) ติดตั้งแพ็กเกจด้วย:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 แค่นั้นเอง เริ่มกันเลย

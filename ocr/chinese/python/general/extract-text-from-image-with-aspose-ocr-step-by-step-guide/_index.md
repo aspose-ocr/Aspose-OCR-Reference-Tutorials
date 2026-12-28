@@ -47,7 +47,7 @@ Aspose OCR 将快速、准确的识别引擎与可选的 AI 后处理器相结�
 
 ### 步骤 1：安装 Aspose OCR 和 AI 后处理器
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

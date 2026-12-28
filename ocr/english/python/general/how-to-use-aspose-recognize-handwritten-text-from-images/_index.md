@@ -35,7 +35,7 @@ Before we dive in, make sure you have the following on your machine:
 
 - Python 3.8 or newer (the code uses f‑strings, so older versions won’t cut it)
 - An active Aspose OCR license or a temporary evaluation key (the Handwritten package is a separate add‑on)
-- The `aspose-ocr` package installed via `pip install aspose-ocr`
+- The `aspose-ocr` package installed via `pip install aspose-ocr-python-net`
 - A sample image (`meeting.jpg`) that contains clear handwritten notes
 
 If any of these sound unfamiliar, don’t panic—installing the package and obtaining a trial key takes only a minute.
@@ -48,7 +48,7 @@ First, let’s get the library onto our system and import the necessary classes.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

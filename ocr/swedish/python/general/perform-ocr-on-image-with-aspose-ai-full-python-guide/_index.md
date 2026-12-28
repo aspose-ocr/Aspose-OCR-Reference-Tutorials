@@ -71,7 +71,7 @@ Vi kommer att skapa ett litet Python‑program som:
 - Python 3.8 eller nyare (koden använder typ‑hints men de är valfria).  
 - `aspose-ocr` och `aspose-ai`‑paket installerade via `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - En exempelbild (PNG, JPG eller TIFF) placerad någonstans du kan referera till, t.ex. `sample_invoice.png`.  
 - (Valfritt) En CUDA‑aktiverad GPU och lämpliga drivrutiner om du vill ha **GPU‑acceleration**.

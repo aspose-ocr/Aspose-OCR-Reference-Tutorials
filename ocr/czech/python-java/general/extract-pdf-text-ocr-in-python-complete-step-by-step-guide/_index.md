@@ -56,7 +56,7 @@ V tomto tutoriálu projdeme **python ocr example**, který **convert pdf to text
 Než spustíte jakýkoli kód, musíte mít balíček Aspose.OCR. Je distribuován přes PyPI, takže stačí jediný příkaz pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Pokud pracujete ve virtuálním prostředí (vřele doporučeno), nejprve jej aktivujte, aby byly závislosti izolované.
@@ -151,7 +151,7 @@ Sestavením všech částí získáte kompletní, samostatný skript, který mů
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

@@ -63,7 +63,7 @@ Avant de commencer, assurez‑vous d’avoir :
 Installez le SDK avec :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Étape 1 : Effectuer une OCR sur l’image

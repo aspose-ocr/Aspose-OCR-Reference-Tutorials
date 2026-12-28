@@ -93,7 +93,7 @@ By the end you’ll have a solid pattern you can reuse for invoices, receipts, s
 Install the libraries with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

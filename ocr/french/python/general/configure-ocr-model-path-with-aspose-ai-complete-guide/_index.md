@@ -44,7 +44,7 @@ Nous parcourrons un exemple Python réel, expliquerons pourquoi chaque ligne est
 ## Ce dont vous avez besoin
 
 - Python 3.8+ (le code fonctionne sur 3.9, 3.10 et versions plus récentes)
-- Package `aspose-ocr` installé via `pip install aspose-ocr`
+- Package `aspose-ocr` installé via `pip install aspose-ocr-python-net`
 - Un dossier où vous souhaitez mettre en cache les fichiers du modèle (par ex., `./models`)
 - Optionnellement, une instance du moteur OCR (`ocr`) pouvant produire un objet de résultat brut
 - Familiarité de base avec les fonctions et les dictionnaires en Python
@@ -52,7 +52,7 @@ Nous parcourrons un exemple Python réel, expliquerons pourquoi chaque ligne est
 Si l'un de ces éléments vous est inconnu, faites une pause et installez d'abord le package — rien de compliqué, il suffit d'exécuter :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Maintenant, plongeons‑dans le vif du sujet.

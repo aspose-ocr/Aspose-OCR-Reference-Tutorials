@@ -62,7 +62,7 @@ url: /zh/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 使用以下命令安装 SDK：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **技巧提示：** 在虚拟环境中运行安装，以保持依赖隔离。

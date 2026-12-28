@@ -80,7 +80,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose; wystarczy działające środ
 | Wymaganie | Dlaczego jest ważne |
 |-----------|---------------------|
 | Python 3.8+ | Koła Aspose OCR są przeznaczone dla nowoczesnych interpreterów |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Główna biblioteka wykonująca ciężką pracę |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Główna biblioteka wykonująca ciężką pracę |
 | Przykładowy obraz (np. `receipt.tif`) | Potrzebujemy czegoś, co zostanie przekazane do silnika |
 | Podstawowa znajomość `json` | Będziemy parsować wynik OCR do słownika Pythona |
 

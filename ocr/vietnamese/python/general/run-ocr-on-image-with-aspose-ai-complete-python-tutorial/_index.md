@@ -59,7 +59,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn đã có:
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Gói này sẽ kéo về engine OCR lõi cùng với namespace nhẹ `aspose.ocr` mà chúng ta sẽ dùng suốt tutorial.

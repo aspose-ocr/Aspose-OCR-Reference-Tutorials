@@ -43,7 +43,7 @@ Než se ponoříme, ujistěte se, že máte:
 * Balíček `aspose-ocr` nainstalovaný pomocí pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej nejprve. To udržuje vaše závislosti přehledné a zabraňuje konfliktům verzí.

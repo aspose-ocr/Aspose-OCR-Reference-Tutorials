@@ -49,7 +49,7 @@ Khi kết thúc, bạn sẽ có một script sẵn sàng chạy, biến bất k�
 Đầu tiên, bạn cần gói `aspose-ocr`. Nó được lưu trữ trên PyPI, vì vậy một lệnh `pip` đơn giản là đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc riêng biệt. Điều này ngăn ngừa xung đột phiên bản với các dự án khác mà bạn có thể đang làm việc đồng thời.  

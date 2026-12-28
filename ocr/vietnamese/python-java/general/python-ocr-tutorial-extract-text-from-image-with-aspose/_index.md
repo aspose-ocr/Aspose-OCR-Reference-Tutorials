@@ -31,7 +31,7 @@ Khi hoàn thành hướng dẫn này, bạn sẽ có một script sẵn sàng ch
 ## Những gì bạn cần
 
 - Python 3.8 hoặc mới hơn (code sử dụng type hints, vì vậy phiên bản interpreter mới nhất là tốt nhất)
-- Gói `asposeocrjava` được cài đặt qua `pip install aspose-ocr`
+- Gói `asposeocrjava` được cài đặt qua `pip install aspose-ocr-python-java`
 - Một ảnh mẫu — ví dụ `receipt_noisy.jpg` chứa một hoá đơn cửa hàng điển hình
 - (Tùy chọn) Môi trường ảo để quản lý các phụ thuộc một cách gọn gàng
 
@@ -43,7 +43,7 @@ Nếu bạn đã có đầy đủ các mục trên, chúng ta có thể ngay l�
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ Dưới đây là script đầy đủ kết nối mọi thành phần. Sao chép
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

@@ -40,7 +40,7 @@ Dans ce tutoriel, nous allons parcourir un scénario réel : exécuter l’OCR
 - Des moyens d’étendre le motif pour plusieurs formats de cartes ou des numéros internationaux.
 - Le résultat attendu et comment vérifier que le masquage a fonctionné.
 
-> **Prérequis** – Vous devez disposer d’un environnement Python 3 fonctionnel, du package Aspose.AI for OCR installé (`pip install aspose-ocr`), et d’une image d’exemple (par ex., `receipt.png`) contenant un numéro de carte de crédit. Aucun autre service externe n’est requis.
+> **Prérequis** – Vous devez disposer d’un environnement Python 3 fonctionnel, du package Aspose.AI for OCR installé (`pip install aspose-ocr-python-net`), et d’une image d’exemple (par ex., `receipt.png`) contenant un numéro de carte de crédit. Aucun autre service externe n’est requis.
 
 ---
 

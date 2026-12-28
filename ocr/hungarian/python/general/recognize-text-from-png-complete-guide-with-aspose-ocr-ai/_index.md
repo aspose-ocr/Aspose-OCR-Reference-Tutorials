@@ -92,7 +92,7 @@ Ha már megvannak ezek, nagyszerű – készen állsz a kezdésre. Ha nem, az 
 Először szerezd be a könyvtárakat a PyPI‑ról. Az alábbi parancs egyszerre letölti az OCR motor és az AI segédprogramot.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tipp:* Használj virtuális környezetet (`python -m venv .venv`), hogy a csomagok elkülönüljenek a globális Python telepítésedtől.

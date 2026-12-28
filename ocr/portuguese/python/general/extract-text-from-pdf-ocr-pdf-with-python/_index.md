@@ -43,7 +43,7 @@ Neste tutorial vamos percorrer todo o fluxo de trabalho: configurar a biblioteca
 Primeiro, instale o pacote Aspose OCR a partir do PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Se você tem um arquivo de licença (`Aspose.OCR.lic`), coloque‑o na raiz do seu projeto e ative‑o assim:

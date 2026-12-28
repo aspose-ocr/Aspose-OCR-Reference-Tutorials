@@ -67,7 +67,7 @@ Nejprve vytvořte virtuální prostředí a nainstalujte požadované balíčky:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Balíček `aspose-ocr` provádí počáteční rozpoznání znaků, zatímco `aspose-ai` poskytuje post‑procesor, který **zlepšuje přesnost OCR** a vytváří **strukturovaný výstup OCR**.

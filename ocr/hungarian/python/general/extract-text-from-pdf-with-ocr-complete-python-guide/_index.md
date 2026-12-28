@@ -48,7 +48,7 @@ Miért fontos ez? Mert a bizalmi pontszámok lehetővé teszik az alacsony minő
 Mielőtt bármilyen kód futna, szükséged van a könyvtárra. Az Aspose OCR egy tiszta Python wheel-ként érkezik, így egyetlen `pip` parancs elvégzi a feladatot.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Most importáld a modult. Az import sor kissé furcsán nézhet ki (`aspose.ocr as aocr`), de így tisztán tartja a névtér struktúráját.
@@ -201,7 +201,7 @@ A szkript futtatása kiír egy minta szót a bizalmi értékével és az összes
 |----------|--------|
 | *Mi van, ha a PDF jelszóval védett?* | `ocr_engine.load_image("file.pdf", password="secret")` hívásával. A motor a rasterizálás előtt feloldja a titkosítást. |
 | *Feldolgozhatok több PDF-et egyszerre?* | Természetesen. A `extract_words` hívást egy ciklusba kell helyezni, amely egy fájlútvonalak listáján iterál. |
-| *Szükség van további nyelvi csomagok telepítésére?* | Nem‑angol PDF-ek esetén telepítsd a megfelelő nyelvi csomagot (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Szükség van további nyelvi csomagok telepítésére?* | Nem‑angol PDF-ek esetén telepítsd a megfelelő nyelvi csomagot (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Hogyan javíthatom az alacsony bizalmi pontszámokat?* | A PDF oldalakat előfeldolgozd (növeld a DPI-t, alkalmazz binarizálást) a betöltés előtt, vagy engedélyezd a `ocr_engine.image_preprocessing = True` beállítást. |
 
 ## Következő lépések – Alapvető kinyerésen túl

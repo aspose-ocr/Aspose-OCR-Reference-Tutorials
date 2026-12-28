@@ -35,7 +35,7 @@ url: /zh-hant/python/general/mask-credit-card-numbers-in-ocr-output-complete-pyt
 - 如何擴充模式以支援多種卡片格式或國際卡號。
 - 預期的輸出以及如何驗證遮蔽是否成功。
 
-> **先決條件** – 你應該具備可運作的 Python 3 環境，已安裝 Aspose.AI for OCR 套件 (`pip install aspose-ocr`)，以及包含信用卡號碼的範例影像（例如 `receipt.png`）。不需要其他外部服務。
+> **先決條件** – 你應該具備可運作的 Python 3 環境，已安裝 Aspose.AI for OCR 套件 (`pip install aspose-ocr-python-net`)，以及包含信用卡號碼的範例影像（例如 `receipt.png`）。不需要其他外部服務。
 
 ---
 

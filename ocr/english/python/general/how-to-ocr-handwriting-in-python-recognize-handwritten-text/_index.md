@@ -52,7 +52,7 @@ Before we dive into the code, make sure you have:
 You can install the Aspose OCR library with pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment, activate it first (`python -m venv venv && source venv/bin/activate`) to avoid polluting your global site‑packages.

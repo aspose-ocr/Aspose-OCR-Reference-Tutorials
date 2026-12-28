@@ -44,7 +44,7 @@ PNGファイルで **OCRを実行** したいけど、どのライブラリが�
 **PNGでOCRを実行** できるように、まずライブラリをシステムにインストールします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv venv`) を使って依存関係を分離しましょう。複数プロジェクトを扱う際のバージョン衝突を防げます。

@@ -38,7 +38,7 @@ Al final de esta guía podrás **reconocer texto de facturas** en imágenes, cor
 ## Lo que necesitarás
 
 - Python 3.9 o superior (el código usa anotaciones de tipo pero funciona en versiones 3.x anteriores)
-- paquetes `aspose-ocr` y `aspose-ai` (instalar mediante `pip install aspose-ocr aspose-ai`)
+- paquetes `aspose-ocr` y `aspose-ai` (instalar mediante `pip install aspose-ocr-python-net aspose-ai`)
 - Una GPU con soporte CUDA es opcional; el script recurrirá a la CPU si no se detecta ninguna.
 - Una imagen de ejemplo, por ejemplo `sample_invoice.png`, ubicada en una carpeta a la que puedas hacer referencia.
 

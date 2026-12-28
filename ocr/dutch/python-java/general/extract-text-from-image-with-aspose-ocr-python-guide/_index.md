@@ -43,7 +43,7 @@ In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat precies l
 
 - Python 3.8 + geïnstalleerd op je machine.  
 - Een Aspose OCR voor Python‑licentie (of een gratis trial‑sleutel) – te verkrijgen via de Aspose‑website.  
-- De pakketten `aspose-ocr` en `aspose-storage` geïnstalleerd via `pip install aspose-ocr aspose-storage`.  
+- De pakketten `aspose-ocr` en `aspose-storage` geïnstalleerd via `pip install aspose-ocr-python-java aspose-storage`.  
 - Een PNG‑ of een ander ondersteund afbeeldingsbestand dat je wilt verwerken.
 
 Laten we nu beginnen.

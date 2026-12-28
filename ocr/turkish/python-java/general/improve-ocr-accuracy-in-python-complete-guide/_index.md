@@ -77,7 +77,7 @@ Bu öğreticide, **OCR dilini ayarlama**, **görüntüyü OCR için yükleme**, 
 ### Ön Koşullar
 
 - Makinenizde yüklü Python 3.8 veya daha yeni bir sürüm.  
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurulur).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-java` ile kurulur).  
 - Okumak istediğiniz metni içeren örnek bir görüntü (`technical_doc.png`).  
 - Python’a temel aşinalık—fantezi bir şey gerekmez.
 
@@ -91,7 +91,7 @@ Bu öğreticide, **OCR dilini ayarlama**, **görüntüyü OCR için yükleme**, 
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

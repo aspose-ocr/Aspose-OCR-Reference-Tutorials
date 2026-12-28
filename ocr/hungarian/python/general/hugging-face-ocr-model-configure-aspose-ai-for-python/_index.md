@@ -43,7 +43,7 @@ Az útmutató emellett a gyakori buktatókat is bemutatja, mint a hiányzó mode
 ## Előkövetelmények
 
 * Python 3.8 vagy újabb telepítve.
-* Aspose OCR licenc (vagy próba kulcs) és a `aspose-ocr` csomag telepítve a `pip install aspose-ocr` paranccsal.
+* Aspose OCR licenc (vagy próba kulcs) és a `aspose-ocr` csomag telepítve a `pip install aspose-ocr-python-net` paranccsal.
 * Internet hozzáférés a Hugging Face modell opcionális letöltéséhez.
 * GPU CUDA támogatással, ha a rétegeket a GPU-n szeretné futtatni (opcionális).
 
@@ -54,7 +54,7 @@ A helyesírás‑ellenőrzés lépéséhez nem szükséges további könyvtár, 
 Először telepítse az SDK-t, majd importálja az AI segédet és a modell konfigurációt kezelő osztályokat.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

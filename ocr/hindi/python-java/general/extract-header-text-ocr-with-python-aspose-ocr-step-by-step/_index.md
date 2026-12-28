@@ -55,7 +55,7 @@ url: /hi/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 पहले, लाइब्रेरी को अपने वातावरण में जोड़ें। आधिकारिक पैकेज `aspose-ocr` है। इसे एक बार चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 यदि आप वर्चुअल एनवायरनमेंट (बहुत अनुशंसित) का उपयोग कर रहे हैं, तो इंस्टॉल करने से पहले उसे एक्टिवेट करें। इससे पैकेज अन्य प्रोजेक्ट्स के साथ टकराएगा नहीं।

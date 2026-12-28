@@ -49,7 +49,7 @@ Kami akan membahas setiap langkah, mulai dari menginstal SDK hingga melepaskan s
 Sebelum Anda memulai, pastikan Anda memiliki:
 
 - Python 3.8+ terinstal  
-- Aspose OCR untuk Python via pip (`pip install aspose-ocr`)  
+- Aspose OCR untuk Python via pip (`pip install aspose-ocr-python-net`)  
 - Akses internet untuk mengunduh model AI opsional  
 - Contoh gambar kwitansi (`receipt.png`) ditempatkan di direktori yang diketahui  
 
@@ -58,7 +58,7 @@ Tidak diperlukan layanan eksternal tambahan; kode dijalankan secara lokal dan me
 ## Langkah 1: Instal paket yang diperlukan
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket `aspose-ocr` berisi kelas `OcrEngine` dan post‑processor `AsposeAI` yang akan kami gunakan untuk **perform OCR on image** file.

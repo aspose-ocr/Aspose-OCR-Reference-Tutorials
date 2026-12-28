@@ -36,7 +36,7 @@ url: /zh/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## 你需要准备的环境
 
 - Python 3.9 或更高（代码使用类型提示，但在更早的 3.x 版本也可运行）
-- `aspose-ocr` 与 `aspose-ai` 包（通过 `pip install aspose-ocr aspose-ai` 安装）
+- `aspose-ocr` 与 `aspose-ai` 包（通过 `pip install aspose-ocr-python-net aspose-ai` 安装）
 - 可选的 CUDA‑enabled GPU；如果未检测到 GPU，脚本会回退到 CPU
 - 示例图片，例如 `sample_invoice.png`，放在可引用的文件夹中
 

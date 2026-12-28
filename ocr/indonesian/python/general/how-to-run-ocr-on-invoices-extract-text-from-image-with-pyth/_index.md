@@ -44,7 +44,7 @@ Sebelum kita dapat **memuat gambar untuk OCR**, kita harus memastikan perpustaka
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Tip pro:** Jika Anda berencana menggunakan akselerasi GPU, instal `torch` dengan dukungan CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).

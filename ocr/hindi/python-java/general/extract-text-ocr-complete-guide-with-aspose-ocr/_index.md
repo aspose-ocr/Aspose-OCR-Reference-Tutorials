@@ -33,7 +33,7 @@ url: /hi/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ## आपको क्या चाहिए
 
 - **Python 3.8+** (सबसे नया स्थिर रिलीज़ सबसे अच्छा काम करता है)
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` कमांड से इंस्टॉल करें
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-java` कमांड से इंस्टॉल करें
 - एक **license file** (`Aspose.OCR.Java.lic`) यदि आपने खरीदी है (टेस्टिंग के लिए फ्री ट्रायल काम करता है)
 - वह इमेज जिसे आप प्रोसेस करना चाहते हैं (उदा., `skewed_scanned_doc.jpg`)
 

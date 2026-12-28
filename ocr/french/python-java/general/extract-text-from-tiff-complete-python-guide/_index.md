@@ -49,7 +49,7 @@ Dans ce tutoriel vous découvrirez :
 Tout d’abord : vous avez besoin du package `aspose-ocr`. Il est hébergé sur PyPI, donc une simple installation avec `pip` suffit.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Astuce pro :** Utilisez un environnement virtuel (`python -m venv venv`) pour isoler les dépendances. Cela évite les conflits de versions avec d’autres projets que vous pourriez gérer.

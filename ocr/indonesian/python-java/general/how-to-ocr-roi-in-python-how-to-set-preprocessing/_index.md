@@ -35,7 +35,7 @@ Pada akhir panduan ini Anda akan memiliki skrip siap‑jalankan yang mengekstrak
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (kode ini bekerja pada versi terbaru apa pun)  
-- **Aspose OCR for Python via .NET** – instal dengan `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-java`  
 - Sebuah gambar contoh (misalnya `invoice.png`) yang ditempatkan di folder yang dapat Anda referensikan  
 - Pengetahuan dasar tentang fungsi Python dan sintaks berorientasi objek  
 

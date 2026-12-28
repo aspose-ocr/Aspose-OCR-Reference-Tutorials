@@ -58,7 +58,7 @@ That’s it—no heavy‑weight OCR engines, no external cloud calls, just a sin
 Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 The package pulls in the core OCR engine plus the lightweight `aspose.ocr` namespace we’ll use throughout the tutorial.

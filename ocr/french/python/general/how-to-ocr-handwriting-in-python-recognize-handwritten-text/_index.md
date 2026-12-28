@@ -50,7 +50,7 @@ Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l'exécution, qu
 | Familiarité de base avec les environnements virtuels (optionnel mais recommandé) | Permet de garder les dépendances propres |
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Astuce :** Si vous travaillez dans un environnement virtuel, activez‑le d'abord (`python -m venv venv && source venv/bin/activate`) pour éviter de polluer vos packages globaux.

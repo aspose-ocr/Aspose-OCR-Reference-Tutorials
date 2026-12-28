@@ -46,7 +46,7 @@ PDF が単なるスキャン画像だったことがありますか？その壁�
 コードを実行する前にライブラリが必要です。Aspose OCR は純粋な Python の wheel として提供されているので、`pip` コマンド一つで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 次にモジュールをインポートします。インポート行は `aspose.ocr as aocr` のように見えるかもしれませんが、名前空間をすっきり保つための書き方です。
@@ -199,7 +199,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *What if my PDF is password‑protected?* | Call `ocr_engine.load_image("file.pdf", password="secret")`. The engine will decrypt before rasterizing. |
 | *Can I process multiple PDFs in a batch?* | Absolutely. Wrap the `extract_words` call in a loop over a list of file paths. |
-| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *How do I improve low confidence scores?* | Preprocess the PDF pages (increase DPI, apply binarization) before loading, or enable `ocr_engine.image_preprocessing = True`. |
 
 ## Next Steps – Going Beyond Basic Extraction

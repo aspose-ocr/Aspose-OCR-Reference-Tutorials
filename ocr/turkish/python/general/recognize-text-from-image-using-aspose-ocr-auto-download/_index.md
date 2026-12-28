@@ -56,7 +56,7 @@ Makine öğrenimi modelleri hakkında önceden bir deneyime ihtiyacınız yok; s
 İlk olarak, OCR motoruyla iletişim kuran kütüphaneye ihtiyacınız var. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Bu tek komut, çekirdek OCR ikili dosyalarını **ve** isteğe bağlı AI çıkarım çalışma zamanını indirir. Windows kullanıyorsanız Visual C++ yeniden dağıtılabilir paketine ihtiyacınız olabilir—genellikle çoğu geliştirici makinesinde zaten bulunur.

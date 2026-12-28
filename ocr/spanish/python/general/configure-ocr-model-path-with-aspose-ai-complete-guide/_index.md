@@ -44,7 +44,7 @@ Recorreremos un ejemplo real en Python, explicaremos por qué cada línea es imp
 ## Qué necesitarás
 
 - Python 3.8+ (el código funciona en 3.9, 3.10 y versiones más recientes)
-- Paquete `aspose-ocr` instalado mediante `pip install aspose-ocr`
+- Paquete `aspose-ocr` instalado mediante `pip install aspose-ocr-python-net`
 - Una carpeta donde quieras almacenar en caché los archivos del modelo (p. ej., `./models`)
 - Opcionalmente, una instancia del motor OCR (`ocr`) que pueda producir un objeto de resultado crudo
 - Familiaridad básica con funciones y diccionarios en Python
@@ -52,7 +52,7 @@ Recorreremos un ejemplo real en Python, explicaremos por qué cada línea es imp
 Si alguno de estos conceptos te resulta desconocido, detente e instala el paquete primero—no hay problema, solo ejecuta:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ahora, vamos al grano.

@@ -56,7 +56,7 @@ Pythonで画像ファイルに対して **perform OCR on image** を行う必要
 SDK をインストールするには：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## ステップ 1: 画像で OCR を実行する

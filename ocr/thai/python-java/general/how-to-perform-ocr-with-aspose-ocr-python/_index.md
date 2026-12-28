@@ -78,7 +78,7 @@ url: /th/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | ข้อกำหนด | เหตุผลที่สำคัญ |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR ใช้ wheel ที่ออกแบบมาสำหรับ interpreter รุ่นใหม่ |
-| `aspose-ocr` package (`pip install aspose-ocr`) | ไลบรารีหลักที่ทำงานหนัก |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | ไลบรารีหลักที่ทำงานหนัก |
 | A sample image (e.g., `receipt.tif`) | ภาพตัวอย่าง (เช่น `receipt.tif`) – เราต้องการสิ่งที่จะป้อนให้กับ engine |
 | Basic `json` knowledge | ความรู้พื้นฐานเกี่ยวกับ `json` – เราจะทำการแยกวิเคราะห์ผลลัพธ์ OCR เป็น dict ของ Python |
 

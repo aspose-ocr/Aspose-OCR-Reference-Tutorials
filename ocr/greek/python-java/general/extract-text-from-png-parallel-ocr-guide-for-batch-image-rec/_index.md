@@ -54,7 +54,7 @@ url: /el/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 Πρώτα απ’ όλα—ας εγκαταστήσουμε τη βιβλιοθήκη OCR στο σύστημά σας.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Αυτή η μοναδική γραμμή κατεβάζει τα πιο πρόσφατα δυαδικά αρχεία Aspose OCR και τις Python bindings του. Αν αντιμετωπίσετε σφάλμα δικαιωμάτων, δοκιμάστε να προσθέσετε `--user` ή να χρησιμοποιήσετε ένα εικονικό περιβάλλον.

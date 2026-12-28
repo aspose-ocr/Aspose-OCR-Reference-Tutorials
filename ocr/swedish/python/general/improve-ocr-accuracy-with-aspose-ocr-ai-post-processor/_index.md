@@ -81,7 +81,7 @@ Inga tunga beroenden krävs utöver Aspose OCR och Aspose AI, samt en grundl
 
 ## Förbättra OCR‑noggrannhet – Fullt arbetsflöde
 
-Nedan är det kompletta, körbara skriptet. Kopiera‑klistra in det i en fil med namnet `ocr_enhance.py` och kör det efter att ha installerat Aspose‑paketen (`pip install aspose-ocr aspose-ai`). Koden är avsiktligt utförlig: varje rad är kommenterad så att du förstår *varför* vi gör det, inte bara *vad* vi gör.
+Nedan är det kompletta, körbara skriptet. Kopiera‑klistra in det i en fil med namnet `ocr_enhance.py` och kör det efter att ha installerat Aspose‑paketen (`pip install aspose-ocr-python-net aspose-ai`). Koden är avsiktligt utförlig: varje rad är kommenterad så att du förstår *varför* vi gör det, inte bara *vad* vi gör.
 
 ```python
 # ocr_enhance.py

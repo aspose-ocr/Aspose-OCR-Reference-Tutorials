@@ -52,7 +52,7 @@ url: /zh/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 首先，将库添加到你的环境中。官方包名为 `aspose-ocr`。运行一次：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 如果你使用虚拟环境（强烈推荐），请在安装前激活它。这可以确保该包不会与其他项目冲突。

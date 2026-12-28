@@ -42,7 +42,7 @@ url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## ما ستحتاجه
 
 - Python 3.8+ (الكود يعمل على 3.9، 3.10، والإصدارات الأحدث)
-- حزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr`
+- حزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr-python-net`
 - مجلد ترغب في تخزين ملفات النموذج فيه مؤقتًا (مثال: `./models`)
 - اختياريًا، نسخة من محرك OCR (`ocr`) يمكنه إنتاج كائن نتيجة خام
 - إلمام أساسي بالدوال والقواميس في Python
@@ -50,7 +50,7 @@ url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 إذا كان أي من ذلك غير مألوف لك، توقف وقم بتثبيت الحزمة أولًا—ليس بالأمر الصعب، فقط نفّذ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 الآن، لنبدأ.

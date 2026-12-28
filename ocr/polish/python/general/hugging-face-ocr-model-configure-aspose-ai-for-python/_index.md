@@ -42,7 +42,7 @@ Poradnik omawia także typowe pułapki, takie jak brakujące pliki modelu, wybó
 ## Wymagania wstępne
 
 * Zainstalowany Python 3.8 lub nowszy.
-* Licencja Aspose OCR (lub klucz próbny) oraz pakiet `aspose-ocr` zainstalowany za pomocą `pip install aspose-ocr`.
+* Licencja Aspose OCR (lub klucz próbny) oraz pakiet `aspose-ocr` zainstalowany za pomocą `pip install aspose-ocr-python-net`.
 * Dostęp do internetu w celu opcjonalnego pobrania modelu z Hugging Face.
 * GPU z obsługą CUDA, jeśli planujesz uruchamiać warstwy na GPU (opcjonalnie).
 
@@ -53,7 +53,7 @@ Nie potrzebujesz dodatkowych bibliotek do kroku sprawdzania pisowni, ponieważ L
 Najpierw zainstaluj SDK, a następnie zaimportuj klasy zarządzające pomocnikiem AI i konfiguracją modelu.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

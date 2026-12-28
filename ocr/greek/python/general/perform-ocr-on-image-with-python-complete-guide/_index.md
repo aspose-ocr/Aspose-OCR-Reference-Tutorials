@@ -35,7 +35,7 @@ url: /el/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.9 ή νεότερη (το παράδειγμα δοκιμάστηκε σε 3.11)  
-- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr`)  
+- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr-python-net`)  
 - Σύνδεση στο διαδίκτυο για το βήμα **download HuggingFace model python**  
 - GPU συμβατό με CUDA αν θέλετε την επιτάχυνση (προαιρετικό αλλά συνιστάται)  
 

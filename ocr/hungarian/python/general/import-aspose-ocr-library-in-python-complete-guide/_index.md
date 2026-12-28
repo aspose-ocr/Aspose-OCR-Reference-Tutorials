@@ -74,7 +74,7 @@ Ebben az oktatóanyagról lépésről lépésre végigvezetünk a **Aspose OCR**
 Az első dolog, amire szükséged van, a tényleges Python csomag. Ha még nem telepítetted, futtasd a következőt:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A telepítés után az import egyszerű:

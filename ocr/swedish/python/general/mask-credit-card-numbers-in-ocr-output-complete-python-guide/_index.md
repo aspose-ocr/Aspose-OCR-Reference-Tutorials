@@ -37,7 +37,7 @@ I den här handledningen går vi igenom ett verkligt scenario: köra OCR på en 
 - Sätt att utöka mönstret för flera kortformat eller internationella nummer.
 - Förväntad output och hur man verifierar att maskeringen fungerade.
 
-> **Förutsättningar** – Du bör ha en fungerande Python 3‑miljö, Aspose.AI för OCR‑paketet installerat (`pip install aspose-ocr`), och en exempelbild (t.ex. `receipt.png`) som innehåller ett kreditkortsnummer. Inga andra externa tjänster krävs.
+> **Förutsättningar** – Du bör ha en fungerande Python 3‑miljö, Aspose.AI för OCR‑paketet installerat (`pip install aspose-ocr-python-net`), och en exempelbild (t.ex. `receipt.png`) som innehåller ett kreditkortsnummer. Inga andra externa tjänster krävs.
 
 ---
 

@@ -44,7 +44,7 @@ A tutorial végére egyetlen, újrahasználható Python szkriptet kapsz, amely b
 ### Prerequisites
 
 - Python 3.8+ telepítve a gépeden.  
-- `aspose-ocr` csomag (`pip install aspose-ocr`).  
+- `aspose-ocr` csomag (`pip install aspose-ocr-python-net`).  
 - Opcionális: GPU legalább 4 GB VRAM‑mal, ha **set GPU layers**‑t szeretnél használni; egyébként a kód automatikusan CPU‑ra vált.  
 
 ---

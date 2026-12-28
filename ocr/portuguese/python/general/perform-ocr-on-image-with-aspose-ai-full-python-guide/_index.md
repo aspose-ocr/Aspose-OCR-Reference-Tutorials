@@ -73,7 +73,7 @@ Criar‑emos um pequeno programa Python que:
 - Python 3.8 ou superior (o código usa type hints, mas são opcionais).  
 - Pacotes `aspose-ocr` e `aspose-ai` instalados via `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Uma imagem de exemplo (PNG, JPG ou TIFF) colocada em algum local que você possa referenciar, por exemplo, `sample_invoice.png`.  
 - (Opcional) Uma GPU com suporte a CUDA e os drivers apropriados se você quiser **aceleração por GPU**.

@@ -95,7 +95,7 @@ Pada akhir Anda akan memiliki pola solid yang dapat Anda gunakan kembali untuk f
 Install the libraries with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

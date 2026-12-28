@@ -52,7 +52,7 @@ Aspose에 대한 사전 경험은 필요 없습니다—기본적인 Python 설�
 - `aspose-ocr`와 `aspose-storage` 패키지는 pip을 통해 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** 가상 환경을 사용 중이라면 먼저 활성화하세요—이렇게 하면 의존성을 깔끔하게 관리할 수 있습니다.

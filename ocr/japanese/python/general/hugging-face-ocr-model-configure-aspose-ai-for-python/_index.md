@@ -42,7 +42,7 @@ Python プロジェクトで Hugging Face OCR モデルを使用する必要が�
 開始する前に、以下を確認してください：
 
 * Python 3.8 以上がインストールされていること。
-* Aspose OCR ライセンス（またはトライアルキー）と `aspose-ocr` パッケージが `pip install aspose-ocr` でインストールされていること。
+* Aspose OCR ライセンス（またはトライアルキー）と `aspose-ocr` パッケージが `pip install aspose-ocr-python-net` でインストールされていること。
 * Hugging Face からのオプションモデルダウンロードのためにインターネットにアクセスできること。
 * GPU 上でレイヤーを実行する予定がある場合は CUDA 対応の GPU があること（任意）。
 
@@ -53,7 +53,7 @@ Python プロジェクトで Hugging Face OCR モデルを使用する必要が�
 まず SDK をインストールし、次に AI ヘルパーとモデル構成を管理するクラスをインポートします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

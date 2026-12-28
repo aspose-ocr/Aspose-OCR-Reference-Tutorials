@@ -70,7 +70,7 @@ PNG 파일에서 **텍스트를 인식**해야 했지만 어떤 Python 라이브
 먼저, 실제로 무거운 작업을 수행하는 라이브러리가 필요합니다. Aspose OCR for Python via .NET은 상용 옵션으로, 바로 높은 정확도를 제공하지만, 동일한 패턴을 `pytesseract`와 같은 오픈소스 대안에도 적용할 수 있습니다. 예제를 자체적으로 유지하기 위해 Aspose OCR을 사용하겠습니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Windows에서 권한 오류가 발생하면 관리자 권한 PowerShell에서 명령을 실행하거나 끝에 `--user`를 추가하세요.

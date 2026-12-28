@@ -52,7 +52,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 Πρώτα απ' όλα: χρειάζεστε τη βιβλιοθήκη Aspose OCR. Το πακέτο είναι στο PyPI, οπότε μια εντολή `pip` αρκεί.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Τώρα εισάγετε το module και τυχόν βοηθητικά εργαλεία που θα χρειαστείτε.
@@ -151,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

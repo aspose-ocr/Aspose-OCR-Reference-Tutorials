@@ -60,14 +60,14 @@ Bu öğreticide, **taranmış görüntü PDF'yi dönüştürmenizi**, **TIFF'i P
 ## Gereksinimler
 
 - Python 3.9+ (herhangi bir yeni sürüm çalışır)
-- `aspose-ocr` ve `aspose-pdf` paketleri (`pip install aspose-ocr aspose-pdf` ile kurulur)
+- `aspose-ocr` ve `aspose-pdf` paketleri (`pip install aspose-ocr-python-java aspose-pdf` ile kurulur)
 - Taranmış bir görüntü dosyası (`.tif`, `.png`, `.jpg`, hatta sadece bir görüntü içeren bir PDF sayfası)
 - Orta seviyede bir RAM miktarı (OCR motoru hafiftir; bir dizüstü bilgisayar bile bunu kaldırır)
 
 > **Pro ipucu:** Windows kullanıyorsanız, paketleri edinmenin en kolay yolu komutu yükseltilmiş bir PowerShell penceresinde çalıştırmaktır.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Gereksinimler halledildiğine göre, koda dalalım.

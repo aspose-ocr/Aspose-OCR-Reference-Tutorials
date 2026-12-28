@@ -50,7 +50,7 @@ Um pipeline OCR típico devolve texto bruto que frequentemente requer limpeza—
 Antes de escrever qualquer código, instale o pacote oficial Aspose OCR AI a partir do PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 O pacote inclui a classe `AsposeAI`, que gerencia os modelos e fornece um hook para pós‑processamento personalizado.

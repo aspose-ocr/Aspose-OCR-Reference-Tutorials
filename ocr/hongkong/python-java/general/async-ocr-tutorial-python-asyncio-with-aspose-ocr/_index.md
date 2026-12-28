@@ -64,7 +64,7 @@ url: /zh-hant/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-
 首先，從 PyPI 取得 Aspose OCR 套件。開啟終端機並執行以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **專業提示：** 若你在虛擬環境中工作（強烈建議），請先啟動它。這樣可以讓相依套件彼此隔離，避免版本衝突。

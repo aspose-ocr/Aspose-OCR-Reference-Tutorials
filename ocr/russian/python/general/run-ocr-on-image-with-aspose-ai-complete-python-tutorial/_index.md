@@ -58,7 +58,7 @@ url: /ru/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 Откройте терминал и выполните:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Пакет подтягивает ядро OCR‑движка плюс лёгковесное пространство имён `aspose.ocr`, которое мы будем использовать в течение всего руководства.

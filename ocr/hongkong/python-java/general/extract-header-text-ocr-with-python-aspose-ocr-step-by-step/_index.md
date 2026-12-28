@@ -52,7 +52,7 @@ url: /zh-hant/python-java/general/extract-header-text-ocr-with-python-aspose-ocr
 首先，將函式庫加入您的環境。官方套件名稱為 `aspose-ocr`。執行一次以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 若使用虛擬環境（強烈建議），請在安裝前先啟動它。這可確保套件不會與其他專案衝突。

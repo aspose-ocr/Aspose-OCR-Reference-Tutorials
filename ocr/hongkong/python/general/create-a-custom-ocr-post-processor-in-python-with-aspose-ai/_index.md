@@ -48,7 +48,7 @@ url: /zh-hant/python/general/create-a-custom-ocr-post-processor-in-python-with-a
 在撰寫任何程式碼之前，先從 PyPI 安裝官方的 Aspose OCR AI 套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 此套件包含 `AsposeAI` 類別，負責模型管理並提供自訂後處理的掛鉤。

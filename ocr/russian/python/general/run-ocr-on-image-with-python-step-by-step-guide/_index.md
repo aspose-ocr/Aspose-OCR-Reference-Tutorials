@@ -53,7 +53,7 @@ url: /ru/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 Вы можете установить необходимые библиотеки с помощью pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Совет:** Используйте виртуальное окружение (`python -m venv .venv`), чтобы изолировать зависимости.

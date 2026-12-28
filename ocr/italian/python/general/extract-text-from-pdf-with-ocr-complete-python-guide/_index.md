@@ -48,7 +48,7 @@ Perché è importante? Perché i punteggi di confidenza ti permettono di filtrar
 Prima che qualsiasi codice venga eseguito hai bisogno della libreria. Aspose OCR è distribuito come wheel pure‑Python, quindi un unico comando `pip` fa il lavoro.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ora importa il modulo. La riga di importazione può sembrare strana (`aspose.ocr as aocr`) ma mantiene pulito lo spazio dei nomi.
@@ -201,7 +201,7 @@ Eseguendo questo script verrà stampata una parola di esempio con la sua confide
 |----------|--------|
 | *E se il mio PDF è protetto da password?* | Chiama `ocr_engine.load_image("file.pdf", password="secret")`. Il motore decritterà prima di rasterizzare. |
 | *Posso elaborare più PDF in batch?* | Assolutamente. Avvolgi la chiamata `extract_words` in un ciclo su una lista di percorsi file. |
-| *Devo installare pacchetti lingua aggiuntivi?* | Per PDF non‑inglesi, installa il pacchetto lingua appropriato (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Devo installare pacchetti lingua aggiuntivi?* | Per PDF non‑inglesi, installa il pacchetto lingua appropriato (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Come migliorare punteggi di confidenza bassi?* | Preprocessa le pagine PDF (aumenta DPI, applica binarizzazione) prima del caricamento, o abilita `ocr_engine.image_preprocessing = True`. |
 
 ## Prossimi passi – Oltre l'estrazione di base

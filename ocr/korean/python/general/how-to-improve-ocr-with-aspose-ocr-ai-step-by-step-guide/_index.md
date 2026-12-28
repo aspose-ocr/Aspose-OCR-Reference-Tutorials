@@ -40,7 +40,7 @@ url: /ko/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **전제 조건** – Python 3.8+ 및 활성 Aspose OCR 라이선스(또는 무료 체험)가 필요합니다. 패키지는 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 그게 전부입니다. 바로 시작해 보겠습니다.

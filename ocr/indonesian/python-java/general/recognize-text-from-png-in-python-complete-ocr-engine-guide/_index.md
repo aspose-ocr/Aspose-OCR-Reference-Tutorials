@@ -74,7 +74,7 @@ Dalam tutorial ini kami akan menunjukkan contoh langsung yang memperlihatkan car
 Hal pertama yang harus dilakukan: kita membutuhkan pustaka yang benar‑benar melakukan pekerjaan berat. Aspose OCR untuk Python via .NET adalah opsi komersial yang menawarkan akurasi tinggi langsung dari kotak, tetapi pola yang sama bekerja dengan alternatif sumber terbuka seperti `pytesseract`. Untuk menjaga contoh tetap mandiri, kami akan menggunakan Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Jika Anda mengalami kesalahan izin di Windows, jalankan perintah dari PowerShell yang dijalankan sebagai administrator atau tambahkan `--user` di akhir.

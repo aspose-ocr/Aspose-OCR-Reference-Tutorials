@@ -43,7 +43,7 @@ Am Ende dieses Tutorials haben Sie ein einzelnes, wiederverwendbares Python‑Sk
 ### Voraussetzungen
 
 - Python 3.8+ auf Ihrem Rechner installiert.  
-- `aspose-ocr`‑Paket (`pip install aspose-ocr`).  
+- `aspose-ocr`‑Paket (`pip install aspose-ocr-python-net`).  
 - Optional: eine GPU mit mindestens 4 GB VRAM, wenn Sie **set GPU layers** nutzen möchten; andernfalls fällt der Code automatisch auf die CPU zurück.  
 
 ---

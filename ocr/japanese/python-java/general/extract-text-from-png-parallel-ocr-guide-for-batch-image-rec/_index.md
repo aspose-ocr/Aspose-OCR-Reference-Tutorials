@@ -51,7 +51,7 @@ PNG の処理は CPU バウンドです。OCR エンジンはピクセルデー�
 まずは OCR ライブラリをシステムにインストールしましょう。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 この1行で最新の Aspose OCR バイナリと Python バインディングが取得されます。権限エラーが出た場合は `--user` を付けるか、仮想環境を使用してみてください。

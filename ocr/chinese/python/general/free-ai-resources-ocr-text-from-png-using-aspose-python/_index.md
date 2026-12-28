@@ -29,7 +29,7 @@ url: /zh/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ## 你需要的环境
 
 - **Python 3.9+** – 代码使用类型提示，但在更早的 3.x 版本上也能运行。  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – 核心 OCR 引擎。  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – 核心 OCR 引擎。  
 - **Internet access** 第一次运行脚本时需要网络访问 – 它会从 Hugging Face 拉取模型。  
 - **GPU**（可选） – 我们会将 `gpu_layers=20` 设置，以便在有 CUDA 时加速模型运行。
 

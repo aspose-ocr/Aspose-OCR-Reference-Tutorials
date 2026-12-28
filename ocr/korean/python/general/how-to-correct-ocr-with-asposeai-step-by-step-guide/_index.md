@@ -40,7 +40,7 @@ OCR 엔진이 내놓은 원시 텍스트가 뒤죽박죽이라면 **OCR을 어�
 ### 사전 요구 사항
 
 - Python 3.8 이상.  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr` 로 설치 가능).  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-net` 로 설치 가능).  
 - 적당한 GPU (선택 사항이지만 *set gpu layers* 단계에 권장).  
 - OCR을 수행하고 싶은 이미지 파일 (`예시에서는 invoice.png`).  
 

@@ -43,7 +43,7 @@ Trong tutorial này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có th
 
 - Python 3.8 + đã được cài đặt trên máy của bạn.
 - Giấy phép Aspose OCR cho Python (hoặc khóa dùng thử miễn phí) – bạn có thể lấy từ trang web Aspose.
-- Các gói `aspose-ocr` và `aspose-storage` được cài đặt qua `pip install aspose-ocr aspose-storage`.
+- Các gói `aspose-ocr` và `aspose-storage` được cài đặt qua `pip install aspose-ocr-python-java aspose-storage`.
 - Một tệp PNG hoặc bất kỳ tệp hình ảnh hỗ trợ nào mà bạn muốn xử lý.
 
 Bây giờ, hãy bắt đầu.

@@ -65,7 +65,7 @@ url: /zh-hant/python-java/general/create-license-instance-in-python-step-by-step
 在我們能 **create license instance** 之前，必須先安裝此函式庫。打開終端機並執行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 如果您使用虛擬環境（強烈建議），請先啟動它。這樣可以保持相依性整潔，避免版本衝突。

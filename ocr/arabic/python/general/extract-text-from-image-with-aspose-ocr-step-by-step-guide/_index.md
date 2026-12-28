@@ -50,7 +50,7 @@ url: /ar/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-gui
 
 ### الخطوة 1: تثبيت Aspose OCR ومعالج AI بعد المعالجة
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

@@ -41,7 +41,7 @@ url: /zh-hant/python-java/general/load-image-from-bytes-complete-python-ocr-guid
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 或更新版 | 現代語法，較佳的 `io.BytesIO` 處理 |
-| `asposeocrjava` 套件（透過 `pip install aspose-ocr`） | 提供範例中使用的 `OcrEngine` 類別 |
+| `asposeocrjava` 套件（透過 `pip install aspose-ocr-python-java`） | 提供範例中使用的 `OcrEngine` 類別 |
 | `requests` 函式庫 | 簡化從遠端端點下載圖像 |
 | 網際網路連線（用於圖像 URL） | 示範會從 `example.com` 取得範例圖像 |
 
@@ -162,7 +162,7 @@ if __name__ == "__main__":
 | `OcrEngine` 拋出 `FileNotFoundError` | 位元組串流為空（可能是 404） | 確認 URL 並檢查 `response.status_code` |
 | 輸出出現亂碼 | 圖像格式不受支援或過度壓縮 | 在 OCR 前將圖像轉為 PNG/JPEG，或使用 `engine.setResolution(300)` 提升 DPI |
 | 信心分數低 | 圖像品質差（模糊、對比低） | 在送入串流前使用 OpenCV（`cv2.threshold`）進行前處理 |
-| `ImportError: No module named asposeocrjava` | 套件未安裝 | `pip install aspose-ocr` 並確保使用正確的虛擬環境 |
+| `ImportError: No module named asposeocrjava` | 套件未安裝 | `pip install aspose-ocr-python-java` 並確保使用正確的虛擬環境 |
 
 ### 擴充至批次處理
 

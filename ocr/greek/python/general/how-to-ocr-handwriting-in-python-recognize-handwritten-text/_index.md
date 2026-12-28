@@ -51,7 +51,7 @@ url: /el/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη Aspose OCR με pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Συμβουλή:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον, ενεργοποιήστε το πρώτα (`python -m venv venv && source venv/bin/activate`) για να αποφύγετε τη ρύπανση των παγκόσμιων site‑packages.

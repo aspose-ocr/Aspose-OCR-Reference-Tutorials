@@ -74,7 +74,7 @@ Trong tutorial này chúng ta sẽ thực hành một ví dụ cho thấy cách 
 Điều đầu tiên cần làm: chúng ta cần một thư viện thực sự thực hiện công việc nặng. Aspose OCR for Python via .NET là một lựa chọn thương mại cung cấp độ chính xác cao ngay từ đầu, nhưng cùng một mẫu cũng hoạt động với các giải pháp mã nguồn mở như `pytesseract`. Để ví dụ tự chứa, chúng ta sẽ dùng Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Mẹo:** Nếu bạn gặp lỗi quyền trên Windows, chạy lệnh từ PowerShell được nâng quyền hoặc thêm `--user` vào cuối.

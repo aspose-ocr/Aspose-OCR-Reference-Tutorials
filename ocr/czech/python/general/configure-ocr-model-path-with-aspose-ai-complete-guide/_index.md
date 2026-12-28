@@ -44,7 +44,7 @@ Provedeme vás reálným příkladem v Pythonu, vysvětlíme, proč je každý �
 ## Co budete potřebovat
 
 - Python 3.8+ (kód funguje na 3.9, 3.10 a novějších)
-- balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr`
+- balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr-python-net`
 - složka, do které chcete kešovat soubory modelu (např. `./models`)
 - volitelně instance OCR enginu (`ocr`), která dokáže vytvořit objekt s raw výsledkem
 - základní znalost funkcí a slovníků v Pythonu
@@ -52,7 +52,7 @@ Provedeme vás reálným příkladem v Pythonu, vysvětlíme, proč je každý �
 Pokud vám některá z těchto věcí není známá, zastavte se a nejprve nainstalujte balíček – není to žádná velká věc, stačí spustit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teď se ponoříme do detailů.

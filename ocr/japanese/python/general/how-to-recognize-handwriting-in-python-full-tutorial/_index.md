@@ -30,7 +30,7 @@ Pythonプロジェクトで **手書き文字を認識する方法** が必要�
 ## 必要なもの
 
 - **Python 3.9+**（最新の安定版が最適です）  
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` でインストール  
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-net` でインストール  
 - 処理したい **手書き画像**（JPEG/PNG）  
 - 任意：依存関係を整理するための仮想環境  
 
@@ -48,7 +48,7 @@ Pythonプロジェクトで **手書き文字を認識する方法** が必要�
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -144,7 +144,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

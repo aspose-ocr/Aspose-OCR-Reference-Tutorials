@@ -31,7 +31,7 @@ url: /ar/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ## ما ستحتاجه
 
 - **Python 3.9+** – يستخدم الكود إرشادات النوع لكنه يعمل على إصدارات 3.x السابقة أيضًا.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – محرك OCR الأساسي.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – محرك OCR الأساسي.  
 - **Internet access** في المرة الأولى التي تشغل فيها السكريبت – يقوم بتنزيل النموذج من Hugging Face.  
 - وحدة **GPU** (اختياري) – سنضبط `gpu_layers=20` لتسريع تشغيل النموذج إذا كان لديك CUDA.
 

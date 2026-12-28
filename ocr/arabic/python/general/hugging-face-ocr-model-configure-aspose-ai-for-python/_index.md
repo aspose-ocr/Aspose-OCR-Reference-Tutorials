@@ -43,7 +43,7 @@ url: /ar/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 قبل أن تبدأ، تأكد من وجود ما يلي:
 
 * Python 3.8 أو أحدث مثبت.
-* رخصة Aspose OCR (أو مفتاح تجريبي) وحزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr`.
+* رخصة Aspose OCR (أو مفتاح تجريبي) وحزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr-python-net`.
 * اتصال بالإنترنت لتنزيل النموذج من Hugging Face (اختياري).
 * بطاقة GPU تدعم CUDA إذا كنت تخطط لتشغيل الطبقات على الـ GPU (اختياري).
 
@@ -54,7 +54,7 @@ url: /ar/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 أولاً قم بتثبيت الـ SDK ثم استورد الفئات التي تدير مساعد AI وتكوين النموذج.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

@@ -43,7 +43,7 @@ PDF에서 **텍스트를 추출**해야 하는데 파일이 스캔된 이미지�
 먼저 PyPI에서 Aspose OCR 패키지를 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 라이선스 파일(`Aspose.OCR.lic`)이 있다면 프로젝트 루트에 두고 다음과 같이 활성화합니다:

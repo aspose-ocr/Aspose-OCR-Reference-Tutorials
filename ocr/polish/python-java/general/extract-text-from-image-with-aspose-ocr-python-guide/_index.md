@@ -43,7 +43,7 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 
 - Python 3.8 + zainstalowany na Twoim komputerze.  
 - Licencja Aspose OCR dla Pythona (lub klucz wersji próbnej) – możesz ją pobrać ze strony Aspose.  
-- Pakiety `aspose-ocr` i `aspose-storage` zainstalowane poleceniem `pip install aspose-ocr aspose-storage`.  
+- Pakiety `aspose-ocr` i `aspose-storage` zainstalowane poleceniem `pip install aspose-ocr-python-java aspose-storage`.  
 - Plik PNG lub inny obsługiwany plik graficzny, który chcesz przetworzyć.
 
 Teraz zanurzmy się w temat.

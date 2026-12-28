@@ -54,7 +54,7 @@ url: /zh/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 首先，你需要能够与 OCR 引擎通信的库。打开终端并运行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 这条命令会一次性拉取核心 OCR 二进制文件**以及**可选的 AI 推理运行时。如果你使用 Windows，可能需要 Visual C++ 可再发行组件——通常在大多数开发者机器上已经预装。

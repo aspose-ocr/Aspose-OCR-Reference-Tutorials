@@ -94,7 +94,7 @@ Jeśli już masz te elementy, świetnie — możesz od razu zaczynać. Jeśli ni
 Najpierw pobierz biblioteki z PyPI. Poniższe polecenie pobiera zarówno silnik OCR, jak i pomocnika AI jednocześnie.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Wskazówka:* Użyj wirtualnego środowiska (`python -m venv .venv`), aby pakiety były odizolowane od globalnej instalacji Pythona.

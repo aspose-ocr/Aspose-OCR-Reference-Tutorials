@@ -26,7 +26,7 @@ schemas:
   - name: Prerequisites
     text: '| Requirement | Why it matters | |-------------|----------------| | Python
       3.8+ | Aspose OCR’s wheels target modern interpreters. | | `aspose-ocr` package
-      (`pip install aspose-ocr`) | Provides the `OcrEngine`, `ImagePreprocessor`,
+      (`pip install aspose-ocr-python-java`) | Provides the `OcrEngine`, `ImagePreprocessor`,
       and filter classes. | | A sample image (e.g., `noisy-document.jpg`) |'
   - name: – Initialise the OCR Engine and Load Your Source Image
     text: '```python import aspose.ocr as ocr'
@@ -82,7 +82,7 @@ url: /ko/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 | 요구 사항 | 중요한 이유 |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR의 휠이 최신 인터프리터를 대상으로 합니다. |
-| `aspose-ocr` package (`pip install aspose-ocr`) | `OcrEngine`, `ImagePreprocessor`, 그리고 필터 클래스를 제공합니다. |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | `OcrEngine`, `ImagePreprocessor`, 그리고 필터 클래스를 제공합니다. |
 | A sample image (e.g., `noisy-document.jpg`) | 전처리 효과를 보여주기 위해 의도적으로 지저분한 이미지를 사용합니다. |
 | Basic familiarity with Python functions | 스크립트를 자신의 파이프라인에 맞게 조정하는 데 도움이 됩니다. |
 

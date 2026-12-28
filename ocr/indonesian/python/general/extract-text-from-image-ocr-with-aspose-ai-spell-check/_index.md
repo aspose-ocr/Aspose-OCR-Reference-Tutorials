@@ -38,7 +38,7 @@ Pada akhir panduan ini Anda akan dapat **mengenali teks dari gambar faktur**, me
 ## Apa yang Anda Butuhkan
 
 - Python 3.9 atau lebih baru (kode menggunakan type hints tetapi bekerja pada versi 3.x sebelumnya)
-- Paket `aspose-ocr` dan `aspose-ai` (pasang via `pip install aspose-ocr aspose-ai`)
+- Paket `aspose-ocr` dan `aspose-ai` (pasang via `pip install aspose-ocr-python-net aspose-ai`)
 - GPU yang mendukung CUDA bersifat opsional; skrip akan beralih ke CPU jika tidak ada.
 - Contoh gambar, misalnya `sample_invoice.png`, ditempatkan di folder yang dapat Anda referensikan.
 

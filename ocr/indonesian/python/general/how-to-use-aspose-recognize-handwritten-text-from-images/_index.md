@@ -36,7 +36,7 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut di mesin Anda:
 
 - Python 3.8 atau yang lebih baru (kode menggunakan f‑strings, jadi versi lebih lama tidak akan berfungsi)
 - Lisensi Aspose OCR yang aktif atau kunci evaluasi sementara (paket Handwritten adalah add‑on terpisah)
-- Paket `aspose-ocr` terpasang via `pip install aspose-ocr`
+- Paket `aspose-ocr` terpasang via `pip install aspose-ocr-python-net`
 - Contoh gambar (`meeting.jpg`) yang berisi catatan tulisan tangan yang jelas
 
 Jika ada yang terdengar asing, jangan panik—menginstal paket dan mendapatkan kunci percobaan hanya memakan satu menit.
@@ -49,7 +49,7 @@ Pertama, mari pasang pustaka ke sistem kita dan impor kelas yang diperlukan.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

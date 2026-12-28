@@ -95,7 +95,7 @@ url: /hi/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 लाइब्रेरीज़ को इस तरह इंस्टॉल करें:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

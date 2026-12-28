@@ -49,7 +49,7 @@ Aspose OCR ผสานรวมเอาเอนจินการจดจำ
 
 ### ขั้นตอนที่ 1: ติดตั้ง Aspose OCR และ AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

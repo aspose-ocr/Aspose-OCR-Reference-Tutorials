@@ -33,7 +33,7 @@ url: /zh-hant/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocess
 ## 需求條件
 
 - **Python 3.8+**（程式碼在任何近期版本皆可執行）  
-- **Aspose OCR for Python via .NET** – 以 `pip install aspose-ocr` 安裝  
+- **Aspose OCR for Python via .NET** – 以 `pip install aspose-ocr-python-java` 安裝  
 - 一張範例圖（例如 `invoice.png`），放在可參照的資料夾內  
 - 具備基本的 Python 函式與物件導向語法概念  
 

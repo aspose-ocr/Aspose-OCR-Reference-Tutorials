@@ -67,7 +67,7 @@ No prior experience with Aspose OCR is required, just a working Python 3 insta
 Before we can **create license instance**, the library itself must be present. Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** If you’re using a virtual environment (highly recommended), activate it first. This keeps your dependencies tidy and prevents version clashes.

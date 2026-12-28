@@ -81,7 +81,7 @@ Tidak diperlukan dependensi berat selain Aspose OCR dan Aspose AI, serta lin
 
 ## Meningkatkan Akurasi OCR – Alur Kerja Lengkap
 
-Berikut adalah skrip lengkap yang dapat dijalankan. Salin‑tempelkan ke dalam file bernama `ocr_enhance.py` dan jalankan setelah menginstal paket Aspose (`pip install aspose-ocr aspose-ai`). Kode ini sengaja dibuat verbose: setiap baris diberi komentar sehingga Anda memahami *mengapa* kami melakukannya, bukan hanya *apa* yang kami lakukan.
+Berikut adalah skrip lengkap yang dapat dijalankan. Salin‑tempelkan ke dalam file bernama `ocr_enhance.py` dan jalankan setelah menginstal paket Aspose (`pip install aspose-ocr-python-net aspose-ai`). Kode ini sengaja dibuat verbose: setiap baris diberi komentar sehingga Anda memahami *mengapa* kami melakukannya, bukan hanya *apa* yang kami lakukan.
 
 ```python
 # ocr_enhance.py

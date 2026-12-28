@@ -49,7 +49,7 @@ Aan het einde heb je een kant‑klaar script dat elke TIFF omzet in platte tekst
 Allereerst: je hebt het `aspose-ocr`‑pakket nodig. Het staat op PyPI, dus een eenvoudige `pip`‑installatie doet het werk.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden. Het voorkomt versieconflicten met andere projecten die je mogelijk naast elkaar draait.

@@ -55,7 +55,7 @@ Aan het einde kun je deze code in elk project gebruiken dat **headertekst OCR mo
 Eerst voeg je de bibliotheek toe aan je omgeving. Het officiële pakket is `aspose-ocr`. Voer dit één keer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Als je een virtuele omgeving gebruikt (sterk aanbevolen), activeer deze dan vóór het installeren. Dit zorgt ervoor dat het pakket niet conflicteert met andere projecten.

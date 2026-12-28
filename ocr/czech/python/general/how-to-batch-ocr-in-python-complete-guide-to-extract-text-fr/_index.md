@@ -42,7 +42,7 @@ Než se pustíme dál, ujistěte se, že máte:
 * Python 3.9+ nainstalovaný (kód funguje i na 3.8, ale 3.9+ poskytuje nejnovější funkce typování).
 * Moderní OCR knihovnu – zde používáme **Aspose.OCR for Python via .NET**, která poskytuje třídu `OcrEngine` ukázanou v původním úryvku.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Složku s naskenovanými stránkami (`page1.png`, `page2.png`, …). Všechno, co umí otevřít Pillow, bude fungovat, takže PDF, TIFF nebo BMP jsou také v pořádku.
 * Trochu zvědavosti – pokud jste ještě nikdy neautomatizovali převod obrázku na text, brzy uvidíte, proč je hromadné OCR průlomové.

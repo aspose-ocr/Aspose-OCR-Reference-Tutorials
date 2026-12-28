@@ -66,7 +66,7 @@ OCR 정확도를 **향상**시켜야 한다면, 이 가이드는 Aspose AI 포
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr` 패키지는 초기 문자 인식을 수행하고, `aspose-ai`는 **OCR 정확도를 향상**시키고 **구조화된 OCR 출력**을 생성하는 포스트프로세싱 엔진을 제공합니다.

@@ -46,7 +46,7 @@ Before diving in, make sure you have:
 Sie können die erforderlichen Bibliotheken installieren mit:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro Tipp:** Wenn Sie planen, das LLM auf GPU auszuführen, installieren Sie `torch` mit CUDA‑Unterstützung (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).

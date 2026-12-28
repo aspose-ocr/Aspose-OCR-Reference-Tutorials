@@ -49,7 +49,7 @@ Aspose OCR은 빠르고 정확한 인식 엔진에 선택적인 AI 후처리기�
 
 ### 1단계: Aspose OCR 및 AI 후처리기 설치
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

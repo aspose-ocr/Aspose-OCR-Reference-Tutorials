@@ -54,7 +54,7 @@ url: /ar/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 أولاً، أضف المكتبة إلى بيئتك. الحزمة الرسمية هي `aspose-ocr`. نفّذ هذا الأمر مرة واحدة:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 إذا كنت تستخدم بيئة افتراضية (مستحسن جداً)، فعّلها قبل التثبيت. هذا يضمن أن الحزمة لن تتصادم مع مشاريع أخرى.

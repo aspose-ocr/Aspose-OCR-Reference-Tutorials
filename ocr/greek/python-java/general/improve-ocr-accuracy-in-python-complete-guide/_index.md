@@ -77,7 +77,7 @@ url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο εγκατεστημένο στο μηχάνημά σας.  
-- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr`).  
+- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr-python-java`).  
 - Ένα δείγμα εικόνας (`technical_doc.png`) που περιέχει το κείμενο που θέλετε να διαβάσετε.  
 - Βασική εξοικείωση με την Python — δεν απαιτείται τίποτα περίπλοκο.
 
@@ -89,7 +89,7 @@ url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

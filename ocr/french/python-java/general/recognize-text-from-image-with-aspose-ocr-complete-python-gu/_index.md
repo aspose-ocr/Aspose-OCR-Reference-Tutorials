@@ -57,7 +57,7 @@ Dans ce tutoriel, nous parcourrons un exemple pratique qui montre exactement com
 ## Ce dont vous avez besoin
 
 - **Python 3.8+** (le code fonctionne avec n'importe quelle version récente)
-- **Aspose.OCR for Python via Java** package – installez‑le avec `pip install aspose-ocr`
+- **Aspose.OCR for Python via Java** package – installez‑le avec `pip install aspose-ocr-python-java`
 - Un fichier image (par ex., `mixed_script.png`) contenant le texte que vous souhaitez extraire
 - Un IDE ou éditeur de base—VS Code, PyCharm, ou même un éditeur de texte simple fera l'affaire
 
@@ -69,7 +69,7 @@ Tout d'abord, installons la bibliothèque sur votre machine et importons les cla
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

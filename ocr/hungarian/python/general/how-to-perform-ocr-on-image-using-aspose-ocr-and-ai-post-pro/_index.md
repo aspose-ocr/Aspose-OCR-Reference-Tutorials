@@ -47,7 +47,7 @@ Végigvezetünk minden lépésen, a SDK telepítésétől az erőforrások felsz
 ## Előkövetelmények
 
 - Python 3.8+ telepítve  
-- Aspose OCR for Python pip‑en keresztül (`pip install aspose-ocr`)  
+- Aspose OCR for Python pip‑en keresztül (`pip install aspose-ocr-python-net`)  
 - Internetkapcsolat az opcionális AI modell letöltéséhez  
 - Egy minta nyugta kép (`receipt.png`) egy ismert könyvtárban elhelyezve  
 
@@ -56,7 +56,7 @@ Nem szükséges további külső szolgáltatás; a kód helyben fut, és a szaba
 ## 1. lépés: A szükséges csomagok telepítése
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Az `aspose-ocr` csomag tartalmazza az `OcrEngine` osztályt és az `AsposeAI` post‑processzort, amelyet a **OCR-t végezzen képen** fájlokhoz használunk.

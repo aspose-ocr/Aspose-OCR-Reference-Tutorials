@@ -41,7 +41,7 @@ Guiden täcker också vanliga fallgropar såsom saknade modellfiler, val av GPU�
 ## Förutsättningar
 
 * Python 3.8 eller nyare installerat.
-* En Aspose OCR‑licens (eller en provnyckel) och paketet `aspose-ocr` installerat via `pip install aspose-ocr`.
+* En Aspose OCR‑licens (eller en provnyckel) och paketet `aspose-ocr` installerat via `pip install aspose-ocr-python-net`.
 * Tillgång till internet för valfri modellnedladdning från Hugging Face.
 * Ett GPU med CUDA‑stöd om du planerar att köra lager på GPU:n (valfritt).
 
@@ -52,7 +52,7 @@ Du behöver inga ytterligare bibliotek för stavningskontroll‑steget eftersom 
 Installera först SDK:n och importera sedan klasserna som hanterar AI‑hjälparen och modellkonfigurationen.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

@@ -42,7 +42,7 @@ By the end of this tutorial you’ll have a single, reusable Python script that 
 ### Prerequisites
 
 - Python 3.8+ installed on your machine.  
-- `aspose-ocr` package (`pip install aspose-ocr`).  
+- `aspose-ocr` package (`pip install aspose-ocr-python-net`).  
 - Optional: a GPU with at least 4 GB VRAM if you want to **set GPU layers**; otherwise the code falls back to CPU automatically.  
 
 ---

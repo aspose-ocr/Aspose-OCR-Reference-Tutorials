@@ -39,7 +39,7 @@ OCR エンジンが出力したテキストが文字化けしたように見え�
 ### Prerequisites
 
 - Python 3.8 以上。  
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）。  
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-net` でインストール）。  
 - ほどほどの GPU（任意、*set gpu layers* 手順で推奨）。  
 - OCR をかけたい画像ファイル（例: `invoice.png`）。
 

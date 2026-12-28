@@ -43,7 +43,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, **hogyan 
 **Előfeltételek** – Szükséged van Python 3.8+ verzióra és egy aktív Aspose OCR licencre (vagy ingyenes próbaverzióra). A csomag telepítése:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ennyi. Merüljünk el benne.

@@ -58,7 +58,7 @@ url: /zh-hant/python/general/perform-ocr-on-image-and-extract-text-from-image-wi
 使用以下指令安裝 SDK：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## 步驟 1：在圖像上執行 OCR

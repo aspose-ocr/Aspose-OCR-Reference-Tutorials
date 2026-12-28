@@ -46,7 +46,7 @@ Varför är detta viktigt? För att förtroendescore låter dig automatiskt filt
 Innan någon kod körs behöver du biblioteket. Aspose OCR levereras som ett rent Python‑wheel, så ett enda `pip`‑kommando klarar jobbet.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Importera nu modulen. Importraden kan se märklig ut (`aspose.ocr as aocr`) men den håller namnrymden prydlig.
@@ -199,7 +199,7 @@ Att köra detta skript skriver ut ett exempelord med dess förtroende och det to
 |----------|--------|
 | *Vad händer om min PDF är lösenordsskyddad?* | Anropa `ocr_engine.load_image("file.pdf", password="secret")`. Motorn kommer att dekryptera innan rasterisering. |
 | *Kan jag bearbeta flera PDF‑filer i ett batch?* | Absolut. Inslå `extract_words`‑anropet i en loop över en lista med filsökvägar. |
-| *Behöver jag installera ytterligare språkpaket?* | För icke‑engelska PDF‑filer, installera lämpligt språkpaket (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Behöver jag installera ytterligare språkpaket?* | För icke‑engelska PDF‑filer, installera lämpligt språkpaket (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Hur förbättrar jag låga förtroendescore?* | Förbehandla PDF‑sidorna (öka DPI, tillämpa binarisering) innan laddning, eller aktivera `ocr_engine.image_preprocessing = True`. |
 
 ## Nästa steg – Gå bortom grundläggande extraktion

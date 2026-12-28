@@ -77,7 +77,7 @@ Ha bármelyik pont ismeretlennek tűnik, ne aggódj – az SDK telepítése egy 
 Nyiss egy terminált és futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

@@ -55,7 +55,7 @@ In this tutorial we’ll walk through a **python ocr example** that **convert pd
 Before any code runs, you need the Aspose.OCR package. It’s distributed via PyPI, so a single pip command does the trick.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment (highly recommended), activate it first to keep dependencies isolated.
@@ -150,7 +150,7 @@ Putting everything together, here’s the complete, self‑contained script you 
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

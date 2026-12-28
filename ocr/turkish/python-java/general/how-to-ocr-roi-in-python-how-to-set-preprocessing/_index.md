@@ -35,7 +35,7 @@ Bu rehberin sonunda, herhangi bir fatura, makbuz veya formdan belirli blokları 
 ## Gereksinimler
 
 - **Python 3.8+** (kod, herhangi bir yeni sürümde çalışır)  
-- **Aspose OCR for Python via .NET** – `pip install aspose-ocr` ile kurun  
+- **Aspose OCR for Python via .NET** – `pip install aspose-ocr-python-java` ile kurun  
 - Referans alabileceğiniz bir örnek görüntü (ör. `invoice.png`) bir klasörde bulunmalı  
 - Python fonksiyonları ve nesne‑yönelimli sözdizimi hakkında temel bilgi  
 

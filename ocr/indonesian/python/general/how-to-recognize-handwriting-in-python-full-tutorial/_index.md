@@ -34,7 +34,7 @@ Kami akan membahas semuanya mulai dari menginstal perpustakaan hingga menyesuaik
 ## Apa yang Anda Butuhkan
 
 - **Python 3.9+** (versi stabil terbaru paling cocok)  
-- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-net`  
 - Sebuah **gambar tulisan tangan** (JPEG/PNG) yang ingin Anda proses  
 - Opsional: lingkungan virtual untuk menjaga ketergantungan tetap rapi  
 
@@ -50,7 +50,7 @@ Pertama-tama, kita membutuhkan mesin OCR itu sendiri. Aspose menyediakan API yan
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -146,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

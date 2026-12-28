@@ -93,7 +93,7 @@ url: /ko/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 다음 명령으로 라이브러리를 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

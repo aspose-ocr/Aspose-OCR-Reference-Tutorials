@@ -55,7 +55,7 @@ Tworząc wątek dla każdego pliku, pozwalamy systemowi operacyjnemu planować t
 Na początek — zdobądźmy bibliotekę OCR na Twój system.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Ta pojedyncza linia pobiera najnowsze binaria Aspose OCR oraz ich powiązania Pythona. Jeśli napotkasz błąd uprawnień, spróbuj dodać `--user` lub użyć środowiska wirtualnego.

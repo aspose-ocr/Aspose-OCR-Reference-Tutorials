@@ -58,7 +58,7 @@ A végére képes leszel ezt a kódot bármely projektbe beilleszteni, amelynek 
 Először add hozzá a könyvtárat a környezetedhez. A hivatalos csomag neve `aspose-ocr`. Futtasd egyszer:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Ha virtuális környezetet használsz (erősen ajánlott), aktiváld azt a telepítés előtt. Ez biztosítja, hogy a csomag ne ütközzön más projektekbe.

@@ -50,7 +50,7 @@ url: /ko/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 pip으로 Aspose OCR 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** 가상 환경 안에서 작업한다면 먼저 활성화하세요 (`python -m venv venv && source venv/bin/activate`). 이렇게 하면 전역 site‑packages가 오염되는 것을 방지할 수 있습니다.

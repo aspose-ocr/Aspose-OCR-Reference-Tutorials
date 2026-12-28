@@ -42,7 +42,7 @@ Neste guia, vamos percorrer tudo o que você precisa saber para **como corrigir 
 ### Pré-requisitos
 
 - Python 3.8 ou superior.  
-- Pacote `aspose-ocr` (você pode instalá‑lo via `pip install aspose-ocr`).  
+- Pacote `aspose-ocr` (você pode instalá‑lo via `pip install aspose-ocr-python-net`).  
 - Uma GPU modesta (opcional, mas recomendada para a etapa *set gpu layers*).  
 - Um arquivo de imagem (`invoice.png` no exemplo) que você deseja fazer OCR.
 

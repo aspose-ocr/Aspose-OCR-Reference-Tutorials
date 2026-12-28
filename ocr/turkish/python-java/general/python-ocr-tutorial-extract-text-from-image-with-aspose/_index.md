@@ -31,7 +31,7 @@ Bu rehberin sonunda, desteklenen herhangi bir görüntü formatını okuyabilen,
 ## Gereksinimler
 
 - Python 3.8 ve üzeri (kod tip ipuçları kullandığı için yeni bir yorumlayıcı tercih edilir)
-- `asposeocrjava` paketi `pip install aspose-ocr` ile kurulu
+- `asposeocrjava` paketi `pip install aspose-ocr-python-java` ile kurulu
 - Örnek bir görüntü – örneğin tipik bir mağaza makbuzu içeren `receipt_noisy.jpg`
 - (İsteğe bağlı) Bağımlılıkları düzenli tutmak için bir sanal ortam
 
@@ -43,7 +43,7 @@ Bu maddeleri tamamladıysanız, doğrudan koda geçebiliriz.
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ Aşağıda her şeyi bir araya getiren tam betik yer alıyor. `receipt_ocr.py` a
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

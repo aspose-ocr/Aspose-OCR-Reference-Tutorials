@@ -43,7 +43,7 @@ Mielőtt **betölthetnénk a képet OCR-hez**, biztosítanunk kell, hogy a szük
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Ha GPU gyorsítást tervezel, telepítsd a `torch`‑ot CUDA támogatással (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).

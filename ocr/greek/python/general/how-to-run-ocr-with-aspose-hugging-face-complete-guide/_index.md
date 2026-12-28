@@ -32,7 +32,7 @@ url: /el/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.8+ (ο κώδικας χρησιμοποιεί f‑strings, οπότε παλαιότερες εκδόσεις δεν θα λειτουργήσουν)
-- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr`)
+- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr-python-net`)
 - Πρόσβαση στο Internet για τη λήψη του μοντέλου την πρώτη φορά  
 - Ένας φάκελος με εικόνες σαρώσεων (`.png`, `.jpg`, ή `.tif`)
 

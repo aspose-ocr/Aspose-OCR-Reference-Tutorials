@@ -43,7 +43,7 @@ Průvodce také pokrývá běžné úskalí, jako jsou chybějící soubory mode
 Před začátkem se ujistěte, že máte:
 
 * Nainstalovaný Python 3.8 nebo novější.  
-* Licenci Aspose OCR (nebo zkušební klíč) a balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr`.  
+* Licenci Aspose OCR (nebo zkušební klíč) a balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr-python-net`.  
 * Přístup k internetu pro volitelné stažení modelu z Hugging Face.  
 * GPU s podporou CUDA, pokud plánujete spouštět vrstvy na GPU (volitelné).
 
@@ -54,7 +54,7 @@ Pro krok kontroly pravopisu nepotřebujete žádné další knihovny, protože L
 Nejprve nainstalujte SDK a poté importujte třídy, které spravují pomocníka AI a konfiguraci modelu.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

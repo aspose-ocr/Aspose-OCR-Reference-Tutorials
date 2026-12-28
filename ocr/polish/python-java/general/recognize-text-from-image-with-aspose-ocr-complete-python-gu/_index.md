@@ -58,7 +58,7 @@ W tym samouczku przeprowadzimy praktyczny przykład, który dokładnie pokaże, 
 ## Czego będziesz potrzebować
 
 - **Python 3.8+** (kod działa na każdej nowszej wersji)
-- **Aspose.OCR for Python via Java** package – zainstaluj go poleceniem `pip install aspose-ocr`
+- **Aspose.OCR for Python via Java** package – zainstaluj go poleceniem `pip install aspose-ocr-python-java`
 - Plik obrazu (np. `mixed_script.png`) zawierający tekst, który chcesz wyodrębnić
 - Podstawowe IDE lub edytor — VS Code, PyCharm, a nawet prosty edytor tekstu wystarczy
 
@@ -70,7 +70,7 @@ Na początek, pobierzmy bibliotekę na maszynę i zaimportujmy potrzebne klasy.
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

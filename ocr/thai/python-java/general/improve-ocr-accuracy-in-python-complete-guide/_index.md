@@ -76,7 +76,7 @@ url: /th/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า ติดตั้งบนเครื่องของคุณ  
-- แพ็กเกจ `aspose-ocr` (ติดตั้งด้วย `pip install aspose-ocr`)  
+- แพ็กเกจ `aspose-ocr` (ติดตั้งด้วย `pip install aspose-ocr-python-java`)  
 - ตัวอย่างภาพ (`technical_doc.png`) ที่มีข้อความที่คุณต้องการอ่าน  
 - ความคุ้นเคยพื้นฐานกับ Python—ไม่ต้องการความเชี่ยวชาญพิเศษ
 
@@ -90,7 +90,7 @@ url: /th/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

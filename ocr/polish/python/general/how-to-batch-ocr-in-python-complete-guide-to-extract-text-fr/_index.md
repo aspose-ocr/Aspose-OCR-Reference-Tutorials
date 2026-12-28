@@ -41,7 +41,7 @@ Przejdziemy przez wszystko, co potrzebne: instalację biblioteki, wczytanie cał
 * Python 3.9+ zainstalowany (kod działa także na 3.8, ale 3.9+ daje najnowsze funkcje typowania).
 * Nowoczesna biblioteka OCR — tutaj używamy **Aspose.OCR for Python via .NET**, która udostępnia klasę `OcrEngine` pokazanej w oryginalnym fragmencie.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Folder ze zeskanowanymi stronami (`page1.png`, `page2.png`, …). Wszystko, co Pillow potrafi otworzyć, będzie działać, więc PDF‑y, TIFF‑y czy BMP‑y również są w porządku.
 * Odrobina ciekawości — jeśli nigdy nie automatyzowałeś konwersji obrazu na tekst, zaraz zobaczysz, dlaczego wsadowe OCR jest przełomem.

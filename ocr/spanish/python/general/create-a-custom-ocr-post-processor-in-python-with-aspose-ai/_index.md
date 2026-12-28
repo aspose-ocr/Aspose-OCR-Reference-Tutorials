@@ -50,7 +50,7 @@ Una canalización OCR típica devuelve texto sin procesar que a menudo requiere 
 Antes de escribir código, instala el paquete oficial Aspose OCR AI desde PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 El paquete incluye la clase `AsposeAI`, que gestiona los modelos y proporciona un punto de enganche para el post‑procesamiento personalizado.

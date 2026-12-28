@@ -38,7 +38,7 @@ Ao final deste guia você será capaz de **reconhecer texto de faturas** em imag
 ## O que você precisará
 
 - Python 3.9 ou superior (o código usa type hints, mas funciona em versões 3.x anteriores)
-- Pacotes `aspose-ocr` e `aspose-ai` (instale via `pip install aspose-ocr aspose-ai`)
+- Pacotes `aspose-ocr` e `aspose-ai` (instale via `pip install aspose-ocr-python-net aspose-ai`)
 - Uma GPU com suporte a CUDA é opcional; o script recairá para CPU se nenhuma for encontrada.
 - Uma imagem de exemplo, por exemplo `sample_invoice.png`, colocada em uma pasta que você possa referenciar.
 

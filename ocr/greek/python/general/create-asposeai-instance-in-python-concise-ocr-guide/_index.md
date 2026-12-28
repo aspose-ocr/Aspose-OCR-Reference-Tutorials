@@ -79,7 +79,7 @@ url: /el/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 Το πρώτο βήμα είναι να προσθέσετε το επίσημο Aspose OCR SDK στο περιβάλλον σας. Το πακέτο ονομάζεται `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Γιατί είναι σημαντικό:** Το wheel `aspose-ocr` περιλαμβάνει την κλάση `AsposeAI` και όλες τις εγγενείς εξαρτήσεις που απαιτούνται για OCR στην συσκευή. Η παράλειψη αυτού του βήματος οδηγεί σε `ImportError` όταν προσπαθήσετε να εισάγετε το `AsposeAI`.

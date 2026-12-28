@@ -74,7 +74,7 @@ En este tutorial recorreremos paso a paso los pasos exactos para poner en marcha
 Lo primero que necesitas es el paquete Python real. Si aún no lo has instalado, ejecuta:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Una vez instalado, la importación es directa:

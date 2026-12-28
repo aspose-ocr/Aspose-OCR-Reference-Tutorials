@@ -64,7 +64,7 @@ url: /ru/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 - Пакет Aspose OCR, установленный через `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Файл изображения, который вы хотите обработать — используем `sample-multi-lang.png` в качестве примера.

@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -85,7 +85,7 @@ Je ziet ook hoe je de code kunt aanpassen voor multi‑page PDF’s, verschillen
 
 - Python 3.8+ geïnstalleerd op je machine.  
 - Een actieve Aspose.OCR for Python‑licentie of een gratis proefversie (de bibliotheek werkt zonder licentie maar voegt een watermerk toe).  
-- `pip install aspose-ocr` (de pakketnaam op PyPI).  
+- `pip install aspose-ocr-python-java` (de pakketnaam op PyPI).  
 - Een voorbeeldafbeelding genaamd `invoice.png` geplaatst in een map die je kunt refereren.
 
 Dat is alles—geen zware frameworks, geen externe services. Laten we duiken.
@@ -97,7 +97,7 @@ Dat is alles—geen zware frameworks, geen externe services. Laten we duiken.
 Eerst moet je ervoor zorgen dat het Aspose OCR‑pakket en de ingebouwde `json`‑module beschikbaar zijn. De `json`‑module wordt meegeleverd met Python, dus we hoeven alleen Aspose te installeren.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Importeer ze nu in je script:

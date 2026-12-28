@@ -42,7 +42,7 @@ url: /el/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### Prerequisites
 
 - Python 3.8 ή νεότερη.  
-- Πακέτο `aspose-ocr` (μπορείτε να το εγκαταστήσετε με `pip install aspose-ocr`).  
+- Πακέτο `aspose-ocr` (μπορείτε να το εγκαταστήσετε με `pip install aspose-ocr-python-net`).  
 - Ένα μέτριο GPU (προαιρετικό, αλλά συνιστάται για το βήμα *set gpu layers*).  
 - Ένα αρχείο εικόνας (`invoice.png` στο παράδειγμα) που θέλετε να υποβληθεί σε OCR.
 

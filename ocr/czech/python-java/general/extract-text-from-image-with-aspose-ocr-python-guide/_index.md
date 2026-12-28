@@ -43,7 +43,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který přes
 
 - Python 3.8 + nainstalovaný na vašem počítači.
 - Licence Aspose OCR pro Python (nebo klíč pro bezplatnou zkušební verzi) – můžete ji získat na webu Aspose.
-- Balíčky `aspose-ocr` a `aspose-storage` nainstalované pomocí `pip install aspose-ocr aspose-storage`.
+- Balíčky `aspose-ocr` a `aspose-storage` nainstalované pomocí `pip install aspose-ocr-python-java aspose-storage`.
 - PNG nebo jakýkoli jiný podporovaný soubor obrázku, který chcete zpracovat.
 
 Nyní se ponořme.

@@ -52,7 +52,7 @@ Jika Anda sudah memiliki semua itu, mari mulai—tanpa basa‑basi, hanya kode y
 Langkah pertama: Anda memerlukan pustaka Aspose OCR. Paketnya ada di PyPI, jadi satu perintah `pip` sudah cukup.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Sekarang impor modul dan helper apa pun yang Anda perlukan.
@@ -151,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

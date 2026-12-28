@@ -45,7 +45,7 @@ Eğer bir çok sayfalı TIFF'e bakıp, kelimeleri manuel olarak yazmadan nasıl 
 İlk olarak, `aspose-ocr` paketine ihtiyacınız var. Paket PyPI'de barındırılıyor, bu yüzden basit bir `pip` kurulumu işinizi görür.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın. Bu, aynı anda yürüttüğünüz diğer projelerle sürüm çakışmalarını önler.

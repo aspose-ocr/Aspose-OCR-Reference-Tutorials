@@ -42,7 +42,7 @@ url: /ru/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### Предварительные требования
 
 - Python 3.8 или новее.  
-- Пакет `aspose-ocr` (его можно установить через `pip install aspose-ocr`).  
+- Пакет `aspose-ocr` (его можно установить через `pip install aspose-ocr-python-net`).  
 - Скромный GPU (необязательно, но рекомендуется для шага *set gpu layers*).  
 - Файл изображения (`invoice.png` в примере), который вы хотите обработать OCR‑ом.
 

@@ -48,7 +48,7 @@ url: /el/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-tex
 Πριν μπορέσουμε να **run OCR on PNG**, η βιβλιοθήκη πρέπει να είναι εγκατεστημένη στο σύστημά σας.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) για να απομονώσετε τις εξαρτήσεις. Αποτρέπει συγκρούσεις εκδόσεων όταν διαχειρίζεστε πολλαπλά έργα.

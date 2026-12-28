@@ -65,7 +65,7 @@ Aspose OCR の事前知識は不要です。Python 3 が動作する環境と�
 **create license instance** を行う前に、ライブラリ自体をインストールする必要があります。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 仮想環境を使用している場合（強く推奨）、まず仮想環境をアクティベートしてください。依存関係が整理され、バージョン衝突を防げます。

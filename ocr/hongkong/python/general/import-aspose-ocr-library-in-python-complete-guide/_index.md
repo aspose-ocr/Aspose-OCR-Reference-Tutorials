@@ -71,7 +71,7 @@ url: /zh-hant/python/general/import-aspose-ocr-library-in-python-complete-guide/
 首先必須取得實際的 Python 套件。若尚未安裝，請執行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 安裝完成後，匯入非常簡單：

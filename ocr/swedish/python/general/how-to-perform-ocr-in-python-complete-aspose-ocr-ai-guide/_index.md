@@ -74,7 +74,7 @@ Om någon av dessa låter obekant, panik inte—installationen av SDK:n är en e
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

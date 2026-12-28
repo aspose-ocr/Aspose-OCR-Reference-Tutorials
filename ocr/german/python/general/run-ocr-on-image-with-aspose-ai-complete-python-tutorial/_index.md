@@ -56,7 +56,7 @@ Das war’s – keine schweren OCR‑Engines, keine externen Cloud‑Aufrufe, nu
 ## Schritt 1: Installieren des Aspose OCR‑Pakets
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Das Paket zieht die Kern‑OCR‑Engine sowie den leichten `aspose.ocr`‑Namespace, den wir im gesamten Tutorial verwenden, mit ein.

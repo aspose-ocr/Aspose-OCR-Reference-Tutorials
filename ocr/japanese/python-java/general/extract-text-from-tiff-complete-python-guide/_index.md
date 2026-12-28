@@ -47,7 +47,7 @@ Python プロジェクトで **TIFF からテキストを抽出** する必要�
 まず最初に、`aspose-ocr` パッケージが必要です。PyPI にホストされているので、シンプルな `pip` インストールで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 依存関係を分離するために仮想環境（`python -m venv venv`）を使用しましょう。他のプロジェクトとのバージョン競合を防げます。

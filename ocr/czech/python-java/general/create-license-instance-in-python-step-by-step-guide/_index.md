@@ -67,7 +67,7 @@ Předchozí zkušenost s Aspose OCR není vyžadována, stačí funkční instal
 Než budeme moci **vytvořit instanci licence**, musí být knihovna nainstalována. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Tip:** Pokud používáte virtuální prostředí (vysoce doporučeno), nejprve jej aktivujte. To udrží vaše závislosti přehledné a zabrání konfliktům verzí.

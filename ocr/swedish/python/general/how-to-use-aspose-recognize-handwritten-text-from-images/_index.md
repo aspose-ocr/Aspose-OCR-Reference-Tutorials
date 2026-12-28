@@ -33,7 +33,7 @@ I den här handledningen går vi igenom hur man konverterar en handskriven bild 
 
 - Python 3.8 eller nyare (koden använder f‑strings, så äldre versioner räcker inte).
 - En aktiv Aspose OCR‑licens eller en tillfällig utvärderingsnyckel (Handwritten‑paketet är ett separat tillägg).
-- Paketet `aspose-ocr` installerat via `pip install aspose-ocr`
+- Paketet `aspose-ocr` installerat via `pip install aspose-ocr-python-net`
 - En exempelbild (`meeting.jpg`) som innehåller tydliga handskrivna anteckningar
 
 Om något av detta låter obekant, panik inte—att installera paketet och skaffa en provnyckel tar bara en minut.
@@ -46,7 +46,7 @@ Först, låt oss få biblioteket på vårt system och importera de nödvändiga 
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

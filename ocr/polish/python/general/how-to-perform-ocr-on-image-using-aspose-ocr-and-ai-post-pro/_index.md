@@ -47,7 +47,7 @@ Przejdziemy przez każdy krok, od instalacji SDK po zwalnianie zasobów, abyś m
 ## Wymagania wstępne
 
 - Zainstalowany Python 3.8+  
-- Aspose OCR dla Pythona dostępny przez pip (`pip install aspose-ocr`)  
+- Aspose OCR dla Pythona dostępny przez pip (`pip install aspose-ocr-python-net`)  
 - Dostęp do Internetu w celu pobrania opcjonalnego modelu AI  
 - Przykładowy obraz paragonu (`receipt.png`) umieszczony w znanym katalogu  
 
@@ -56,7 +56,7 @@ Nie są wymagane dodatkowe usługi zewnętrzne; kod działa lokalnie i używa da
 ## Krok 1: Zainstaluj wymagane pakiety
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Pakiet `aspose-ocr` zawiera zarówno klasę `OcrEngine`, jak i procesor post‑processor `AsposeAI`, którego użyjemy do **perform OCR on image** plików.

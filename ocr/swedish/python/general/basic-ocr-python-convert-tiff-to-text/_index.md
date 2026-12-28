@@ -43,7 +43,7 @@ I slutet av den här handledningen har du ett enda, återanvändbart Python‑sk
 ### Förutsättningar
 
 - Python 3.8+ installerat på din maskin.  
-- `aspose-ocr`‑paketet (`pip install aspose-ocr`).  
+- `aspose-ocr`‑paketet (`pip install aspose-ocr-python-net`).  
 - Valfritt: ett GPU med minst 4 GB VRAM om du vill **set GPU layers**; annars faller koden tillbaka till CPU automatiskt.  
 
 ---

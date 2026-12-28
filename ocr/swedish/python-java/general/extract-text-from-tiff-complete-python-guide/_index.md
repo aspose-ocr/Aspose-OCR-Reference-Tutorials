@@ -49,7 +49,7 @@ När du är klar har du ett färdigt skript som omvandlar vilken TIFF som helst 
 Först och främst: du behöver paketet `aspose-ocr`. Det finns på PyPI, så ett enkelt `pip`‑install gör jobbet.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Proffstips:** Använd en virtuell miljö (`python -m venv venv`) för att hålla beroenden isolerade. Det förhindrar versionskonflikter med andra projekt du kan ha igång.

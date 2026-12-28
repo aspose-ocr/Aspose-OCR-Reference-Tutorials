@@ -49,7 +49,7 @@ Dalam tutorial ini kami akan menunjukkan solusi lengkap yang siap dijalankan unt
 Anda dapat memasang pustaka Aspose dengan:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Tips pro:** Pastikan paket Anda selalu terbaru (`pip list --outdated`) untuk mendapatkan peningkatan performa terbaru.

@@ -40,7 +40,7 @@ url: /zh-hant/python/general/python-ocr-tutorial-extract-text-from-images-with-a
 * 透過 pip 安裝 `aspose-ocr` 套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 如果你使用虛擬環境（強烈建議），請先啟動它。這樣可以讓相依套件保持整潔，避免版本衝突。

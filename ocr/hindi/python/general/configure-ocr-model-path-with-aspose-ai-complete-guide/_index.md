@@ -43,7 +43,7 @@ url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## आपको क्या चाहिए
 
 - Python 3.8+ (कोड 3.9, 3.10 और नए संस्करणों पर भी काम करता है)
-- `aspose-ocr` पैकेज `pip install aspose-ocr` के ज़रिए इंस्टॉल किया हुआ
+- `aspose-ocr` पैकेज `pip install aspose-ocr-python-net` के ज़रिए इंस्टॉल किया हुआ
 - एक फ़ोल्डर जहाँ आप मॉडल फ़ाइलों को कैश करना चाहते हैं (उदा., `./models`)
 - वैकल्पिक रूप से, एक OCR इंजन इंस्टेंस (`ocr`) जो रॉ रिज़ल्ट ऑब्जेक्ट बना सके
 - Python में फ़ंक्शन्स और डिक्शनरीज़ की बेसिक समझ
@@ -51,7 +51,7 @@ url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 यदि इनमें से कोई भी चीज़ अपरिचित लग रही है, तो पहले पैकेज इंस्टॉल कर लें—कोई बड़ी बात नहीं, बस चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 अब, चलिए आगे बढ़ते हैं।

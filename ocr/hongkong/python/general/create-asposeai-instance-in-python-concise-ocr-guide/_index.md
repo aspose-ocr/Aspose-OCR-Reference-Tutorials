@@ -75,7 +75,7 @@ Aspose AI OCR Python 函式庫讓 OCR 整合變得簡單，但許多開發者仍
 首先，將官方的 Aspose OCR SDK 加入你的環境。套件名稱為 `aspose-ocr`。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **為什麼需要這一步**：`aspose-ocr` 的 wheel 包含 `AsposeAI` 類別以及執行本機 OCR 所需的所有原生相依性。若省略此步，匯入 `AsposeAI` 時會拋出 `ImportError`。

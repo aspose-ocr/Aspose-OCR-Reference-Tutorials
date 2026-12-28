@@ -72,7 +72,7 @@ Không cần framework nặng, không cần Docker—chỉ cần Python thuần 
 Đầu tiên, bạn cần cài đặt thư viện trên máy. Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nếu bạn có giấy phép, đặt tệp `Aspose.OCR.Java.lic` (đúng, giấy phép Java cũng hoạt động cho Python) ở một vị trí an toàn và tải nó như sau:

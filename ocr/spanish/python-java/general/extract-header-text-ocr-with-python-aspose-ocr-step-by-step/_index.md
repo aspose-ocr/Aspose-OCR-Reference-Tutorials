@@ -56,7 +56,7 @@ Al final podrás insertar este código en cualquier proyecto que necesite **extr
 Primero, agrega la biblioteca a tu entorno. El paquete oficial es `aspose-ocr`. Ejecuta esto una vez:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Si estás usando un entorno virtual (altamente recomendado), actívalo antes de instalar. Esto asegura que el paquete no entre en conflicto con otros proyectos.

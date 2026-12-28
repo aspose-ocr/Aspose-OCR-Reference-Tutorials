@@ -42,7 +42,7 @@ Bu rehberde, AsposeAI, bir HuggingFace modeli ve *set context size* ve *set gpu 
 ### Önkoşullar
 
 - Python 3.8 ve üzeri.  
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurabilirsiniz).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net` ile kurabilirsiniz).  
 - Orta seviye bir GPU (isteğe bağlı, ancak *set gpu layers* adımı için önerilir).  
 - OCR yapmak istediğiniz bir görüntü dosyası (`invoice.png` örnekte).
 

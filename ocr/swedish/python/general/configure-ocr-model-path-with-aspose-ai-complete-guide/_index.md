@@ -43,7 +43,7 @@ Vi går igenom ett verkligt Python‑exempel, förklarar varför varje rad är v
 ## Vad du behöver
 
 - Python 3.8+ (koden fungerar på 3.9, 3.10 och nyare)
-- `aspose-ocr`‑paketet installerat via `pip install aspose-ocr`
+- `aspose-ocr`‑paketet installerat via `pip install aspose-ocr-python-net`
 - En mapp där du vill cache‑lagra modellfilerna (t.ex. `./models`)
 - Eventuellt en OCR‑motorinstans (`ocr`) som kan producera ett rått resultatobjekt
 - Grundläggande kunskap om funktioner och ordböcker i Python
@@ -51,7 +51,7 @@ Vi går igenom ett verkligt Python‑exempel, förklarar varför varje rad är v
 Om något av detta känns främmande, pausa och installera paketet först – inget stort, kör bara:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nu kör vi igång.

@@ -96,7 +96,7 @@ A végére egy stabil mintát kapsz, amelyet újra felhasználhatsz számlák, n
 Telepítsd a könyvtárakat a következővel:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

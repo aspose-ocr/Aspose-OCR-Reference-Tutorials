@@ -52,7 +52,7 @@ Mielőtt belevágnánk a kódba, győződj meg róla, hogy a következőkkel ren
 Az Aspose OCR könyvtárat a pip‑el telepítheted:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol, előbb aktiváld azt (`python -m venv venv && source venv/bin/activate`), hogy elkerüld a globális site‑packages szennyeződését.

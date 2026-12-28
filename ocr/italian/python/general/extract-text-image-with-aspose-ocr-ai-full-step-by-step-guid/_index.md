@@ -95,7 +95,7 @@ Alla fine avrai un modello solido che potrai riutilizzare per fatture, ricevute,
 Installa le librerie con:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

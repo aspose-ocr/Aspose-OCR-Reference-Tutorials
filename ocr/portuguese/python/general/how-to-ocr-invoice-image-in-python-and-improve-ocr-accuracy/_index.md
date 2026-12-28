@@ -52,7 +52,7 @@ Nas seções a seguir, você aprenderá como instalar as bibliotecas necessária
 Aspose OCR for Python é distribuído via PyPI. Instale‑o junto com `torch` (necessário para o modelo de IA) usando pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 A roda `torch` selecionará automaticamente a compilação apenas para CPU, que está alinhada com nossa configuração `gpu_layers=0`. Nenhum driver de GPU é necessário, mantendo a configuração leve e totalmente compatível com **free AI resources**.

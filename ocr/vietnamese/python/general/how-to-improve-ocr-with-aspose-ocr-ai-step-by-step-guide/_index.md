@@ -42,7 +42,7 @@ Trong hướng dẫn này, chúng tôi sẽ đưa bạn qua một ví dụ thự
 **Tiền đề** – Bạn cần Python 3.8+ và một giấy phép Aspose OCR hoạt động (hoặc dùng bản dùng thử miễn phí). Cài đặt gói bằng lệnh:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Xong rồi. Hãy bắt đầu.

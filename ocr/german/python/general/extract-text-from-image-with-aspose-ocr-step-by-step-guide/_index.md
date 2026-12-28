@@ -51,7 +51,7 @@ Aspose OCR kombiniert eine schnelle, genaue Erkennungs‑Engine mit einem option
 
 ### Schritt 1: Installieren Sie Aspose OCR und den KI‑Nachprozessor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

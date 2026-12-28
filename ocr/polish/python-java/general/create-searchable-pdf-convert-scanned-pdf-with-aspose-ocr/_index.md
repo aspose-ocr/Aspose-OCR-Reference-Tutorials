@@ -45,7 +45,7 @@ Bez zewnętrznych usług, bez ukrytej magii — tylko czysty Python i własne AP
 ## Wymagania wstępne  
 
 * Python 3.8 lub nowszy.  
-* `aspose-ocr` package – install with `pip install aspose-ocr`.  
+* `aspose-ocr` package – install with `pip install aspose-ocr-python-java`.  
 * Zeskanowany plik PDF (lub PDF zawierający wyłącznie obrazy).  
 * Podstawowa znajomość skryptowania w Pythonie.  
 

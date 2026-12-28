@@ -48,7 +48,7 @@ Tidak diperlukan pengalaman sebelumnya dengan Aspose—hanya instalasi Python da
 - Paket `aspose-ocr` dan `aspose-storage`, yang dapat Anda instal lewat pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Jika Anda menggunakan lingkungan virtual, aktifkan terlebih dahulu—ini menjaga dependensi tetap rapi.

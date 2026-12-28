@@ -32,7 +32,7 @@ Hiç **OCR çalıştırmanın** taranmış belgeler yığını üzerinde saatler
 ## Gerekenler
 
 - Python 3.8+ (kod f‑string kullandığı için daha eski sürümler yeterli olmayacak)
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurulur)
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net` ile kurulur)
 - İlk model indirme için internet erişimi  
 - Görüntü taramaları içeren bir klasör (`.png`, `.jpg` veya `.tif`)
 

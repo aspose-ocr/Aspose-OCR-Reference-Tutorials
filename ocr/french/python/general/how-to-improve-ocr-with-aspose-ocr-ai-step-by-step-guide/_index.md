@@ -42,7 +42,7 @@ Dans ce guide, nous allons parcourir un exemple pratique qui montre **comment am
 **Prérequis** – Vous avez besoin de Python 3.8+ et d’une licence active Aspose OCR (ou d’un essai gratuit). Installez le package avec :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 C’est tout. Plongeons‑y.

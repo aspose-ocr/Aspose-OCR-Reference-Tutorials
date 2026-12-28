@@ -42,7 +42,7 @@ Sin servicios externos, sin magia oculta—solo Python puro y la propia API de A
 ## Requisitos previos  
 
 * Python 3.8 o superior.  
-* `aspose-ocr` package – install with `pip install aspose-ocr`.  
+* `aspose-ocr` package – install with `pip install aspose-ocr-python-java`.  
 * Un archivo PDF escaneado (o un PDF que contenga solo imágenes).  
 * Familiaridad básica con scripting en Python.  
 

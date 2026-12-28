@@ -57,7 +57,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 ## What You’ll Need
 
 - **Python 3.8+** (code hoạt động trên bất kỳ phiên bản gần đây nào)
-- Gói **Aspose.OCR for Python via Java** – cài đặt bằng `pip install aspose-ocr`
+- Gói **Aspose.OCR for Python via Java** – cài đặt bằng `pip install aspose-ocr-python-java`
 - Một file ảnh (ví dụ: `mixed_script.png`) chứa văn bản bạn muốn trích xuất
 - Một IDE hoặc trình soạn thảo cơ bản—VS Code, PyCharm, hoặc thậm chí một trình soạn thảo văn bản đơn giản cũng đủ
 
@@ -69,7 +69,7 @@ Không có phụ thuộc nặng, không cần biên dịch binary gốc. Chỉ c
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

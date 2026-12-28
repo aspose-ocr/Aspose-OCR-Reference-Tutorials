@@ -49,7 +49,7 @@ Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy một giải pháp 
 Bạn có thể cài đặt các thư viện Aspose bằng:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Mẹo chuyên nghiệp:** Giữ các gói của bạn luôn cập nhật (`pip list --outdated`) để hưởng lợi từ các cải tiến hiệu năng mới nhất.

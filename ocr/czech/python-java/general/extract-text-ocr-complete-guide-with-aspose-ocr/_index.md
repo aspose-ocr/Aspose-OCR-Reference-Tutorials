@@ -33,7 +33,7 @@ Na konci tohoto průvodce budete mít spustitelný skript, který načte naskeno
 ## Co budete potřebovat
 
 - **Python 3.8+** (nejnovější stabilní verze funguje nejlépe)
-- **Aspose.OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – nainstalujte pomocí `pip install aspose-ocr-python-java`
 - **licenční soubor** (`Aspose.OCR.Java.lic`) pokud jste si jej zakoupili (bezplatná zkušební verze funguje pro testování)
 - Obrázek, který chcete zpracovat (např. `skewed_scanned_doc.jpg`)
 

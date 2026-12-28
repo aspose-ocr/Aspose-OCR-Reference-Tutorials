@@ -50,7 +50,7 @@ A typical OCR pipeline returns raw text that often requires cleanup—spell‑ch
 Before writing any code, install the official Aspose OCR AI package from PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 The package includes the `AsposeAI` class, which handles model management and provides a hook for custom post‑processing.

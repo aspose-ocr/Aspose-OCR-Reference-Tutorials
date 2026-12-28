@@ -35,7 +35,7 @@ Aan het einde van deze gids heb je een kant‑klaar script dat specifieke blokke
 ## Wat je nodig hebt
 
 - **Python 3.8+** (de code werkt met elke recente versie)  
-- **Aspose OCR for Python via .NET** – installeren met `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – installeren met `pip install aspose-ocr-python-java`  
 - Een voorbeeldafbeelding (bijv. `invoice.png`) geplaatst in een map die je kunt refereren  
 - Basiskennis van Python‑functies en object‑georiënteerde syntaxis  
 

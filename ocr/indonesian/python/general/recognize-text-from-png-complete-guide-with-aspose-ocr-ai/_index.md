@@ -94,7 +94,7 @@ Jika Anda sudah memiliki semua ini, bagus—Anda siap memulai. Jika belum, langk
 Pertama, dapatkan pustaka dari PyPI. Perintah di bawah ini menarik kedua mesin OCR dan bantuan AI sekaligus.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Tip profesional:* Gunakan lingkungan virtual (`python -m venv .venv`) agar paket tetap terisolasi dari instalasi Python global Anda.

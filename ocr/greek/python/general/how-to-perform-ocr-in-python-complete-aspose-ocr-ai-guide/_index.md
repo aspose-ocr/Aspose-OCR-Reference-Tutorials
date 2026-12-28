@@ -78,7 +78,7 @@ url: /el/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guid
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

@@ -42,7 +42,7 @@ url: /el/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **Προαπαιτούμενα** – Χρειάζεστε Python 3.8+ και ενεργή άδεια Aspose OCR (ή δωρεάν δοκιμή). Εγκαταστήστε το πακέτο με:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αυτό είναι όλο. Ας βουτήξουμε.

@@ -47,7 +47,7 @@ Waarom is dit belangrijk? Omdat confidence‑scores je in staat stellen om autom
 Voordat er code wordt uitgevoerd, heb je de bibliotheek nodig. Aspose OCR wordt geleverd als een pure‑Python wheel, dus één `pip`‑commando doet het werk.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Importeer nu de module. De importregel kan er vreemd uitzien (`aspose.ocr as aocr`) maar houdt de namespace overzichtelijk.
@@ -200,7 +200,7 @@ Het uitvoeren van dit script print een voorbeeldwoord met zijn confidence en het
 |----------|--------|
 | *Wat als mijn PDF met een wachtwoord beveiligd is?* | Roep `ocr_engine.load_image("file.pdf", password="secret")` aan. De engine zal het bestand eerst ontsleutelen voordat het rastert. |
 | *Kan ik meerdere PDF’s in één batch verwerken?* | Zeker. Plaats de `extract_words`‑aanroep in een lus over een lijst met pad‑namen. |
-| *Moet ik extra taalpakketten installeren?* | Voor niet‑Engelse PDF’s installeer je het juiste taalpakket (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Moet ik extra taalpakketten installeren?* | Voor niet‑Engelse PDF’s installeer je het juiste taalpakket (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Hoe verbeter ik lage confidence‑scores?* | Preprocess de PDF‑pagina’s (verhoog DPI, pas binarisatie toe) vóór het laden, of schakel `ocr_engine.image_preprocessing = True` in. |
 
 ## Volgende stappen – Verder gaan dan basis‑extractie

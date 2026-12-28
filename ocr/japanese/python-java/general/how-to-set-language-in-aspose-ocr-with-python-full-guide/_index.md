@@ -69,7 +69,7 @@ PythonでAspose OCRの言語を設定することは、正確な結果を得る�
 まずはライブラリをマシンに導入します。ターミナルを開いて次のコマンドを実行してください。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 ライセンスをお持ちの場合は、`Aspose.OCR.Java.lic`（はい、Java 用ライセンスは Python でも使用可能です）を安全な場所に配置し、以下のようにロードします。

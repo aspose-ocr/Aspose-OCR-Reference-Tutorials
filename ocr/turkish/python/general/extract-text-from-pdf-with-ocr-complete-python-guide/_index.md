@@ -48,7 +48,7 @@ Bu neden önemli? Çünkü güven puanları düşük‑kaliteli sonuçları otom
 Kod çalıştırılmadan önce kütüphaneye ihtiyacınız var. Aspose OCR, saf‑Python tekerleği olarak gelir, bu yüzden tek bir `pip` komutu işi halleder.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Şimdi modülü içe aktarın. İçe aktarma satırı garip görünebilir (`aspose.ocr as aocr`) ancak ad alanını düzenli tutar.
@@ -201,7 +201,7 @@ Bu betiği çalıştırmak, bir örnek kelimeyi güveniyle ve toplam sayıyı ya
 |----------|--------|
 | *PDF'm şifre korumalıysa ne olur?* | `ocr_engine.load_image("file.pdf", password="secret")` çağrısını yapın. Motor rasterlemeden önce şifreyi çözecektir. |
 | *Birden fazla PDF'i toplu olarak işleyebilir miyim?* | Kesinlikle. `extract_words` çağrısını dosya yolu listesi üzerinde bir döngüye sarın. |
-| *Ek dil paketleri kurmam gerekiyor mu?* | İngilizce dışı PDF'ler için uygun dil paketini kurun (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Ek dil paketleri kurmam gerekiyor mu?* | İngilizce dışı PDF'ler için uygun dil paketini kurun (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Düşük güven puanlarını nasıl iyileştirebilirim?* | PDF sayfalarını yüklemeden önce ön işleme yapın (DPI'yi artırın, ikilileştirme uygulayın) veya `ocr_engine.image_preprocessing = True` özelliğini etkinleştirin. |
 
 ## Sonraki Adımlar – Temel Çıkarımın Ötesine Geçmek

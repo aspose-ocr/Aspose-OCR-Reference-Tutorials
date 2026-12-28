@@ -50,7 +50,7 @@ Nếu bạn đã có những thứ này, hãy bắt đầu—không có phần t
 Đầu tiên: bạn cần thư viện Aspose OCR. Gói này có trên PyPI, vì vậy một lệnh `pip` duy nhất sẽ thực hiện công việc.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bây giờ nhập mô-đun và bất kỳ trợ giúp nào bạn cần.
@@ -149,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

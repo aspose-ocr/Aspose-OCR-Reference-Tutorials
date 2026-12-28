@@ -42,7 +42,7 @@ Na konci tohoto tutoriálu budete mít jeden, znovupoužitelný Python skript, k
 ### Požadavky
 
 - Python 3.8+ nainstalovaný na vašem počítači.  
-- `aspose-ocr` balíček (`pip install aspose-ocr`).  
+- `aspose-ocr` balíček (`pip install aspose-ocr-python-net`).  
 - Volitelné: GPU s alespoň 4 GB VRAM, pokud chcete **set GPU layers**; jinak kód automaticky přejde na CPU.
 
 ---

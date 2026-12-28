@@ -51,7 +51,7 @@ Memproses dokumen yang dipindai, kwitansi, atau tangkapan layar sering menghasil
 Anda dapat menginstal pustaka yang diperlukan dengan pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Tips profesional:** Gunakan lingkungan virtual (`python -m venv .venv`) untuk menjaga dependensi terisolasi.

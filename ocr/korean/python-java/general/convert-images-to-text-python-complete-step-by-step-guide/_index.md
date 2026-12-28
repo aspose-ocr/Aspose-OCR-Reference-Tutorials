@@ -91,7 +91,7 @@ source venv/bin/activate
 Aspose.OCR은 상용 라이브러리이지만, PyPI에서 가져올 수 있는 무료 NuGet 스타일 휠을 제공합니다. 활성화된 가상 환경에서 다음 명령을 실행하세요:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 권한 오류가 발생하면 `--user` 플래그를 추가하거나 `sudo`(Linux/macOS 전용)로 명령을 실행하세요. 설치 후에는 다음과 같은 메시지가 표시됩니다:

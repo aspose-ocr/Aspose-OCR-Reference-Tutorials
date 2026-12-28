@@ -74,7 +74,7 @@ Vytvoříme malý Python program, který:
 - Python 3.8 nebo novější (kód používá typové nápovědy, ale jsou volitelné).  
 - Balíčky `aspose-ocr` a `aspose-ai` nainstalované pomocí `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Ukázkový obrázek (PNG, JPG nebo TIFF) umístěný někde, kde na něj můžete odkazovat, např. `sample_invoice.png`.  
 - (Volitelné) GPU s podporou CUDA a odpovídající ovladače, pokud chcete **GPU acceleration**.

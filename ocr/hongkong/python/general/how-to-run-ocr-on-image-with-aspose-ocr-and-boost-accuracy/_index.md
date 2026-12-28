@@ -53,7 +53,7 @@ url: /zh-hant/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-a
 首先必須將 Aspose OCR 函式庫加入你的環境。此套件已內含 AI 模型與稍後會用到的後處理器。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 執行上述指令會安裝 `asposeocr`，其中的 `AsposeAI` 類別可用來 **設定 OCR 模型**（例如自動下載與僅使用 CPU 執行）。

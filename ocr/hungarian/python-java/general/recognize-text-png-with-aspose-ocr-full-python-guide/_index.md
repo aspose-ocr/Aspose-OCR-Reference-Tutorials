@@ -48,7 +48,7 @@ Az Aspose-s tapasztalat nem szükséges – csak egy alap Python telepítés és
 - `aspose-ocr` és `aspose-storage` csomagok, amelyeket pip‑el telepíthetsz:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Ha virtuális környezetet használsz, először aktiváld – ez rendezi a függőségeket.

@@ -57,7 +57,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một **python ocr example** m
 Trước khi chạy bất kỳ mã nào, bạn cần gói Aspose.OCR. Nó được phân phối qua PyPI, vì vậy một lệnh pip duy nhất đã đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước để giữ các phụ thuộc được cô lập.
@@ -152,7 +152,7 @@ Kết hợp mọi thứ lại, đây là script đầy đủ, tự chứa mà b�
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"

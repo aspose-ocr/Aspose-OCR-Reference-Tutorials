@@ -40,7 +40,7 @@ url: /zh-hant/python/general/hugging-face-ocr-model-configure-aspose-ai-for-pyth
 ## 前置條件
 
 * 已安裝 Python 3.8 或更新版本。
-* 擁有 Aspose OCR 授權（或試用金鑰），並透過 `pip install aspose-ocr` 安裝 `aspose-ocr` 套件。
+* 擁有 Aspose OCR 授權（或試用金鑰），並透過 `pip install aspose-ocr-python-net` 安裝 `aspose-ocr` 套件。
 * 可連接網際網路以下載 Hugging Face 的可選模型。
 * 若計畫在 GPU 上執行層，需具備支援 CUDA 的 GPU（可選）。
 
@@ -51,7 +51,7 @@ url: /zh-hant/python/general/hugging-face-ocr-model-configure-aspose-ai-for-pyth
 首先安裝 SDK，然後匯入負責管理 AI 輔助工具與模型設定的類別。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

@@ -35,7 +35,7 @@ W tym samouczku przeprowadzimy Cię przez jedyne, kompleksowe rozwiązanie, któ
 ## Czego będziesz potrzebować
 
 - Python 3.9 lub nowszy (przykład testowano na 3.11)  
-- pakiet `aspose-ocr` (instalacja: `pip install aspose-ocr`)  
+- pakiet `aspose-ocr` (instalacja: `pip install aspose-ocr-python-net`)  
 - połączenie internetowe do kroku **download HuggingFace model python**  
 - kompatybilna z CUDA karta graficzna, jeśli chcesz przyspieszyć działanie (opcjonalnie, ale zalecane)  
 

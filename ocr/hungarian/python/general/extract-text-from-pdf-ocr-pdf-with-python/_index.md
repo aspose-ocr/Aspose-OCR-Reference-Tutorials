@@ -45,7 +45,7 @@ Ennyi—nincs nehéz külső függőség, nincs OpenCV akrobácia. Az Aspose OCR
 Először telepítsd az Aspose OCR csomagot a PyPI‑ról:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ha rendelkezel licencfájllal (`Aspose.OCR.lic`), helyezd a projekt gyökerébe, és aktiváld a következő módon:

@@ -31,7 +31,7 @@ Dobrá zpráva: tento tutoriál vám ukáže připravené řešení, které **po
 ## Co budete potřebovat
 
 - Python 3.8+ (kód používá f‑stringy, takže starší verze nebudou stačit)
-- `aspose-ocr` package (nainstalujte pomocí `pip install aspose-ocr`)
+- `aspose-ocr` package (nainstalujte pomocí `pip install aspose-ocr-python-net`)
 - Přístup k internetu pro první stažení modelu  
 - Složka s obrazovými skeny (`.png`, `.jpg`, nebo `.tif`)
 

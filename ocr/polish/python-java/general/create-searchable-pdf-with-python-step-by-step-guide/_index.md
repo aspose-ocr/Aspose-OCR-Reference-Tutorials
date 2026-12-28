@@ -60,14 +60,14 @@ W tym samouczku przeprowadzimy Cię przez czyste, programistyczne rozwiązanie, 
 ## Czego będziesz potrzebować
 
 - Python 3.9+ (dowolna aktualna wersja działa)
-- `aspose-ocr` i `aspose-pdf` pakiety (instalowane za pomocą `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` i `aspose-pdf` pakiety (instalowane za pomocą `pip install aspose-ocr-python-java aspose-pdf`)
 - Zeskanowany plik obrazu (`.tif`, `.png`, `.jpg` lub nawet strona PDF będąca jedynie obrazem)
 - Umiarkowana ilość RAM (silnik OCR jest lekki; nawet laptop sobie radzi)
 
 > **Wskazówka:** Jeśli używasz systemu Windows, najłatwiejszy sposób na uzyskanie pakietów to uruchomienie polecenia w podniesionym oknie PowerShell.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Teraz, gdy wymagania wstępne są załatwione, zanurzmy się w kod.

@@ -50,7 +50,7 @@ Một quy trình OCR điển hình trả về văn bản thô thường cần đ
 Trước khi viết bất kỳ mã nào, hãy cài đặt gói Aspose OCR AI chính thức từ PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Gói này bao gồm lớp `AsposeAI`, chịu trách nhiệm quản lý mô hình và cung cấp một hook cho việc hậu xử lý tùy chỉnh.

@@ -36,7 +36,7 @@ url: /ko/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## 준비물
 
 - Python 3.9 이상 (코드에 타입 힌트가 사용되었지만 이전 3.x 버전에서도 동작합니다)
-- `aspose-ocr` 및 `aspose-ai` 패키지 (`pip install aspose-ocr aspose-ai` 로 설치)
+- `aspose-ocr` 및 `aspose-ai` 패키지 (`pip install aspose-ocr-python-net aspose-ai` 로 설치)
 - CUDA 지원 GPU는 선택 사항이며, GPU가 없을 경우 스크립트가 자동으로 CPU로 전환됩니다.
 - 예시 이미지, 예: `sample_invoice.png` 를 참조 가능한 폴더에 배치
 

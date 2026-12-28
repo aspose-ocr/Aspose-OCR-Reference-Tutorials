@@ -95,7 +95,7 @@ Sonunda, faturalar, makbuzlar, taranmış sözleşmeler veya okunabilir karakter
 Kütüphaneleri şu şekilde kurun:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

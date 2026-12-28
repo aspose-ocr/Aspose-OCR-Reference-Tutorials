@@ -31,7 +31,7 @@ url: /th/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ## สิ่งที่คุณต้องการ
 
 - **Python 3.8+** (เวอร์ชันล่าสุดที่เสถียรที่สุดทำงานได้ดีที่สุด)
-- **Aspose.OCR for Python via .NET** – ติดตั้งด้วย `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – ติดตั้งด้วย `pip install aspose-ocr-python-java`
 - ไฟล์ **license** (`Aspose.OCR.Java.lic`) หากคุณซื้อแล้ว (เวอร์ชันทดลองฟรีก็ใช้ได้สำหรับการทดสอบ)
 - รูปภาพที่คุณต้องการประมวลผล (เช่น `skewed_scanned_doc.jpg`)
 

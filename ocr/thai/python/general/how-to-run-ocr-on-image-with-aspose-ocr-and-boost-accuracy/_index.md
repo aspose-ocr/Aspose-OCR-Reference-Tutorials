@@ -55,7 +55,7 @@ url: /th/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accura
 สิ่งแรกที่ต้องทำคือเพิ่มไลบรารี Aspose OCR เข้าไปในสภาพแวดล้อมของคุณ แพ็กเกจนี้มาพร้อมกับโมเดล AI และ post‑processor ที่คุณจะใช้ต่อไป
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 การรันคำสั่งนี้จะติดตั้ง `asposeocr` ซึ่งให้คลาส `AsposeAI` ที่ใช้ **ตั้งค่า OCR model** เช่น การดาวน์โหลดอัตโนมัติและการทำงานบน CPU เท่านั้น

@@ -31,7 +31,7 @@ Probereme vše, co potřebujete vědět: požadované balíčky, krok‑za‑kro
 ## Co budete potřebovat
 
 - **Python 3.9+** – kód používá typové nápovědy, ale funguje i na starších verzích 3.x.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – hlavní OCR engine.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – hlavní OCR engine.  
 - **Internet access** při prvním spuštění skriptu – stáhne model z Hugging Face.  
 - **GPU** (volitelné) – nastavíme `gpu_layers=20`, aby model běžel rychleji, pokud máte CUDA.
 

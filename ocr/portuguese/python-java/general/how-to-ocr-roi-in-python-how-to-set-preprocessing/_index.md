@@ -35,7 +35,7 @@ Ao final deste guia, você terá um script pronto‑para‑executar que extrai b
 ## O que você precisará
 
 - **Python 3.8+** (o código funciona em qualquer versão recente)  
-- **Aspose OCR for Python via .NET** – instale com `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – instale com `pip install aspose-ocr-python-java`  
 - Uma imagem de exemplo (ex., `invoice.png`) colocada em uma pasta que você pode referenciar  
 - Familiaridade básica com funções Python e sintaxe orientada a objetos  
 

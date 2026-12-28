@@ -94,7 +94,7 @@ Wenn Sie das bereits haben, großartig – Sie können sofort loslegen. Wenn nic
 Zuerst holen wir die Bibliotheken von PyPI. Der untenstehende Befehl lädt sowohl die OCR‑Engine als auch den KI‑Helper in einem Schritt herunter.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro‑Tipp:* Verwenden Sie eine virtuelle Umgebung (`python -m venv .venv`), damit die Pakete von Ihrer globalen Python‑Installation isoliert bleiben.

@@ -82,7 +82,7 @@ Aspose OCR ve Aspose AI dışındaki ağır bağımlılıklar yoktur; temel 
 
 ## OCR Doğruluğunu Artır – Tam İş Akışı
 
-Aşağıda çalıştırılabilir tam betik yer alıyor. `ocr_enhance.py` adlı bir dosyaya kopyalayıp, Aspose paketlerini kurduktan sonra (`pip install aspose-ocr aspose-ai`) çalıştırın. Kod kasıtlı olarak ayrıntılı yorumlanmıştır: her satır *ne* yaptığımızı değil, *neden* yaptığımızı açıklıyor.
+Aşağıda çalıştırılabilir tam betik yer alıyor. `ocr_enhance.py` adlı bir dosyaya kopyalayıp, Aspose paketlerini kurduktan sonra (`pip install aspose-ocr-python-net aspose-ai`) çalıştırın. Kod kasıtlı olarak ayrıntılı yorumlanmıştır: her satır *ne* yaptığımızı değil, *neden* yaptığımızı açıklıyor.
 
 ```python
 # ocr_enhance.py

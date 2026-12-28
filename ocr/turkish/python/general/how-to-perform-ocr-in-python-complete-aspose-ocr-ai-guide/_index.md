@@ -75,7 +75,7 @@ Eğer bunlardan biri size yabancı geliyorsa, panik yapmayın—SDK'yı kurmak t
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

@@ -35,7 +35,7 @@ I den här handledningen går vi igenom en enda, end‑to‑end‑lösning som *
 ## Vad du behöver
 
 - Python 3.9 eller nyare (exemplet testades på 3.11)  
-- `aspose-ocr`‑paket (installera via `pip install aspose-ocr`)  
+- `aspose-ocr`‑paket (installera via `pip install aspose-ocr-python-net`)  
 - En internetanslutning för steget **download HuggingFace model python**  
 - Ett CUDA‑kompatibelt GPU om du vill ha hastighetsökning (valfritt men rekommenderas)  
 

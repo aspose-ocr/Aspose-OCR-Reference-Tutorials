@@ -52,7 +52,7 @@ Xử lý các tài liệu đã quét, biên lai hoặc ảnh chụp màn hình t
 Bạn có thể cài đặt các thư viện cần thiết bằng pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Mẹo:** Sử dụng môi trường ảo (`python -m venv .venv`) để giữ các phụ thuộc riêng biệt.

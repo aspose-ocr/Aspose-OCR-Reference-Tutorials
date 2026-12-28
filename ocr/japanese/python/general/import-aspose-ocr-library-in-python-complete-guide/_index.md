@@ -70,7 +70,7 @@ Python プロジェクトに **Aspose OCR ライブラリ** をインポート�
 最初に必要なのは実際の Python パッケージです。まだインストールしていない場合は、以下を実行してください。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 インストールが完了したら、インポートはシンプルです。

@@ -44,7 +44,7 @@ Bạn chỉ cần một cài đặt Python mới (khuyến nghị 3.9+), và m�
 | Yêu cầu | Lý do |
 |-------------|--------|
 | Python 3.9 hoặc mới hơn | Cú pháp hiện đại, xử lý `io.BytesIO` tốt hơn |
-| Gói `asposeocrjava` (qua `pip install aspose-ocr`) | Cung cấp lớp `OcrEngine` được dùng trong ví dụ |
+| Gói `asposeocrjava` (qua `pip install aspose-ocr-python-java`) | Cung cấp lớp `OcrEngine` được dùng trong ví dụ |
 | Thư viện `requests` | Đơn giản hoá việc tải hình ảnh từ endpoint từ xa |
 | Kết nối Internet (để tải hình ảnh) | Demo lấy một hình mẫu từ `example.com` |
 
@@ -165,7 +165,7 @@ Chạy script sẽ in kết quả **extract text from image**, sau đó bạn c�
 | `OcrEngine` raises `FileNotFoundError` | Luồng byte rỗng (có thể 404) | Kiểm tra URL và xác nhận `response.status_code` |
 | Ký tự bị rối trong đầu ra | Hình ảnh không ở định dạng được hỗ trợ hoặc bị nén mạnh | Chuyển đổi hình ảnh sang PNG/JPEG trước OCR, hoặc tăng DPI bằng `engine.setResolution(300)` |
 | Điểm tin cậy thấp | Chất lượng hình ảnh kém (mờ, độ tương phản thấp) | Tiền xử lý bằng OpenCV (`cv2.threshold`) trước khi đưa vào stream |
-| `ImportError: No module named asposeocrjava` | Gói chưa được cài đặt | `pip install aspose-ocr` và chắc chắn bạn đang dùng đúng môi trường ảo |
+| `ImportError: No module named asposeocrjava` | Gói chưa được cài đặt | `pip install aspose-ocr-python-java` và chắc chắn bạn đang dùng đúng môi trường ảo |
 
 ### Extending to Batch Processing
 

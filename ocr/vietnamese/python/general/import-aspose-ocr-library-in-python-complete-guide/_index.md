@@ -73,7 +73,7 @@ Trong tutorial này chúng ta sẽ đi qua các bước chính xác để cài �
 Điều đầu tiên bạn cần là gói Python thực tế. Nếu chưa cài đặt, chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Sau khi cài đặt, việc import rất đơn giản:

@@ -55,7 +55,7 @@ Pada akhir tutorial, Anda akan dapat menyisipkan kode ini ke dalam proyek apa pu
 Pertama, tambahkan pustaka ke lingkungan Anda. Paket resmi adalah `aspose-ocr`. Jalankan ini sekali:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jika Anda menggunakan lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu sebelum menginstal. Ini memastikan paket tidak bentrok dengan proyek lain.

@@ -65,7 +65,7 @@ Před zahájením se ujistěte, že máte:
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tip:** Spusťte instalaci uvnitř virtuálního prostředí, aby byly závislosti izolovány.

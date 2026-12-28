@@ -44,7 +44,7 @@ url: /zh-hant/python-java/general/recognize-text-png-with-aspose-ocr-full-python
 - `aspose-ocr` 與 `aspose-storage` 套件，可透過 pip 安裝：
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **專業提示：** 若你使用虛擬環境，請先啟動它——這樣可以保持相依套件的整潔。

@@ -35,7 +35,7 @@ By the end of this guide you’ll have a ready‑to‑run script that extracts s
 ## What You’ll Need
 
 - **Python 3.8+** (the code works on any recent version)  
-- **Aspose OCR for Python via .NET** – install with `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – install with `pip install aspose-ocr-python-java`  
 - A sample image (e.g., `invoice.png`) placed in a folder you can reference  
 - Basic familiarity with Python functions and object‑oriented syntax  
 

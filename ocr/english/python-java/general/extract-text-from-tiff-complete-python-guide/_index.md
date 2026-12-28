@@ -49,7 +49,7 @@ By the end, you’ll have a ready‑to‑run script that turns any TIFF into pla
 First things first: you need the `aspose-ocr` package. It’s hosted on PyPI, so a simple `pip` install does the trick.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) to keep dependencies isolated. It prevents version clashes with other projects you might be juggling.

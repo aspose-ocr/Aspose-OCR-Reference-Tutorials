@@ -57,7 +57,7 @@ Bu öğreticide, Aspose OCR for Python kullanarak **görüntüden metin tanıma*
 ## Gereksinimler
 
 - **Python 3.8+** (kod herhangi bir yeni sürümde çalışır)
-- **Aspose.OCR for Python via Java** paketi – `pip install aspose-ocr` komutuyla kurun
+- **Aspose.OCR for Python via Java** paketi – `pip install aspose-ocr-python-java` komutuyla kurun
 - Metni çıkarmak istediğiniz metni içeren bir görüntü dosyası (ör. `mixed_script.png`)
 - Temel bir IDE veya editör—VS Code, PyCharm ya da basit bir metin editörü yeterli
 
@@ -69,7 +69,7 @@ Ağır bağımlılıklar yok, derlenecek yerel ikili dosyalar yok. Sadece bir pi
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language

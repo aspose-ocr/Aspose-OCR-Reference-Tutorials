@@ -29,7 +29,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -84,7 +84,7 @@ Bạn cũng sẽ thấy cách điều chỉnh code cho PDF đa trang, các đị
 
 - Python 3.8+ đã được cài đặt trên máy của bạn.  
 - Giấy phép Aspose.OCR for Python hoạt động hoặc bản dùng thử miễn phí (thư viện vẫn hoạt động không có giấy phép nhưng sẽ thêm watermark).  
-- `pip install aspose-ocr` (tên gói trên PyPI).  
+- `pip install aspose-ocr-python-java` (tên gói trên PyPI).  
 - Một ảnh mẫu có tên `invoice.png` đặt trong thư mục bạn có thể tham chiếu.
 
 Đó là tất cả—không cần framework nặng, không cần dịch vụ bên ngoài. Hãy bắt đầu.
@@ -96,7 +96,7 @@ Bạn cũng sẽ thấy cách điều chỉnh code cho PDF đa trang, các đị
 Đầu tiên, đảm bảo gói Aspose OCR và module tích hợp `json` đã sẵn sàng. Module `json` đã đi kèm với Python, vì vậy chúng ta chỉ cần cài đặt Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bây giờ import chúng trong script của bạn:

@@ -46,7 +46,7 @@ url: /th/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - แพคเกจ `aspose-ocr` และ `aspose-storage` ซึ่งสามารถติดตั้งผ่าน pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **เคล็ดลับระดับมืออาชีพ:** หากคุณใช้ virtual environment ให้เปิดใช้งานก่อน—จะช่วยให้การจัดการ dependencies เป็นระเบียบมากขึ้น

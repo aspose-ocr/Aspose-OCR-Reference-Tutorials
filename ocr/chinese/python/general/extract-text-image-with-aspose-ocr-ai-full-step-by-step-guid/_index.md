@@ -92,7 +92,7 @@ url: /zh/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 使用以下命令安装库：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

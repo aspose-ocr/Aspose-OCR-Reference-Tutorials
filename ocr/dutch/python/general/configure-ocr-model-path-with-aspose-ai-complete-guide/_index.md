@@ -43,7 +43,7 @@ We lopen door een real‑world Python‑voorbeeld, leggen uit waarom elke regel 
 ## What You’ll Need
 
 - Python 3.8+ (de code werkt op 3.9, 3.10 en nieuwer)
-- `aspose-ocr` package geïnstalleerd via `pip install aspose-ocr`
+- `aspose-ocr` package geïnstalleerd via `pip install aspose-ocr-python-net`
 - Een map waarin je de modelbestanden wilt cachen (bijv. `./models`)
 - Optioneel een OCR‑engine‑instance (`ocr`) die een raw result‑object kan produceren
 - Basiskennis van functies en dictionaries in Python
@@ -51,7 +51,7 @@ We lopen door een real‑world Python‑voorbeeld, leggen uit waarom elke regel 
 Als een van deze onderdelen je onbekend voorkomt, pauzeer dan en installeer eerst het package — geen probleem, voer simpelweg uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Laten we nu beginnen.

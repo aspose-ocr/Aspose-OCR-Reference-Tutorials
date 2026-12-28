@@ -41,7 +41,7 @@ url: /ar/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * Python 3.9+ مثبت (الكود يعمل على 3.8 أيضًا، لكن 3.9+ يوفّر أحدث ميزات الـ typing).
 * مكتبة OCR حديثة—نحن هنا نستخدم **Aspose.OCR for Python via .NET**، التي تُظهر فئة `OcrEngine` كما في المقتطف الأصلي.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * مجلد يحتوي على صفحات ممسوحة ضوئيًا (`page1.png`, `page2.png`, …). أي شيء يمكن لمكتبة Pillow فتحه سيعمل، لذا ملفات PDF أو TIFF أو BMP صالحة أيضًا.
 * قليل من الفضول—إذا لم تقم أبدًا بأتمتة تحويل الصورة إلى نص، فأنت على وشك معرفة لماذا يعتبر OCR الدفعي تغييرًا جذريًا.

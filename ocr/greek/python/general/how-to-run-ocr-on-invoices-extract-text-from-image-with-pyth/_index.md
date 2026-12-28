@@ -42,7 +42,7 @@ url: /el/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Συμβουλή επαγγελματία:** Εάν σκοπεύετε να χρησιμοποιήσετε επιτάχυνση GPU, εγκαταστήστε το `torch` με υποστήριξη CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).

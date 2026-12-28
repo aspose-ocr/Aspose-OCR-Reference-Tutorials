@@ -49,7 +49,7 @@ Po zakończeniu będziesz mieć gotowy do uruchomienia skrypt, który zamieni do
 Najpierw potrzebujesz pakietu `aspose-ocr`. Jest dostępny na PyPI, więc prosta instalacja `pip` wystarczy.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Użyj wirtualnego środowiska (`python -m venv venv`), aby izolować zależności. Zapobiega to konfliktom wersji z innymi projektami, które możesz mieć równocześnie.

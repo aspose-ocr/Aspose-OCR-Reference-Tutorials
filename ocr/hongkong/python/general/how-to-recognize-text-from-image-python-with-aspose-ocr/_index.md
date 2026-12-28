@@ -62,7 +62,7 @@ url: /zh-hant/python/general/how-to-recognize-text-from-image-python-with-aspose
 安裝 SDK：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **小技巧：** 在虛擬環境中執行安裝，可保持相依性彼此隔離。

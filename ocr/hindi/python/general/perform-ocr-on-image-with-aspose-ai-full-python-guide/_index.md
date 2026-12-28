@@ -73,7 +73,7 @@ url: /hi/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 - Python 3.8 या उससे नया (कोड में टाइप हिंट्स हैं लेकिन वैकल्पिक हैं)।  
 - `aspose-ocr` और `aspose-ai` पैकेज `pip` के माध्यम से इंस्टॉल किए हुए।  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - एक सैंपल इमेज (PNG, JPG, या TIFF) जिसे आप रेफ़रेंस कर सकें, जैसे `sample_invoice.png`।  
 - (वैकल्पिक) CUDA‑सक्षम GPU और उपयुक्त ड्राइवर्स यदि आप **GPU एक्सेलेरेशन** चाहते हैं।

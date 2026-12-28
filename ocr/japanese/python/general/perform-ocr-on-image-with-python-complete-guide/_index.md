@@ -34,7 +34,7 @@ url: /ja/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## 必要なもの
 
 - Python 3.9 以上（例は 3.11 でテスト）  
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）  
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-net` でインストール）  
 - **download HuggingFace model python** 手順のためのインターネット接続  
 - 速度向上を望む場合の CUDA 対応 GPU（オプションだが推奨）  
 

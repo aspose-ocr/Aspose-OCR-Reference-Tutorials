@@ -74,7 +74,7 @@ Harici hizmetler, API anahtarları yok—sadece birkaç satır Python ve Aspose�
 - Python 3.8 ve üzeri (kod tip ipuçları içeriyor, ancak isteğe bağlı).  
 - `aspose-ocr` ve `aspose-ai` paketleri `pip` ile kurulmuş olmalı.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - `sample_invoice.png` gibi bir örnek görsel (PNG, JPG veya TIFF) erişilebilir bir konumda bulunmalı.  
 - (İsteğe bağlı) **GPU hızlandırması** istiyorsanız CUDA‑destekli bir GPU ve uygun sürücüler.

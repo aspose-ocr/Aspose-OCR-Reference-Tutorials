@@ -79,7 +79,7 @@ Diese Voraussetzungen gewährleisten, dass der Code ohne zusätzliche Konfigurat
 Als erstes fügen Sie das offizielle Aspose OCR SDK zu Ihrer Umgebung hinzu. Das Paket heißt `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Warum das wichtig ist:** Das `aspose-ocr`‑Wheel enthält die Klasse `AsposeAI` und alle nativen Abhängigkeiten, die für OCR auf dem Gerät erforderlich sind. Wird dieser Schritt übersprungen, führt das zu einem `ImportError`, wenn Sie versuchen, `AsposeAI` zu importieren.

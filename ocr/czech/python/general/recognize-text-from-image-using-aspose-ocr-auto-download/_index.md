@@ -56,7 +56,7 @@ Předchozí zkušenost s modely strojového učení není nutná; stačí zákla
 Nejprve potřebujete knihovnu, která komunikuje s OCR enginem. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Tento jediný příkaz stáhne jádro OCR binárek **a** volitelný AI inference runtime. Na Windows můžete potřebovat Visual C++ redistributable – obvykle už je nainstalovaný na většině vývojářských strojů.

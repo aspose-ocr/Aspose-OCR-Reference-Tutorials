@@ -49,7 +49,7 @@ V tomto tutoriálu vám ukážeme kompletní, připravené řešení, které **p
 Můžete nainstalovat knihovny Aspose pomocí:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Tip:** Udržujte své balíčky aktuální (`pip list --outdated`), abyste využili nejnovější vylepšení výkonu.

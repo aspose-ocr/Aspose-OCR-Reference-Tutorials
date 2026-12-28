@@ -34,7 +34,7 @@ url: /th/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 หรือใหม่กว่า (โค้ดใช้ f‑strings ดังนั้นเวอร์ชันเก่าจะไม่ทำงาน)
 - ใบอนุญาต Aspose OCR ที่ใช้งานได้หรือคีย์ประเมินผลชั่วคราว (แพ็กเกจ Handwritten เป็นแอด‑ออนแยก)
-- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr`
+- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr-python-net`
 - ตัวอย่างรูปภาพ (`meeting.jpg`) ที่มีบันทึกลายมือชัดเจน
 
 หากสิ่งใดเหล่านี้ฟังดูแปลกใหม่ อย่าตื่นตระหนก—การติดตั้งแพ็กเกจและรับคีย์ทดลองใช้ใช้เวลาเพียงนาทีเดียว
@@ -47,7 +47,7 @@ url: /th/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

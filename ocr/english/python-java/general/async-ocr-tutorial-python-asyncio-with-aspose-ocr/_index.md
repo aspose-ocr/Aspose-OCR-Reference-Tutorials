@@ -67,7 +67,7 @@ No other external tools are required; everything runs in pure Python.
 First things first, get the Aspose OCR package from PyPI. Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** If you’re working inside a virtual environment (highly recommended), activate it first. This keeps dependencies isolated and avoids version clashes.

@@ -67,7 +67,7 @@ Teraz możesz przystąpić do instalacji SDK.
 Aspose dystrybuuje swój silnik OCR przez PyPI, więc wystarczy jedno polecenie `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Zablokuj wersję (np. `aspose-ocr==22.12`), aby uniknąć nieoczekiwanych zmian łamiących kompatybilność w przyszłości.

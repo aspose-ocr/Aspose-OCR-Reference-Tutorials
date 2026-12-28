@@ -72,7 +72,7 @@ url: /zh-hant/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai
 在終端機中執行以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

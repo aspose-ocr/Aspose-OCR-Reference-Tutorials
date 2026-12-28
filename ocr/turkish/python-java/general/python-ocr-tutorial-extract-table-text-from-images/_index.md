@@ -51,7 +51,7 @@ Eğer bunlara sahipseniz, hadi başlayalım—gereksiz ayrıntı yok, sadece uyg
 İlk olarak: Aspose OCR kütüphanesine ihtiyacınız var. Paket PyPI'da, tek bir `pip` komutu işi halleder.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Şimdi modülü ve ihtiyacınız olacak yardımcıları içe aktarın.
@@ -150,7 +150,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

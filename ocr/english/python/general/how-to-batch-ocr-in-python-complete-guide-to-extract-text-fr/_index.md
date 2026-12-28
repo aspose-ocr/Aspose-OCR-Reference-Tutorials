@@ -41,7 +41,7 @@ Before we dive in, make sure you have:
 * Python 3.9+ installed (the code works on 3.8 as well, but 3.9+ gives you the newest typing features).
 * A modern OCR library—here we use **Aspose.OCR for Python via .NET**, which exposes the `OcrEngine` class shown in the original snippet.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * A folder with scanned pages (`page1.png`, `page2.png`, …). Anything Pillow can open will work, so PDFs, TIFFs, or BMPs are fine too.
 * A tiny bit of curiosity—if you’ve never automated image‑to‑text before, you’re about to see why batch OCR is a game‑changer.

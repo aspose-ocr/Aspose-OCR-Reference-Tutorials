@@ -36,7 +36,7 @@ url: /ja/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## 必要なもの
 
 - Python 3.9 以上（コードは型ヒントを使用していますが、以前の 3.x バージョンでも動作します）
-- `aspose-ocr` と `aspose-ai` パッケージ（`pip install aspose-ocr aspose-ai` でインストール）
+- `aspose-ocr` と `aspose-ai` パッケージ（`pip install aspose-ocr-python-net aspose-ai` でインストール）
 - CUDA 対応 GPU はオプションです。GPU が見つからない場合はスクリプトが CPU にフォールバックします。
 - 例として `sample_invoice.png` のような画像を、参照できるフォルダーに配置します。
 

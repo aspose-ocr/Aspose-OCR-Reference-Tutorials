@@ -60,7 +60,7 @@ url: /zh-hant/python-java/general/how-to-use-ocr-in-python-extract-text-from-ima
 - 透過 `pip` 安裝的 Aspose OCR 套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - 你想要處理的圖像檔案——這裡以 `sample-multi-lang.png` 作為示範。

@@ -83,7 +83,7 @@ Nincs szükség nehéz függőségekre az Aspose OCR és Aspose AI mellett, 
 
 ## OCR pontosság javítása – Teljes munkafolyamat
 
-Az alábbiakban a teljes, futtatható szkript látható. Másolja be egy `ocr_enhance.py` nevű fájlba, és futtassa az Aspose csomagok telepítése után (`pip install aspose-ocr aspose-ai`). A kód szándékosan részletes: minden sor meg van kommentálva, hogy megértse *miért* csináljuk, ne csak *mit* csinálunk.
+Az alábbiakban a teljes, futtatható szkript látható. Másolja be egy `ocr_enhance.py` nevű fájlba, és futtassa az Aspose csomagok telepítése után (`pip install aspose-ocr-python-net aspose-ai`). A kód szándékosan részletes: minden sor meg van kommentálva, hogy megértse *miért* csináljuk, ne csak *mit* csinálunk.
 
 ```python
 # ocr_enhance.py

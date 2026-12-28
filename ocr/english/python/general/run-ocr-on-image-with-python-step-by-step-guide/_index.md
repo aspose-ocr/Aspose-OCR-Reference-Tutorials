@@ -52,7 +52,7 @@ Before you start, make sure you have:
 You can install the required libraries with pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) to keep dependencies isolated.

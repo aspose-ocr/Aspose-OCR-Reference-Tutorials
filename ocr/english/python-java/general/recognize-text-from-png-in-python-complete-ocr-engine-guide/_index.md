@@ -73,7 +73,7 @@ In this tutorial we’ll walk through a hands‑on example that shows you how to
 First things first: we need a library that actually does the heavy lifting. Aspose OCR for Python via .NET is a commercial option that offers high accuracy out‑of‑the box, but the same pattern works with open‑source alternatives like `pytesseract`. To keep the example self‑contained we’ll use Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** If you hit permission errors on Windows, run the command from an elevated PowerShell or add `--user` to the end.

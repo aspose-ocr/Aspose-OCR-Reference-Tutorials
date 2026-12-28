@@ -29,7 +29,7 @@ url: /zh/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## 您需要的条件
 
 - Python 3.8 或更高（代码使用类型提示，建议使用较新的解释器）
-- 通过 `pip install aspose-ocr` 安装 `asposeocrjava` 包
+- 通过 `pip install aspose-ocr-python-java` 安装 `asposeocrjava` 包
 - 示例图像——例如包含典型商店收据的 `receipt_noisy.jpg`
 - （可选）使用虚拟环境以保持依赖整洁
 
@@ -41,7 +41,7 @@ url: /zh/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -162,7 +162,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

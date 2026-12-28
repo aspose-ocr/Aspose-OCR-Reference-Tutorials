@@ -59,7 +59,7 @@ As etapas funcionam com qualquer imagem raster (PNG, JPEG, BMP) e requerem apena
 Instale o SDK com:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Etapa 1: Perform OCR on image

@@ -32,7 +32,7 @@ Pada akhir panduan ini Anda akan memiliki skrip siap‑jalankan yang membaca for
 ## Apa yang Anda Butuhkan
 
 - Python 3.8 atau lebih baru (kode menggunakan type hints, jadi interpreter terbaru lebih baik)
-- Paket `asposeocrjava` yang diinstal melalui `pip install aspose-ocr`
+- Paket `asposeocrjava` yang diinstal melalui `pip install aspose-ocr-python-java`
 - Gambar contoh – misalnya `receipt_noisy.jpg` yang berisi kwitansi toko tipikal
 - (Opsional) Lingkungan virtual untuk menjaga ketergantungan tetap rapi
 
@@ -44,7 +44,7 @@ Pertama, pastikan paket Aspose OCR tersedia. Kemudian impor kelas‑kelas yang k
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -165,7 +165,7 @@ Berikut adalah skrip lengkap yang menggabungkan semuanya. Salin‑tempel ke dala
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

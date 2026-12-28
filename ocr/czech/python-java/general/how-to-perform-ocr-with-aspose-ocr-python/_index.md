@@ -79,7 +79,7 @@ Předchozí zkušenost s Aspose není vyžadována; stačí funkční prostřed�
 | Požadavek | Proč je důležitý |
 |-----------|-------------------|
 | Python 3.8+ | Aspose OCR balíčky cílí na moderní interpretery |
-| `aspose-ocr` balíček (`pip install aspose-ocr`) | Hlavní knihovna, která provádí těžkou práci |
+| `aspose-ocr` balíček (`pip install aspose-ocr-python-java`) | Hlavní knihovna, která provádí těžkou práci |
 | Ukázkový obrázek (např. `receipt.tif`) | Potřebujeme něco, co předáme engine |
 | Základní znalost `json` | Budeme parsovat OCR výstup do Python dictu |
 

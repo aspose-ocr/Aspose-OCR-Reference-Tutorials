@@ -74,7 +74,7 @@ url: /el/python/general/import-aspose-ocr-library-in-python-complete-guide/
 Το πρώτο που χρειάζεστε είναι το πραγματικό πακέτο Python. Εάν δεν το έχετε εγκαταστήσει ακόμη, εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Μόλις εγκατασταθεί, η εισαγωγή είναι απλή:

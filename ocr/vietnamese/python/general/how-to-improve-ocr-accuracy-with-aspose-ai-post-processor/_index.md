@@ -69,7 +69,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Gói `aspose-ocr` thực hiện nhận dạng ký tự ban đầu, trong khi `aspose-ai` cung cấp engine xử lý hậu‑phần **cải thiện độ chính xác OCR** và tạo **đầu ra OCR có cấu trúc**.

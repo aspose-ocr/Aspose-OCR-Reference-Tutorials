@@ -43,7 +43,7 @@ Sebelum kita mulai, pastikan Anda memiliki:
 * Paket `aspose-ocr` terinstal melalui pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Jika Anda menggunakan virtual environment (sangat disarankan), aktifkan terlebih dahulu. Hal ini menjaga dependensi tetap rapi dan menghindari benturan versi.

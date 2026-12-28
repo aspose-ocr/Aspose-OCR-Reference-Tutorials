@@ -51,7 +51,7 @@ Aspose OCR, hızlı ve doğru bir tanıma motorunu, yazım denetimi ve temel dil
 
 ### Adım 1: Aspose OCR ve AI post‑processor’ı kurun
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

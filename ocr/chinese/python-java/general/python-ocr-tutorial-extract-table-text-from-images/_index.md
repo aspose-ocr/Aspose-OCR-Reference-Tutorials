@@ -48,7 +48,7 @@ url: /zh/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 首先，你需要 Aspose OCR 库。该包已发布在 PyPI 上，只需一条 `pip` 命令即可完成安装。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 现在导入模块以及你需要的任何辅助工具。
@@ -147,7 +147,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 

@@ -43,7 +43,7 @@ Tidak ada layanan eksternal, tidak ada sihir tersembunyi—hanya Python murni da
 ## Prasyarat  
 
 * Python 3.8 atau lebih baru.  
-* Paket `aspose-ocr` – instal dengan `pip install aspose-ocr`.  
+* Paket `aspose-ocr` – instal dengan `pip install aspose-ocr-python-java`.  
 * File PDF yang dipindai (atau PDF yang hanya berisi gambar).  
 * Familiaritas dasar dengan scripting Python.  
 

@@ -32,7 +32,7 @@ Dobre wieści: ten poradnik pokazuje gotowe rozwiązanie, które **używa modelu
 ## Czego będziesz potrzebować
 
 - Python 3.8+ (kod używa f‑stringów, więc starsze wersje nie będą wystarczające)
-- pakiet `aspose-ocr` (zainstaluj przy pomocy `pip install aspose-ocr`)
+- pakiet `aspose-ocr` (zainstaluj przy pomocy `pip install aspose-ocr-python-net`)
 - Dostęp do Internetu w celu jednorazowego pobrania modelu  
 - Folder ze skanami obrazów (`.png`, `.jpg` lub `.tif`)
 

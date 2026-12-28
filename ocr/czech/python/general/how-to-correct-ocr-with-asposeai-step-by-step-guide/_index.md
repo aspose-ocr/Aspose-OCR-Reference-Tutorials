@@ -42,7 +42,7 @@ V tomto průvodci projdeme vše, co potřebujete vědět, **jak opravit OCR** po
 ### Požadavky
 
 - Python 3.8 nebo novější.  
-- Balíček `aspose-ocr` (můžete jej nainstalovat pomocí `pip install aspose-ocr`).  
+- Balíček `aspose-ocr` (můžete jej nainstalovat pomocí `pip install aspose-ocr-python-net`).  
 - Skromná GPU (volitelná, ale doporučená pro krok *set gpu layers*).  
 - Soubor obrázku (`invoice.png` v příkladu), který chcete OCR.
 

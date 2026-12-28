@@ -44,7 +44,7 @@ url: /el/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * Το πακέτο `aspose-ocr` εγκατεστημένο μέσω pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αν χρησιμοποιείτε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα. Αυτό διατηρεί τις εξαρτήσεις σας οργανωμένες και αποτρέπει συγκρούσεις εκδόσεων.

@@ -41,7 +41,7 @@ url: /ar/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **المتطلبات المسبقة** – تحتاج إلى Python 3.8+ ورخصة Aspose OCR نشطة (أو تجربة مجانية). ثبّت الحزمة باستخدام:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 هذا كل شيء. لنبدأ.

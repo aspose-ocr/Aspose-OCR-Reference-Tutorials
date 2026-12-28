@@ -43,7 +43,7 @@ No external services, no hidden magic—just pure Python and Aspose’s own API.
 ## 사전 요구 사항  
 
 * Python 3.8 or newer.  
-* `aspose-ocr` package – install with `pip install aspose-ocr`.  
+* `aspose-ocr` package – install with `pip install aspose-ocr-python-java`.  
 * A scanned PDF file (or a PDF that contains only images).  
 * Basic familiarity with Python scripting.  
 

@@ -44,7 +44,7 @@ O guia também aborda armadilhas comuns, como arquivos de modelo ausentes, sele�
 Antes de começar, certifique‑se de que você tem:
 
 * Python 3.8 ou mais recente instalado.  
-* Uma licença Aspose OCR (ou uma chave de avaliação) e o pacote `aspose-ocr` instalado via `pip install aspose-ocr`.  
+* Uma licença Aspose OCR (ou uma chave de avaliação) e o pacote `aspose-ocr` instalado via `pip install aspose-ocr-python-net`.  
 * Acesso à internet para download opcional do modelo a partir do Hugging Face.  
 * Uma GPU com suporte a CUDA se você pretende executar camadas na GPU (opcional).
 
@@ -55,7 +55,7 @@ Você não precisa de bibliotecas adicionais para a etapa de correção ortográ
 Primeiro instale o SDK e depois importe as classes que gerenciam o helper de IA e a configuração do modelo.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

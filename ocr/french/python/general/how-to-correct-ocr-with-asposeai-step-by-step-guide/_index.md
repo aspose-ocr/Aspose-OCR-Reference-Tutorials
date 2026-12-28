@@ -42,7 +42,7 @@ Dans ce guide, nous passerons en revue tout ce que vous devez savoir pour **comm
 ### Prerequisites
 
 - Python 3.8 or newer.  
-- `aspose-ocr` package (you can install it via `pip install aspose-ocr`).  
+- `aspose-ocr` package (you can install it via `pip install aspose-ocr-python-net`).  
 - A modest GPU (optional, but recommended for the *set gpu layers* step).  
 - An image file (`invoice.png` in the example) you want to OCR.
 

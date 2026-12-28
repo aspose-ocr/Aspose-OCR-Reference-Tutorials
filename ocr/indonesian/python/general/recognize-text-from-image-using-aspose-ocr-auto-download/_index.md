@@ -57,7 +57,7 @@ Tidak diperlukan pengalaman sebelumnya dengan model machine‑learning; cukup de
 Pertama‑tama, Anda memerlukan perpustakaan yang berkomunikasi dengan mesin OCR. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Perintah tunggal itu mengunduh biner inti OCR **dan** runtime inferensi AI opsional. Jika Anda menggunakan Windows, mungkin perlu menginstal Visual C++ redistributable—biasanya sudah ada di kebanyakan mesin pengembang.

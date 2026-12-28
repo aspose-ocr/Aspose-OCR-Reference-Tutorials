@@ -34,7 +34,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua quá trình chuyển đổi m�
 
 - Python 3.8 hoặc mới hơn (mã sử dụng f‑strings, vì vậy các phiên bản cũ sẽ không hoạt động)
 - Một giấy phép Aspose OCR đang hoạt động hoặc khóa đánh giá tạm thời (gói Handwritten là một add‑on riêng)
-- Gói `aspose-ocr` được cài đặt qua `pip install aspose-ocr`
+- Gói `aspose-ocr` được cài đặt qua `pip install aspose-ocr-python-net`
 - Một hình ảnh mẫu (`meeting.jpg`) chứa các ghi chú viết tay rõ ràng
 
 Nếu bất kỳ mục nào trong số này nghe lạ, đừng hoảng—việc cài đặt gói và nhận khóa dùng thử chỉ mất một phút.
@@ -47,7 +47,7 @@ Nếu bất kỳ mục nào trong số này nghe lạ, đừng hoảng—việc 
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

@@ -50,7 +50,7 @@ Een typische OCR‑pijplijn levert ruwe tekst op die vaak opgeschoond moet worde
 Voordat je code schrijft, installeer je het officiële Aspose OCR AI‑pakket van PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Initialiseer de AsposeAI‑instantie

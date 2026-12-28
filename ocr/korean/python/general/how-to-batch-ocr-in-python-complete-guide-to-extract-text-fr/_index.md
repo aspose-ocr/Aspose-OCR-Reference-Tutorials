@@ -38,7 +38,7 @@ If you're wondering **how to batch OCR in Python**, you're in the right place. T
 * Python 3.9+가 설치되어 있어야 합니다 (코드는 3.8에서도 동작하지만, 3.9+를 사용하면 최신 타입 기능을 사용할 수 있습니다).
 * 최신 OCR 라이브러리—여기서는 **Aspose.OCR for Python via .NET**를 사용하며, 이는 원본 스니펫에 표시된 `OcrEngine` 클래스를 제공합니다.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * 스캔된 페이지가 들어 있는 폴더(`page1.png`, `page2.png`, …). Pillow가 열 수 있는 모든 형식이면 되므로 PDF, TIFF, BMP도 사용할 수 있습니다.
 * 약간의 호기심—이미지‑텍스트 자동화 경험이 없더라도 배치 OCR이 왜 게임 체인저인지 곧 알게 될 것입니다.

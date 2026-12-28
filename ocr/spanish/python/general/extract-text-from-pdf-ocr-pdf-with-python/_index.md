@@ -45,7 +45,7 @@ Eso es todo—sin dependencias externas pesadas, sin trucos de OpenCV. El motor 
 Primero, instala el paquete Aspose OCR desde PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Si tienes un archivo de licencia (`Aspose.OCR.lic`), colócalo en la raíz de tu proyecto y actívalo de la siguiente manera:

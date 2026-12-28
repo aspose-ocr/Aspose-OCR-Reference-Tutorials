@@ -38,7 +38,7 @@ Trong tutorial này chúng ta sẽ đi qua một kịch bản thực tế: chạ
 - Cách mở rộng mẫu để hỗ trợ nhiều định dạng thẻ hoặc số quốc tế.  
 - Kết quả mong đợi và cách xác minh rằng việc ẩn đã hoạt động.
 
-> **Prerequisites** – Bạn nên có môi trường Python 3 hoạt động, gói Aspose.AI for OCR đã được cài đặt (`pip install aspose-ocr`), và một ảnh mẫu (ví dụ: `receipt.png`) chứa số thẻ tín dụng. Không cần dịch vụ bên ngoài nào khác.
+> **Prerequisites** – Bạn nên có môi trường Python 3 hoạt động, gói Aspose.AI for OCR đã được cài đặt (`pip install aspose-ocr-python-net`), và một ảnh mẫu (ví dụ: `receipt.png`) chứa số thẻ tín dụng. Không cần dịch vụ bên ngoài nào khác.
 
 ---
 

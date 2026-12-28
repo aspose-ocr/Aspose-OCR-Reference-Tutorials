@@ -48,7 +48,7 @@ Dlaczego to ważne? Ponieważ współczynniki pewności pozwalają automatycznie
 Zanim jakikolwiek kod zostanie uruchomiony, potrzebna jest biblioteka. Aspose OCR dostarcza czysty pakiet w formacie wheel, więc pojedyncze polecenie `pip` wystarczy.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teraz zaimportuj moduł. Linia importu może wyglądać nieco dziwnie (`aspose.ocr as aocr`), ale utrzymuje porządek w przestrzeni nazw.
@@ -201,7 +201,7 @@ Uruchomienie tego skryptu wypisze przykładowe słowo z jego pewnością oraz ca
 |----------|--------|
 | *Co zrobić, jeśli mój PDF jest zabezpieczony hasłem?* | Wywołaj `ocr_engine.load_image("file.pdf", password="secret")`. Silnik odszyfruje plik przed rasteryzacją. |
 | *Czy mogę przetwarzać wiele PDF‑ów jednocześnie?* | Oczywiście. Umieść wywołanie `extract_words` w pętli iterującej po liście ścieżek do plików. |
-| *Czy muszę instalować dodatkowe pakiety językowe?* | Dla PDF‑ów nie‑angielskich zainstaluj odpowiedni pakiet językowy (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Czy muszę instalować dodatkowe pakiety językowe?* | Dla PDF‑ów nie‑angielskich zainstaluj odpowiedni pakiet językowy (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Jak poprawić niskie współczynniki pewności?* | Przetwórz najpierw strony PDF (zwiększ DPI, zastosuj binaryzację) przed ładowaniem lub włącz `ocr_engine.image_preprocessing = True`. |
 
 ## Kolejne kroki – wyjście poza podstawowe wyodrębnianie

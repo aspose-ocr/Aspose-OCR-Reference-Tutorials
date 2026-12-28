@@ -46,7 +46,7 @@ url: /th/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-tex
 ก่อนที่เราจะ **run OCR on PNG** ไลบรารีต้องถูกติดตั้งบนระบบของคุณก่อน
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากกัน จะช่วยป้องกันการชนกันของเวอร์ชันเมื่อคุณทำหลายโครงการพร้อมกัน

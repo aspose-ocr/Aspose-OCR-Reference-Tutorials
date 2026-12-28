@@ -81,7 +81,7 @@ Pokud jste někdy zírali na nesrozumitelný text po skenování a pomysleli si:
 
 ## Zlepšení přesnosti OCR – kompletní workflow
 
-Níže je kompletní, spustitelný skript. Zkopírujte jej do souboru s názvem `ocr_enhance.py` a spusťte po instalaci balíčků Aspose (`pip install aspose-ocr aspose-ai`). Kód je úmyslně podrobný: každý řádek je okomentován, abyste pochopili *proč* to děláme, ne jen *co* děláme.
+Níže je kompletní, spustitelný skript. Zkopírujte jej do souboru s názvem `ocr_enhance.py` a spusťte po instalaci balíčků Aspose (`pip install aspose-ocr-python-net aspose-ai`). Kód je úmyslně podrobný: každý řádek je okomentován, abyste pochopili *proč* to děláme, ne jen *co* děláme.
 
 ```python
 # ocr_enhance.py

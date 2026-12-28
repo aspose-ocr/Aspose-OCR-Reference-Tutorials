@@ -46,7 +46,7 @@ Why does this matter? Because confidence scores let you filter low‑quality res
 Before any code runs you need the library. Aspose OCR ships as a pure‑Python wheel, so a single `pip` command does the job.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Now import the module. The import line may look odd (`aspose.ocr as aocr`) but it keeps the namespace tidy.
@@ -199,7 +199,7 @@ Running this script prints a sample word with its confidence and the total count
 |----------|--------|
 | *What if my PDF is password‑protected?* | Call `ocr_engine.load_image("file.pdf", password="secret")`. The engine will decrypt before rasterizing. |
 | *Can I process multiple PDFs in a batch?* | Absolutely. Wrap the `extract_words` call in a loop over a list of file paths. |
-| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *How do I improve low confidence scores?* | Preprocess the PDF pages (increase DPI, apply binarization) before loading, or enable `ocr_engine.image_preprocessing = True`. |
 
 ## Next Steps – Going Beyond Basic Extraction

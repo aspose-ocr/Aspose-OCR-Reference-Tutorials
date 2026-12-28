@@ -60,7 +60,7 @@ Kroky fungují s libovolným rastrovým obrázkem (PNG, JPEG, BMP) a vyžadují 
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Krok 1: Proveďte OCR na obrázku

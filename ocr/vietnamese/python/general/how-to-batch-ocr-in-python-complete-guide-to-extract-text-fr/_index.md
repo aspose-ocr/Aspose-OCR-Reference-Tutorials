@@ -43,7 +43,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 * Python 3.9+ đã được cài đặt (mã cũng chạy trên 3.8, nhưng 3.9+ cung cấp các tính năng typing mới nhất).
 * Một thư viện OCR hiện đại—ở đây chúng tôi dùng **Aspose.OCR for Python via .NET**, cung cấp lớp `OcrEngine` như trong đoạn mã gốc.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Một thư mục chứa các trang đã quét (`page1.png`, `page2.png`, …). Bất kỳ định dạng nào Pillow mở được đều hoạt động, vì vậy PDF, TIFF hoặc BMP cũng được.
 * Một chút tò mò—nếu bạn chưa từng tự động hoá việc chuyển ảnh thành văn bản, bạn sẽ sớm thấy tại sao batch OCR là một công cụ thay đổi cuộc chơi.

@@ -47,7 +47,7 @@ Warum ist das wichtig? Weil Vertrauenswerte es Ihnen ermöglichen, Ergebnisse ni
 Bevor irgendein Code ausgeführt wird, benötigen Sie die Bibliothek. Aspose OCR wird als reines Python‑Wheel ausgeliefert, sodass ein einzelner `pip`‑Befehl die Aufgabe erledigt.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Jetzt importieren Sie das Modul. Die Importzeile kann ungewöhnlich aussehen (`aspose.ocr as aocr`), aber sie hält den Namensraum übersichtlich.
@@ -200,7 +200,7 @@ Das Ausführen dieses Skripts gibt ein Beispielwort mit seinem Vertrauenswert un
 |----------|--------|
 | *Was ist, wenn mein PDF passwortgeschützt ist?* | Rufen Sie `ocr_engine.load_image("file.pdf", password="secret")` auf. Die Engine entschlüsselt das Dokument vor dem Rasterisieren. |
 | *Kann ich mehrere PDFs stapelweise verarbeiten?* | Auf jeden Fall. Wickeln Sie den Aufruf `extract_words` in eine Schleife über eine Liste von Dateipfaden ein. |
-| *Muss ich zusätzliche Sprachpakete installieren?* | Für nicht‑englische PDFs installieren Sie das passende Sprachpaket (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Muss ich zusätzliche Sprachpakete installieren?* | Für nicht‑englische PDFs installieren Sie das passende Sprachpaket (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Wie kann ich niedrige Vertrauenswerte verbessern?* | Verarbeiten Sie die PDF‑Seiten vor dem Laden vor (erhöhen Sie DPI, wenden Sie Binärisierung an) oder aktivieren Sie `ocr_engine.image_preprocessing = True`. |
 
 ## Nächste Schritte – über die Grundextraktion hinaus

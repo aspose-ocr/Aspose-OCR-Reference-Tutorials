@@ -43,7 +43,7 @@ Kết thúc tutorial này, bạn sẽ có một script Python duy nhất, có th
 ### Yêu cầu trước
 
 - Python 3.8+ đã được cài đặt trên máy của bạn.  
-- Gói `aspose-ocr` (`pip install aspose-ocr`).  
+- Gói `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - Tùy chọn: một GPU có ít nhất 4 GB VRAM nếu bạn muốn **set GPU layers**; nếu không, code sẽ tự động chuyển sang CPU.
 
 ---

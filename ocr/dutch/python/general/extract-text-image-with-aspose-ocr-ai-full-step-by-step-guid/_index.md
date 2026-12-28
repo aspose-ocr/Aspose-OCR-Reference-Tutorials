@@ -96,7 +96,7 @@ Aan het einde heb je een solide patroon dat je kunt hergebruiken voor facturen, 
 Installeer de bibliotheken met:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

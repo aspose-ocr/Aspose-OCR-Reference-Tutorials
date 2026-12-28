@@ -57,7 +57,7 @@ url: /el/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accura
 Το πρώτο που πρέπει να κάνετε είναι να προσθέσετε τη βιβλιοθήκη Aspose OCR στο περιβάλλον σας. Το πακέτο περιλαμβάνει το AI μοντέλο και τον post‑processor που θα χρειαστείτε αργότερα.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Η εκτέλεση αυτής της εντολής εγκαθιστά το `asposeocr`, το οποίο παρέχει την κλάση `AsposeAI` που χρησιμοποιείται για **ρύθμιση παραμέτρων μοντέλου OCR** όπως αυτόματες λήψεις και εκτέλεση μόνο σε CPU.

@@ -43,7 +43,7 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 - Python 3.8 + terpasang di mesin Anda.
 - Lisensi Aspose OCR untuk Python (atau kunci percobaan gratis) – Anda dapat mengambilnya dari situs web Aspose.
-- Paket `aspose-ocr` dan `aspose-storage` terpasang via `pip install aspose-ocr aspose-storage`.
+- Paket `aspose-ocr` dan `aspose-storage` terpasang via `pip install aspose-ocr-python-java aspose-storage`.
 - File PNG atau file gambar lain yang didukung yang ingin Anda proses.
 
 Sekarang, mari kita mulai.

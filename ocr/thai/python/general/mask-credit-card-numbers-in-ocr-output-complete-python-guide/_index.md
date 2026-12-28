@@ -37,7 +37,7 @@ url: /th/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - วิธีขยายรูปแบบเพื่อรองรับหลายรูปแบบบัตรหรือหมายเลขระหว่างประเทศ.
 - ผลลัพธ์ที่คาดหวังและวิธีตรวจสอบว่าการซ่อนทำงานถูกต้องหรือไม่.
 
-> **Prerequisites** – คุณควรมีสภาพแวดล้อม Python 3 ที่ทำงานได้, ติดตั้งแพคเกจ Aspose.AI for OCR (`pip install aspose-ocr`), และมีภาพตัวอย่าง (เช่น `receipt.png`) ที่มีหมายเลขบัตรเครดิต ไม่จำเป็นต้องใช้บริการภายนอกอื่นใด
+> **Prerequisites** – คุณควรมีสภาพแวดล้อม Python 3 ที่ทำงานได้, ติดตั้งแพคเกจ Aspose.AI for OCR (`pip install aspose-ocr-python-net`), และมีภาพตัวอย่าง (เช่น `receipt.png`) ที่มีหมายเลขบัตรเครดิต ไม่จำเป็นต้องใช้บริการภายนอกอื่นใด
 
 ---
 

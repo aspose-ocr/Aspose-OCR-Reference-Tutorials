@@ -94,7 +94,7 @@ url: /hi/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 पहले, लाइब्रेरीज़ को PyPI से प्राप्त करें। नीचे दिया गया कमांड OCR इंजन और AI हेल्पर दोनों को एक साथ खींचता है।
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* एक वर्चुअल एन्वायरनमेंट (`python -m venv .venv`) का उपयोग करें ताकि पैकेज आपके ग्लोबल Python इंस्टॉल से अलग रहें।

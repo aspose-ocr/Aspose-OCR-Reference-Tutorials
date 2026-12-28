@@ -73,7 +73,7 @@ Készítünk egy kis Python programot, amely:
 - Python 3.8 vagy újabb (a kód típusjelzéseket használ, de azok opcionálisak).  
 - `aspose-ocr` és `aspose-ai` csomagok telepítve a `pip`‑en keresztül.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Egy mintakép (PNG, JPG vagy TIFF), amelyet elérhetsz, például `sample_invoice.png`.  
 - (Opcionális) CUDA‑támogatott GPU és a megfelelő illesztőprogramok, ha **GPU acceleration**‑t szeretnél.

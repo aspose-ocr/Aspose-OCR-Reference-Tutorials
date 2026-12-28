@@ -44,7 +44,7 @@ Aan het einde van deze tutorial heb je één herbruikbaar Python‑script dat el
 ### Vereisten
 
 - Python 3.8+ geïnstalleerd op je machine.  
-- `aspose-ocr`‑package (`pip install aspose-ocr`).  
+- `aspose-ocr`‑package (`pip install aspose-ocr-python-net`).  
 - Optioneel: een GPU met minstens 4 GB VRAM als je **GPU‑lagen wilt instellen**; anders valt de code automatisch terug op CPU.  
 
 ---

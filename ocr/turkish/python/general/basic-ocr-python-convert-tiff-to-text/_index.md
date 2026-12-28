@@ -44,7 +44,7 @@ Bu öğreticinin sonunda, herhangi bir TIFF dosyasını cilalı, aranabilir metn
 ### Önkoşullar
 
 - Makinenizde yüklü Python 3.8+.  
-- `aspose-ocr` paketi (`pip install aspose-ocr`).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net`).  
 - İsteğe bağlı: **set GPU layers** yapmak istiyorsanız en az 4 GB VRAM'li bir GPU; aksi takdirde kod otomatik olarak CPU'ya geçer.  
 
 ---

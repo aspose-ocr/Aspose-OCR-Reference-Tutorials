@@ -35,7 +35,7 @@ I slutet av den här guiden har du ett färdigt skript som extraherar specifika 
 ## Vad du behöver
 
 - **Python 3.8+** (koden fungerar på alla nyare versioner)  
-- **Aspose OCR for Python via .NET** – installera med `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – installera med `pip install aspose-ocr-python-java`  
 - En exempelbild (t.ex. `invoice.png`) placerad i en mapp du kan referera till  
 - Grundläggande kunskap om Python‑funktioner och objekt‑orienterad syntax  
 

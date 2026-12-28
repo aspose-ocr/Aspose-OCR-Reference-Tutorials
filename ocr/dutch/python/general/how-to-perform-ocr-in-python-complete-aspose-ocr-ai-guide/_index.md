@@ -77,7 +77,7 @@ Als een van deze punten onbekend klinkt, geen paniek—het installeren van de SD
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

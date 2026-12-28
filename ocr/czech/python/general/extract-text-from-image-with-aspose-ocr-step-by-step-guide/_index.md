@@ -50,7 +50,7 @@ Aspose OCR kombinuje rychlý, přesný rozpoznávací engine s volitelným AI po
 
 ### Krok 1: Nainstalovat Aspose OCR a AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

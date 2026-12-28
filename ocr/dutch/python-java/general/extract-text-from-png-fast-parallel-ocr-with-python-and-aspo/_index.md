@@ -49,7 +49,7 @@ In deze tutorial laten we je een complete, kant‑klaar oplossing zien die **ges
 You can install the Aspose libraries with:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Houd je pakketten up‑to‑date (`pip list --outdated`) om te profiteren van de nieuwste prestatie‑verbeteringen.

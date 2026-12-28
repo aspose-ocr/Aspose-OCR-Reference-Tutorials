@@ -40,7 +40,7 @@ V tomto tutoriálu projdeme reálný scénář: spuštění OCR na obrázku úč
 - Způsoby, jak rozšířit vzor pro více formátů karet nebo mezinárodní čísla.
 - Očekávaný výstup a jak ověřit, že maskování funguje.
 
-> **Předpoklady** – Měli byste mít funkční prostředí Python 3, nainstalovaný balíček Aspose.AI for OCR (`pip install aspose-ocr`) a ukázkový obrázek (např. `receipt.png`), který obsahuje číslo kreditní karty. Žádné další externí služby nejsou vyžadovány.
+> **Předpoklady** – Měli byste mít funkční prostředí Python 3, nainstalovaný balíček Aspose.AI for OCR (`pip install aspose-ocr-python-net`) a ukázkový obrázek (např. `receipt.png`), který obsahuje číslo kreditní karty. Žádné další externí služby nejsou vyžadovány.
 
 ---
 

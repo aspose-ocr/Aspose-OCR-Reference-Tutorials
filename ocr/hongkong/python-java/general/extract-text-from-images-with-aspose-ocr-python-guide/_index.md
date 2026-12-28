@@ -63,7 +63,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Aspose 透過 PyPI 發佈 OCR 引擎，只需一條 `pip` 指令即可完成安裝：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **專業提示：** 鎖定版本（例如 `aspose-ocr==22.12`）以避免之後出現意外的破壞性變更。

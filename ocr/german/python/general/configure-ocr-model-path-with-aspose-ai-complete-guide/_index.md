@@ -44,7 +44,7 @@ Wir gehen ein reales Python‑Beispiel durch, erklären, warum jede Zeile wichti
 ## Was Sie benötigen
 
 - Python 3.8+ (der Code funktioniert mit 3.9, 3.10 und neueren Versionen)
-- `aspose-ocr`‑Paket installiert über `pip install aspose-ocr`
+- `aspose-ocr`‑Paket installiert über `pip install aspose-ocr-python-net`
 - Ein Ordner, in dem Sie die Modelldateien zwischenspeichern möchten (z. B. `./models`)
 - Optional eine OCR‑Engine‑Instanz (`ocr`), die ein Roh‑Ergebnisobjekt erzeugen kann
 - Grundlegende Kenntnisse von Funktionen und Dictionaries in Python
@@ -52,7 +52,7 @@ Wir gehen ein reales Python‑Beispiel durch, erklären, warum jede Zeile wichti
 Wenn Ihnen irgendeiner dieser Punkte unbekannt ist, pausieren Sie und installieren Sie das Paket zuerst – kein Problem, führen Sie einfach aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Jetzt tauchen wir ein.

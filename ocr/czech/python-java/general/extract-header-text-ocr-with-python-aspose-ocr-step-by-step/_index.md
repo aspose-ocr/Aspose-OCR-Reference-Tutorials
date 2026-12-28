@@ -55,7 +55,7 @@ Na konci budete schopni vložit tento kód do jakéhokoli projektu, který potř
 Nejprve přidejte knihovnu do svého prostředí. Oficiální balíček je `aspose-ocr`. Spusťte to jednou:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej před instalací. Tím zajistíte, že balíček nebude kolidovat s jinými projekty.

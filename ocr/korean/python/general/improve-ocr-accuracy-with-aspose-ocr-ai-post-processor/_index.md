@@ -80,7 +80,7 @@ Aspose OCR 및 Aspose AI 외에 별도의 무거운 의존성은 필요 없�
 
 ## OCR 정확도 향상 – 전체 워크플로우
 
-아래는 완전하고 실행 가능한 스크립트입니다. `ocr_enhance.py`라는 파일에 복사‑붙여넣기한 뒤 Aspose 패키지를 설치(`pip install aspose-ocr aspose-ai`)하고 실행하세요. 코드가 의도적으로 자세히 주석 처리되어 있어 *무엇을* 하는지뿐 아니라 *왜* 하는지도 이해할 수 있습니다.
+아래는 완전하고 실행 가능한 스크립트입니다. `ocr_enhance.py`라는 파일에 복사‑붙여넣기한 뒤 Aspose 패키지를 설치(`pip install aspose-ocr-python-net aspose-ai`)하고 실행하세요. 코드가 의도적으로 자세히 주석 처리되어 있어 *무엇을* 하는지뿐 아니라 *왜* 하는지도 이해할 수 있습니다.
 
 ```python
 # ocr_enhance.py

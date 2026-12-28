@@ -41,7 +41,7 @@ url: /zh-hant/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-s
 您可以使用以下指令安裝所需的函式庫：
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **專業提示：** 若您打算在 GPU 上執行 LLM，請安裝支援 CUDA 的 `torch`（`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`）。

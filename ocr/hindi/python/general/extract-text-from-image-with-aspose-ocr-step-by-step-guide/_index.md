@@ -51,7 +51,7 @@ Aspose OCR तेज़, सटीक पहचान इंजन को वै
 
 ### चरण 1: Aspose OCR और AI पोस्ट‑प्रोसेसर इंस्टॉल करें
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

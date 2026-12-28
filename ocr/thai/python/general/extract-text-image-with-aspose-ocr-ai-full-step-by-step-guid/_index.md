@@ -94,7 +94,7 @@ url: /th/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 ติดตั้งไลบรารีด้วย:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

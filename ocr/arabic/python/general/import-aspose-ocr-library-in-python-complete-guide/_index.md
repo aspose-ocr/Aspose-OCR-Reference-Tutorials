@@ -72,7 +72,7 @@ url: /ar/python/general/import-aspose-ocr-library-in-python-complete-guide/
 أول شيء تحتاجه هو حزمة بايثون الفعلية. إذا لم تقم بتثبيتها بعد، نفّذ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 بعد التثبيت، يكون الاستيراد بسيطًا:

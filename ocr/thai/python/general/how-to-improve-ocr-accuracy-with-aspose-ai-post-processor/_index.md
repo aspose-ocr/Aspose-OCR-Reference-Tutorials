@@ -66,7 +66,7 @@ OCR ที่แม่นยำเป็นสิ่งสำคัญสำห�
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 แพ็กเกจ `aspose-ocr` ทำการจดจำอักขระเบื้องต้น ในขณะที่ `aspose-ai` ให้ engine post‑processing ที่ **ปรับปรุงความแม่นยำของ OCR** และสร้าง **structured OCR output**

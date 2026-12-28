@@ -52,7 +52,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy:
 A szükséges könyvtárak telepíthetők pip‑pel:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv .venv`), hogy a függőségek izoláltak maradjanak.

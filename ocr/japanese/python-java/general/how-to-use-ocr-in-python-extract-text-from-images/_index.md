@@ -60,7 +60,7 @@ Pythonプロジェクトで**OCRの使い方**を疑問に思ったことはあ�
 - `pip`でインストールしたAspose OCRパッケージ：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - 処理したい画像ファイル—デモとして`sample-multi-lang.png`を使用します。

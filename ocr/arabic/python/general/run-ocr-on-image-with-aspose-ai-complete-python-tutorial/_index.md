@@ -59,7 +59,7 @@ url: /ar/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 افتح الطرفية واكتب:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 الحزمة تجلب محرك OCR الأساسي بالإضافة إلى مساحة الاسم الخفيفة `aspose.ocr` التي سنستخدمها طوال الدليل.

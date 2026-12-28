@@ -75,7 +75,7 @@ Không cần dịch vụ bên ngoài, không cần API key—chỉ vài dòng Py
 - Python 3.8 hoặc mới hơn (mã sử dụng type hints nhưng không bắt buộc).  
 - Gói `aspose-ocr` và `aspose-ai` được cài đặt qua `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Một hình ảnh mẫu (PNG, JPG, hoặc TIFF) được lưu ở vị trí bạn có thể tham chiếu, ví dụ `sample_invoice.png`.  
 - (Tùy chọn) GPU hỗ trợ CUDA và driver phù hợp nếu bạn muốn **tăng tốc GPU**.

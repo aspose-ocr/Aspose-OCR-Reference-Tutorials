@@ -42,7 +42,7 @@ url: /ar/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * حزمة `aspose-ocr` مثبتة عبر pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 إذا كنت تستخدم بيئة افتراضية (موصى بها بشدة)، فقم بتنشيطها أولاً. هذا يحافظ على تنظيم تبعياتك ويتجنب تعارض الإصدارات.

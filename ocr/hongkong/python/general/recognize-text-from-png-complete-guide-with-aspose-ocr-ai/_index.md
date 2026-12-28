@@ -91,7 +91,7 @@ url: /zh-hant/python/general/recognize-text-from-png-complete-guide-with-aspose-
 先從 PyPI 取得函式庫。下列指令會一次安裝 OCR 引擎與 AI 輔助套件。
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *小技巧*：使用虛擬環境（`python -m venv .venv`）可以讓套件與全域 Python 安裝隔離。

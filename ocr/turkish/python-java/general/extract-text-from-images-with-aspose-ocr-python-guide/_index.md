@@ -67,7 +67,7 @@ Artık SDK'yı kurmaya hazırsınız.
 Aspose OCR motorunu PyPI üzerinden dağıtıyor, bu yüzden tek bir `pip` komutu yeterli:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Daha sonra beklenmedik kırılma değişikliklerinden kaçınmak için sürümü sabitleyin (ör. `aspose-ocr==22.12`).

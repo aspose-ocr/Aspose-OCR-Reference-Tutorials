@@ -42,7 +42,7 @@ url: /ar/python/general/basic-ocr-python-convert-tiff-to-text/
 ### المتطلبات المسبقة
 
 - Python 3.8+ مثبت على جهازك.  
-- حزمة `aspose-ocr` (`pip install aspose-ocr`).  
+- حزمة `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - اختياريًا: وحدة معالجة رسومية (GPU) بذاكرة VRAM لا تقل عن 4 GB إذا رغبت في **set GPU layers**؛ وإلا سيتحول الكود تلقائيًا إلى CPU.  
 
 ---

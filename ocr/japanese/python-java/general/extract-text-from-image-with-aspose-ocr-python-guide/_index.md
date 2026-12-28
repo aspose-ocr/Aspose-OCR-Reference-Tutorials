@@ -41,7 +41,7 @@ PNG スキャンで信頼できる結果が得られるライブラリがどれ�
 
 - Python 3.8 以上がインストールされていること  
 - Aspose OCR for Python のライセンス（または無料トライアルキー）—Aspose のウェブサイトから取得できます  
-- `aspose-ocr` と `aspose-storage` パッケージを `pip install aspose-ocr aspose-storage` でインストール済みであること  
+- `aspose-ocr` と `aspose-storage` パッケージを `pip install aspose-ocr-python-java aspose-storage` でインストール済みであること  
 - 処理したい PNG もしくは他のサポート対象画像ファイル  
 
 それでは、始めましょう。

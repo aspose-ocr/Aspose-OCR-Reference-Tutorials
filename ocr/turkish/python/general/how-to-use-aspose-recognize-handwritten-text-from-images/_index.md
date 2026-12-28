@@ -33,7 +33,7 @@ Bu öğreticide el yazısı bir görüntüyü temiz, düzenlenebilir metne dön�
 
 - Python 3.8 ve üzeri (kod f‑string kullanıyor, bu yüzden daha eski sürümler yeterli değil)
 - Aktif bir Aspose OCR lisansı veya geçici bir değerlendirme anahtarı (Handwritten paketi ayrı bir eklentidir)
-- `aspose-ocr` paketinin `pip install aspose-ocr` ile kurulmuş olması
+- `aspose-ocr` paketinin `pip install aspose-ocr-python-net` ile kurulmuş olması
 - Açık el yazısı notlar içeren bir örnek görüntü (`meeting.jpg`)
 
 Eğer bunlardan herhangi biri size yabancı geliyorsa, panik yapmayın—paketi kurmak ve deneme anahtarı almak sadece bir dakika sürer.
@@ -46,7 +46,7 @@ Eğer bunlardan herhangi biri size yabancı geliyorsa, panik yapmayın—paketi 
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```

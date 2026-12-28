@@ -46,7 +46,7 @@ Proč je to důležité? Protože skóre důvěry vám umožní automaticky filt
 Než spustíte jakýkoli kód, potřebujete knihovnu. Aspose OCR je distribuována jako čistý Python‑wheel, takže stačí jediný příkaz `pip`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nyní importujte modul. Import může vypadat neobvykle (`aspose.ocr as aocr`), ale udržuje jmenný prostor přehledný.
@@ -199,7 +199,7 @@ Spuštěním tohoto skriptu se vypíše vzorové slovo s jeho důvěrou a celkov
 |----------|--------|
 | *Co když je mé PDF chráněno heslem?* | Zavolejte `ocr_engine.load_image("file.pdf", password="secret")`. Engine dešifruje před rasterizací. |
 | *Mohu zpracovávat více PDF najednou?* | Rozhodně. Zabalte volání `extract_words` do smyčky přes seznam cest k souborům. |
-| *Potřebuji instalovat další jazykové balíčky?* | Pro ne‑anglická PDF nainstalujte příslušný jazykový balíček (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Potřebuji instalovat další jazykové balíčky?* | Pro ne‑anglická PDF nainstalujte příslušný jazykový balíček (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Jak zlepšit nízké skóre důvěry?* | Před načtením PDF předzpracujte stránky (zvyšte DPI, aplikujte binarizaci) nebo povolte `ocr_engine.image_preprocessing = True`. |
 
 ## Další kroky – Co dál po základním extrahování

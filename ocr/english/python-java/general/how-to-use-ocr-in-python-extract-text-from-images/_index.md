@@ -64,7 +64,7 @@ Before we dive in, make sure you have the following:
 - The Aspose OCR package installed via `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - An image file you want to process—let’s use `sample-multi-lang.png` as a demo.

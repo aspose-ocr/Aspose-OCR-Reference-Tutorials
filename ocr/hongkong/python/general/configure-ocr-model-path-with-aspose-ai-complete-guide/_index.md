@@ -40,7 +40,7 @@ url: /zh-hant/python/general/configure-ocr-model-path-with-aspose-ai-complete-gu
 ## 需要的條件
 
 - Python 3.8+（此程式碼在 3.9、3.10 以及更新版本皆可執行）
-- 透過 `pip install aspose-ocr` 安裝 `aspose-ocr` 套件
+- 透過 `pip install aspose-ocr-python-net` 安裝 `aspose-ocr` 套件
 - 用於快取模型檔案的資料夾（例如 `./models`）
 - （可選）可產生原始結果物件的 OCR 引擎實例（`ocr`）
 - 具備 Python 中函式與字典的基本概念
@@ -48,7 +48,7 @@ url: /zh-hant/python/general/configure-ocr-model-path-with-aspose-ai-complete-gu
 如果上述項目你不熟悉，請先暫停並安裝套件——沒問題，只要執行以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 現在，讓我們開始吧。

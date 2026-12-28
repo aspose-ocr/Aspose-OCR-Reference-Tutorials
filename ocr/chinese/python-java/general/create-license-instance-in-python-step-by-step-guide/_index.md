@@ -65,7 +65,7 @@ url: /zh/python-java/general/create-license-instance-in-python-step-by-step-guid
 在我们能够 **创建 license 实例** 之前，必须先安装库本身。打开终端并运行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **小贴士：** 如果您使用虚拟环境（强烈推荐），请先激活它。这可以保持依赖整洁，防止版本冲突。

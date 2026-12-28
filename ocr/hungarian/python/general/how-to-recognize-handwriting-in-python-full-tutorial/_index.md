@@ -34,7 +34,7 @@ Mindent lefedünk a könyvtár telepítésétől a megbízhatósági küszöbök
 ## Amire szükséged lesz
 
 - **Python 3.9+** (a legújabb stabil verzió a legjobb)  
-- **Aspose.OCR for Python via .NET** – telepítsd a `pip install aspose-ocr` paranccsal  
+- **Aspose.OCR for Python via .NET** – telepítsd a `pip install aspose-ocr-python-net` paranccsal  
 - Egy **kézírásos kép** (JPEG/PNG), amelyet fel szeretnél dolgozni  
 - Opcionálisan: egy virtuális környezet a függőségek rendezett tartásához  
 
@@ -52,7 +52,7 @@ Először is szükségünk van magára az OCR motorra. Az Aspose egy tiszta API-
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -148,7 +148,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 

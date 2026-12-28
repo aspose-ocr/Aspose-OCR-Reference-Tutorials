@@ -38,7 +38,7 @@ Am Ende dieses Leitfadens können Sie **Text aus Rechnungs‑Bildern erkennen**,
 ## Was Sie benötigen
 
 - Python 3.9 oder neuer (der Code verwendet Typ‑Hints, funktioniert aber auch mit früheren 3.x‑Versionen)
-- `aspose-ocr` und `aspose-ai` Pakete (Installation via `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` und `aspose-ai` Pakete (Installation via `pip install aspose-ocr-python-net aspose-ai`)
 - Eine CUDA‑fähige GPU ist optional; das Skript greift auf die CPU zurück, wenn keine gefunden wird.
 - Ein Beispielbild, z. B. `sample_invoice.png`, das in einem Ordner liegt, den Sie referenzieren können.
 

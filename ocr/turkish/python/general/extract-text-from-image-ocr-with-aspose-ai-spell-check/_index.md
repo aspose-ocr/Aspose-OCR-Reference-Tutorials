@@ -38,7 +38,7 @@ Bu rehberin sonunda **fatura** görüntülerinden metin tanıyabilecek, yaygın 
 ## Gereksinimler
 
 - Python 3.9 ve üzeri (kod tip ipuçları kullanıyor ancak daha eski 3.x sürümlerinde de çalışır)
-- `aspose-ocr` ve `aspose-ai` paketleri (kurulum için `pip install aspose-ocr aspose-ai` komutunu kullanın)
+- `aspose-ocr` ve `aspose-ai` paketleri (kurulum için `pip install aspose-ocr-python-net aspose-ai` komutunu kullanın)
 - CUDA‑destekli bir GPU isteğe bağlıdır; script GPU bulunamazsa CPU'ya geçer.
 - Örnek bir görüntü, örn. `sample_invoice.png`, referans alabileceğiniz bir klasöre yerleştirilmiş.
 

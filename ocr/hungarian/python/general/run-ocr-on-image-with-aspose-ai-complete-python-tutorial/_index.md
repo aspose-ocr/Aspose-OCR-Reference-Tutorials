@@ -58,7 +58,7 @@ Ennyi—nincs nehéz OCR motor, nincs külső felhőhívás, csak egyetlen pip t
 Nyiss egy terminált, és futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A csomag betölti a mag OCR motorját, valamint a könnyű `aspose.ocr` névteret, amelyet az egész útmutató során használni fogunk.

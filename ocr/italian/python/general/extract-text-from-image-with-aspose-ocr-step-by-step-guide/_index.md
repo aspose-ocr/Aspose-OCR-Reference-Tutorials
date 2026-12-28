@@ -52,7 +52,7 @@ Aspose OCR combina un motore di riconoscimento veloce e accurato con un opzional
 
 ### Passo 1: Installa Aspose OCR e il post‑processore AI
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

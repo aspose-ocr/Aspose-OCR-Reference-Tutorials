@@ -69,7 +69,7 @@ Không yêu cầu kinh nghiệm trước với Aspose OCR, chỉ cần một cà
 Trước khi chúng ta có thể **tạo đối tượng license**, thư viện cần phải được cài đặt. Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang sử dụng môi trường ảo (được khuyến nghị mạnh), hãy kích hoạt nó trước. Điều này giúp giữ các phụ thuộc gọn gàng và tránh xung đột phiên bản.

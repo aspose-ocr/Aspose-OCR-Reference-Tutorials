@@ -72,7 +72,7 @@ url: /ar/python-java/general/recognize-text-from-png-in-python-complete-ocr-engi
 أولاً وقبل كل شيء: نحتاج إلى مكتبة تقوم بالعمل الشاق فعليًا. Aspose OCR لبايثون عبر .NET هو خيار تجاري يقدم دقة عالية مباشرةً، لكن النمط نفسه يعمل مع بدائل مفتوحة المصدر مثل `pytesseract`. للحفاظ على المثال مستقلًا، سنستخدم Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** إذا واجهت أخطاء أذونات على Windows، شغّل الأمر من PowerShell بامتيازات إدارية أو أضف `--user` في النهاية.

@@ -54,7 +54,7 @@ Aspose OCRは高速で高精度な認識エンジンと、スペルチェック�
 
 ### Step 1: Install Aspose OCR and the AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

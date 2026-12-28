@@ -47,7 +47,7 @@ En este tutorial recorreremos un ejemplo práctico usando el paquete Aspose.OCR 
 Antes de que podamos **run OCR on PNG**, la biblioteca debe estar presente en tu sistema.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas. Previene conflictos de versiones si manejas varios proyectos.

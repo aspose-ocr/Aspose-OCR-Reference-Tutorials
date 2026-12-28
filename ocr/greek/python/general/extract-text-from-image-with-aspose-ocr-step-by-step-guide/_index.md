@@ -52,7 +52,7 @@ url: /el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-gui
 
 ### Βήμα 1: Εγκατάσταση Aspose OCR και του AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

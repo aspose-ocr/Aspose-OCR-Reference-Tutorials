@@ -52,7 +52,7 @@ Aspose OCR combineert een snelle, nauwkeurige herkenningsengine met een optionel
 
 ### Stap 1: Installeer Aspose OCR en de AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash

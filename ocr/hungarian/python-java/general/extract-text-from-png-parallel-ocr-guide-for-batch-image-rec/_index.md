@@ -54,7 +54,7 @@ Minden fájlhoz egy szál indításával lehetővé tesszük, hogy az operáció
 Először is—szerezzük be az OCR könyvtárat a rendszeredre.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Ez az egyetlen sor letölti a legújabb Aspose OCR binárisokat és a Python kötéseket. Ha jogosultsági hibát kapsz, próbáld meg a `--user` kapcsolót, vagy használj virtuális környezetet.

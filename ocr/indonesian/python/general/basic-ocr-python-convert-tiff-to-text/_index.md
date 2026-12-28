@@ -44,7 +44,7 @@ Pada akhir tutorial ini Anda akan memiliki satu skrip Python yang dapat digunaka
 ### Prasyarat
 
 - Python 3.8+ terpasang di mesin Anda.  
-- Paket `aspose-ocr` (`pip install aspose-ocr`).  
+- Paket `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - Opsional: GPU dengan setidaknya 4 GB VRAM jika Anda ingin **set GPU layers**; jika tidak, kode akan otomatis beralih ke CPU.  
 
 ---

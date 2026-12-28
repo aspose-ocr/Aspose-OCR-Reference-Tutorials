@@ -73,7 +73,7 @@ Dalam tutorial ini kami akan membahas langkah‑langkah tepat untuk menyiapkan p
 Hal pertama yang Anda butuhkan adalah paket Python yang sebenarnya. Jika belum menginstalnya, jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Setelah terpasang, impor menjadi sederhana:

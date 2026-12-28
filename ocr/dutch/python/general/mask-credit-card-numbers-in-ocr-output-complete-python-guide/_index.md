@@ -37,7 +37,7 @@ In deze tutorial lopen we door een real‑world scenario: OCR uitvoeren op een b
 - Manieren om het patroon uit te breiden voor meerdere kaartformaten of internationale nummers.
 - Verwachte output en hoe je kunt verifiëren dat de maskering heeft gewerkt.
 
-> **Prerequisites** – Je moet een werkende Python 3‑omgeving hebben, het Aspose.AI for OCR‑pakket geïnstalleerd (`pip install aspose-ocr`), en een voorbeeldafbeelding (bijv. `receipt.png`) die een creditcardnummer bevat. Er zijn geen andere externe services vereist.
+> **Prerequisites** – Je moet een werkende Python 3‑omgeving hebben, het Aspose.AI for OCR‑pakket geïnstalleerd (`pip install aspose-ocr-python-net`), en een voorbeeldafbeelding (bijv. `receipt.png`) die een creditcardnummer bevat. Er zijn geen andere externe services vereist.
 
 ---
 

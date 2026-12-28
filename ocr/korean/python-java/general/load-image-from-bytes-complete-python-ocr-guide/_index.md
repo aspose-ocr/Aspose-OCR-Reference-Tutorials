@@ -43,7 +43,7 @@ Python에서 **load image from bytes**가 필요했지만 텍스트를 어떻게
 | 요구 사항 | 이유 |
 |-----------|------|
 | Python 3.9 이상 | 최신 문법, 향상된 `io.BytesIO` 처리 |
-| `asposeocrjava` 패키지 (`pip install aspose-ocr`) | 예제에서 사용하는 `OcrEngine` 클래스 제공 |
+| `asposeocrjava` 패키지 (`pip install aspose-ocr-python-java`) | 예제에서 사용하는 `OcrEngine` 클래스 제공 |
 | `requests` 라이브러리 | 원격 엔드포인트에서 이미지 다운로드를 간소화 |
 | 인터넷 연결(이미지 URL용) | 데모가 `example.com`에서 샘플 이미지를 가져옵니다 |
 
@@ -164,7 +164,7 @@ if __name__ == "__main__":
 | `OcrEngine`가 `FileNotFoundError`를 발생 | 바이트 스트림이 비어 있음(404 가능성) | URL을 확인하고 `response.status_code`를 검사 |
 | 출력에 깨진 문자 | 이미지 포맷이 지원되지 않거나 과도하게 압축됨 | OCR 전 PNG/JPEG로 변환하거나 `engine.setResolution(300)`으로 DPI 상승 |
 | 낮은 신뢰도 점수 | 이미지 품질 저조(흐림, 저대비) | OCR 전 OpenCV(`cv2.threshold`) 등으로 전처리 |
-| `ImportError: No module named asposeocrjava` | 패키지 미설치 | `pip install aspose-ocr` 실행 후 올바른 가상 환경 사용 |
+| `ImportError: No module named asposeocrjava` | 패키지 미설치 | `pip install aspose-ocr-python-java` 실행 후 올바른 가상 환경 사용 |
 
 ### 배치 처리로 확장하기
 

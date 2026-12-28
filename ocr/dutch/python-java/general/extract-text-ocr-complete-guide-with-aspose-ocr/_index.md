@@ -33,7 +33,7 @@ Aan het einde van deze gids heb je een uitvoerbaar script dat een gescande JPEG 
 ## Wat je nodig hebt
 
 - **Python 3.8+** (de nieuwste stabiele release werkt het beste)
-- **Aspose.OCR for Python via .NET** – installeer met `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – installeer met `pip install aspose-ocr-python-java`
 - Een **license file** (`Aspose.OCR.Java.lic`) als je er een hebt gekocht (de gratis proefversie werkt voor testen)
 - Een afbeelding die je wilt verwerken (bijv. `skewed_scanned_doc.jpg`)
 

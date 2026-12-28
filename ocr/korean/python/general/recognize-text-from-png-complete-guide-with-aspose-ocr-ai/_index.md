@@ -93,7 +93,7 @@ png 파일에서 **텍스트를 인식**해야 하는데 설정 과정이 복잡
 먼저 PyPI에서 라이브러리를 가져옵니다. 아래 명령은 OCR 엔진과 AI 헬퍼를 한 번에 설치합니다.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* 가상 환경(`python -m venv .venv`)을 사용하면 패키지가 전역 Python 설치와 격리됩니다.

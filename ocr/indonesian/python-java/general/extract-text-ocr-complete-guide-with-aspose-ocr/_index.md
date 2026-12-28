@@ -33,7 +33,7 @@ Pada akhir panduan ini Anda akan memiliki skrip yang dapat dijalankan yang memba
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (rilisan stabil terbaru paling cocok)
-- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-java`
 - Sebuah **license file** (`Aspose.OCR.Java.lic`) jika Anda telah membeli (versi percobaan gratis dapat digunakan untuk pengujian)
 - Sebuah gambar yang ingin Anda proses (misalnya `skewed_scanned_doc.jpg`)
 

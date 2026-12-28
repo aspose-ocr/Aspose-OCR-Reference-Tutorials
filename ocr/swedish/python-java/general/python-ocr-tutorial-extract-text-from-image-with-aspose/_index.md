@@ -32,7 +32,7 @@ I slutet av den här guiden har du ett färdigt skript som läser alla stödda b
 ## Vad du behöver
 
 - Python 3.8 eller nyare (koden använder typ‑hints, så en aktuell interpreter är bäst)
-- `asposeocrjava`‑paketet installerat via `pip install aspose-ocr`
+- `asposeocrjava`‑paketet installerat via `pip install aspose-ocr-python-java`
 - En exempelbild – till exempel `receipt_noisy.jpg` som innehåller ett typiskt butikskvitto
 - (Valfritt) En virtuell miljö för att hålla beroenden organiserade
 
@@ -44,7 +44,7 @@ Först och främst, se till att Aspose OCR‑paketet är tillgängligt. Importer
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -165,7 +165,7 @@ Nedan är det kompletta skriptet som binder ihop allt. Kopiera‑klistra in det 
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

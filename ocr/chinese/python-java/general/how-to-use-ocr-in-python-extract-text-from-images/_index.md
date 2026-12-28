@@ -62,7 +62,7 @@ url: /zh/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 - 通过 `pip` 安装的 Aspose OCR 包：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - 一张需要处理的图像文件——这里我们使用 `sample-multi-lang.png` 作为示例。

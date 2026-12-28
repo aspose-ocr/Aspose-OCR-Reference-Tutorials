@@ -64,7 +64,7 @@ Dans ce tutoriel, nous parcourrons l'ensemble du processus — de l'installation
 - Le package Aspose OCR installé via `pip` :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Un fichier image que vous souhaitez traiter — utilisons `sample-multi-lang.png` comme démonstration.

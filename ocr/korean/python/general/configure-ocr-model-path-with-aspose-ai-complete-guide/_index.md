@@ -42,7 +42,7 @@ Ever needed to **configure OCR model path** but weren’t sure where to start? Y
 ## 필요한 사항
 
 - Python 3.8+ (코드는 3.9, 3.10 및 최신 버전에서도 동작합니다)
-- `aspose-ocr` 패키지를 `pip install aspose-ocr` 로 설치
+- `aspose-ocr` 패키지를 `pip install aspose-ocr-python-net` 로 설치
 - 모델 파일을 캐시할 폴더 (예: `./models`)
 - 선택 사항: 원시 결과 객체를 생성할 수 있는 OCR 엔진 인스턴스 (`ocr`)
 - Python에서 함수와 딕셔너리에 대한 기본적인 이해
@@ -50,7 +50,7 @@ Ever needed to **configure OCR model path** but weren’t sure where to start? Y
 위 항목 중 익숙하지 않은 것이 있다면, 먼저 패키지를 설치하세요—간단히 실행하면 됩니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이제 시작해봅시다.

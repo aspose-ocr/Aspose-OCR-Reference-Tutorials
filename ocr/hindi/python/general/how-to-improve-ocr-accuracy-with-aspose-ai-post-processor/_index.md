@@ -67,7 +67,7 @@ url: /hi/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processo
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr` पैकेज प्रारंभिक अक्षर पहचान करता है, जबकि `aspose-ai` पोस्ट‑प्रोसेसिंग इंजन प्रदान करता है जो **OCR सटीकता सुधारें** और **संरचित OCR आउटपुट** उत्पन्न करता है।

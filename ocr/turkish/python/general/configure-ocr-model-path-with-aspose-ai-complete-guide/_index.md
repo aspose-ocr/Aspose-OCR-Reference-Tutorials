@@ -43,7 +43,7 @@ Gerçek bir Python örneği üzerinden ilerleyecek, her satırın neden önemli 
 ## Gereksinimler
 
 - Python 3.8+ (kod 3.9, 3.10 ve daha yeni sürümlerde de çalışır)
-- `aspose-ocr` paketi, `pip install aspose-ocr` ile kurulmuş
+- `aspose-ocr` paketi, `pip install aspose-ocr-python-net` ile kurulmuş
 - Model dosyalarını önbelleğe almak istediğiniz bir klasör (ör. `./models`)
 - İsteğe bağlı olarak, ham sonuç nesnesi üretebilen bir OCR motoru örneği (`ocr`)
 - Python’da fonksiyonlar ve sözlükler hakkında temel bilgi
@@ -51,7 +51,7 @@ Gerçek bir Python örneği üzerinden ilerleyecek, her satırın neden önemli 
 Eğer bunlardan biri size yabancı geliyorsa, önce paketi kurun—hiç sorun değil, sadece çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Şimdi başlayalım.

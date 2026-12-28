@@ -31,7 +31,7 @@ url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## สิ่งที่คุณต้องการ
 
 - Python 3.8 หรือใหม่กว่า (โค้ดใช้ type hints จึงแนะนำให้ใช้ interpreter เวอร์ชันล่าสุด)
-- แพ็กเกจ `asposeocrjava` ติดตั้งด้วย `pip install aspose-ocr`
+- แพ็กเกจ `asposeocrjava` ติดตั้งด้วย `pip install aspose-ocr-python-java`
 - ภาพตัวอย่าง – เช่น `receipt_noisy.jpg` ที่เป็นใบเสร็จร้านค้าทั่วไป
 - (Optional) สภาพแวดล้อมเสมือนเพื่อจัดการ dependencies ให้เป็นระเบียบ
 
@@ -43,7 +43,7 @@ url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -164,7 +164,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult

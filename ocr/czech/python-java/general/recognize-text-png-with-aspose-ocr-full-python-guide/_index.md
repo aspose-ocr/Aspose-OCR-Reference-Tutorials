@@ -46,7 +46,7 @@ V tomto tutoriálu vás provedeme kompletním, spustitelným příkladem v Pytho
 - `aspose-ocr` a `aspose-storage` balíčky, které můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Tip:** Pokud používáte virtuální prostředí, nejprve jej aktivujte – tím udržíte své závislosti přehledné.

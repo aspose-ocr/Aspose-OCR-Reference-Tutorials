@@ -44,7 +44,7 @@ Avant de commencer, assurez‑vous d’avoir :
 * Le package `aspose-ocr` installé via pip :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Si vous utilisez un environnement virtuel (fortement recommandé), activez‑le d’abord. Cela garde vos dépendances propres et évite les conflits de version.

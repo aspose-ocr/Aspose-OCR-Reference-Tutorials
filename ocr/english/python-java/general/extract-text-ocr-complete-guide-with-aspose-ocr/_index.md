@@ -31,7 +31,7 @@ By the end of this guide you’ll have a runnable script that reads a scanned JP
 ## What You’ll Need
 
 - **Python 3.8+** (the latest stable release works best)
-- **Aspose.OCR for Python via .NET** – install with `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – install with `pip install aspose-ocr-python-java`
 - A **license file** (`Aspose.OCR.Java.lic`) if you’ve purchased one (the free trial works for testing)
 - An image you want to process (e.g., `skewed_scanned_doc.jpg`)
 

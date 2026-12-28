@@ -33,7 +33,7 @@ I slutet av den här guiden har du ett körbart skript som läser en skannad JPE
 ## Vad du behöver
 
 - **Python 3.8+** (den senaste stabila versionen fungerar bäst)
-- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr-python-java`
 - En **licensfil** (`Aspose.OCR.Java.lic`) om du har köpt en (gratis provversion fungerar för testning)
 - En bild du vill bearbeta (t.ex. `skewed_scanned_doc.jpg`)
 

@@ -44,7 +44,7 @@ url: /el/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 | Απαίτηση | Αιτιολόγηση |
 |----------|-------------|
 | Python 3.9 ή νεότερο | Σύγχρονη σύνταξη, καλύτερη διαχείριση `io.BytesIO` |
-| Πακέτο `asposeocrjava` (μέσω `pip install aspose-ocr`) | Παρέχει την κλάση `OcrEngine` που χρησιμοποιείται στο παράδειγμα |
+| Πακέτο `asposeocrjava` (μέσω `pip install aspose-ocr-python-java`) | Παρέχει την κλάση `OcrEngine` που χρησιμοποιείται στο παράδειγμα |
 | Βιβλιοθήκη `requests` | Απλοποιεί το κατέβασμα της εικόνας από απομακρυσμένο endpoint |
 | Σύνδεση στο Internet (για το URL της εικόνας) | Η demo τραβάει ένα δείγμα εικόνας από `example.com` |
 
@@ -165,7 +165,7 @@ if __name__ == "__main__":
 | `OcrEngine` raises `FileNotFoundError` | Η ροή bytes είναι κενή (ίσως 404) | Επαληθεύστε το URL και ελέγξτε το `response.status_code` |
 | Παραμορφωμένοι χαρακτήρες στην έξοδο | Η εικόνα δεν είναι σε υποστηριζόμενη μορφή ή είναι πολύ συμπιεσμένη | Μετατρέψτε την εικόνα σε PNG/JPEG πριν το OCR, ή αυξήστε το DPI με `engine.setResolution(300)` |
 | Χαμηλές βαθμολογίες εμπιστοσύνης | Κακή ποιότητα εικόνας (θόλωση, χαμηλή αντίθεση) | Προεπεξεργαστείτε με OpenCV (`cv2.threshold`) πριν περάσετε τη ροή |
-| `ImportError: No module named asposeocrjava` | Το πακέτο δεν είναι εγκατεστημένο | `pip install aspose-ocr` και βεβαιωθείτε ότι χρησιμοποιείτε το σωστό virtual environment |
+| `ImportError: No module named asposeocrjava` | Το πακέτο δεν είναι εγκατεστημένο | `pip install aspose-ocr-python-java` και βεβαιωθείτε ότι χρησιμοποιείτε το σωστό virtual environment |
 
 ### Extending to Batch Processing
 

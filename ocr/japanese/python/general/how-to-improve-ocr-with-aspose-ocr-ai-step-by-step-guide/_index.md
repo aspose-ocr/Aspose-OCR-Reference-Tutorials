@@ -40,7 +40,7 @@ url: /ja/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **前提条件** – Python 3.8 以上と有効な Aspose OCR ライセンス（または無料トライアル）が必要です。パッケージは以下でインストールします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 以上です。さっそく始めましょう。

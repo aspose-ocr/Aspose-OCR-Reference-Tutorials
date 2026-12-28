@@ -46,7 +46,7 @@ url: /ar/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-tex
 قبل أن نتمكن من **تشغيل OCR على PNG**، يجب أن تكون المكتبة موجودة على نظامك.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لعزل الاعتمادات. هذا يمنع تعارض الإصدارات إذا كنت تدير عدة مشاريع.

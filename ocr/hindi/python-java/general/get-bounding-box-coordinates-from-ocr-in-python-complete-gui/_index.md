@@ -29,7 +29,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -84,7 +84,7 @@ url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - आपके मशीन पर Python 3.8+ इंस्टॉल हो।  
 - Aspose.OCR for Python का सक्रिय लाइसेंस या फ्री ट्रायल (लाइब्रेरी लाइसेंस के बिना भी चलती है लेकिन वॉटरमार्क जोड़ती है)।  
-- `pip install aspose-ocr` (PyPI पर पैकेज का नाम)।  
+- `pip install aspose-ocr-python-java` (PyPI पर पैकेज का नाम)।  
 - एक सैंपल इमेज जिसका नाम `invoice.png` हो, जिसे आप किसी फ़ोल्डर में रख सकते हैं।
 
 बस इतना ही—कोई भारी फ्रेमवर्क नहीं, कोई बाहरी सर्विस नहीं। चलिए शुरू करते हैं।
@@ -96,7 +96,7 @@ url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 सबसे पहले, सुनिश्चित करें कि Aspose OCR पैकेज और बिल्ट‑इन `json` मॉड्यूल उपलब्ध हैं। `json` मॉड्यूल Python के साथ आता है, इसलिए हमें केवल Aspose इंस्टॉल करना है।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 अब इन्हें अपने स्क्रिप्ट में इम्पोर्ट करें:

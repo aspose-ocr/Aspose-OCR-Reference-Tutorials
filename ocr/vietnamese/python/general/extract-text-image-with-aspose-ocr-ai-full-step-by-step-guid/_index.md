@@ -96,7 +96,7 @@ Khi kết thúc, bạn sẽ có một mẫu vững chắc mà bạn có thể t�
 Cài đặt các thư viện bằng:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

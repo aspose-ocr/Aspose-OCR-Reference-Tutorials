@@ -61,7 +61,7 @@ url: /hi/python/general/perform-ocr-on-image-and-extract-text-from-image-with-as
 SDK इंस्टॉल करने के लिए:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## चरण 1: इमेज पर OCR करें

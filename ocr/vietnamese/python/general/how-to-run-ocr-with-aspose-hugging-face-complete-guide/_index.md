@@ -31,7 +31,7 @@ Tin tốt: hướng dẫn này sẽ cho bạn một giải pháp đã sẵn sàn
 ## Những Gì Bạn Cần Chuẩn Bị
 
 - Python 3.8+ (code dùng f‑strings, các phiên bản cũ hơn sẽ không hoạt động)
-- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr`)
+- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr-python-net`)
 - Kết nối Internet để tải mô hình lần đầu tiên  
 - Một thư mục chứa các ảnh quét (`.png`, `.jpg`, hoặc `.tif`)
 

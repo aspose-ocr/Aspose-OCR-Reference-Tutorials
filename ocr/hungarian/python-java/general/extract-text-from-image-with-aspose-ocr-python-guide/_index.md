@@ -43,7 +43,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 
 - Python 3.8 + telepítve a gépeden.
 - Aspose OCR for Python licenc (vagy ingyenes próbaverzió kulcs) – letöltheted az Aspose weboldaláról.
-- A `aspose-ocr` és `aspose-storage` csomagok telepítve a `pip install aspose-ocr aspose-storage` paranccsal.
+- A `aspose-ocr` és `aspose-storage` csomagok telepítve a `pip install aspose-ocr-python-java aspose-storage` paranccsal.
 - Egy PNG vagy bármely más támogatott képfájl, amelyet feldolgozni szeretnél.
 
 Most vágjunk bele.

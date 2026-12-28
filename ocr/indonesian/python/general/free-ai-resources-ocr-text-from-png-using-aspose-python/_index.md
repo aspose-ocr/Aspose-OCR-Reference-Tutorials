@@ -33,7 +33,7 @@ Kami akan membahas semua yang perlu Anda ketahui: paket yang diperlukan, kode la
 ## Apa yang Anda Butuhkan
 
 - **Python 3.9+** – kode menggunakan type hints tetapi tetap berfungsi pada versi 3.x sebelumnya.  
-- **Aspose.OCR untuk Python** (`pip install aspose-ocr`) – mesin OCR inti.  
+- **Aspose.OCR untuk Python** (`pip install aspose-ocr-python-net`) – mesin OCR inti.  
 - **Akses internet** pada kali pertama Anda menjalankan skrip – untuk mengambil model dari Hugging Face.  
 - **GPU** (opsional) – kami akan mengatur `gpu_layers=20` sehingga model berjalan lebih cepat jika Anda memiliki CUDA.
 

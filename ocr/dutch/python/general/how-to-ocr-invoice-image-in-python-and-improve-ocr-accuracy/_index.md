@@ -55,7 +55,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Aspose OCR voor Python wordt gedistribueerd via PyPI. Installeer het samen met `torch` (vereist voor het AI‑model) via pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Het `torch`‑wheel selecteert automatisch de CPU‑only build, wat overeenkomt met onze instelling `gpu_layers=0`. Er is geen GPU‑driver nodig, waardoor de installatie lichtgewicht en volledig **gratis AI‑bronnen**‑vriendelijk blijft.

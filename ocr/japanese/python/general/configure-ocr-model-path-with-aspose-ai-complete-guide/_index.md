@@ -40,7 +40,7 @@ OCR モデルパスの **設定** が必要だったけど、どこから始め�
 ## 必要な環境
 
 - Python 3.8+（コードは 3.9、3.10、以降でも動作します）
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-net` でインストール）
 - モデルファイルをキャッシュしたいフォルダー（例: `./models`）
 - 任意で、RAW 結果オブジェクトを生成できる OCR エンジンインスタンス（`ocr`）
 - Python の関数と辞書に関する基本的な知識
@@ -48,7 +48,7 @@ OCR モデルパスの **設定** が必要だったけど、どこから始め�
 これらに心当たりがない場合は、まずパッケージをインストールしてください。特に問題はありません。以下を実行するだけです：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 それでは、始めましょう。

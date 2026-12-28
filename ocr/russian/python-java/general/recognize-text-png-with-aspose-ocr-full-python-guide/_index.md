@@ -49,7 +49,7 @@ url: /ru/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - Пакеты `aspose-ocr` и `aspose-storage`, которые можно установить через pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Если вы используете виртуальное окружение, сначала активируйте его — это поможет держать зависимости в порядке.

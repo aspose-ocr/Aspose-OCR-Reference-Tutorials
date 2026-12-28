@@ -42,7 +42,7 @@ In this guide we’ll walk through everything you need to know to **how to corre
 ### Vereisten
 
 - Python 3.8 of nieuwer.  
-- `aspose-ocr` pakket (je kunt het installeren via `pip install aspose-ocr`).  
+- `aspose-ocr` pakket (je kunt het installeren via `pip install aspose-ocr-python-net`).  
 - Een bescheiden GPU (optioneel, maar aanbevolen voor de *set gpu layers* stap).  
 - Een afbeeldingsbestand (`invoice.png` in het voorbeeld) dat je wilt OCR’en.
 

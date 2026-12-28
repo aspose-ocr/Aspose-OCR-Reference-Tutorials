@@ -56,7 +56,7 @@ url: /ar/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 أولًا، تحتاج إلى المكتبة التي تتواصل مع محرك OCR. افتح الطرفية ونفّذ الأمر التالي:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 هذا الأمر الواحد يجلب الثنائيات الأساسية لـ OCR **وأيضًا** بيئة تشغيل الاستدلال AI الاختيارية. إذا كنت على Windows قد تحتاج إلى حزمة Visual C++ redistributable — عادةً ما تكون موجودة مسبقًا على معظم أجهزة المطورين.

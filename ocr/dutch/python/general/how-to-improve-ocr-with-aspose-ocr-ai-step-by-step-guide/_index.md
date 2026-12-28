@@ -42,7 +42,7 @@ In deze gids lopen we stap voor stap door een hands‑on voorbeeld dat **hoe OCR
 **Prerequisites** – Je hebt Python 3.8+ en een actieve Aspose OCR‑licentie (of een gratis proefversie) nodig. Installeer het pakket met:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Dat is alles. Laten we beginnen.

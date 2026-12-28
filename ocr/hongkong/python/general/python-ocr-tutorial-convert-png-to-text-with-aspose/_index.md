@@ -72,7 +72,7 @@ url: /zh-hant/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose
 第一步是將函式庫加入您的環境中。Aspose 提供純 Python 套件，可透過 pip 安裝。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **專業提示：** 使用虛擬環境 (`python -m venv venv`) 以將相依套件與其他專案隔離。
@@ -200,7 +200,7 @@ for page_path in ["page1.png", "page2.png", "page3.png"]:
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 

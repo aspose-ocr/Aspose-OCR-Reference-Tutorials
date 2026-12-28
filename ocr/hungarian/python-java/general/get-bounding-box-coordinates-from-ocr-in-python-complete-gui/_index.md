@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -85,7 +85,7 @@ Emellett megmutatjuk, hogyan lehet a kódot többoldalas PDF-ekhez, különböz�
 
 - Python 3.8+ telepítve a gépén.  
 - Aktív Aspose.OCR for Python licenc vagy ingyenes próba (a könyvtár licenc nélkül is működik, de vízjelet ad hozzá).  
-- `pip install aspose-ocr` (a csomag neve a PyPI-n).  
+- `pip install aspose-ocr-python-java` (a csomag neve a PyPI-n).  
 - Egy `invoice.png` nevű mintakép, amelyet egy elérhető mappában helyez el.
 
 Ennyi—nincs nehéz keretrendszer, nincs külső szolgáltatás. Merüljünk bele.
@@ -97,7 +97,7 @@ Ennyi—nincs nehéz keretrendszer, nincs külső szolgáltatás. Merüljünk be
 Először győződjön meg róla, hogy az Aspose OCR csomag és a beépített `json` modul elérhető. A `json` modul a Python része, így csak az Aspose telepítésére van szükség.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Most importálja őket a szkriptben:

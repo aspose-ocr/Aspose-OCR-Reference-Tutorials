@@ -42,7 +42,7 @@ url: /ko/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * pip를 통해 `aspose-ocr` 패키지 설치:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 가상 환경을 사용하고 있다면(강력히 권장) 먼저 활성화하세요. 이렇게 하면 의존성을 깔끔하게 관리하고 버전 충돌을 방지할 수 있습니다.

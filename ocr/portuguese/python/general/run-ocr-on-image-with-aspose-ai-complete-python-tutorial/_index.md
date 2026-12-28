@@ -60,7 +60,7 @@ Antes de mergulharmos, certifique‑se de que você tem:
 Abra um terminal e execute:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 O pacote traz o motor OCR central mais o namespace leve `aspose.ocr` que usaremos ao longo do tutorial.

@@ -68,7 +68,7 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr` paketi ilk karakter tanımasını gerçekleştirirken, `aspose-ai` **OCR doğruluğunu artıran** ve **yapılandırılmış OCR çıktısı** üreten sonrası işlem motorunu sağlar.

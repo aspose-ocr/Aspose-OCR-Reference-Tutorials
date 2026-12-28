@@ -40,7 +40,7 @@ url: /zh-hant/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide
 ### 前置條件
 
 - Python 3.8 或更新版本。  
-- `aspose-ocr` 套件（可透過 `pip install aspose-ocr` 安裝）。  
+- `aspose-ocr` 套件（可透過 `pip install aspose-ocr-python-net` 安裝）。  
 - 中等規格的 GPU（可選，但建議用於 *set gpu layers* 步驟）。  
 - 你想要 OCR 的影像檔案（範例中的 `invoice.png`）。
 

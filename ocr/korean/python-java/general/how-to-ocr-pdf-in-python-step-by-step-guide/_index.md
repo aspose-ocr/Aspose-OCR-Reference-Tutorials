@@ -44,7 +44,7 @@ Aspose OCR 라이브러리 설치부터 각 페이지에서 인식된 텍스트�
 먼저 Aspose OCR 모듈을 로컬에 설치해야 합니다. 패키지 이름은 `aspose-ocr`이며, pip으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **프로 팁:** 가상 환경(`python -m venv venv`)을 사용하면 의존성을 깔끔하게 관리할 수 있습니다.

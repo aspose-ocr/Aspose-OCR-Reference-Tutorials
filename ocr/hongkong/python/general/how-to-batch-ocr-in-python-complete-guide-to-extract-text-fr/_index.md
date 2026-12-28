@@ -39,7 +39,7 @@ url: /zh-hant/python/general/how-to-batch-ocr-in-python-complete-guide-to-extrac
 * 已安裝 Python 3.9+（程式碼在 3.8 也能執行，但 3.9+ 提供最新的型別提示功能）。
 * 現代的 OCR 函式庫——此處我們使用 **Aspose.OCR for Python via .NET**，它會公開原始片段中使用的 `OcrEngine` 類別。  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * 一個放有掃描頁面的資料夾（`page1.png`、`page2.png` …）。只要 Pillow 能開啟的格式都行，PDF、TIFF 或 BMP 也沒問題。
 * 一點好奇心——如果你從未自動化過「圖像轉文字」，現在就能體會批次 OCR 為何是顛覆性的利器。

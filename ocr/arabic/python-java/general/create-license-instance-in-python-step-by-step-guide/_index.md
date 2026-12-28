@@ -67,7 +67,7 @@ url: /ar/python-java/general/create-license-instance-in-python-step-by-step-guid
 قبل أن نتمكن من **create license instance**، يجب أن تكون المكتبة موجودة. افتح الطرفية ونفّذ الأمر التالي:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على تنظيم الاعتمادات ويمنع تعارض الإصدارات.

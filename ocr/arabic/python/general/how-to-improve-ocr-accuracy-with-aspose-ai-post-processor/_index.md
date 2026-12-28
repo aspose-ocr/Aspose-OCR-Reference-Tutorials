@@ -68,7 +68,7 @@ url: /ar/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processo
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 حزمة `aspose-ocr` تقوم بالتعرف الأولي على الأحرف، بينما توفر `aspose-ai` محرك المعالجة اللاحقة الذي **يحسن دقة OCR** وينتج **مخرجات OCR مُهيكلة**.

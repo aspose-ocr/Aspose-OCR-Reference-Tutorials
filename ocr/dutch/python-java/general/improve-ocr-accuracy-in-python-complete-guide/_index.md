@@ -78,7 +78,7 @@ In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door dat je la
 ### Vereisten
 
 - Python 3.8 of nieuwer geïnstalleerd op je machine.  
-- `aspose-ocr`‑pakket (installeren via `pip install aspose-ocr`).  
+- `aspose-ocr`‑pakket (installeren via `pip install aspose-ocr-python-java`).  
 - Een voorbeeldafbeelding (`technical_doc.png`) die de tekst bevat die je wilt lezen.  
 - Basiskennis van Python—geen geavanceerde kennis vereist.
 
@@ -92,7 +92,7 @@ Allereerst—laten we de bibliotheek in onze omgeving krijgen en de benodigde on
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```

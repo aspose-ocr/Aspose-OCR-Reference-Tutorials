@@ -44,7 +44,7 @@ Python에서 **perform OCR on image** 파일이 필요하다면, 이 튜토리�
 ## 사전 요구 사항
 
 - Python 3.8+ 설치  
-- pip(`pip install aspose-ocr`)를 통한 Aspose OCR for Python  
+- pip(`pip install aspose-ocr-python-net`)를 통한 Aspose OCR for Python  
 - 선택적 AI 모델 다운로드를 위한 인터넷 접속  
 - 알려진 디렉터리에 배치된 샘플 영수증 이미지 (`receipt.png`)  
 
@@ -53,7 +53,7 @@ Python에서 **perform OCR on image** 파일이 필요하다면, 이 튜토리�
 ## 단계 1: 필요한 패키지 설치
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 `aspose-ocr` 패키지는 `OcrEngine` 클래스와 **perform OCR on image** 파일에 사용할 `AsposeAI` 포스트프로세서를 모두 포함합니다.

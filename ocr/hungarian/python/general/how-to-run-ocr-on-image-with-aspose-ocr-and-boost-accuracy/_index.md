@@ -57,7 +57,7 @@ További rendszer‑szintű függőségek nem szükségesek; az SDK automatikusa
 Az első teendő, hogy hozzáadd az Aspose OCR könyvtárat a környezetedhez. A csomag tartalmazza az AI modellt és az utófeldolgozót, amire később szükséged lesz.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ezzel a paranccsal települ a `asposeocr`, amely biztosítja az `AsposeAI` osztályt a **OCR modell** beállításainak konfigurálásához, például az automatikus letöltésekhez és a CPU‑csak végrehajtáshoz.

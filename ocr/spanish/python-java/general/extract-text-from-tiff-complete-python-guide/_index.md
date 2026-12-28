@@ -49,7 +49,7 @@ Al final, tendrás un script listo para ejecutar que convierte cualquier TIFF en
 Lo primero: necesitas el paquete `aspose-ocr`. Está alojado en PyPI, así que un simple `pip` install basta.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas. Evita conflictos de versiones con otros proyectos que puedas estar manejando.

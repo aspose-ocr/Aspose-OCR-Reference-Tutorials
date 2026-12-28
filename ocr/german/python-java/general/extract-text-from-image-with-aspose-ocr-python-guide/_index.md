@@ -43,7 +43,7 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 - Python 3.8 + auf Ihrem Rechner installiert.
 - Eine Aspose OCR für Python Lizenz (oder ein kostenloser Testschlüssel) – Sie können sie von der Aspose‑Website beziehen.
-- Die Pakete `aspose-ocr` und `aspose-storage` über `pip install aspose-ocr aspose-storage` installiert.
+- Die Pakete `aspose-ocr` und `aspose-storage` über `pip install aspose-ocr-python-java aspose-storage` installiert.
 - Eine PNG‑ oder eine andere unterstützte Bilddatei, die Sie verarbeiten möchten.
 
 Jetzt tauchen wir ein.

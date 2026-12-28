@@ -50,7 +50,7 @@ url: /hi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose
 कोड लिखने से पहले, PyPI से आधिकारिक Aspose OCR AI पैकेज स्थापित करें:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 यह पैकेज `AsposeAI` क्लास को शामिल करता है, जो मॉडल प्रबंधन को संभालता है और कस्टम पोस्ट‑प्रोसेसिंग के लिए एक हुक प्रदान करता है।

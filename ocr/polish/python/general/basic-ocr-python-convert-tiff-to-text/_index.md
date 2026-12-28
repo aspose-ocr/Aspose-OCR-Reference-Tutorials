@@ -44,7 +44,7 @@ Po zakończeniu tego samouczka będziesz mieć jeden, wielokrotnego użytku skry
 ### Wymagania wstępne
 
 - Python 3.8+ zainstalowany na twoim komputerze.  
-- Pakiet `aspose-ocr` (`pip install aspose-ocr`).  
+- Pakiet `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - Opcjonalnie: GPU z co najmniej 4 GB VRAM, jeśli chcesz **ustawić warstwy GPU**; w przeciwnym razie kod automatycznie przełączy się na CPU.  
 
 ---

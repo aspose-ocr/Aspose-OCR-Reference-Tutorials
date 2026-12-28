@@ -39,7 +39,7 @@ Python'da **toplu OCR nasıl yapılır** diye merak ediyorsanız, doğru yerdesi
 * Python 3.9+ yüklü (kod 3.8'de de çalışır, ancak 3.9+ en yeni tip özelliklerini sağlar).
 * Modern bir OCR kütüphanesi—burada **Aspose.OCR for Python via .NET** kullanıyoruz, bu kütüphane orijinal kod parçacığında gösterilen `OcrEngine` sınıfını sunar.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Taratılmış sayfaların bulunduğu bir klasör (`page1.png`, `page2.png`, …). Pillow'ın açabildiği her şey çalışır, bu yüzden PDF'ler, TIFF'ler veya BMP'ler de uygundur.
 * Biraz merak—eğer daha önce görüntü‑den‑metne otomasyon yapmadıysanız, toplu OCR'un neden bir oyun değiştirici olduğunu göreceksiniz.

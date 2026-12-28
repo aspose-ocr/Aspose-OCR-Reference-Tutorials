@@ -44,7 +44,7 @@ Hướng dẫn cũng đề cập đến các lỗi thường gặp như thiếu 
 Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 
 * Python 3.8 hoặc mới hơn đã được cài đặt.  
-* Giấy phép Aspose OCR (hoặc khóa dùng thử) và gói `aspose-ocr` đã được cài đặt qua `pip install aspose-ocr`.  
+* Giấy phép Aspose OCR (hoặc khóa dùng thử) và gói `aspose-ocr` đã được cài đặt qua `pip install aspose-ocr-python-net`.  
 * Kết nối internet để tải mô hình tùy chọn từ Hugging Face.  
 * GPU hỗ trợ CUDA nếu bạn dự định chạy các lớp trên GPU (tùy chọn).  
 
@@ -55,7 +55,7 @@ Bạn không cần bất kỳ thư viện bổ sung nào cho bước kiểm tra 
 Đầu tiên cài đặt SDK và sau đó nhập các lớp quản lý trợ lý AI và cấu hình mô hình.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python

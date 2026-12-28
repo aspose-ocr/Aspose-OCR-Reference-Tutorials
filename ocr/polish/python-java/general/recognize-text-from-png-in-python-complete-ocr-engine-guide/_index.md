@@ -74,7 +74,7 @@ W tym tutorialu przeprowadzimy praktyczny przykład, który pokaże Ci, jak **ut
 Na początek potrzebujemy biblioteki, która wykona ciężką pracę. Aspose OCR for Python via .NET to komercyjna opcja oferująca wysoką dokładność od razu, ale ten sam schemat działa z otwarto‑źródłowymi alternatywami, takimi jak `pytesseract`. Aby przykład był samodzielny, użyjemy Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Jeśli napotkasz błędy uprawnień w systemie Windows, uruchom polecenie z podwyższonym PowerShell lub dodaj `--user` na końcu.

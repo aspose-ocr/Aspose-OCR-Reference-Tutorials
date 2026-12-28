@@ -67,7 +67,7 @@ Er is geen voorafgaande ervaring met Aspose OCR vereist, alleen een werkende Pyt
 Voordat we **licentie‑instantie kunnen maken**, moet de bibliotheek aanwezig zijn. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Als je een virtuele omgeving gebruikt (sterk aanbevolen), activeer deze dan eerst. Zo houd je je afhankelijkheden netjes en voorkom je versieconflicten.

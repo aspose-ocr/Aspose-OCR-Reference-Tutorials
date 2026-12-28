@@ -32,7 +32,7 @@ Kết thúc hướng dẫn này, bạn sẽ có một script có thể chạy đ
 ## Những gì bạn cần
 
 - **Python 3.8+** (phiên bản ổn định mới nhất hoạt động tốt nhất)
-- **Aspose.OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr-python-java`
 - Một **license file** (`Aspose.OCR.Java.lic`) nếu bạn đã mua (bản dùng thử miễn phí hoạt động cho việc thử nghiệm)
 - Một hình ảnh bạn muốn xử lý (ví dụ, `skewed_scanned_doc.jpg`)
 

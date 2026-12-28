@@ -28,7 +28,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -83,7 +83,7 @@ url: /th/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - ติดตั้ง Python 3.8+ บนเครื่องของคุณ  
 - ลิขสิทธิ์ Aspose.OCR for Python ที่ใช้งานได้หรือทดลองฟรี (ไลบรารีทำงานได้โดยไม่มีลิขสิทธิ์แต่จะมีลายน้ำ)  
-- `pip install aspose-ocr` (ชื่อแพคเกจบน PyPI)  
+- `pip install aspose-ocr-python-java` (ชื่อแพคเกจบน PyPI)  
 - ภาพตัวอย่างชื่อ `invoice.png` ที่วางไว้ในโฟลเดอร์ที่คุณสามารถอ้างอิงได้  
 
 เท่านี้—ไม่มีเฟรมเวิร์กหนัก ๆ ไม่มีบริการภายนอก มาเริ่มกันเลย
@@ -93,7 +93,7 @@ url: /th/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 แรกสุด ตรวจสอบให้แน่ใจว่าแพคเกจ Aspose OCR และโมดูล `json` ที่มาพร้อม Python พร้อมใช้งาน โมดูล `json` มาพร้อมกับ Python ดังนั้นเราต้องติดตั้งแค่ Aspose เท่านั้น
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 จากนั้นนำเข้าพวกมันในสคริปต์ของคุณ:

@@ -27,7 +27,7 @@ schemas:
   - name: Prerequisites
     text: '| Requirement | Why it matters | |-------------|----------------| | Python
       3.8+ | Aspose OCR’s wheels target modern interpreters. | | `aspose-ocr` package
-      (`pip install aspose-ocr`) | Provides the `OcrEngine`, `ImagePreprocessor`,
+      (`pip install aspose-ocr-python-java`) | Provides the `OcrEngine`, `ImagePreprocessor`,
       and filter classes. | | A sample image (e.g., `noisy-document.jpg`) |'
   - name: – Initialise the OCR Engine and Load Your Source Image
     text: '```python import aspose.ocr as ocr'
@@ -83,7 +83,7 @@ url: /ar/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 | المتطلبات | لماذا يهم |
 |-------------|----------------|
 | Python 3.8+ | حزم Aspose OCR تستهدف مفسرات حديثة. |
-| `aspose-ocr` package (`pip install aspose-ocr`) | توفر `OcrEngine`، `ImagePreprocessor`، وفئات الفلاتر. |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | توفر `OcrEngine`، `ImagePreprocessor`، وفئات الفلاتر. |
 | A sample image (e.g., `noisy-document.jpg`) | صورة نموذجية (مثال: `noisy-document.jpg`) سنستخدم صورة فوضوية عمدًا لتوضيح الفوائد من المعالجة المسبقة. |
 | Basic familiarity with Python functions | إلمام أساسي بدوال بايثون يساعدك على تعديل السكريبت ليتناسب مع خط أنابيبك الخاص. |
 

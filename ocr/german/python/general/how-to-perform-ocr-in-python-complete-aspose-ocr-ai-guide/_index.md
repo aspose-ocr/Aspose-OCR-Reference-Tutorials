@@ -78,7 +78,7 @@ Wenn Ihnen irgendeiner dieser Punkte unbekannt ist, keine Panik – die Installa
 Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 

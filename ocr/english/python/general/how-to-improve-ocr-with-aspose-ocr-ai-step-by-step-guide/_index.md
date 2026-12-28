@@ -40,7 +40,7 @@ In this guide we’ll walk through a hands‑on example that shows **how to impr
 **Prerequisites** – You need Python 3.8+ and an active Aspose OCR license (or a free trial). Install the package with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 That’s it. Let’s dive in.

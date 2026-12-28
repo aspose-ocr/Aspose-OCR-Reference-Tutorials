@@ -31,7 +31,7 @@ url: /ko/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ## 준비물
 
 - **Python 3.9+** – 코드에 타입 힌트가 사용되지만 이전 3.x 버전에서도 동작합니다.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – 핵심 OCR 엔진.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – 핵심 OCR 엔진.  
 - **Internet access** 스크립트를 처음 실행할 때 – Hugging Face에서 모델을 가져옵니다.  
 - **GPU** (선택 사항) – `gpu_layers=20`을 설정하면 CUDA가 있는 경우 모델이 더 빠르게 실행됩니다.
 
